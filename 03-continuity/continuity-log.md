@@ -2,9 +2,11 @@
 
 ## Trạng thái dự án
 - Bộ truyện: Quần Hùng Phổ.
-- Quyển đang chuẩn bị: Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam.
-- Trạng thái bản thảo: chưa có chương nào được ghi nhận trong repository tại thời điểm khởi tạo.
-- Quy tắc: cập nhật sau mỗi lô chương; ghi rõ điều gì đã xảy ra trong bản thảo, không biến dự định đề cương thành sự kiện đã xảy ra.
+- Quyển hiện hành: Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam.
+- Đã hoàn thành bản thảo: chương 1–5.
+- Chưa viết: chương 6–10.
+- Các chương hiện có trên main: `02-novel/volume-01/chapter-01.md` đến `chapter-05.md`.
+- Sau mỗi lô, ghi nhận sự kiện thực tế trong bản thảo; không biến dự định đề cương thành sự kiện đã xảy ra.
 
 ## Canon nền
 - Không phá các sự kiện cốt lõi của Thần Điêu Tam Bộ Khúc.
@@ -12,32 +14,37 @@
 - Toàn Chân giáo không bị quy kết xấu vì sai phạm của một nhánh nhỏ.
 
 ## Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam
+
 ### Nhân vật
-- Lục Tiểu Lục: 23 tuổi, trộm vặt, võ công kém.
-- Tống Viễn: đệ tử cấp thấp Toàn Chân, khoảng 35 tuổi.
-- Hứa Bất Nhị: chủ tiệm đồ cũ, liên hệ Hắc đạo.
-- Trần đại nương: góa phụ bán bánh bao, ngoài 50 tuổi.
-- Triệu Thanh: đệ tử Toàn Chân, 19 tuổi.
-- Mạc tiên sinh: lão đọc sách gần chân núi.
+- **Lục Tiểu Lục**: 23 tuổi, trộm vặt, võ công kém; hiện đang giữ túi vải có thư và danh sách, cùng mẩu giấy lấy từ thi thể kẻ trung gian.
+- **Tống Viễn**: đệ tử cấp thấp Toàn Chân, khoảng 35 tuổi; bị Lục Tiểu Lục móc túi ở chợ. Chưa xuất hiện trực tiếp trong 5 chương đầu.
+- **Hứa Bất Nhị**: chủ tiệm đồ cũ, liên hệ Hắc đạo; biết Lục Tiểu Lục đang giữ túi và đang tìm bản sổ cái/mẩu giấy.
+- **Trần đại nương**: góa phụ bán bánh bao, ngoài 50 tuổi; đã bị thương ở vai sau khi chắn đường Triệu Thanh. Chưa rõ mức độ thương tích chính xác; Lục Tiểu Lục định đưa bà đi chữa.
+- **Triệu Thanh**: đệ tử Toàn Chân 19 tuổi, nóng nảy, có thiên phú; đã truy đuổi Lục Tiểu Lục và đến quầy bánh tìm hắn.
+- **Mạc tiên sinh**: lão đọc sách gần chân núi; đã đọc thư, nhận định nội dung liên quan đến tiền cứu tế và khuyên không giao nhầm người.
+- **Người trung gian chưa rõ tên**: gã gánh hàng có vết sẹo tròn ở tai trái; đã lấy phần sổ cái khỏi túi của Lục Tiểu Lục (việc lấy xảy ra trước khi chương 3 phát hiện túi bị rạch); bị giết trong ngõ nhỏ trước chương 4. Hắn để lại mẩu giấy.
 
-### Vật chứng
-- Túi vải ban đầu do Tống Viễn giữ.
-- Thành phần: sổ cái tiền quyên góp/chi tiêu, thư chưa gửi, danh sách người biết chuyện.
-- Sổ cái bị lấy riêng ở chương 3 bởi trung gian; thư và danh sách còn giấu trong lớp lót.
-- Mẩu giấy ở chương 4 là manh mối số hiệu/địa chỉ, không phải bản sổ.
-- Mọi lần chuyển giao vật chứng phải ghi người giữ, thời điểm, địa điểm và lý do.
+### Vật chứng và quyền giữ
+1. Túi vải ban đầu do Tống Viễn giữ.
+2. Lục Tiểu Lục móc túi Tống Viễn trong chợ; từ đó giữ túi.
+3. Trong túi có cuốn sổ cái, thư chưa gửi và danh sách tên được giấu trong đường may lớp lót.
+4. Một người trung gian có sẹo tròn ở tai trái đã rạch túi và lấy phần sổ cái. Khi chương 3 phát hiện, sổ cái đã mất; thư và danh sách còn trong lớp lót.
+5. Người trung gian bị giết trong ngõ nhỏ. Lục Tiểu Lục lấy được mẩu giấy cạnh thi thể: “Bảy. / Lò gạch cũ. / Gạch có dấu ba chấm.”
+6. Đến hết chương 5, Lục Tiểu Lục vẫn giữ túi có thư và danh sách, cùng mẩu giấy. Bản sổ cái chưa được thu hồi.
+7. Hứa Bất Nhị chưa từng xem bản gốc trong 5 chương đầu; hắn chỉ dựa trên tin tức, biết có túi và muốn có bản sổ/mẩu giấy.
 
-### Mốc chương dự kiến
-1. Lục Tiểu Lục móc túi Tống Viễn, lấy nhầm túi.
-2. Hứa Bất Nhị ra giá dựa trên tin đồn, chưa xem bản gốc.
-3. Triệu Thanh truy tìm; túi bị rạch, sổ cái mất, thư và danh sách còn.
-4. Trung gian lấy sổ cái bị giết; để lại manh mối.
-5. Trần đại nương che giấu Lục Tiểu Lục, bị thương.
-6. Mạc tiên sinh giải thích nội dung thư và danh sách.
-7. Lục Tiểu Lục giả hợp tác với Hứa Bất Nhị, quay lại giúp Tống Viễn.
-8. Lục Tiểu Lục thoát bằng mưu mẹo và địa hình, không thắng võ lực.
-9. Toàn Chân điều tra nội bộ, kết quả có phần không trọn vẹn.
-10. Lục Tiểu Lục rời Chung Nam.
+### Mốc sự kiện đã viết
+- **Chương 1:** Lục Tiểu Lục móc túi Tống Viễn trong chợ, lấy nhầm túi tài liệu. Một người lạ áo nâu đề nghị 10 lượng; giới thiệu Hứa Bất Nhị. Một gã gánh hàng có sẹo tròn ở tai trái để ý túi.
+- **Chương 2:** Lục Tiểu Lục gặp Hứa Bất Nhị, người này trả giá thấp hơn và cảnh báo đừng ngủ chỗ cũ. Phòng trọ bị lục. Lục Tiểu Lục trốn khỏi người truy đuổi và chạm mặt Triệu Thanh ở nhà kho bỏ trống; hắn thoát qua ô cửa.
+- **Chương 3:** Triệu Thanh tiếp tục truy tìm. Lục Tiểu Lục dùng đất, bột mì, bàn gãy, xe bò và lối thoát để trốn, không giao đấu. Hắn phát hiện phần sổ cái đã bị lấy khỏi túi; thư và danh sách vẫn còn trong lớp lót. Gã có sẹo tai trái xuất hiện gần khu vườn.
+- **Chương 4:** Mạc tiên sinh đọc thư và danh sách, xác định vụ việc liên quan tiền cứu tế nhưng nhấn mạnh chưa đủ chứng cứ kết luận. Lục Tiểu Lục thấy thi thể gã trung gian có sẹo tai trái trong ngõ và lấy mẩu giấy ba dòng. Hứa Bất Nhị gặp hắn, đòi mẩu giấy và túi.
+- **Chương 5:** Lục Tiểu Lục trốn ở quầy bánh Trần đại nương. Hứa Bất Nhị và Triệu Thanh lần lượt tìm đến. Trần đại nương bị thương ở vai khi chắn Triệu Thanh. Lục Tiểu Lục dùng nồi hấp, bột mì và bờ tường để đưa bà thoát ra sân sau. Cuối chương, hắn định đưa bà đi chữa thương.
+
+### Thời gian/địa điểm
+- Các sự kiện từ chương 1–5 diễn ra trong khoảng hơn một ngày, từ buổi sáng ở chợ đến xế chiều hôm sau (cần giữ chính xác khi viết tiếp).
+- Địa điểm đã xuất hiện: chợ dưới chân Chung Nam, quán mì/phòng trọ, tiệm đồ cũ Hứa Bất Nhị, bến cũ/nhà kho bỏ trống, xưởng xay bột, vườn rau, nhà Mạc tiên sinh, ngõ nhỏ nơi phát hiện thi thể, quầy bánh Trần đại nương và sân sau liền kề.
+- Chưa xác lập khoảng cách cụ thể giữa các địa điểm; không để nhân vật di chuyển tức thời.
 
 ## Nhật ký cập nhật
-- Khởi tạo: ghi nhận canon và đề cương đã thống nhất; chưa có bản thảo chương.
+- Khởi tạo: ghi nhận canon và đề cương; chưa có bản thảo.
+- Lô 1: thêm chương 1–5; xác lập gã trung gian có sẹo tai trái, mẩu giấy “Bảy / Lò gạch cũ / Gạch có dấu ba chấm”, tình trạng Trần đại nương bị thương ở vai và vật chứng đang do Lục Tiểu Lục giữ.
