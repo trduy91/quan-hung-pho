@@ -8,6 +8,7 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - Continuity: `03-continuity/volume-01-continuity.md`
 - Unresolved details: `03-continuity/volume-01-unresolved.md`
 - Bản thảo: `02-novel/volume-01/`
+- Trạng thái bản thảo: chương 1–7 đã có; chương tiếp theo là chương 8. Phạm vi task hiện tại kết thúc ở chương 10.
 
 ### Thiên II — Quyển 6–10
 - Continuity: `03-continuity/thien-ii-continuity.md`
