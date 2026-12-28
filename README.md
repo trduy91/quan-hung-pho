@@ -27,3 +27,13 @@ Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhá
 ## Quy mô dự kiến
 
 Mỗi quyển khoảng 10 chương, mỗi chương khoảng 3.000–4.500 chữ. Quyển độc lập, có thể đọc theo thứ tự bất kỳ, nhưng các chi tiết lịch sử và hệ quả giữa các quyển phải nhất quán.
+
+
+## Lịch viết hiện hành
+
+- **Phạm vi được phép thực hiện:** chỉ viết và hoàn thiện **Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam**.
+- **Tiến độ hiện tại:** đã có chương 1–5; thứ tự tiếp theo là chương 6–10.
+- **Mỗi phiên:** tối đa 5 chương; nếu số chương còn lại ít hơn 5 thì chỉ viết phần còn lại.
+- **Điểm dừng bắt buộc:** sau khi hoàn thành chương 10 và cập nhật continuity, dừng toàn bộ lịch viết.
+- **Không tự chuyển quyển:** không viết Quyển 2, Quyển 6 hoặc bất kỳ quyển nào khác sau khi hoàn thành Quyển 1, trừ khi có chỉ thị mới của người dùng.
+- Trước mỗi phiên viết, vẫn phải đọc lại phiên bản mới nhất trên `main` của các tài liệu chuẩn, unresolved details và toàn bộ chương đã có của Quyển 1.
