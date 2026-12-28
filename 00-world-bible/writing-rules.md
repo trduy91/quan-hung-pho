@@ -1,11 +1,19 @@
 # Quy tắc sáng tác
 
+## Phạm vi và phối hợp nhiều AI
+- Repository có thể có nhiều AI/tác giả cùng làm việc trên các Thiên hoặc Quyển khác nhau. Mỗi AI chỉ thực hiện phạm vi được giao trong chỉ thị trực tiếp hoặc nhiệm vụ riêng của mình.
+- Lịch viết của một AI không phải lệnh cấm áp dụng cho AI khác. Ví dụ: giới hạn Task GPT hoàn thành Quyển 1 không ngăn AI được giao riêng viết Thiên II (Quyển 6–10).
+- Trước khi làm, xác định rõ phạm vi Thiên/Quyển, chương tiếp theo và các tệp thuộc quyền cập nhật. Không tự chuyển phạm vi.
+- World Bible, writing rules và series outline là tài liệu dùng chung. Outline chi tiết, bản thảo, continuity và unresolved details thuộc phạm vi riêng.
+- Chỉ cập nhật continuity/unresolved của phạm vi đang viết. Không sửa hoặc nhập dữ kiện từ continuity của phạm vi khác nếu chưa có thay đổi canon chung được người dùng chấp thuận.
+- Khi cần thay đổi canon dùng chung, nêu rõ ảnh hưởng đến các Thiên/Quyển liên quan và chờ chỉ thị nếu thay đổi vượt quá phạm vi được giao.
+
 ## Quy trình bắt buộc trước khi viết
-1. Đọc phiên bản mới nhất của `README.md`, world bible, đề cương tổng thể, đề cương quyển đang viết, continuity log và unresolved details.
-2. Đọc toàn bộ chương đã tồn tại của quyển hiện tại, tối thiểu các chương liền trước và mọi chương có liên quan đến nhân vật/vật chứng.
+1. Đọc phiên bản mới nhất của `README.md`, `AGENTS.md`, world bible, writing rules và đề cương tổng thể.
+2. Đọc đề cương chi tiết, continuity, unresolved details và toàn bộ chương đã tồn tại thuộc đúng phạm vi đang viết; tối thiểu đọc các chương liền trước và mọi chương có liên quan đến nhân vật/vật chứng.
 3. Xác định số chương tiếp theo chưa có trên repo. Không dựa riêng vào trí nhớ hội thoại hoặc bản sao cũ.
 4. Nếu dữ kiện xung đột, dừng để đối chiếu; không tự ý phá canon đã commit.
-5. Viết đúng thứ tự và cập nhật continuity log sau khi hoàn tất.
+5. Viết đúng thứ tự và cập nhật continuity/unresolved của đúng phạm vi sau khi hoàn tất.
 
 ## Văn phong và nội dung
 - Tiếng Việt tự nhiên, giàu hình ảnh nhưng tiết chế; tránh lạm dụng thành ngữ, triết lý và lời thoại thuyết giáo.
@@ -39,8 +47,8 @@
 - Dòng đầu là tiêu đề chương dạng `# Chương YY — Tên chương`.
 - Mục tiêu 3.000–4.500 chữ/chương.
 - Không ghi đè chương đã có nếu không được yêu cầu sửa.
-- Sau mỗi lô viết, cập nhật nhân vật, thời gian, địa điểm, vật chứng, thương tích, thông tin đã biết và hệ quả vào continuity log.
-- Commit nội dung cùng log; không tuyên bố đã lưu nếu GitHub chưa xác nhận.
+- Sau mỗi lô viết, cập nhật nhân vật, thời gian, địa điểm, vật chứng, thương tích, thông tin đã biết và hệ quả vào continuity đúng phạm vi.
+- Commit nội dung cùng continuity/unresolved tương ứng; không tuyên bố đã lưu nếu GitHub chưa xác nhận.
 
 ## Nhịp làm việc tự động
-Mỗi phiên dự kiến viết 5 chương chưa có, theo thứ tự. Nếu còn ít hơn 5 chương trong quyển hiện tại, chỉ viết số chương còn lại và báo cáo. Trước mỗi phiên phải tải/đọc tài liệu chuẩn mới nhất từ repository.
+Mỗi nhiệm vụ tự động tuân theo phạm vi và giới hạn riêng được ghi trong cấu hình nhiệm vụ đó. Không áp dụng lịch của automation này cho AI hoặc nhiệm vụ khác. Trước mỗi phiên phải tải/đọc tài liệu chuẩn mới nhất từ repository.
