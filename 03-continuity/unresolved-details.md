@@ -3,7 +3,8 @@
 Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. AI chỉ đọc và cập nhật danh sách thuộc Thiên/Quyển mình được giao, đồng thời tham khảo danh sách khác khi có liên hệ canon rõ ràng.
 
 ## Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam
-- `03-continuity/volume-01-unresolved.md`
+- Chi tiết: `03-continuity/volume-01-unresolved.md`
+- Cập nhật đến hết chương 7; các điểm còn mở gồm bản sổ cái, mẩu giấy, thân phận người trung gian, việc giam giữ Tống Viễn và mức độ chứng cứ.
 
 ## Thiên II — Quyển 6–10
 - `03-continuity/thien-ii-unresolved.md`
