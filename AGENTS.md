@@ -3,8 +3,10 @@
 ## 1. Xác định phạm vi trước khi làm
 - Repository phục vụ nhiều AI/tác giả có thể làm việc song song trên các Thiên hoặc Quyển khác nhau.
 - Phạm vi công việc của mỗi phiên được xác định bởi chỉ thị trực tiếp của người dùng hoặc nhiệm vụ/automation được giao cho AI đó. Không suy rộng nhiệm vụ của một AI thành lệnh cấm hoặc lệnh viết cho AI khác.
-- Trước khi viết, ghi rõ trong kế hoạch nội bộ: AI đang phụ trách Thiên/Quyển nào, chương tiếp theo, và những tệp được phép cập nhật.
-- Không tự chuyển sang Thiên/Quyển khác khi chưa được giao.
+- **Phạm vi cố định của Task GPT hiện tại:** chỉ sáng tác Thiên II – Quần Hùng, Quyển 6–10. Task GPT này không được viết, sửa, biên tập hoặc cập nhật continuity/unresolved của Thiên I, Thiên III, Thiên IV hay tác phẩm thuộc phạm vi tác giả khác.
+- Task GPT hiện tại làm việc trực tiếp trên nhánh `main`; thứ tự là Quyển 6 → 7 → 8 → 9 → 10, và trong mỗi quyển phải viết chương theo thứ tự tăng dần.
+- Trước khi viết, ghi rõ trong kế hoạch nội bộ: Thiên/Quyển đang phụ trách, chương tiếp theo, và những tệp được phép cập nhật.
+- Không tự chuyển sang Thiên/Quyển khác khi chưa được giao. Quy định phạm vi riêng này không hạn chế các AI/tác giả khác được giao phạm vi khác.
 
 ## 2. Thứ tự ưu tiên tài liệu
 1. Chỉ thị cụ thể mới nhất của người dùng dành cho AI/phiên đang thực hiện.
