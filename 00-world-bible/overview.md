@@ -1,0 +1,20 @@
+# World Bible — Tổng quan
+
+## Định vị
+Quần Hùng Phổ là chuỗi tiểu thuyết võ hiệp về những con người nhỏ bé sống trong vùng bóng đổ của lịch sử võ lâm. Mỗi quyển có nhân vật trung tâm, xung đột và kết thúc riêng; độc giả có thể đọc độc lập.
+
+## Không khí
+Pha trộn ba sắc thái: hiện thực giang hồ (tiền bạc, sinh kế, địa phương, quyền lực), chất võ hiệp Kim Dung (nghĩa khí, môn phái, ân oán, võ học) và góc tối (tham lam, phản bội, bất công). Không quy định người tốt luôn thắng hay kẻ xấu luôn thua.
+
+## Quan hệ với nguyên tác
+Bối cảnh đặt trong không gian lịch sử của Thần Điêu Tam Bộ Khúc. Được sáng tạo các khoảng trống, nhân vật nhỏ, địa phương và sự kiện bên lề; không sửa các biến cố cốt lõi, kết cục lớn hay quan hệ nền tảng của nguyên tác. Nhân vật đại hiệp nguyên tác chủ yếu là bối cảnh, lời đồn hoặc bóng dáng lịch sử; không xuất hiện để giải quyết hộ xung đột của nhân vật mới.
+
+## Kết cấu
+Dự kiến 20 quyển, chia bốn thiên. Mỗi quyển khoảng 10 chương, 30.000–45.000 chữ; mỗi chương 3.000–4.500 chữ. Liên kết giữa các quyển nhẹ qua địa danh, vật thể, truyền thuyết và hệ quả lịch sử, không có một âm mưu xuyên suốt bắt buộc.
+
+## Nguyên tắc thế giới
+- Giang hồ không đồng nhất với võ lâm: thương nhân, dân nghèo, tiêu sư, người đưa tin, đạo sĩ cấp thấp và người thường đều có đời sống riêng.
+- Võ công có cấp độ, giới hạn và giá phải trả. Không phải nhân vật nào cũng biết võ.
+- Thế lực địa phương phải có địa bàn, nguồn lực, mục tiêu và giới hạn rõ ràng.
+- Mỗi hành động tạo hệ quả hợp lý; tin đồn có thể sai lệch và nhân vật có thể hiểu lầm.
+- May mắn có thể giúp một người sống sót, nhưng không thay thế năng lực và không biến người thường thành cao thủ.
