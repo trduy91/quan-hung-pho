@@ -1,6 +1,8 @@
 # Continuity Log
 
 ## Trạng thái dự án
+- **Phạm vi lịch viết hiện hành:** chỉ hoàn thành Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam. Sau chương 10 phải dừng; không tự chuyển sang bất kỳ quyển nào khác nếu chưa có chỉ thị mới của người dùng.
+- **Lô kế tiếp:** chương 6–10 (tối đa 5 chương trong phiên).
 - Bộ truyện: Quần Hùng Phổ.
 - Quyển hiện hành: Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam.
 - Đã hoàn thành bản thảo: chương 1–5.
