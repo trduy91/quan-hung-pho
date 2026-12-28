@@ -13,3 +13,16 @@
 
 ## Quy tắc xử lý
 Nếu phát hiện mâu thuẫn nghiêm trọng với canon trong `01-outlines/volume-01-outline.md`, dừng và ghi rõ vấn đề. Với khoảng trống có thể suy luận hợp lý, tự chọn phương án nhất quán, gieo dấu hiệu trước và cập nhật continuity log.
+
+
+## Quyển 6 — Lang Trung Giang Hồ (sau chương 1)
+
+1. **Tranh chấp Đỗ gia – Lương gia:** Nhà họ Đỗ cho rằng Lương Đại Phúc làm đổ xe và gây thất thoát thóc; người nhà họ Lương nói dây buộc bị cắt và thóc đã bị chuyển trước khi xe lật. Chưa xác định sự thật. Không để một lời khai đơn lẻ giải quyết toàn bộ tranh chấp.
+2. **Lương Đại Phúc:** Đang nằm tại gian phía đông trạm Thanh Khê. Có vết rách cẳng tay đã khâu, bầm vùng mặt, đau ngực và hơi thở nông. Cần theo dõi sốt, khó thở, nôn, mê man; không hồi phục nhanh hoặc tự đi lại như thường.
+3. **Câu nói đứt quãng:** Đại Phúc nói “Đừng… trả…” khi tỉnh thoáng qua. Chưa rõ đang nói với ai, trả thứ gì; không tự diễn giải thành lời thú tội.
+4. **Vệt sơn đỏ:** Dưới móng tay phải Đại Phúc có vệt sơn đỏ khô. Nguồn chưa rõ; cần có dấu hiệu vật chất hợp lý trước khi kết nối với đồ vật hoặc địa điểm.
+5. **Nhân chứng:** Lương Bình nói có người chứng kiến việc chuyển thóc trước khi xe lật, nhưng không biết hiện người đó ở đâu. Chưa xác lập danh tính hoặc độ tin cậy.
+6. **Đỗ quản sự:** Đã xuất hiện, tên thật và quyền hạn chưa rõ. Không mặc định ông ta là chủ mưu hay người ra lệnh.
+7. **Địa danh:** Khe Bạch Thạch và trạm Thanh Khê hiện là địa danh hư cấu tạm dùng ở vùng đường núi Tứ Xuyên; cần giữ nhất quán khoảng cách và thời gian đi đường trong các chương sau.
+8. **Mốc thời gian:** Chương 1 diễn ra trong một buổi sáng sau mưa lớn, dự kiến đầu thu năm 1269. Chưa chốt ngày; các chương tiếp theo cần giữ liên tục trong ngày/đêm kế tiếp trừ khi có chuyển cảnh rõ.
+9. **Mâu thuẫn với đề cương tổng thể:** Series outline định vị tập 6 là lang trung bị cuốn vào ân oán của hai nhà. Đề cương chi tiết hiện tại cần được điều chỉnh để giữ trục Đỗ gia – Lương gia làm xung đột trung tâm, không trôi thành vụ án thất thoát cứu tế đơn thuần.

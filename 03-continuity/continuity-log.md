@@ -48,3 +48,17 @@
 ## Nhật ký cập nhật
 - Khởi tạo: ghi nhận canon và đề cương; chưa có bản thảo.
 - Lô 1: thêm chương 1–5; xác lập gã trung gian có sẹo tai trái, mẩu giấy “Bảy / Lò gạch cũ / Gạch có dấu ba chấm”, tình trạng Trần đại nương bị thương ở vai và vật chứng đang do Lục Tiểu Lục giữ.
+
+
+## Thiên II — Quyển 6: Lang Trung Giang Hồ
+
+### Chương 1 — Người bị bỏ lại
+- **Thời gian:** Một buổi sáng sau mưa lớn, dự kiến đầu thu năm 1269; ngày cụ thể chưa xác lập.
+- **Địa điểm:** Đường núi qua khe Bạch Thạch (địa danh hư cấu tạm dùng), trạm Thanh Khê (địa danh hư cấu tạm dùng).
+- **Nhân vật đã xuất hiện:** Lục Hoài An (lang trung lưu động, khoảng 32 tuổi); A Tảo (17 tuổi, phụ việc/dẫn đường); Tạ Nhị (người đánh xe thuê); Lương Đại Phúc (phu ngựa/người làm thuê nhà họ Lương, bị thương); Lương Bình (người coi bến phía nam của nhà họ Lương); Đỗ Phúc (người làm việc cho nhà họ Đỗ); Đỗ quản sự (chưa rõ tên).
+- **Sự kiện:** Hoài An dừng xe cứu Lương Đại Phúc sau khi thấy người này nằm cạnh xe thồ đổ. Đại Phúc có vết rách cẳng tay đã được khâu, bầm tím vùng mặt, đau vùng ngực và hơi thở nông; chưa xác định có gãy xương sườn hoặc chấn thương nội tạng. Hoài An đưa người bệnh tới trạm Thanh Khê để theo dõi.
+- **Mâu thuẫn đã hé lộ:** Nhà họ Đỗ cho rằng Đại Phúc làm đổ xe và làm hỏng/mất thóc; người nhà họ Lương nói dây buộc xe bị cắt và hàng đã bị chuyển trước khi xe lật. Chưa có chứng cứ đủ xác định bên nào nói đúng. Lương Bình nói có người chứng kiến việc chuyển thóc nhưng chưa rõ người đó là ai.
+- **Chi tiết cần giữ:** Đại Phúc thốt “Đừng… trả…” nhưng chưa rõ ý nghĩa; dưới móng tay phải có vệt sơn đỏ khô, chưa rõ nguồn. Không được coi hai chi tiết này là bằng chứng kết tội.
+- **Tiền bạc:** Hoài An trả Tạ Nhị tổng cộng sáu đồng tiền công/chờ xe trong chương; túi tiền của ông còn ít tiền đồng và bạc vụn, chưa chốt số dư chính xác.
+- **Vật dụng/thương tích:** Hoài An dùng khăn áo làm gối đỡ tạm, kim khâu và vải băng vết thương; Đại Phúc được đặt nằm trên giường tre ở gian phía đông trạm Thanh Khê. Chưa có thương tích nào của Hoài An hoặc A Tảo.
+- **Trạng thái:** Đại Phúc còn sống, đang được theo dõi; Hoài An quyết định ở lại ít nhất đến khi đánh giá được khả năng đi đường của bệnh nhân.

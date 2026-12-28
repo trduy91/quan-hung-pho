@@ -47,54 +47,56 @@ Mối nối chỉ là dư âm: không nhân vật nào nắm toàn bộ bức tr
 ## 4. Định vị tập
 
 **Thời gian dự kiến:** 1269–1270.  
-**Không gian:** Một tuyến đường núi và thị trấn chợ ở vùng Tứ Xuyên, cách xa chiến tuyến chính. Địa danh hư cấu hoặc địa danh phụ cần được kiểm tra bản đồ trước khi dùng.  
-**Thể loại:** Hành trình – nghề y – lựa chọn đạo đức.  
-**Câu hỏi trung tâm:** Người thầy thuốc có thể cứu tất cả mọi người không, và nếu không thể, ai có quyền quyết định người được cứu?
+**Không gian:** Một tuyến đường núi và thị trấn chợ ở vùng Tứ Xuyên, cách xa chiến tuyến chính; địa danh phụ hư cấu phải được giữ nhất quán.  
+**Thể loại:** Hành trình – nghề y – ân oán gia tộc – lựa chọn đạo đức.  
+**Câu hỏi trung tâm:** Một thầy thuốc đi đường có thể giữ lời thề cứu người khi bị hai nhà có thế lực địa phương kéo vào món nợ và thù hằn của họ hay không?
 
 ## 5. Nhân vật chính và phụ
 
-- **Lục Hoài An**, khoảng 32 tuổi: lang trung đi đường, biết chẩn bệnh và bốc thuốc, từng học nghề ở một hiệu thuốc nhỏ. Không phải thần y; giỏi nhận ra bệnh thường và xử lý vết thương cơ bản, nhưng thiếu thuốc, thiếu dụng cụ và có lúc chẩn đoán sai. Không biết võ công đáng kể.
-- **A Tảo**, 17 tuổi: phụ việc kiêm người dẫn đường, lanh lợi, hay nói, thực tế; biết phân biệt cây thuốc địa phương nhưng không phải dược sư toàn năng. Mang món nợ gia đình.
-- **Đỗ viên ngoại**, chủ kho lương: có lòng tốt có điều kiện, vừa muốn cứu người vừa bảo vệ tài sản và vị thế.
-- **Tạ Nhị**, người áp tải hàng: khỏe, biết đánh nhau kiểu đường phố, không phải cao thủ; xem việc làm thuê quan trọng hơn đạo nghĩa trừu tượng.
-- **Bà Mộc**, góa phụ bán thuốc: giàu kinh nghiệm, cứng rắn, biết giá trị thật của từng vị thuốc.
-- **Hứa tuần kiểm**, viên chức địa phương: không phải ác quan hoạt kê; chịu sức ép chỉ tiêu, an ninh và việc giữ đường vận lương.
+- **Lục Hoài An**, khoảng 32 tuổi: lang trung đi đường, biết chẩn bệnh và bốc thuốc, từng học nghề ở hiệu thuốc nhỏ. Không phải thần y; giỏi nhận ra bệnh thường và xử lý vết thương cơ bản, nhưng thiếu thuốc, thiếu dụng cụ và có lúc chẩn đoán sai. Không biết võ công đáng kể.
+- **A Tảo**, 17 tuổi: phụ việc kiêm người dẫn đường, lanh lợi, thực tế; biết phân biệt cây thuốc địa phương nhưng không phải dược sư toàn năng. Gia đình mang món nợ với người buôn thuốc.
+- **Nhà họ Đỗ:** gia đình có kho lương, ruộng và quyền thuê vận chuyển. Người đứng ra giải quyết việc hàng hóa là **Đỗ quản sự**; chủ nhà không cần xuất hiện sớm. Họ coi việc giữ hàng và thu hồi nợ là lẽ phải, nhưng không phải mọi người trong nhà đều cùng một ý.
+- **Nhà họ Lương:** gia đình làm nghề vận tải đường sông và đường núi, có người coi bến là **Lương Bình**. Họ cho rằng nhà họ Đỗ lợi dụng hợp đồng và nợ cũ để ép người làm thuê.
+- **Lương Đại Phúc:** phu ngựa làm thuê cho nhà họ Lương, bị thương sau vụ xe thồ đổ. Lời khai của ông có thể quan trọng nhưng không đủ tự thân kết luận tranh chấp.
+- **Tạ Nhị:** người đánh xe thuê, khỏe, biết đánh nhau kiểu đường phố, không phải cao thủ; xem việc làm thuê quan trọng hơn đạo nghĩa trừu tượng.
+- **Bà Mộc:** góa phụ bán thuốc, giàu kinh nghiệm, cứng rắn, biết giá trị thật của từng vị thuốc.
+- **Hứa tuần kiểm:** viên chức địa phương chịu sức ép giữ đường vận lương và giải quyết tranh chấp; không phải ác quan toàn năng.
 
 ## 6. Đề cương 10 chương
 
 ### Chương 1 – Người bị bỏ lại
-Lục Hoài An đến một trạm dịch nhỏ sau trận mưa lũ. Một người phu ngựa bị thương nặng nằm bên đường, đoàn buôn thúc giục đi tiếp vì sợ lỡ chuyến. Hoài An dừng lại cứu người, làm chậm đoàn và bị chủ hàng trừ tiền công. A Tảo nhận ra vết thương không chỉ do ngã ngựa mà có dấu hiệu bị đánh. Chương giới thiệu giới hạn nghề y, tính cách Hoài An và cái giá đầu tiên của việc cứu người.
+Hoài An đi qua khe Bạch Thạch cùng A Tảo và người đánh xe Tạ Nhị. Họ gặp Lương Đại Phúc bị thương cạnh chiếc xe thồ đổ, giữa lúc người nhà họ Đỗ và họ Lương đang tranh cãi về số thóc hỏng, hàng thất lạc và dây buộc xe. Hoài An dừng lại cứu người, bị chậm chuyến và mất thêm tiền công. Đại Phúc có vết bầm, vết rách ở tay và đau vùng ngực; dưới móng tay có vệt sơn đỏ chưa rõ nguồn. Hai bên đưa ra lời kể trái ngược, chưa bên nào có chứng cứ đủ mạnh.
 
 ### Chương 2 – Giá một thang thuốc
-Trong thị trấn, thuốc tốt bị gom vào kho của nhà giàu để phòng dịch và phòng biến động. Hoài An phải mặc cả với bà Mộc; A Tảo lén đổi một món đồ lấy thuốc cho người phu. Họ phát hiện người bị thương là nhân chứng của vụ thất thoát hàng cứu tế. Hoài An không muốn dính vào chuyện quan; bà Mộc cảnh báo rằng chữa bệnh miễn phí không khiến người ta biết ơn.
+Hoài An ở lại trạm Thanh Khê theo dõi Đại Phúc. Nhà họ Đỗ muốn ông xác nhận người làm thuê đã bị thương sau khi làm hỏng hàng; nhà họ Lương muốn ông ghi nhận thương tích có dấu hiệu bị đánh. Hoài An chỉ ghi điều mình quan sát được. Bà Mộc báo giá thuốc tăng vì đường vận chuyển bị gián đoạn. A Tảo đổi một món đồ cá nhân lấy thuốc, nhưng giấu Hoài An lý do mình thiếu tiền.
 
-### Chương 3 – Bệnh trong nhà kho
-Một nhóm phu khuân vác phát bệnh sau khi ngủ trong kho ẩm. Hoài An nhận ra nhiều nguyên nhân có thể trùng nhau: nước bẩn, thức ăn hỏng, kiệt sức. Đỗ viên ngoại muốn giấu chuyện để không bị đóng kho. Hoài An yêu cầu mở cửa kho và đun nước, nhưng không có đủ thuốc cho tất cả. A Tảo bắt đầu nghi ngờ lòng tốt của chủ nhân chỉ là cách giữ tiếng.
+### Chương 3 – Món nợ hai nhà
+Qua sổ hàng và lời kể của người làm thuê, Hoài An biết tranh chấp hiện tại bắt nguồn từ một khoản nợ vận chuyển sau mùa lũ trước: nhà họ Đỗ nói nhà họ Lương làm mất hàng; nhà họ Lương nói Đỗ gia trừ tiền công và giữ lại tiền bồi thường. Không có sổ sách hoàn chỉnh, mỗi bên chỉ giữ phần giấy tờ có lợi cho mình. Đại Phúc tỉnh lại nhưng chưa đủ sức kể mạch lạc. Hoài An nhận ra bệnh nhân đang bị xem như vật chứng hơn là một con người.
 
 ### Chương 4 – Người khỏe cũng biết sợ
-Tạ Nhị được thuê đưa Hoài An đến một thôn xa. Trên đường họ bị một toán cướp nhỏ chặn lại; Tạ Nhị đánh trả nhưng bị rạch cánh tay, Hoài An chỉ biết kéo người bị thương chạy và dùng mẹo địa hình. Cuộc đụng độ ngắn, hỗn loạn, không có chiến thắng đẹp. Họ buộc phải bỏ lại một phần thuốc.
+Hoài An và Tạ Nhị đưa thuốc đến một thôn có người làm thuê của cả hai nhà đang mắc bệnh. Trên đường, họ bị một toán cướp nhỏ chặn lại; Tạ Nhị bị rạch cánh tay, Hoài An chỉ biết kéo người bị thương chạy và dùng địa hình để tránh bị vây. Họ buộc phải bỏ lại một phần thuốc. Về tới trạm, hai nhà đều đòi Hoài An ưu tiên chữa người của mình.
 
 ### Chương 5 – Lời khai của người sốt
-Người phu ngựa tỉnh lại, kể rằng đoàn xe từng chở gạo cứu đói bị đổi nhãn và chuyển hướng. Lời khai đứt quãng vì sốt, không đủ làm bằng chứng. Hứa tuần kiểm đến hỏi; ông không hoàn toàn tin cũng không thể bỏ qua. Hoài An phải quyết định có xác nhận lời khai của bệnh nhân hay không, dù biết một lời xác nhận thiếu chắc chắn có thể hại người vô tội.
+Đại Phúc tỉnh và kể đứt quãng rằng trước khi xe lật, một phần hàng đã được chuyển sang xe khác. Ông không nhìn rõ người ra lệnh. Vết sơn đỏ dưới móng tay có thể đến từ thùng xe hoặc vật dụng ở kho, nhưng chưa có đối chứng. Hứa tuần kiểm đến hỏi; Hoài An phải phân biệt điều tận mắt thấy với điều nghe từ bệnh nhân. Lời khai làm mâu thuẫn hai nhà gay gắt hơn mà chưa giải quyết được gì.
 
 ### Chương 6 – Đêm không đủ thuốc
-Dịch bệnh lan trong khu nhà trọ. Hoài An và bà Mộc chia thuốc theo mức độ nguy cấp, bị người nhà bệnh nhân phản đối. Một đứa trẻ chết vì đến quá muộn; người cha đổ lỗi cho Hoài An. Đây là thất bại không thể đảo ngược. A Tảo lần đầu hiểu rằng cứu người không đồng nghĩa kiểm soát được kết quả.
+Người làm thuê ở kho của hai nhà cùng phát bệnh sau nhiều ngày ăn uống thiếu thốn và ngủ trong nơi ẩm thấp. Hoài An và bà Mộc phải chia thuốc theo mức độ nguy cấp. Một đứa trẻ chết vì được đưa đến quá muộn; người nhà đổ lỗi cho Hoài An. Cả Đỗ gia lẫn Lương gia đều tìm cách dùng cái chết để buộc bên kia chịu trách nhiệm, trong khi nguyên nhân bệnh không thể quy về một hành động đơn lẻ.
 
 ### Chương 7 – Món nợ của A Tảo
-A Tảo thú nhận đã nhận tiền của người áp tải để theo dõi Hoài An và lấy lại một sổ hàng. Cô làm vậy vì gia đình đang mắc nợ. Sổ ghi chép cho thấy có hàng bị thất thoát, nhưng cũng có nhiều dòng bị sửa và không chứng minh được ai ra lệnh. Hoài An giận vì bị lợi dụng, song không đẩy A Tảo đi khi cô bị người đòi nợ tìm đến.
+A Tảo thú nhận gia đình cô nợ tiền thuốc của một người buôn có quan hệ làm ăn với cả hai nhà. Cô từng nhận tiền để theo dõi Hoài An và lấy lại một sổ hàng mà người thuê tin ông có thể giữ. Sổ ghi chép chỉ cho thấy một số chuyến hàng và khoản khấu trừ, không chứng minh ai ra lệnh biển thủ. Hoài An giận vì bị lợi dụng, nhưng không đẩy A Tảo đi khi người đòi nợ tìm đến.
 
 ### Chương 8 – Chữa một người, hại một nhà
-Hoài An cứu một viên chức bị thương trong lúc truy bắt nhóm vận chuyển lậu. Việc cứu người khiến ông bị dân làng xem là đứng về phía quan. Hứa tuần kiểm đề nghị Hoài An ký một bản tường trình có lợi cho cuộc điều tra. Hoài An chỉ xác nhận điều mình tận mắt thấy, chấp nhận mất khoản tiền thưởng và bị cả hai phía nghi kỵ.
+Một người trong nhà họ Đỗ bị thương trong lúc xô xát với người làm thuê họ Lương. Hoài An cứu người đó, khiến phía Lương cho rằng ông đã chọn phe. Hứa tuần kiểm đề nghị ông ký bản tường trình có lợi cho cuộc điều tra. Hoài An chỉ xác nhận thương tích và những gì tận mắt chứng kiến, từ chối kết luận ai gây ra vụ việc. Cả hai nhà đều không hài lòng.
 
 ### Chương 9 – Đường thuốc qua núi
-Nhóm nhân vật đưa thuốc và lời khai đến một huyện nha khác, nhưng đường bị chặn vì trưng dụng ngựa. Họ phải chọn giữa đi đường vòng nguy hiểm hoặc giao thuốc cho một đoàn dân chạy nạn. Hoài An quyết định chia thuốc, khiến chuyến đi thất bại một phần. Tạ Nhị ở lại bảo vệ đoàn người; A Tảo trở về thị trấn để trả món nợ.
+Một chuyến thuốc cần đưa đến thôn xa bị đình lại vì hai nhà tranh nhau quyền dùng xe và ngựa. Hoài An phải chọn giữa giữ thuốc cho những người đã đặt trước hoặc chia một phần cho đoàn dân chạy nạn. Ông chia thuốc, khiến chuyến hàng thất bại một phần. Tạ Nhị ở lại giúp đưa người bệnh qua đường núi; A Tảo quay về thương lượng món nợ gia đình.
 
 ### Chương 10 – Một người còn sống
-Vài tháng sau, Hoài An quay lại thị trấn. Vụ thất thoát không được xử lý trọn vẹn; một người bị bắt, một người trốn thoát, còn dân làng vẫn phải trả giá thuốc cao. Người phu ngựa sống nhưng mất khả năng cưỡi ngựa. Hoài An tiếp tục lên đường, mang theo một quyển sổ thuốc có ghi cả những lần chữa thất bại. Một toa thuốc được A Tảo gửi cho người quen sẽ xuất hiện thoáng qua ở tập 07.
+Vài tháng sau, Hoài An trở lại thị trấn. Tranh chấp Đỗ gia – Lương gia chỉ được giải quyết một phần: một khoản tiền được hoàn lại, một người bị đuổi việc, còn món nợ cũ vẫn chưa phân định hết. Đại Phúc sống nhưng không thể cưỡi ngựa như trước. Hoài An tiếp tục lên đường với quyển sổ thuốc có ghi cả những lần chữa thất bại. Một toa thuốc do A Tảo gửi sẽ tạo dư âm nhẹ sang tập 07.
 
 ## 7. Kết thúc và kiểm tra
 
-Không vạch trần một mạng lưới tham nhũng rộng lớn; chỉ hé lộ một vụ việc địa phương với chứng cứ thiếu hụt. Hoài An không được tôn làm thần y. Hậu quả y tế, món nợ và quan hệ giữa ba nhân vật phải được giữ nếu họ xuất hiện lại.
+Xung đột trung tâm là ân oán và món nợ giữa hai nhà, không phải một mạng lưới tham nhũng rộng lớn. Không có một bên hoàn toàn vô tội hay một bên hoàn toàn ác; người làm thuê của hai nhà phải chịu hậu quả từ quyết định của người có quyền. Chứng cứ phải có giới hạn, lời khai của Đại Phúc không thể tự giải quyết tranh chấp. Hoài An không được tôn làm thần y và không trở thành quan xử án. Hậu quả y tế, món nợ và quan hệ giữa các nhân vật phải được giữ nếu họ xuất hiện lại.
 
 ---
 
