@@ -26,13 +26,14 @@ Bộ tiểu thuyết võ hiệp lấy bối cảnh rộng của Thần Điêu Ta
 
 Repository có thể được nhiều AI/tác giả sử dụng song song. Phạm vi của từng AI được xác định bởi chỉ thị hoặc nhiệm vụ riêng được giao; không lấy lịch của một AI làm lệnh cấm đối với AI khác.
 
-- **Task GPT / AI phụ trách Quyển 1:** nhiệm vụ hiện hành là hoàn thành Quyển 1 — *Kẻ Trộm Dưới Chân Chung Nam*, tiếp tục từ chương 6 đến chương 10; hoàn thành chương 10 thì dừng và chờ chỉ thị mới.
-- **AI được giao Thiên II:** làm việc theo chỉ thị riêng của người dùng đối với Thiên II — Quyển 6–10. Không bị giới hạn bởi lịch viết Quyển 1; không tự ý thay đổi Quyển 1.
-- Không AI nào tự chuyển sang phạm vi khác khi chưa được giao.
+- **Task GPT hiện tại:** chỉ phụ trách **Thiên II – Quần Hùng, gồm Quyển 6–10**. Không viết, sửa, biên tập hoặc cập nhật continuity/unresolved của Thiên I, Thiên III, Thiên IV hay tác phẩm/phạm vi của tác giả khác.
+- Task GPT làm việc trực tiếp trên nhánh `main`, theo thứ tự chương trong từng quyển; hoàn thành Quyển 6 rồi mới chuyển sang Quyển 7, tiếp tục đến hết Quyển 10.
+- Mọi nhiệm vụ khác trong repository vẫn giữ phạm vi riêng được giao cho AI/tác giả tương ứng. Việc Task GPT chỉ làm Thiên II không cấm tác giả khác làm phạm vi của họ.
+- Không AI nào tự chuyển sang Thiên/Quyển khác khi chưa được giao.
 
 ## Quy trình viết
 
-Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhánh chính của README, AGENTS, world bible, writing rules, đề cương đúng phạm vi, continuity/unresolved đúng phạm vi và các chương đã tồn tại của quyển đang viết. Không dựa riêng vào trí nhớ hội thoại. Chỉ viết các chương chưa có; sau khi viết phải cập nhật đúng tệp continuity/unresolved của phạm vi đó và commit các tệp Markdown. Không ghi đè chương đã có nếu chưa có yêu cầu sửa cụ thể.
+Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhánh `main` của README, AGENTS, toàn bộ World Bible và writing rules, series outline, đề cương Thiên II, continuity/unresolved của Thiên II và các chương đã tồn tại trong quyển đang viết. Không dựa riêng vào trí nhớ hội thoại. Chỉ viết chương chưa có, đúng thứ tự; sau mỗi chương/lô phải kiểm tra logic và cập nhật đúng tệp continuity/unresolved của Thiên II. Không ghi đè chương đã có nếu chưa có yêu cầu sửa cụ thể. Commit các thay đổi thuộc Thiên II trực tiếp lên `main` và xác minh sau commit.
 
 ## Quy mô dự kiến
 
