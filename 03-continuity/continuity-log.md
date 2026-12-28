@@ -62,3 +62,16 @@
 - **Tiền bạc:** Hoài An trả Tạ Nhị tổng cộng sáu đồng tiền công/chờ xe trong chương; túi tiền của ông còn ít tiền đồng và bạc vụn, chưa chốt số dư chính xác.
 - **Vật dụng/thương tích:** Hoài An dùng khăn áo làm gối đỡ tạm, kim khâu và vải băng vết thương; Đại Phúc được đặt nằm trên giường tre ở gian phía đông trạm Thanh Khê. Chưa có thương tích nào của Hoài An hoặc A Tảo.
 - **Trạng thái:** Đại Phúc còn sống, đang được theo dõi; Hoài An quyết định ở lại ít nhất đến khi đánh giá được khả năng đi đường của bệnh nhân.
+
+### Chương 2 — Giá một thang thuốc
+- **Thời gian:** Cùng ngày với chương 1, từ sáng đến tối; Đại Phúc vẫn ở trạm Thanh Khê.
+- **Địa điểm:** Gian phía đông và hiên trạm Thanh Khê; chợ dưới chân đường núi (chỉ được nhắc qua lời bà Mộc, chưa mô tả cụ thể).
+- **Nhân vật:** Hoài An, A Tảo, Lương Bình, Đỗ quản sự, Đỗ Phúc, bà Mộc, Lương Đại Phúc.
+- **Tình trạng Đại Phúc:** Vẫn mê man từng lúc; vết khâu cẳng tay chưa có dấu mủ rõ, bầm tím mặt, đau ngực, sốt xuất hiện vào buổi chiều, hơi thở nặng nhưng chưa xấu thêm vào tối. Chưa chẩn đoán được tổn thương bên trong; không được xem là đã qua nguy hiểm.
+- **Thuốc và tiền:** Bà Mộc bán ba gói thuốc cùng phèn chua cho Hoài An với giá 20 đồng; cho thêm một gói cam thảo vụn không tính tiền. Bà để lại một gói lá thanh nhiệt vào buổi chiều, không lấy tiền và nhấn mạnh không phải thuốc thần. Hoài An đã trả Tạ Nhị sáu đồng ở chương 1; số tiền còn lại chưa xác định chính xác.
+- **Bà Mộc:** Góa phụ bán thuốc ở chợ dưới. Giá thuốc tăng do một đoạn đường vận chuyển bị sạt, hàng phải đi vòng và thương nhân giữ hàng. Bà cứng rắn trong việc buôn bán nhưng không vô cảm; không cho nợ người lạ. Đã từ chối mua chiếc trâm của A Tảo vì biết đó là kỷ vật của mẹ cô.
+- **A Tảo:** Đã định hỏi đổi chiếc trâm đồng của mẹ để lấy thuốc nhưng chưa bán; chiếc trâm vẫn thuộc sở hữu của cô. Cô không muốn Hoài An phải gánh thêm tiền thuốc và tiền trọ.
+- **Sức ép từ hai nhà:** Đỗ quản sự đưa giấy yêu cầu Hoài An xác nhận Đại Phúc bị thương sau khi xe đổ; Hoài An từ chối phần nguyên nhân vì không chứng kiến. Ông chỉ xác nhận điều quan sát được. Lương Bình tiếp tục ở lại trạm.
+- **Tin mới chưa kiểm chứng:** Bà Mộc kể hai người lạ hỏi mua thuốc cầm máu và thuốc trị bầm; một người hỏi thuốc gây ngủ nhưng bà không bán. Chưa biết họ thuộc nhà nào hay mua cho ai.
+- **Cuối chương:** Một người không nêu tên đến hỏi Đại Phúc và nói muốn trả món nợ thay hắn, liên quan đến người làm mất hàng. Hoài An không cho gặp bệnh nhân trong đêm. Chưa xác định người đến là ai hoặc khoản nợ nào.
+- **Trạng thái:** Hoài An vẫn trung lập, ghi bệnh án theo dấu hiệu quan sát được, không kết luận tranh chấp. Đại Phúc chưa đủ sức khai báo.
