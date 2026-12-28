@@ -15,6 +15,19 @@
 - Không thần thánh hóa nhân vật chính; chiến thắng phải đến từ quan sát, chuẩn bị, ứng biến, quan hệ, sai lầm của đối thủ hoặc may mắn có giới hạn.
 - Không dùng nhân vật nguyên tác để cứu nguy hay giải quyết xung đột thay nhân vật mới.
 
+## Hội thoại — tham khảo tinh thần truyện Kim Dung
+- Lấy hội thoại trong truyện Kim Dung làm tham chiếu về **nghệ thuật đối thoại**, không sao chép câu chữ, đoạn thoại, cách diễn đạt đặc trưng hoặc tái tạo nguyên văn một tác phẩm cụ thể.
+- Mỗi nhân vật nói năng theo xuất thân, tuổi tác, nghề nghiệp, học thức, địa vị, vùng miền và hoàn cảnh. Không để mọi nhân vật cùng một giọng văn.
+- Lời thoại cần có mục đích: dò xét, che giấu, mặc cả, thăm dò, khiêu khích, giảng hòa, thử lòng, tranh luận hoặc giành thế chủ động. Tránh để nhân vật nói chỉ nhằm giải thích điều người đọc đã biết.
+- Ưu tiên lời ít ý nhiều: câu nói có thể mang nghĩa bề mặt và hàm ý; nhân vật có thể nói tránh, nói mát, đánh tráo trọng tâm, giả ngu, dùng điển tích hoặc hỏi ngược khi phù hợp với vốn hiểu biết.
+- Tạo nhịp đối đáp linh hoạt: câu ngắn khi căng thẳng, lời vòng vo khi đấu trí, khoảng lặng hoặc hành động chen vào khi lời nói không còn đủ sức diễn đạt.
+- Hài hước nên phát sinh từ tính cách, hiểu lầm, tương phản địa vị hoặc tình thế; tránh biến mọi cuộc trò chuyện thành màn tung hứng dí dỏm.
+- Tranh luận võ lâm cần thể hiện khác biệt về quan niệm, danh phận, ân oán và lợi ích; không biến nhân vật thành người phát ngôn cho tác giả.
+- Lời thoại cổ trang phải dễ hiểu với độc giả hiện đại nhưng không dùng tiếng lóng, thuật ngữ hay lối nói hiện đại lạc thời.
+- Không lạm dụng câu đối, thành ngữ, lời răn dạy, triết lý hoặc cách xưng hô khoa trương. Chỉ dùng khi hợp nhân vật và đúng thời điểm.
+- Để cá tính lộ ra qua điều nhân vật né tránh, cách họ gọi người khác, điều họ không chịu nói và phản ứng sau lời đối phương — không chỉ qua lời tự giới thiệu.
+- Đại hiệp, cao thủ, kẻ giang hồ lão luyện, người buôn bán và dân thường phải có cách giao tiếp khác nhau; trí tuệ thể hiện qua lựa chọn lời nói chứ không phải ai cũng nói lời sắc bén.
+
 ## Võ học và chiến đấu
 - Thể hiện chênh lệch võ công rõ ràng. Người không biết võ không thể đối đầu trực diện cao thủ.
 - Không trao bí kíp, nội công hoặc năng lực đột phá tùy tiện.
