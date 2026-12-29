@@ -18,6 +18,18 @@ Quầy bánh của Trần đại nương nằm ở cuối chợ, sát một bứ
 
 Lục Tiểu Lục từng ngủ dưới mái hiên nhà bà khi còn nhỏ. Khi ấy hắn chưa biết trộm, chỉ biết đói. Bà cho hắn ăn bánh vụn, sai hắn gánh nước, đôi khi lấy cán muôi gõ đầu nếu hắn ăn vụng nhân thịt. Sau này hắn lớn, bắt đầu móc túi, bà không còn cho hắn làm việc nữa. Nhưng mỗi lần hắn đến, bà vẫn để một cái bánh ở góc quầy.
 
+Hồi ấy, quầy bánh chưa có bức tường gạch phía sau. Trần đại nương kê nồi hấp dưới mái che bằng tre, mùa mưa phải lấy bao tải phủ lên bột. Lục Tiểu Lục từng ngồi nép bên chân cột, nhìn hơi nước bốc lên mà nuốt nước bọt. Có lần bà đưa cho hắn một chiếc bánh nứt miệng, hắn ăn hết nhân rồi giấu vỏ vào tay áo, định mang đi đổi lấy đồng tiền. Bà phát hiện, không mắng, chỉ hỏi hắn có biết vì sao bánh nứt không.
+
+“Vì bột nhào không đều,” hắn đáp bừa.
+
+“Vì người làm bánh mải nhìn đứa nhỏ đói bụng, quên bóp mép.”
+
+Hắn không hiểu câu ấy. Mãi sau này mới biết bà đã cố ý để chiếc bánh nứt cho hắn, để hắn khỏi thấy mình được cho không.
+
+Bà từng có một người con trai. Cậu ta đi làm phu ở phương bắc, trước khi đi còn hứa gửi tiền về sửa mái quầy. Năm đầu có thư, năm thứ hai có người mang tin, rồi từ đó bặt hẳn. Trần đại nương không kể nhiều. Mỗi khi có khách từ phương bắc xuống, bà thường hỏi đường đi có yên không, rồi lại cúi xuống nhào bột như chưa hỏi gì.
+
+Lục Tiểu Lục từng hỏi bà sao không bán quầy đi tìm con. Bà chỉ đáp: “Quầy còn đây, nó biết đường mà về.” Hắn không hỏi nữa. Người ta có thể trộm một túi tiền, nhưng không thể lấy được đường về của người khác.
+
 “Con nghe nói có người chết,” bà nói.
 
 “Chợ ai chẳng nghe.”
@@ -101,6 +113,14 @@ Hắn ngồi trong bóng tối, đặt túi lên đùi. Mẩu giấy trong tay �
 Hắn không biết vì sao người chết giữ mẩu giấy ấy. Có thể là nơi cất sổ. Có thể là nơi hẹn giao. Có thể là manh mối do kẻ khác để lại. Hắn muốn hỏi Mạc tiên sinh, nhưng không dám quay lại. Hứa Bất Nhị có thể đang theo dõi căn nhà.
 
 Một lúc sau, ngoài quầy có tiếng người.
+
+Trần đại nương đang cân bột cho một khách quen. Người đàn bà ấy hỏi sao hôm nay bánh ít nhân hơn mọi bữa. Bà đáp giá thịt tăng, ai muốn nhiều nhân thì phải trả thêm một đồng. Khách cằn nhằn nhưng vẫn mua. Lục Tiểu Lục nghe tiếng tiền đồng chạm vào mặt bàn, nghe tiếng giấy gói bánh sột soạt, rồi nghe bà dặn khách đi đường coi chừng ổ gà trước miếu.
+
+Những âm thanh nhỏ ấy khiến hắn nhớ rằng quầy bánh không phải một cái hang để trốn. Đây là kế sinh nhai của một người đàn bà, là chỗ người ta ghé mua bữa sáng, là nơi có người nợ một đồng và người khác trả bằng một bó rau. Nếu hắn ở lại, mọi chuyện của hắn sẽ kéo đến đây.
+
+Hắn đã định rời đi trước khi trời tối. Chỉ cần đợi khách vãn, hắn sẽ trèo qua tường sau, đi theo con mương rồi ra khỏi trấn. Hắn có thể bỏ lại mẩu giấy, bỏ lại túi, thậm chí bỏ lại cả mười lượng bạc trong trí tưởng tượng. Nhưng hắn không thể để Trần đại nương bị hỏi cung vì đã cho hắn một cái bánh.
+
+Đúng lúc ấy, ngoài quầy có tiếng người.
 
 “Bà chủ.”
 
