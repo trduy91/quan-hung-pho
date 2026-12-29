@@ -3,7 +3,7 @@
 ## Phạm vi
 - Tệp này chỉ ghi canon và diễn biến đã xuất hiện trong bản thảo thuộc Thiên II.
 - Không dùng các nhân vật, vật chứng hoặc unresolved ở đây làm canon cho Quyển 1.
-- Quyển 6 hiện có chương 1–3; các mục dưới đây chỉ ghi những gì đã được bản thảo xác lập.
+- Quyển 6 hiện có chương 1–4; các mục dưới đây chỉ ghi những gì đã được bản thảo xác lập.
 
 ## Quyển 6 — Lang Trung Giang Hồ
 
@@ -47,3 +47,19 @@
 
 ## Nhật ký cập nhật
 - Lô mở đầu Thiên II: ghi nhận chương 1–3 Quyển 6, tình trạng Đại Phúc, mâu thuẫn Đỗ gia – Lương gia, các khoản tiền/vật phẩm và những lời khai có giới hạn.
+
+
+### Chương 4 — Người khỏe cũng biết sợ
+- **Thời gian:** Ngày kế tiếp sau chương 3, từ sáng đến tối; vẫn thuộc khoảng đầu thu năm 1269, ngày cụ thể chưa xác lập.
+- **Địa điểm:** Trạm Thanh Khê; một thôn nhỏ dưới khe, cách trạm chưa đầy hai dặm; đường lớn phía nam thôn. Các địa danh phụ chưa có tên riêng.
+- **Nhân vật:** Hoài An, A Tảo, Tạ Nhị, Lương Bình, Lương Đại Phúc; lão Tôn (người làm ở kho, họ tên đầy đủ chưa rõ), vợ và cháu lão; hai người làm thuê khác; ba người đàn ông lạ chưa rõ thân phận; người coi trạm và một số dân thôn.
+- **Tình trạng Đại Phúc:** Buổi sáng bớt nóng nhẹ nhưng mạch còn yếu, hơi thở vẫn nặng; nuốt được ít cháo/nước, chưa qua nguy hiểm. Trong ngày tỉnh ngắn, nói đứt quãng “Đừng… giữ…”, sau đó mệt và thở gấp; chưa xác định ý nghĩa.
+- **Tạ Nhị:** Quay lại khu vực trạm sau khi có việc chở hàng ở nhà trọ. Đi cùng Hoài An xuống thôn theo yêu cầu xem bệnh. Bị rạch cẳng tay trái khi xô xát với ba người đàn ông cản việc đưa lão Tôn đi; vết rạch dài hơn một tấc, chưa thấy tổn thương gân, đã được rửa và băng. Cần kiểm tra sưng nóng/mưng mủ; tạm thời không nên dùng sức kéo xe.
+- **Lão Tôn:** Người làm thuê tại kho, ngoài năm mươi tuổi, sốt và ho nhiều ngày, khó thở, đau khi hít sâu; được Hoài An kê đỡ lưng, cho uống nước từng ngụm và khuyên chuyển lên huyện. Đã được dân thôn đưa ra đường lớn bằng cáng, sau đó chuyển sang xe bò nhà họ Trịnh để lên huyện. Không có xác nhận kết quả điều trị hay sống chết.
+- **Hai người bệnh khác:** Một người sốt nhẹ, đau đầu nhưng còn đi lại; một người ho, đau bụng và tiêu chảy, chưa có dấu hiệu khó thở nặng. Hoài An để lại lượng thuốc hạn chế, dặn nước đun sôi, thức ăn loãng, nghỉ chỗ khô; không đủ căn cứ xác định cùng một bệnh.
+- **Ba người đàn ông lạ:** Một người cầm gậy trúc, hai người mang đoản côn. Họ đến hỏi người làm thuê ở kho, ngăn đưa lão Tôn lên huyện; xảy ra xô xát, Tạ Nhị bị thương. Không ai nêu tên hoặc chủ thuê. Không xác định họ thuộc Đỗ gia, Lương gia hay một chủ hàng khác. Họ rút lui khi dân thôn tụ tập; có lời đe dọa việc chưa kết thúc nhưng không có hành động tiếp theo trong chương.
+- **Lời khai của lão Tôn:** Khi được khiêng ra đường, lão Tôn nói đứt quãng “Đừng… để họ…” nhưng không đủ sức nói rõ. Không được xem là lời buộc tội ba người lạ hay một nhà cụ thể.
+- **Tin về Lưu Cẩn:** Lương Bình tìm ở bến cạn nhưng không thấy quán sửa dây thừng; người bán cá nghe nói Lưu Cẩn đi về phía đông cùng đoàn buôn, người khác nói hắn về quê. Tất cả là tin gián tiếp, chưa kiểm chứng.
+- **Tiền/vật phẩm:** Tạ Nhị nhận hai đồng tiền công cho chuyến đi đến thôn/đường lớn; tiền công vận chuyển xe bò của nhà họ Trịnh do gia đình lão Tôn phải trả sau, chưa chốt số tiền. Lương Bình mang một túi thuốc cầm máu mua ở bà Mộc, Hoài An kiểm tra nhưng chưa dùng. Không ghi khoản nào là bồi thường cho Đại Phúc.
+- **Thương tích khác:** Hoài An bị cánh cửa gỗ đập vào cánh tay khi tránh gậy, tê và bầm nhẹ, không hạn chế vận động đáng kể. A Tảo không bị thương.
+- **Nguyên tắc chứng cứ:** Hoài An ghi riêng lời kể, quan sát và suy đoán; không kết luận ba người lạ thuộc nhà nào, không xác nhận bệnh của ba người trong thôn có cùng nguyên nhân, không dùng lời nói đứt quãng của bệnh nhân làm lời khai hoàn chỉnh.
