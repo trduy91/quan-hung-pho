@@ -27,7 +27,7 @@
 
 # QUYỂN 1 — KẺ TRỘM DƯỚI CHÂN CHUNG NAM
 
-<badge>Đã hoàn tất — 10/10 chương</badge>
+**Trạng thái:** Đã hoàn tất — 10/10 chương.
 
 ## Định vị
 - Bối cảnh: giữa giai đoạn Thần Điêu, vùng chân núi Chung Nam, thôn trấn và đường núi trong phạm vi ảnh hưởng của Toàn Chân giáo.
@@ -215,7 +215,7 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 - Môn phái có sai phạm nhưng không bị biến thành một thế lực tà ác đồng nhất.
 
 ## Giới hạn và điểm cần giữ
-- Môn phái phải là tổ chức nhỏ hư cấu, không gán sai phạm cho Toàn Chân, Cái Bang, Toàn Chân hay một môn phái lớn của nguyên tác.
+- Môn phái phải là tổ chức nhỏ hư cấu, không gán sai phạm cho Toàn Chân, Cái Bang hay một môn phái lớn của nguyên tác.
 - Không để Từ Mặc có bí kíp, thân thế cao quý hoặc đột phá võ công sau khi bị trục xuất.
 - Việc lấy thuốc phải có hậu quả thực tế; mục đích cứu người không xóa trách nhiệm bán thuốc trả nợ.
 - Chưa khóa tên môn phái, địa danh, thời điểm và bệnh tình của đứa trẻ; cần xác lập nhất quán trong bản thảo.
