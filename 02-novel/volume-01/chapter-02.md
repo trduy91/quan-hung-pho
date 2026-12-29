@@ -116,7 +116,15 @@ Lục Tiểu Lục quay đầu.
 
 Lục Tiểu Lục bước ra ngoài. Hắn không thích lời khuyên miễn phí. Người ta không tự nhiên giúp kẻ lạ nếu không muốn lấy lại thứ gì đó.
 
-Hắn đi về phía quán mì, cuối cùng gọi một bát nhỏ. Ăn được nửa bát, hắn mới nhận ra mình đã để lộ chỗ trọ cho Hứa Bất Nhị. Hắn đặt đũa xuống, trả tiền rồi đứng dậy.
+Hắn không đi ngay về phía quán mì. Hắn rẽ sang cửa hàng dây thừng, đứng xem một cuộn gai như thể đang cân nhắc mua. Qua mặt gương đồng treo trước quầy, hắn thấy một người áo xám dừng ở đầu phố. Người ấy không nhìn thẳng, chỉ cúi xuống sửa quai giày.
+
+Lục Tiểu Lục đổi chỗ. Hắn đi qua quán rượu, vòng ra con đường sau tiệm nhuộm rồi lại quay về phố chính. Người áo xám vẫn xuất hiện ở phía xa, khi gần khi mất. Hắn không chắc người ấy theo mình, nhưng cũng không muốn thử bằng cách đi thẳng về phòng trọ.
+
+Hắn ghé một quán nước, gọi chén trà rẻ nhất. Người bán nước hỏi có cần thêm bánh không. Hắn lắc đầu. Qua lớp hơi nước, hắn nhìn thấy hai người đàn ông đứng dưới mái hiên đối diện. Một người mặc áo xám, người kia đội nón rộng vành. Họ không nói chuyện với nhau, nhưng khi hắn đặt chén xuống, cả hai cùng đổi hướng nhìn.
+
+Lục Tiểu Lục để lại một đồng tiền, bước ra bằng cửa sau quán nước. Hắn vòng qua một sân phơi, lẫn vào đám người đang chuyển bao bột. Đến khi không còn thấy hai bóng người kia, hắn mới đi về phía quán mì.
+
+Hắn gọi một bát nhỏ. Ăn được nửa bát, hắn mới nhận ra mình đã để lộ chỗ trọ cho Hứa Bất Nhị. Hắn đặt đũa xuống, trả tiền rồi đứng dậy.
 
 Chiều xuống, hắn quay về phòng lấy vài thứ. Hắn không mang nhiều đồ: một chiếc áo cũ, đôi giày vá, con dao nhỏ dùng cắt dây, và ba đồng tiền. Hắn nhét túi vải của Tống Viễn vào dưới lớp áo, buộc lại dây lưng.
 
@@ -149,6 +157,14 @@ Hắn vòng qua sân phơi, trèo lên bờ tường thấp, nhảy xuống con 
 Một người đàn ông xách thùng nước chửi hắn. Lục Tiểu Lục cúi đầu xin lỗi, đi thêm mười bước rồi mới chạy.
 
 Hắn không dừng cho đến khi tới khu bến cũ. Ở đó có một nhà kho bỏ trống, cửa gỗ bị mọt ăn. Hắn chui vào, ngồi bệt xuống nền, thở như người vừa nuốt phải cả con đường.
+
+Hắn không lập tức ngồi yên. Trước hết hắn áp tai vào cánh cửa, nghe ngóng phía ngoài. Tiếng chân chạy qua rồi xa dần. Có người mắng nhau vì rổ hành bị đổ. Một con chó sủa hai tiếng. Không có ai dừng trước kho.
+
+Hắn đi một vòng quanh vách, tìm chỗ có thể thoát nếu cửa trước bị chặn. Mái kho thủng, nhưng quá cao để trèo lên. Bức tường phía sau có một ô thông gió bị ván che. Hắn thử đẩy, ván không nhúc nhích. Hắn ghi nhớ vị trí ấy, rồi mới ngồi xuống.
+
+Trong đời Lục Tiểu Lục, chạy trốn chưa bao giờ là việc kết thúc sau khi khuất mắt người đuổi. Phải tìm nơi có hai lối ra, phải nghe xem họ có gọi thêm người không, phải chờ một lúc đủ lâu để người ta tưởng mình đã đi xa. Hắn không giỏi đánh nhau, nhưng biết rằng kẻ bị bắt thường là kẻ vui mừng quá sớm.
+
+Một lúc lâu sau, hắn mới kiểm tra túi.
 
 Một lúc lâu sau, hắn mới kiểm tra túi.
 
