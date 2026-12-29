@@ -84,6 +84,8 @@ Mạc tiên sinh mở thư. Chữ viết nhỏ, nét bút cứng. Ông đọc ch
 
 “Có chuyện gì?” Lục Tiểu Lục hỏi.
 
+Mạc tiên sinh không trả lời ngay. Ông đọc lại một dòng, đặt ngón tay lên chỗ mực đã nhòe, rồi mới nói:
+
 “Tiền cứu tế.”
 
 “Tiền?”
@@ -103,6 +105,20 @@ Mạc tiên sinh mở mấy tờ giấy buộc chỉ. Đó là danh sách tên, 
 “Vì nếu thư này đến đúng người, những kẻ biển thủ có thể bị lộ. Nếu đến sai người, những người có tên trong danh sách có thể gặp nguy hiểm. Có người chỉ là người làm thuê, có người có thể bị ép ký nhận. Không phải ai có tên cũng có tội.”
 
 Lục Tiểu Lục nhìn những dòng chữ. Hắn không biết chữ, nhưng nhìn thấy tên người thì thấy chúng giống nhau. Tên nào cũng có thể là người từng mua bánh của Trần đại nương, từng gánh nước cho nhà hắn, từng ngồi bên đường vá dép.
+
+“Có tên nào là người trong trấn không?” hắn hỏi.
+
+Mạc tiên sinh lật lại danh sách. “Có vài địa chỉ ở thôn Đông, vài người làm việc trong kho phía nam. Nhưng ta không thể đọc hết cho ngươi rồi bảo ai đáng nghi. Một cái tên có thể chỉ là người đã nhận hàng, cũng có thể là người được nhờ ký thay. Chữ ‘đã hỏi’ có khi chỉ có nghĩa người viết từng hỏi họ một câu.”
+
+“Vậy danh sách này dùng để làm gì?”
+
+“Để người có trách nhiệm biết phải tìm ai mà hỏi. Nó không phải bản án.”
+
+“Người viết thư có thể ghi sai?”
+
+“Có thể. Người viết thư cũng là người. Họ có thể nhớ nhầm, nghe nhầm, hoặc giận dữ mà viết quá lời. Nhưng nếu không có thư, những người nhận thiếu gạo có thể chẳng bao giờ được hỏi đến.”
+
+Lục Tiểu Lục nhìn những nét mực nhỏ. Hắn nghĩ đến người phu xe đã đặt gánh xuống ở chợ, đến bà bán trứng cãi nhau vì thiếu một quả. Nếu một ngày có người ghi tên họ vào sổ, liệu họ có biết mình bị ghi vì điều gì? Hắn không hiểu chữ, nhưng lần đầu thấy một tờ giấy có thể làm người ta sợ hơn một con dao.
 
 “Còn cuốn sổ?”
 
@@ -162,7 +178,7 @@ Lục Tiểu Lục không muốn đến gần. Nhưng mẩu giấy có thể li�
 
 Hắn đợi đám đông xô nhau, rồi cúi xuống như nhặt một đồng tiền rơi. Ngón tay hắn chạm vào mẩu giấy, kéo nó vào tay áo. Không ai thấy.
 
-Hắn rời khỏi ngõ, đi thẳng đến một quán nước cách đó hai con phố. Ngồi xuống, gọi chén nước lã, rồi mới mở giấy.
+Hắn rời khỏi ngõ, đi thẳng đến một quán nước cách đó hai con phố. Hắn không mở giấy ngay. Trước tiên hắn gọi chén nước lã, chọn chỗ ngồi quay lưng vào tường, nhìn cửa ra vào và đợi đám đông ngoài ngõ tan bớt. Chỉ khi người bán nước quay vào bếp, hắn mới mở giấy.
 
 Trên giấy có ba dòng viết bằng mực nhạt:
 
