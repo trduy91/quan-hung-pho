@@ -2,7 +2,7 @@
 
 Continuity chi tiết được tách theo phạm vi để nhiều AI có thể làm việc song song mà không ghi đè hoặc trộn canon.
 
-## Tài liệu theo phạm vi
+## Thiên I — Phong Khởi
 
 ### Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam
 - Continuity: 03-continuity/volume-01-continuity.md
@@ -11,7 +11,13 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - **Trạng thái: HOÀN TẤT — đủ chương 1–10; chương 10 là kết thúc Quyển 1.**
 - Các unresolved còn lại là phần chứng cứ/số phận nhân vật chưa thể kết luận trong chính câu chuyện, không phải nhiệm vụ viết tiếp tự động.
 
-### Thiên II — Quyển 6–10
+### Quyển 2 — Tiêu Sư Vô Danh
+- Continuity: 03-continuity/volume-02-continuity.md
+- Unresolved details: 03-continuity/volume-02-unresolved.md
+- Bản thảo: 02-novel/volume-02/
+- **Trạng thái: ĐANG VIẾT — đã có chương 1/10.**
+
+## Thiên II — Quyển 6–10
 - Continuity: 03-continuity/thien-ii-continuity.md
 - Unresolved details: 03-continuity/thien-ii-unresolved.md
 - Đề cương: 01-outlines/thien-ii-volume-06-10-outline.md
