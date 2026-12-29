@@ -42,6 +42,26 @@ Chợ dưới chân núi đã đông. Hôm nay có một đoàn người từ ph
 
 Lục Tiểu Lục nhìn người, không nhìn hàng.
 
+Hắn đã học được thói quen ấy từ những ngày còn ngủ dưới mái hiên. Hàng hóa có giá ghi trên bảng, người thì không. Một gánh rau có thể đổi vài đồng, một chiếc áo bông có thể đổi một bữa cơm; nhưng chỉ cần nhìn nhầm người, đôi khi phải trả bằng cả hàm răng.
+
+Hắn đi một vòng quanh chợ, không vội chọn mục tiêu. Gã thương nhân bụng phệ đang đứng trước quầy vải, tay trái giữ túi tiền, tay phải sờ từng thước lụa. Hai gia đinh đi sau, một người cầm gậy, người kia có đôi mắt luôn đảo quanh. Lục Tiểu Lục thử tiến gần, giả vờ ngắm tấm vải xanh. Hắn vừa nghiêng vai, người cầm gậy đã dịch nửa bước, chắn đúng khoảng trống giữa hắn và thương nhân.
+
+Hắn lùi ra, nhặt một mảnh vải vụn dưới đất, làm như đang tìm thứ gì. Gia đinh kia vẫn nhìn hắn.
+
+“Tiểu ca muốn mua vải?” người bán hàng hỏi.
+
+“Ta muốn mua, nhưng túi tiền không muốn.”
+
+“Vậy đợi khi nào túi tiền muốn thì quay lại.”
+
+Lục Tiểu Lục cười, đi tiếp. Hắn không tiếc một món hàng chưa lấy được. Kẻ trộm giỏi không phải kẻ lấy được mọi thứ, mà là kẻ biết lúc nào nên để tay trong tay áo.
+
+Một bà bán trứng đang cãi nhau với khách vì thiếu một quả. Đám đông tụ lại, nhưng quanh bà không có người giàu. Một người phu xe vừa đặt gánh xuống, lưng áo ướt mồ hôi, túi vải buộc sau thắt lưng. Hắn có thể lấy được, nhưng bên cạnh là đứa con trai nhỏ đang ôm chân cha. Lục Tiểu Lục nhìn hai cha con, rồi quay đi. Hắn không phải người tốt, chỉ là không muốn nghe tiếng trẻ con khóc khi mình đang ăn.
+
+Hắn lại nhìn thấy đạo sĩ trung niên. Người ấy đi chậm, không có tùy tùng, túi vải buộc bên hông. Nút dây được thắt gọn nhưng không quá chặt, vừa đủ để người mang dễ mở khi cần lấy giấy tờ. Đó là kiểu túi của người thường xuyên dùng đến, không phải túi đựng tiền.
+
+Lục Tiểu Lục theo sau một quãng, chờ đạo sĩ dừng lại hỏi đường. Người bán thuốc chỉ tay về phía bắc. Đạo sĩ quay đầu, để lộ bên hông một khoảng trống. Hắn vẫn chưa ra tay. Hắn đợi thêm một người gánh rau chen ngang, rồi mới bước tới.
+
 Người có tiền thường sờ túi khi bước qua chỗ đông. Người mới đến thường nhìn bảng giá trước khi nhìn đường. Người sợ bị trộm thường giữ tay trên thắt lưng. Người có võ thì ít khi nhìn chân mình, bởi họ không sợ vấp.
 
 Hắn nhìn thấy một đạo sĩ trung niên mặc áo vải xám, dáng người gầy, bước chân không nhanh. Túi vải màu nâu buộc bên hông, dây buộc cũ nhưng nút thắt gọn. Đạo sĩ đi cùng một người bán thuốc, vừa đi vừa hỏi chuyện đường núi. Không có vẻ gì là cao thủ. Cũng không có vẻ gì là người giàu.
@@ -66,7 +86,27 @@ Túi vải trượt vào tay áo hắn.
 
 Hắn đứng dậy, cười hề hề, nhường đường. Đạo sĩ gật đầu, tiếp tục đi.
 
-Lục Tiểu Lục không chạy. Chạy là tự nhận mình có tội. Hắn đi chậm qua quầy bánh, dừng lại hỏi giá một cái bánh hấp, chê đắt, rồi đi tiếp. Đến cuối con ngõ, hắn mới rẽ vào khoảng sân bỏ hoang cạnh tiệm nhuộm.
+Lục Tiểu Lục không chạy. Hắn đi thêm một quãng, dừng trước quầy bán kim chỉ, cúi xuống nhặt một chiếc kim rơi. Hắn nghe tiếng người bán rau tiếp tục mắng, tiếng đạo sĩ hỏi giá thuốc, tiếng bánh xe nghiến qua đá. Không có ai gọi hắn. Không có tiếng chân đuổi. Hắn mới rẽ vào khoảng sân bỏ hoang cạnh tiệm nhuộm.
+
+Túi vải nằm trong tay, nhưng hắn không mở ngay. Trước tiên hắn nhìn hai đầu ngõ. Một con chó vàng đang ngủ dưới mái hiên; một người đàn bà gánh nước đi qua; xa hơn có một gã bán bánh đang xếp hàng. Không ai nhìn về phía hắn.
+
+Hắn mở túi.
+
+Túi nặng hơn hắn tưởng. Không có tiếng tiền. Không có mùi thuốc. Hắn mở miệng túi, nhìn thấy một cuốn sổ bìa vải, một phong thư gấp tư và mấy tờ giấy buộc bằng sợi chỉ gai.
+
+Lục Tiểu Lục cau mày.
+
+“Đạo sĩ bây giờ cũng mang sổ sách?”
+
+Hắn lật cuốn sổ. Bên trong toàn những hàng chữ nhỏ, tên người, số tiền, ngày tháng. Chữ viết gọn và đều. Hắn không đọc kỹ, chỉ nhìn thấy vài con số lớn. Có một trang ghi tiền gạo, tiền thuốc, tiền sửa mái. Trang khác có dấu mực đỏ. Hắn không hiểu.
+
+Hắn mở phong thư. Trên mặt ngoài không ghi người nhận, chỉ có hai chữ “Kính trình”. Hắn không bóc thư. Hắn không biết chữ nhiều, nhưng biết thư chưa gửi thường mang lại phiền phức. Nếu thư có tiền, người ta đã nhét tiền vào chứ không viết thư.
+
+Hắn định ném cả túi vào giếng cạn, nhưng nghĩ lại. Cuốn sổ có thể bán giấy. Bìa vải còn tốt. Sợi chỉ gai cũng có người mua. Hắn đang cần tiền, không thể khinh thường bất cứ thứ gì có thể đổi thành tiền.
+
+Hắn cân túi trong tay. Một cuốn sổ cũ, một phong thư, vài tờ giấy. Nếu đem đến tiệm giấy vụn, có lẽ được vài đồng. Nếu đem đến người biết chữ, có thể biết chúng có giá trị gì. Nhưng hắn không muốn để người khác biết mình vừa lấy được thứ này. Một khi tin đồn lan ra, hắn sẽ phải chia phần cho những kẻ có dao nhanh hơn tay hắn.
+
+Hắn nhét túi vào trong áo, định rời khỏi sân bằng cửa sau. Đúng lúc ấy, một bóng người xuất hiện ở đầu ngõ. Chạy là tự nhận mình có tội. Hắn đi chậm qua quầy bánh, dừng lại hỏi giá một cái bánh hấp, chê đắt, rồi đi tiếp. Đến cuối con ngõ, hắn mới rẽ vào khoảng sân bỏ hoang cạnh tiệm nhuộm.
 
 Hắn lấy túi ra.
 
@@ -148,7 +188,15 @@ Người đàn ông nhìn hắn thêm một lần. “Mười lượng. Ta sẽ 
 
 Hắn quay đi, không chờ trả lời.
 
-Lục Tiểu Lục đứng yên một lúc. Hắn nhìn túi, rồi nhìn con ngõ người kia vừa rời khỏi.
+Lục Tiểu Lục đứng yên một lúc. Hắn không đuổi theo hỏi tên, cũng không gọi người kia lại. Trong chuyện làm ăn, người đưa giá trước thường muốn người nghe quên mất mình có quyền từ chối. Hắn từng thấy một người bán dao bị ép bán rẻ chỉ vì khách đặt tiền lên bàn rồi quay lưng. Người bán dao đuổi theo, cuối cùng còn bị lấy mất cả tiền lẫn dao.
+
+Mười lượng không phải giá của một cuốn sổ giấy. Đó là giá của một việc mà người mua không muốn nói rõ. Nếu hắn đem túi đến tiệm đồ cũ, Hứa Bất Nhị sẽ biết hắn đang giữ thứ gì. Nếu hắn không đến, người áo nâu có thể tìm hắn lần nữa. Nếu hắn đem trả cho đạo sĩ, người của Toàn Chân có thể hỏi vì sao hắn lấy túi.
+
+Hắn đứng giữa ba con đường, cả ba đều dẫn đến phiền phức.
+
+Lục Tiểu Lục nhìn về phía chợ. Người ta vẫn chen nhau mua bán. Một đứa trẻ cầm chiếc bánh hấp chạy qua, suýt va vào chân hắn. Hắn tránh sang bên, rồi chợt nghĩ nếu có mười lượng bạc, hắn sẽ không phải tránh ai nữa. Hắn có thể thuê một gian nhà, đặt nồi lên bếp, bán mì nóng từ sáng đến tối. Khách đến thì trả tiền, khách đi thì không ai hỏi hắn đã lấy túi của ai.
+
+Hắn quyết định trước tiên đi ăn một bát mì. Hắn nhìn túi, rồi nhìn con ngõ người kia vừa rời khỏi.
 
 Mười lượng.
 
