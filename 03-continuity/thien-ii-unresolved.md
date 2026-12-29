@@ -1,6 +1,6 @@
 # Unresolved Details — Thiên II
 
-## Quyển 6 — Lang Trung Giang Hồ (sau chương 3)
+## Quyển 6 — Lang Trung Giang Hồ (sau chương 4)
 1. **Tranh chấp Đỗ gia – Lương gia:** Nhà họ Đỗ cho rằng Lương Đại Phúc/đội vận chuyển làm đổ xe và gây thất thoát thóc; người nhà họ Lương nói dây buộc bị cắt và thóc đã bị chuyển trước khi xe lật. Chưa xác định sự thật. Không để một lời khai đơn lẻ giải quyết toàn bộ tranh chấp.
 2. **Lương Đại Phúc:** Đang nằm tại gian phía đông trạm Thanh Khê. Có vết rách cẳng tay đã khâu, bầm vùng mặt, đau ngực và hơi thở nông; đã sốt từ chương 2. Sang chương 3 vẫn sốt, thở nặng, chỉ tỉnh ngắn và uống được ít nước/cháo. Cần theo dõi khó thở, nôn, mê man; không hồi phục nhanh hoặc tự đi lại.
 3. **Câu nói đứt quãng:** Đại Phúc nói “Đừng… trả…” ở chương 1 và lặp lại khi tỉnh ngắn ở chương 3. Chưa rõ đang nói với ai, trả thứ gì; không tự diễn giải thành lời thú tội hoặc xác nhận khoản nợ.
