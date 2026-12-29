@@ -1,16 +1,27 @@
 # Unresolved Details — Quyển 1
 
-## Những điểm còn mở sau chương 7
-1. **Danh tính và phe phái của người trung gian:** đã được giới thiệu bằng dấu hiệu sẹo tròn ở tai trái và vai trò gánh hàng/chạy việc. Hứa Bất Nhị nói gã là người của mình, nhưng tên thật, quan hệ thuê mướn, người giết gã và động cơ cuối cùng vẫn chưa rõ.
-2. **Sổ cái bị lấy bằng cách nào:** canon là người trung gian rạch túi và lấy phần sổ cái trước khi Lục Tiểu Lục phát hiện ở chương 3. Chưa xác định chính xác khoảnh khắc hắn ra tay; cần giải thích hợp lý, không được để Triệu Thanh lấy sổ.
-3. **Mẩu giấy:** nội dung “Bảy. / Lò gạch cũ. / Gạch có dấu ba chấm.” Trần đại nương nhớ lò gạch phía nam từng có bảy miệng lò và một nhóm thợ dùng dấu ba chấm, nhưng chưa xác nhận mẩu giấy chỉ lò ấy hoặc vị trí cất sổ. Chương 8 phải giải mã bằng quan sát/đối chiếu cụ thể, không suy đoán vô căn cứ.
-4. **Trần đại nương:** vai trái bị dập hoặc kéo căng dây chằng sau cú va vào cạnh bàn. Người thầy thuốc nhà họ Từ chưa thấy dấu hiệu rõ của trật khớp; cánh tay được đỡ sát thân. Đến sáng chương 7 bà vẫn đau, chưa thể nâng tay. Cần giữ hậu quả, cho nghỉ và tái kiểm tra; không hồi phục tức thời, không trở lại làm việc nặng ngay.
-5. **Tống Viễn:** đã được Lục Tiểu Lục nhìn thấy còn sống, bị trói trong kho phía đông bến cũ và bị tra hỏi về bản sổ cái. Có vết bầm ở mặt; chân đặt lệch nhưng chưa rõ thương tích mới hay vết cũ. Chưa rõ ai ra lệnh giam giữ, nhóm canh kho thuộc về ai, Tống Viễn bị bắt từ lúc nào và vì sao họ tin ông biết vị trí sổ. Triệu Thanh đã rời đi gọi người hỗ trợ; chưa biết khi nào quay lại.
-6. **Bản sổ cái:** người trung gian lấy trước khi chết; thi thể không có bản gốc. Chưa biết sổ được giấu ở lò gạch phía nam, chuyển đi nơi khác hay đã rơi vào tay một phe khác. Không để sổ tự nhiên xuất hiện trong tay nhân vật.
-7. **Hứa Bất Nhị:** đã đề nghị mười lượng để lấy túi, thư, danh sách và mẩu giấy; tiết lộ Tống Viễn còn sống, chỉ hướng kho phía đông. Có dấu hiệu liên quan đến việc giam Tống nhưng chưa xác định mức độ chỉ đạo. Không kết luận ông ta là chủ mưu duy nhất khi chưa có chứng cứ.
-8. **Mức độ chứng cứ:** thư và danh sách chỉ là đầu mối, không đủ tự thân kết tội tất cả người có tên. Kết quả điều tra cuối truyện phải phân biệt người biển thủ, người bị ép ký và người chỉ có liên quan.
-9. **Thời gian/địa lý:** giữ liên tục từ tối chương 6 sang sáng chương 7; dựng lịch trình cụ thể cho việc gọi người giải cứu Tống Viễn, tìm lò gạch và di chuyển giữa các địa điểm.
-10. **Tiền bạc:** Lục Tiểu Lục nói còn ba đồng sau chương 5; trong quãng đến chương 7 đã tiêu một đồng mua nước và một đồng mua cháo kê, còn một đồng. Không tự ý thêm tiền hoặc cho hắn mua sắm vượt khả năng.
+## Trạng thái
+- Quyển 1 đã hoàn tất 10/10 chương. Các điểm dưới đây là phần sự thật chưa thể kết luận trong phạm vi câu chuyện, không phải chương còn thiếu.
+- Không tự mở rộng thành chương 11 hoặc tự chuyển sang quyển khác nếu chưa có chỉ thị mới.
 
-## Quy tắc xử lý
-Nếu phát hiện mâu thuẫn nghiêm trọng với canon trong `01-outlines/volume-01-outline.md`, dừng và ghi rõ vấn đề. Với khoảng trống có thể suy luận hợp lý, tự chọn phương án nhất quán, gieo dấu hiệu trước và cập nhật continuity Quyển 1.
+## Những điểm còn chưa thể kết luận sau chương 10
+1. **Danh tính và cái chết của người trung gian sẹo tai trái:** Hứa Bất Nhị xác nhận đã thuê gã lấy món đồ khỏi túi; sổ được tìm thấy trong hốc tường ở lò gạch, cho thấy gã đã giấu rồi chưa kịp quay lại. Tên thật và người giết gã vẫn chưa xác định. Không được tự kết luận Hứa Bất Nhị là hung thủ.
+2. **Vai trò chính xác của Hứa Bất Nhị:** giấy ghi tiền dưới quầy xác nhận hắn thuê người lấy món đồ; lời Tống Viễn và người canh kho cho thấy tên hắn được nhắc trong việc giữ Tống sống. Tuy nhiên chưa có chứng cứ trực tiếp chứng minh hắn ra lệnh bắt Tống hoặc giết người trung gian. Hắn đã rời trấn trước khi bị hỏi chính thức và chưa bị kết tội.
+3. **Đặng Quý và phần thất thoát còn lại:** lời khai Phùng Kế chỉ ra Đặng Quý ra lệnh ghi số lượng cao hơn và chuyển hàng sang kho phụ; Đặng Quý bỏ đi trước khi bị hỏi, chưa tìm thấy. Chưa xác định đầy đủ số gạo/thuốc/tiền bị chuyển đi và khả năng thu hồi.
+4. **Trách nhiệm của Phùng Kế:** đã thừa nhận sửa số lượng và nhận một phần tiền; phải chịu trách nhiệm cho phần hành vi đã nhận, nhưng không có căn cứ quy toàn bộ thất thoát cho hắn. Việc xử lý cuối cùng thuộc người có trách nhiệm của Toàn Chân, chưa được kể đến kết quả chính thức.
+5. **Sức khỏe Tống Viễn:** đã được giải cứu, cổ tay và chân trái còn cần nghỉ ngơi; chưa có kết luận hồi phục hoàn toàn. Ông dự định tiếp tục viết thư khi tay đỡ đau.
+6. **Sức khỏe Trần đại nương:** sau ba ngày sưng giảm nhưng vai trái vẫn đau, chưa giơ cao được; cần tiếp tục đỡ tay, tránh xách nặng và có người phụ giúp quầy bánh. Không coi bà đã khỏi hẳn.
+7. **Lục Tiểu Lục sau khi rời Chung Nam:** đã đi về phía nam với số bạc còn lại sau khi trả tiền phòng và mua vài vật dụng. Ước mơ mở quán ăn vẫn còn; không xác lập địa điểm hay thời điểm mở quán.
+
+## Những điểm đã được giải quyết trong bản thảo
+- **Mẩu giấy “Bảy. / Lò gạch cũ. / Gạch có dấu ba chấm.”** được giải mã bằng đối chiếu lời Trần đại nương và quan sát thực địa: bảy là khoang lò thứ bảy; dấu ba chấm là dấu nhóm thợ. Sổ được giấu sau viên gạch có dấu ba chấm phát tiếng rỗng trong hốc tường gần khoang ấy.
+- **Bản sổ cái** được thu hồi ở chương 8 và giao cho Trịnh sư thúc/người họ Lưu niêm phong, đối chiếu ở chương 9.
+- **Tống Viễn** được giải cứu khỏi kho phía đông bến cũ ở chương 8.
+- **Triệu Thanh** đã gọi được Trịnh sư thúc và người họ Lưu đến hỗ trợ; không tự ý xông vào kho một mình.
+- **Giới hạn chứng cứ** được giữ xuyên suốt: thư/danh sách không tự kết tội; sổ cái được đối chiếu với lời khai. Hồ Tam và Lưu thị không bị quy tội khi chưa có bằng chứng; Phùng Kế chỉ chịu trách nhiệm phần đã thừa nhận; Đặng Quý và Hứa Bất Nhị chưa bị kết luận khi thiếu chứng cứ.
+- **Trần đại nương** không hồi phục tức thời; sau ba ngày chỉ giảm sưng một phần và vẫn cần nghỉ.
+- **Lục Tiểu Lục** không trở thành cao thủ, không nhập môn, không nhận mười lượng của Hứa; chỉ nhận ba lượng thưởng và rời Chung Nam.
+
+## Quy tắc lưu trữ
+- Không biến giả thuyết, lời đồn hoặc đầu mối chưa kiểm chứng thành sự thật đã xác lập.
+- Nếu sau này người dùng yêu cầu viết tiếp một phần hậu truyện hoặc sửa Quyển 1, phải đối chiếu toàn bộ bản thảo 1–10 và continuity này trước khi thay đổi.
