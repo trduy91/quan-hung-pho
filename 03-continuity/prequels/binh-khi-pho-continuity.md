@@ -4,7 +4,7 @@
 - Đề cương: 01-outlines/binh-khi-pho-outline.md
 - Bản thảo: 02-novel/prequels/binh-khi-pho/
 - Quy mô đề cương: 12 chương.
-- Trạng thái hiện tại: **3 chương hoàn thành, 0 bản thảo / 12 chương**.
+- Trạng thái hiện tại: **5 chương hoàn thành, 0 bản thảo / 12 chương**.
 
 ## Phạm vi độc lập
 
@@ -37,6 +37,21 @@ Tuyến truyện độc lập hoàn toàn với *Quần Hùng Phổ* và các tu
 - **Manh mối mới:** Thanh Hư trao mảnh giấy dó ố vàng thời đầu Minh nhắc tới **Tuyệt Tình Cốc** (giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc) và cặp kiếm **Quân Tử – Thục Nữ**.
 - **Vô Tự Phổ (dòng 3):** *"Đầu xuân năm Khang Hy thứ năm mươi mốt, núi Võ Đang. Đồng cổ hai trăm năm không nhuốm máu, không sắc bằng mũi súng nhưng cũng chẳng để ai cưỡng đoạt bằng sát khí. Dĩ nhu khắc cương – kiếm nằm yên trong vỏ mới là lúc kiếm giữ được đạo. Lục Tri Hành ghi."*
 
+### Từ `chapter-04.md` (Cuối xuân tháng 4 năm Khang Hy thứ 51 – 1712, Tuyệt Tình Cốc)
+- **Hiện trạng Tuyệt Tình Cốc:** Giàn hoa tình độc đã tàn rụng cạn nhựa qua hàng trăm năm không người chăm bón; kẽ đá ẩm lạnh giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc.
+- **Bà Lâm (>70t) & ông Tạ (>75t):** Hai vợ chồng già sống tách biệt bên hai bờ khe suối qua cây cầu tre bị chặt đứt suốt 50 năm do hiểu lầm về góc hộp sứt (thực chất ông Tạ mang kiếm đi cầm cố đổi thuốc cứu con gái đầu lòng mất sớm).
+- **Quân Tử & Thục Nữ Kiếm:** Đúc từ thép dẻo tôi nhẹ, cả mũi lẫn cạnh sắc đều được mài tù cố ý; có rãnh khuyết đối xứng để gài khít chung hộp. Nay đã được **chôn chung dưới gốc cây cổ thụ** sau khe đá.
+- **A Thiết:** Dùng búa hắc thiết chặt gỗ thông dựng lại cầu gỗ tạm nối liền hai bờ khe cho hai vợ chồng già.
+- **Manh mối mới:** Ông Tạ kể chuyện gã thương khách đi biển nhắc tới thanh kiếm vàng hình rắn tại **cảng Tuyền Châu (Phúc Kiến)**.
+- **Vô Tự Phổ (dòng 4):** *"Cuối xuân năm Khang Hy thứ năm mươi mốt, Tuyệt Tình Cốc. Đôi kiếm Quân Tử và Thục Nữ vốn mài tù để không làm tổn thương nhau, nhưng hiểu lầm và cố chấp lại chia lìa chúng suốt nửa đời người. Đôi kiếm nay đã chôn chung dưới gốc cây cổ thụ – hoàn trả trọn vẹn cho chữ Tình. Lục Tri Hành ghi."*
+
+### Từ `chapter-05.md` (Mùa hè tháng 6 năm Khang Hy thứ 51 – 1712, cảng Tuyền Châu, Phúc Kiến)
+- **Hứa Thanh Phong (~22t) & Trịnh Hạc:** Đại diện hai gia tộc cựu thù ba đời quanh miếu Thiên Hậu. Hứa Thanh Phong rút **Kim Xà Kiếm** (thép pha đồng vàng, mũi chẻ đôi đã mài vẹt mất gần 1/3 sống kiếm); mũi kiếm mắc cứng vào khe sắt cánh cửa miếu.
+- **A Thiết:** Vung búa hắc thiết làm gãy đầu mũi thương của Trịnh Hạc để cứu cậu bé tiểu đồng châm hương (~10t). Mật thám **Thu Binh Ty** bắn điểu thương từ mái ngói nhưng không thu được kiếm.
+- **Kết cục Kim Xà Kiếm:** Đứng trên boong thuyền buôn ngoài cửa cảng, Hứa Thanh Phong tự tay **ném thanh kiếm xuống đáy biển Đông**, chấm dứt mối hận ba đời.
+- **Alim (thương nhân Tây Vực):** Cảm kích việc cứu chú tiểu đồng, tiết lộ quân **Thu Binh Ty** và thống lĩnh đang tập trung ngoài ải **Gia Dụ Quan (Cam Túc)** để lùng tìm **Thánh Hỏa Lệnh** (bạch kim pha sắt đen thiên thạch khắc chữ Ba Tư cổ).
+- **Vô Tự Phổ (dòng 5):** *"Mùa hè năm Khang Hy thứ năm mươi mốt, cảng Tuyền Châu. Lưỡi kiếm Kim Xà đã mài mòn mất một phần ba sau ba đời oán thù, nay chìm xuống đáy biển Đông. Thuyền có thể vượt ngàn dặm sóng gió, duy chỉ có lòng hận thù nếu giữ lại trên boong thì sớm muộn cũng nhấn chìm chính mình. Lục Tri Hành ghi."*
+
 ## Nhật ký theo chương
 
 | Chương | Nhân vật / sự kiện | Thời gian, địa điểm | Hệ quả continuity |
@@ -44,3 +59,5 @@ Tuyến truyện độc lập hoàn toàn với *Quần Hùng Phổ* và các tu
 | chapter-01.md | Lục Tri Hành, A Thiết, Lão Lưu, Chu Đức Sơn, Mã Trường An, Tống Huyền Chân | Mùa thu (9–10/9) năm 1711, Hoa Sơn | A Thiết bị thương vai trái; Lục Tri Hành rách vai phải; Tống sư thúc qua đời; nhận Vô Tự Phổ; hướng về Khai Phong |
 | chapter-02.md | Lục Tri Hành, A Thiết, Trần lão tứ, Tiểu Thạch, Nạp Lan Kiệt | Mùa đông 1711, cửa Đông Khai Phong | Đả Cẩu Bổng an toàn tại miếu Thành Hoàng; Nạp Lan Kiệt lộ diện thoáng qua; Vô Tự Phổ ghi chữ Nghĩa; hướng Nam lên Võ Đang |
 | chapter-03.md | Lục Tri Hành, A Thiết, Thanh Hư, Minh Viễn, Chu Bỉnh Nghĩa | Đầu xuân tháng 2/1712, Tử Tiêu Cung – Võ Đang | Chân Vũ Kiếm được niêm phong giữ nguyên tại điện thờ không đổ máu; nhận manh mối Tuyệt Tình Cốc; Vô Tự Phổ ghi dòng thứ 3 |
+| chapter-04.md | Lục Tri Hành, A Thiết, bà Lâm, ông Tạ | Cuối xuân tháng 4/1712, Tuyệt Tình Cốc | Hóa giải hiểu lầm 50 năm; chôn chung Quân Tử & Thục Nữ Kiếm; nhận manh mối Kim Xà Kiếm ở Tuyền Châu; Vô Tự Phổ ghi dòng thứ 4 |
+| chapter-05.md | Lục Tri Hành, A Thiết, Hứa Thanh Phong, Trịnh Hạc, Alim, mật thám Thu Binh Ty | Mùa hè tháng 6/1712, Tuyền Châu | Kim Xà Kiếm chìm xuống biển Đông; nhận tin Thu Binh Ty lùng Thánh Hỏa Lệnh ở Gia Dụ Quan; Vô Tự Phổ ghi dòng thứ 5 |
