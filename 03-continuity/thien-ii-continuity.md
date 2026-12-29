@@ -3,7 +3,7 @@
 ## Phạm vi
 - Tệp này chỉ ghi canon và diễn biến đã xuất hiện trong bản thảo thuộc Thiên II.
 - Không dùng các nhân vật, vật chứng hoặc unresolved ở đây làm canon cho Quyển 1.
-- Quyển 6 hiện có chương 1–2; các mục dưới đây chỉ ghi những gì đã được bản thảo xác lập.
+- Quyển 6 hiện có chương 1–3; các mục dưới đây chỉ ghi những gì đã được bản thảo xác lập.
 
 ## Quyển 6 — Lang Trung Giang Hồ
 
@@ -31,5 +31,19 @@
 - **Cuối chương:** Một người không nêu tên đến hỏi Đại Phúc và nói muốn trả món nợ thay hắn, liên quan đến người làm mất hàng. Hoài An không cho gặp bệnh nhân trong đêm. Chưa xác định người đến là ai hoặc khoản nợ nào.
 - **Trạng thái:** Hoài An vẫn trung lập, ghi bệnh án theo dấu hiệu quan sát được, không kết luận tranh chấp. Đại Phúc chưa đủ sức khai báo.
 
+### Chương 3 — Món nợ hai nhà
+- **Thời gian:** Tiếp nối đêm chương 2 sang ngày kế tiếp; vẫn trong khoảng đầu thu năm 1269, chưa chốt ngày cụ thể.
+- **Địa điểm:** Gian phía đông, hiên và sân trạm Thanh Khê; kho phía tây của Đỗ gia được nhắc là cách trạm khoảng nửa dặm; bến cạn là địa điểm được nhắc đến nhưng chưa xác định chính xác.
+- **Nhân vật xuất hiện/được nhắc:** Hoài An, A Tảo, Lương Bình, Lương Đại Phúc, Đỗ quản sự, Đỗ Phúc, bà Mộc; Lưu Cẩn được bà Mộc nhắc tên nhưng chưa xuất hiện trực tiếp. Người gửi mảnh giấy nặc danh chưa rõ danh tính.
+- **Tình trạng Đại Phúc:** Qua đêm vẫn sốt và thở nặng, chưa qua nguy hiểm. Tỉnh ngắn vào buổi chiều, uống được một lượng nước nhỏ và vài thìa cháo loãng; nói lại “Đừng… trả…” nhưng không giải thích được. Không ngồi dậy, không khai báo mạch lạc.
+- **Khoản nợ mùa lũ trước:** Đỗ quản sự đưa một quyển sổ bìa vải nâu của Đỗ gia. Sổ ghi ba bao thóc bị ướt, một bao không tìm thấy và khoản khấu trừ mười hai quan tiền công của đội vận chuyển nhà họ Lương. Lương Bình phản bác rằng tiền công cả chuyến chưa đến tám quan và điều khoản hợp đồng yêu cầu hai bên cùng kiểm hàng hỏng; đây là lời của Lương Bình, chưa có hợp đồng hoặc sổ đối chiếu để xác minh.
+- **Hai con ngựa:** Đỗ quản sự nói sổ có ghi Đại Phúc điểm chỉ nhận hai con ngựa kéo hàng, một con mất sau chuyến đi và tiền bồi thường được nhập vào khoản nợ đội vận chuyển. Lương Bình nói Đại Phúc chỉ dắt ngựa do quản kho giao, không nhận ngựa; chưa có bản gốc hợp đồng, người làm chứng hoặc lời khai của Đại Phúc xác nhận. Không coi lời của bên nào là sự thật đã phân định.
+- **Người giữ sổ cũ:** Bà Mộc nói từng nghe một khách mua thuốc nhắc đến Lưu Cẩn, người trước kia làm ở kho phía tây rồi nghỉ việc vì đau chân; bà nghe người ấy có thể từng mở quán sửa dây thừng ở bến cạn. Lương Bình nói Lưu Cẩn đã rời bến từ mùa xuân. Cả hai thông tin đều gián tiếp, địa chỉ hiện tại chưa rõ.
+- **Mảnh giấy nặc danh:** Người coi trạm chuyển cho Hoài An mảnh giấy không dấu niêm, khuyên hỏi người giữ sổ tiền công ở kho phía tây và đừng hỏi trước mặt Đỗ quản sự. Chưa xác định người gửi, mục đích hoặc độ tin cậy; Hoài An giữ giấy, không ghi nó vào bệnh án.
+- **Lời Đỗ Phúc:** Hắn nói tận mắt chỉ thấy ba bao thóc ướt, một bao không tìm thấy và Đại Phúc nằm cạnh xe sau khi hắn đến; không thấy ai cắt dây hoặc chuyển hàng trước khi xe lật. Hắn sợ bị trừ tiền công nếu nói sai. Đây là lời kể của Đỗ Phúc, chưa được đối chứng.
+- **Tiền/vật phẩm:** Lương Bình đưa Hoài An hai đồng, nói là phần tiền thuốc của mình; Hoài An ghi nhận riêng, không coi là trả nợ cho Đại Phúc. Đỗ gia gửi một bọc gạo và củi, được ghi là vật phẩm hỗ trợ trạm, không phải tiền thuốc hay bồi thường. Trâm đồng của A Tảo vẫn ở trong túi nàng, chưa bán/cầm cố.
+- **Bệnh án và nguyên tắc:** Hoài An tiếp tục chỉ ghi điều quan sát được, không xác nhận nguyên nhân thương tích, không kết luận khoản nợ. Không có thương tích mới của Hoài An, A Tảo hoặc Lương Bình.
+- **Trạng thái cuối chương:** Lương Bình rời trạm đi hỏi tin về Lưu Cẩn ở bến cạn và chưa trở lại trước khi đêm xuống. Đỗ Phúc đã rời trạm. Đại Phúc còn nằm ở gian phía đông. Tranh chấp hai nhà chưa được giải quyết.
+
 ## Nhật ký cập nhật
-- Lô mở đầu Thiên II: ghi nhận chương 1–2 Quyển 6, tình trạng Đại Phúc, mâu thuẫn Đỗ gia – Lương gia, các vật chứng và thông tin chưa kiểm chứng.
+- Lô mở đầu Thiên II: ghi nhận chương 1–3 Quyển 6, tình trạng Đại Phúc, mâu thuẫn Đỗ gia – Lương gia, các khoản tiền/vật phẩm và những lời khai có giới hạn.
