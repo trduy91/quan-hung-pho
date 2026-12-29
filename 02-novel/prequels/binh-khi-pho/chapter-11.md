@@ -4,7 +4,7 @@
 
 Cuối tháng Tám năm Khang Hy thứ năm mươi hai, khi mùa thu phủ một lớp sương khô đỏ quạch lên dãy núi đá phía Bắc, hai bóng người lặng lẽ ẩn mình sau mỏm đá cao nhìn xuống một thung lũng chìm trong khói than mù mịt.
 
-Nằm lọt giữa bốn vách đá dựng đứng là **xưởng đúc trung tâm của Thu Binh Ty** — cỗ máy quân sự lớn nhất mà triều Thanh dựng lên kể từ sau khi lập Hỏa Khí Doanh. Ngay cả giữa đêm đen không trăng, cả thung lũng vẫn sáng rực một thứ ánh lửa đỏ ma quỷ hắt lên nền trời thấp. Tiếng bễ hơi rít ù ù không ngớt, tiếng búa máy dập xuống ầm ầm và mùi lưu huỳnh khét lẹt nồng nặc bay ra tận sườn núi khiến chim muông quanh vùng đều bỏ đi sạch.
+Nằm lọt giữa bốn vách đá dựng đứng là **xưởng đúc trung tâm của Thu Binh Ty** — cỗ máy quân sự lớn nhất mà triều Thanh dựng lên kể từ sau khi lập Hỏa Khí Doanh. Ngay cả giữa đêm đen không trăng, cả thung lũng vẫn sáng rực một thứ ánh lửa đỏ ma quỷ hắt lên nền trời thấp. Tiếng bễ hơi rít ù ù không ngớt, tiếng búa thủy lực dẫn nước dập xuống ầm ầm và mùi lưu huỳnh khét lẹt nồng nặc bay ra tận sườn núi khiến chim muông quanh vùng đều bỏ đi sạch.
 
 Trên đỉnh tường đất bao quanh xưởng đúc, hàng chục ngọn đuốc chiếu rõ bóng những người lính gác mang **điểu thương** đi tuần đều đặn. Thế nhưng chính nhờ con mắt thợ lò quen thuộc từ thuở nhỏ, **A Thiết** nhanh chóng phát hiện ra **rãnh xả xỉ than** xây bằng đá tảng chạy vòng sau vách lò cao — nơi khói bụi đặc quánh che lấp tầm mắt xạ thủ.
 
@@ -14,7 +14,7 @@ Cảnh tượng mở ra trước mắt khiến Lục Tri Hành chết lặng tro
 
 Dọc theo hai bên sân gạch đen sì chất cao thành **hàng dãy núi binh khí cũ** — nào liễu diệp đao của các tiêu cục, trường kiếm gãy của những môn phái vừa bị dẹp bỏ, thương sắt nghĩa quân, thậm chí cả những con dao bầu, mã tấu cùn của dân nghèo... Hàng trăm năm ký ức, mồ hôi và máu thịt của giang hồ Trung Nguyên giờ đây nằm chồng chất vô hồn như đống sắt phế liệu chờ đến lượt trút vào miệng hỏa lò!
 
-Chính giữa gian xưởng rộng mênh mông sừng sững một tòa **lò cao gạch chịu lửa** cao gần ba trượng. Sức nóng từ bể sắt nóng chảy đỏ rực trên **1.400 độ** phả ra làm rát bỏng cả da mặt người đứng cách xa hơn chục bước chân. Chạy dọc sườn đá phía sau lò là hệ thống **máng gỗ bọc sắt dẫn nước lạnh** từ hồ chứa trên núi đổ xuống làm mát vách lò — toàn bộ sức nặng của máng nước khổng lồ ấy được khóa chặt bởi **một cột chống đá và thanh khóa sắt to bằng bắp tay**.
+Chính giữa gian xưởng rộng mênh mông sừng sững một tòa **lò cao gạch chịu lửa** cao gần ba trượng. Sức nóng từ bể sắt nóng chảy đỏ rực trắng lòa phả ra làm rát bỏng cả da mặt người đứng cách xa hơn chục bước chân. Chạy dọc sườn đá phía sau lò là hệ thống **máng gỗ bọc sắt dẫn nước lạnh** từ hồ chứa trên núi đổ xuống làm mát vách lò — toàn bộ sức nặng của máng nước khổng lồ ấy được khóa chặt bởi **một cột chống đá và thanh khóa sắt to bằng bắp tay**.
 
 Và trên giàn ròng rọc sắt cao ngang miệng lò rực đỏ, bị quấn ba vòng xích sắt dày kịt, **Đồ Long Đao** đang treo lơ lửng ngay trên mặt bể sắt lỏng đang sôi sùng sục!
 
@@ -50,7 +50,7 @@ Làn khói than dày đặc và tiếng đạn điểu thương rền rĩ bao v�
 
 Đúng khoảnh khắc sinh tử ấy, đôi mắt đen sâu của **A Thiết** đột nhiên ngẩng lên nhìn thẳng vào **cột đá khóa máng nước làm mát lò** ngay bên sườn bể sắt lỏng.
 
-Với trí óc của một người thợ rèn lớn lên cạnh tro lửa suốt hai mươi tám năm, y hiểu rõ hơn bất kỳ ai chuyện gì sẽ xảy ra nếu hàng chục thùng nước lạnh từ trên sườn đá đột ngột trút thẳng vào **bể sắt nóng chảy trên 1.400 độ**!
+Với trí óc của một người thợ rèn lớn lên cạnh tro lửa suốt hai mươi tám năm, y hiểu rõ hơn bất kỳ ai chuyện gì sẽ xảy ra nếu hàng chục thùng nước lạnh từ trên sườn đá đột ngột trút thẳng vào **bể sắt lỏng đang sôi trắng rực lửa**!
 
 Y quay xuống nhìn Lục Tri Hành đang ôm vết thương rỉ máu dưới đất.
 
@@ -74,7 +74,7 @@ Một viên đạn chì xuyên qua bắp đùi trái A Thiết, một viên nữ
 
 *Choang!* — tia lửa trắng bùng lóa khắp cả sườn lò! Thanh khóa sắt to bằng bắp tay cong vẹo rạn nứt!
 
-"Nạp đạn! Bắn tiếp!" Mã Trường An hoảng loạn gào lên rút súng lục ngắn bóp cò — đạn trúng bả vai phải A Thiết nhưng chiếc búa Huyền Thiết đã giáng xuống **nhát thứ hai**!
+"Nạp đạn! Bắn tiếp!" Mã Trường An hoảng loạn gào lên rút khẩu hỏa thương ngắn bóp cò — đạn trúng bả vai phải A Thiết nhưng chiếc búa Huyền Thiết đã giáng xuống **nhát thứ hai**!
 
 *CHOANG!* — Mối thép nứt toác làm đôi!
 
@@ -82,9 +82,9 @@ Mặc kệ cơn đau xé thịt đang hút cạn sinh lực, mặc kệ hàng ch
 
 *RẮC — ẦM!*
 
-Cột chống đá vỡ toang! Thanh khóa sắt gãy gập! Toàn bộ **máng nước lạnh khổng lồ** trên sườn đá đổ sập xuống, hàng chục thùng nước băng giá trút ào ào thẳng vào giữa **bể sắt lỏng đỏ rực hơn 1.400 độ**!
+Cột chống đá vỡ toang! Thanh khóa sắt gãy gập! Toàn bộ **máng nước lạnh khổng lồ** trên sườn đá đổ sập xuống, hàng chục thùng nước băng giá trút ào ào thẳng vào giữa **bể sắt lỏng đỏ rực như nham thạch**!
 
-Chỉ một khoảnh khắc sau, quy luật vật lý tàn khốc nhất đã lên tiếng.
+Thế nhưng lửa dữ và nước lạnh chưa bao giờ nương tình cho ai.
 
 Nước lạnh chạm sắt nóng chảy biến thành hơi nước siêu áp giãn nở gấp hàng ngàn lần trong chớp mắt!
 
@@ -94,7 +94,7 @@ Một tiếng nổ kinh thiên động địa xé toạc cả màn đêm thung l
 
 Giữa vòm ánh sáng chói lòa ấy, **thanh Đồ Long Đao** vừa trượt khỏi sợi xích cháy đứt, chìm hẳn xuống dưới đáy dòng sắt nóng chảy cuồn cuộn rồi bị lớp đá gạch sập xuống vùi kín vĩnh viễn — chẳng bao giờ còn có thể đúc thành nòng đại bác giết dân nữa! Và bóng dáng vạm vỡ của người thợ rèn câm điếc thành Tương Dương cùng chiếc búa Huyền Thiết trên tay cũng tan biến trọn vẹn giữa biển lửa đỏ thẫm rực trời...
 
-Sức ép khổng lồ từ vụ nổ hất văng cả **Mã Trường An** xuống chân giàn gỗ đổ nát, và quật ngã **Nạp Lan Kiệt** lăn xuống bậc đá ngoài sân lò. Bụi gạch, khói than và mảnh sắt vụn rơi rào rào suốt mấy khắc đồng hồ mới dần lắng lại.
+Sức ép khổng lồ từ vụ nổ hất văng cả **Mã Trường An** xuống chân giàn gỗ đổ nát, và quật ngã **Nạp Lan Kiệt** lăn xuống bậc đá ngoài sân lò. Bụi gạch, khói than và mảnh sắt vụn rơi rào rào suốt mấy khắc liền mới dần lắng lại.
 
 ---
 
