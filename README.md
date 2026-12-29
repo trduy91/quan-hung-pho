@@ -15,6 +15,7 @@ Bộ tiểu thuyết võ hiệp lấy bối cảnh rộng của Thần Điêu Ta
 - `01-outlines/thien-i-seven-freaks-prequels-outline.md`: đề cương ngoại truyện Giang Nam thất quái.
 - `01-outlines/thien-ii-volume-06-10-outline.md`: đề cương Thiên II, Quyển 6–10.
 - `01-outlines/tuong-duong-seven-lives-outline.md`: đề cương tuyển tập ngoại truyện Bảy Đời Người Dưới Thành Tương Dương.
+- `01-outlines/luc-phai-ky-outline.md`: đề cương tuyển tập ngoại truyện Lục Phái Ký.
 - `03-continuity/continuity-log.md`: chỉ mục continuity theo từng phạm vi.
 - `03-continuity/unresolved-details.md`: chỉ mục unresolved details theo từng phạm vi.
 
