@@ -56,7 +56,7 @@ Lục Tri Hành nâng hai mảnh thép sẫm màu lên sát khung cửa sổ nơ
 
 **Mặt cắt gãy của Ỷ Thiên Kiếm hoàn toàn không gỉ sét.** Độ mịn của từng hạt kim loại xám đen ánh xanh bên trong vết gãy giống hệt đến từng ly từng tí với **vết mẻ sâu trên sống thanh Đồ Long Đao** mà chàng mới sờ thấy ở miếu hoang Sơn Đông tháng trước!
 
-*Đồng nguyên!* Cả hai đều được rèn từ cùng một nguồn phôi thép siêu hạng vô cùng hiếm có từ cuối thời Nam Tống — một thứ sắt đen thiên thạch pha niken tự nhiên cực kỳ bền dẻo!
+*Đồng nguyên!* Cả hai đều được rèn từ cùng một nguồn phôi thép đặc biệt hiếm có từ cuối thời Nam Tống — một thứ sắt đen thiên thạch pha sẵn chất quặng trắng dẻo tự nhiên cực kỳ bền bỉ!
 
 Chàng xoay nhẹ mảnh chuôi kiếm ngược lại phía ánh sáng biển mây. Sát bên rãnh khuyết giáp với đốc kiếm, ẩn dưới lớp muội cổ khó nhận ra, có ba ký tự chữ triện cổ khắc rất mảnh: **"Tương Dương..."** và một ký hiệu hình **thanh kiếm cắm chéo xuống tảng đá**!
 
@@ -70,7 +70,7 @@ Tĩnh Hằng sư thái khẽ khép mi mắt hồi tưởng lại những lời c
 
 Ngay khoảnh khắc hai chữ ấy vang lên trong gian kinh viện yên tĩnh, ánh mắt Lục Tri Hành bỗng vô thức quay phắt ra phía hàng hiên gỗ ngoài sân.
 
-Giữa làn sương mù trắng xóa đỉnh Kim Đỉnh, **A Thiết** đang đứng thẳng dậy phủi bụi gỗ trên tay sau khi đã xếp gọn đống củi thông cao quá đầu người. Gã thợ rèn câm điếc khẽ cúi xuống vác chiếc **búa hắc thiết** thô kệch nặng ba mươi cân đặt gọn lên vai — chiếc búa dầm mưa dãi nắng khắp sáu tỉnh Trung Nguyên, hứng trọn mảnh đạn pháo đỏ rực ngoài ải Gia Dụ Quan, đập gãy mũi thương sắt ở Tuyền Châu... **nhưng suốt bao năm vẫn chẳng hề có lấy một vệt gỉ vàng đỏ nào trên mặt sắt đen!**
+Giữa làn sương mù trắng xóa đỉnh Kim Đỉnh, **A Thiết** đang đứng thẳng dậy phủi bụi gỗ trên tay sau khi đã xếp gọn đống củi thông cao quá đầu người. Gã thợ rèn câm điếc khẽ cúi xuống vác chiếc **búa hắc thiết** thô kệch nặng ba mươi cân đặt gọn lên vai — chiếc búa dầm mưa dãi nắng khắp tám tỉnh và vùng biên ải, hứng trọn mảnh đạn pháo đỏ rực ngoài ải Gia Dụ Quan, đập gãy mũi thương sắt ở Tuyền Châu... **nhưng suốt bao năm vẫn chẳng hề có lấy một vệt gỉ vàng đỏ nào trên mặt sắt đen!**
 
 Một tia sét lạnh chạy dọc sống lưng Lục Tri Hành.
 
@@ -88,4 +88,4 @@ Dưới gốc thông già bên cổng đá Kim Đỉnh, Lục Tri Hành mở quy
 
 *Cuối xuân năm Khang Hy thứ năm mươi hai, đỉnh Kim Đỉnh núi Nga Mi. Trong hộp gỗ trầm chỉ còn hai mảnh Ỷ Thiên gãy lặng lẽ phủ bụi suốt bốn trăm năm. Chẳng có thanh kiếm nào toàn vẹn vĩnh viễn; khi ảo tưởng về thần binh chống đại bác sụp đổ, ta mới thấy một mối liên hệ đồng nguyên ẩn dưới mặt cắt gãy dẫn thẳng về Kiếm Trủng. Lục Tri Hành ghi.*
 
-Cất quyển phổ vào lòng, chàng bước song song bên người bạn câm điếc lặng lẽ vác chiếc búa đen xỉn đi xuống bậc đá. Trong màn sương mù trắng xóa đang khép lại sau lưng, chàng lặng lẽ nhìn kỹ mặt sắt đen nhánh trên vai A Thiết — biết rằng câu trả lời lớn nhất của cả hành trình ba năm đang chờ đợi hai người tại thung lũng đá hoang **Kiếm Trủng** phía trước.
+Cất quyển phổ vào lòng, chàng bước song song bên người bạn câm điếc lặng lẽ vác chiếc búa đen xỉn đi xuống bậc đá. Trong màn sương mù trắng xóa đang khép lại sau lưng, chàng lặng lẽ nhìn kỹ mặt sắt đen nhánh trên vai A Thiết — biết rằng câu trả lời lớn nhất của cả hành trình gần ba năm đang chờ đợi hai người tại thung lũng đá hoang **Kiếm Trủng** phía trước.
