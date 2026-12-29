@@ -316,7 +316,7 @@ Trịnh sư thúc nhìn cậu. “Ngươi muốn bắt một người chưa có 
 
 Phùng Kế được giữ lại để tiếp tục đối chiếu lời khai. Hắn không bị kết luận là người lấy toàn bộ tiền, nhưng đã thừa nhận sửa sổ và nhận tiền riêng. Trịnh sư thúc nói hắn phải chịu trách nhiệm về phần việc mình làm, còn lời khai về Đặng Quý cần kiểm chứng.
 
-Một người vận chuyển tên Hồ Tam được mời đến sau đó. Hắn xác nhận đã chở mười hai bao, ký vào giấy giao hàng vì Phùng Kế nói đó chỉ là giấy xác nhận đã nhận lệnh. Hắn không nhận tiền, cũng không biết tám bao còn lại đi đâu. Chữ ký của hắn trong sổ không phải chữ hắn viết; hắn chỉ điểm chỉ vào một tờ giấy khác. Sau khi đối chiếu, Trịnh sư thúc ghi rõ Hồ Tam chưa có dấu hiệu tham gia việc biển thủ.
+Một người vận chuyển tên Hồ Tam được mời đến sau đó. Hắn xác nhận đã chở mười hai bao. Hôm ấy, Phùng Kế đưa cho hắn một tờ phiếu giao hàng để điểm chỉ xác nhận đã nhận lệnh; hắn không ký vào cuốn sổ đang đặt trên bàn. Hắn không nhận tiền, cũng không biết tám bao còn lại đi đâu. Dấu trong sổ bị ghi thành chữ ký của hắn, nhưng nét chữ không phải do hắn viết. Sau khi đối chiếu, Trịnh sư thúc ghi rõ Hồ Tam chưa có dấu hiệu tham gia việc biển thủ.
 
 Một bà lão ở thôn Đông tên Lưu thị cũng được hỏi. Bà nói nhà mình có nhận gạo, nhưng chỉ nhận một bao thay vì hai. Người con trai ký thay bà vì bà không biết chữ. Bà không biết số lượng ghi trong sổ. Lời khai ấy khiến khoản chênh lệch phải được tính lại, không thể coi toàn bộ là mất trắng.
 
