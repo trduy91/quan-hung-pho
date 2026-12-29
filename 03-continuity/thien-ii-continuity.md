@@ -63,3 +63,20 @@
 - **Tiền/vật phẩm:** Tạ Nhị nhận hai đồng tiền công cho chuyến đi đến thôn/đường lớn; tiền công vận chuyển xe bò của nhà họ Trịnh do gia đình lão Tôn phải trả sau, chưa chốt số tiền. Lương Bình mang một túi thuốc cầm máu mua ở bà Mộc, Hoài An kiểm tra nhưng chưa dùng. Không ghi khoản nào là bồi thường cho Đại Phúc.
 - **Thương tích khác:** Hoài An bị cánh cửa gỗ đập vào cánh tay khi tránh gậy, tê và bầm nhẹ, không hạn chế vận động đáng kể. A Tảo không bị thương.
 - **Nguyên tắc chứng cứ:** Hoài An ghi riêng lời kể, quan sát và suy đoán; không kết luận ba người lạ thuộc nhà nào, không xác nhận bệnh của ba người trong thôn có cùng nguyên nhân, không dùng lời nói đứt quãng của bệnh nhân làm lời khai hoàn chỉnh.
+
+
+### Chương 5 — Lời khai của người sốt
+- **Thời gian:** Ngày tiếp theo sau chương 4, từ sáng đến tối; vẫn trong khoảng đầu thu năm 1269, chưa xác lập ngày cụ thể.
+- **Địa điểm:** Trạm Thanh Khê; sân và gian phía đông; lối rẽ sau khúc đá được nhắc đến nhưng chưa định vị/khảo sát.
+- **Nhân vật:** Hoài An, A Tảo, Lương Đại Phúc, Lương Bình, Tạ Nhị, Đỗ quản sự, bà Mộc, Hứa tuần kiểm và thư lại đi cùng.
+- **Tình trạng Đại Phúc:** Tỉnh ngắn lâu hơn chương trước, có thể đáp vài câu nhưng vẫn sốt, mạch yếu, đau ngực và ho; không thể ngồi lâu. Khi ho, môi nứt bật chút máu, không có căn cứ xác định ho ra máu từ phổi. Sau khi trả lời vài câu, ông mệt và thở gấp; cuối ngày vẫn nằm tại gian phía đông.
+- **Lời khai về xe:** Khi Hứa tuần kiểm hỏi, Đại Phúc nói đứt quãng “một xe”, “xe thấp”, “sau khúc đá”; khi hỏi có thấy người chuyển hàng, ông nói “có người” nhưng không nhận ra họ. Chưa xác định thời điểm, loại hàng, số lượng, người thực hiện, chủ xe hoặc quan hệ của xe ấy với vụ xe thồ đổ. Đây là lời khai trực tiếp nhưng chưa đầy đủ của người bệnh, không phải kết luận điều tra.
+- **Hứa tuần kiểm:** Lần đầu xuất hiện trực tiếp; viên chức địa phương đến hỏi về tranh chấp hàng hóa và thương tích. Ông ghi nhận sự phân biệt giữa điều Hoài An tận mắt thấy và lời Hoài An thuật lại từ Đỗ Phúc. Ông chấp nhận dừng hỏi khi Đại Phúc mệt và yêu cầu Hoài An ghi tình trạng cùng lời khai chính xác.
+- **Bản ghi lời khai:** Thư lại mang đến bản dự thảo diễn đạt thành “người bệnh xác nhận hàng hóa đã được chuyển sang xe khác”. Hoài An từ chối câu chữ ấy và viết lại theo đúng các từ Đại Phúc đã nói, nêu rõ điều chưa xác định. Chưa biết Hứa tuần kiểm sẽ dùng bản ghi này ra sao.
+- **Đỗ quản sự:** Đến trạm sau khi nghe Hứa tuần kiểm đã hỏi. Ông ta nói lối sau khúc đá dẫn xuống bãi cạn và xe thấp có thể là xe chở củi; đây là lời giải thích của Đỗ quản sự, chưa được kiểm chứng. Ông ta không xác nhận đã thấy chiếc xe cụ thể.
+- **Tạ Nhị:** Sáng chương 5, vết rạch cẳng tay trái còn đau, mép băng có máu khô và vùng quanh hơi nóng nhưng chưa thấy mủ vàng; Hoài An rửa và băng lại. Tạm thời không kéo xe bằng tay trái. Hắn đã nhận hai đồng tiền công ở chương 4; không phát sinh khoản tiền mới trong chương này. Cuối ngày hắn về nhà trọ, để lại roi và đoạn dây thừng trong sân trạm để tránh bị mưa làm ướt.
+- **Hoài An:** Vết bầm nhẹ ở cánh tay từ chương 4 chưa được ghi nhận là nặng thêm; không có thương tích mới.
+- **Bà Mộc:** Đến trạm, kiểm tra băng của Tạ Nhị và đưa một ít lá khô dùng ngoài để chăm sóc môi nứt; dặn không để Đại Phúc nuốt. Không thu tiền. Túi thuốc cầm máu Lương Bình mua trước đó vẫn chưa được dùng.
+- **Tiền/vật phẩm:** Không có khoản thu chi mới được xác lập. Trâm đồng của A Tảo vẫn còn trong túi áo, chưa bán/cầm cố. Vệt sơn đỏ dưới móng tay phải Đại Phúc vẫn còn; chưa xác định nguồn.
+- **Trạng thái cuối chương:** Đại Phúc vẫn ở trạm, chưa đủ sức khai báo đầy đủ. Lương Bình ở lại trạm sau cuộc hỏi; Đỗ quản sự đã rời đi. Hứa tuần kiểm có thể tiếp tục điều tra, nhưng chưa có kết luận về chiếc xe thấp hoặc khoản nợ.
+- **Nguyên tắc chứng cứ:** Không biến “xe thấp sau khúc đá” thành chứng cứ rằng thóc đã bị chuyển trộm; không gắn chiếc xe với Đỗ gia/Lương gia; không suy ra nguồn vệt sơn đỏ chỉ từ lời khai này.
