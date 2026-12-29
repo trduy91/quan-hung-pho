@@ -22,3 +22,14 @@
 19. **Người muốn trả nợ:** Cuối chương 2, một người không nêu tên đến hỏi Đại Phúc và nói muốn trả món nợ thay hắn, gắn với người làm mất hàng. Chưa xác định người đến là ai hoặc khoản nợ nào; câu “Đừng… trả…” vẫn mơ hồ, không được tự động đồng nhất với lời nhắn hay khoản khấu trừ trong sổ Đỗ gia.
 20. **Tiền và vật phẩm mới:** Lương Bình đã đưa hai đồng cho Hoài An, ghi riêng là tiền thuốc của mình; không coi là trả nợ cho Đại Phúc. Đỗ gia gửi một bọc gạo và củi cho trạm, không phải tiền thuốc/bồi thường. Trâm đồng vẫn thuộc A Tảo.
 21. **Tình trạng sức khỏe:** Đại Phúc chưa qua nguy hiểm; chương 3 chỉ tỉnh ngắn, chưa đủ sức khai báo. Không để bệnh nhân kể liền mạch hoặc xác nhận sự kiện trước khi sức khỏe cho phép.
+ 
+
+## Phát sinh sau Chương 4
+22. **Ba người đàn ông ở thôn dưới:** Một người cầm gậy trúc, hai người mang đoản côn đã ngăn việc đưa lão Tôn lên huyện và làm Tạ Nhị bị thương. Chưa rõ họ thuộc nhà Đỗ, nhà Lương, chủ hàng khác hay tự ý hành động; không biến họ thành nhánh của một âm mưu lớn.
+23. **Lão Tôn:** Người làm thuê ở kho, sốt/ho nhiều ngày, khó thở, đã được chuyển lên huyện bằng xe bò. Chưa biết kết quả điều trị, thân nhân còn phải trả công xe. Không tự kết luận bệnh do kho hay do một bên cố ý gây ra.
+24. **Hai người làm thuê khác ở thôn:** Có sốt/đau đầu và ho/đau bụng/tiêu chảy; Hoài An chỉ để lại thuốc hạn chế và lời dặn vệ sinh. Chưa đủ căn cứ xác định cùng bệnh hoặc nguồn lây.
+25. **Tạ Nhị bị thương:** Vết rạch cẳng tay trái, đã rửa và băng; cần theo dõi nhiễm trùng, tạm thời hạn chế kéo xe. Chưa có khoản bồi thường; hắn nhận hai đồng tiền công chuyến đi.
+26. **Lời nói đứt quãng:** Đại Phúc nói “Đừng… giữ…”; lão Tôn nói “Đừng… để họ…”. Hai câu chưa hoàn chỉnh, không được diễn giải thành lời buộc tội hoặc mệnh lệnh cụ thể.
+27. **Lưu Cẩn:** Lương Bình không tìm thấy ở bến cạn; hai tin trái nhau về việc hắn đi về phía đông cùng đoàn buôn hoặc về quê. Chưa có nhân chứng trực tiếp và địa chỉ hiện tại.
+28. **Người lạ và việc giữ người:** Chưa rõ mục đích của ba người đàn ông; có thể liên quan tranh chấp nhân công/hàng hóa nhưng chưa có chứng cứ. Chưa rõ lão Tôn định nói “đừng để họ” là ai.
+29. **Tình trạng Hoài An:** Bị bầm nhẹ cánh tay do va vào cửa khi tránh gậy; không có hạn chế chức năng đáng kể. Theo dõi nếu xuất hiện đau/sưng.
