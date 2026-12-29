@@ -30,7 +30,7 @@
 ## Vật chứng và quyền giữ
 1. Túi vải ban đầu do Tống Viễn giữ; Lục Tiểu Lục móc túi trong chợ ở chương 1.
 2. Trong túi ban đầu có sổ cái, thư chưa gửi và danh sách tên được giấu trong đường may lớp lót.
-3. Người trung gian sẹo tai trái rạch túi và lấy sổ trước khi Lục phát hiện ở chương 3; thư và danh sách vẫn còn trong lớp lót.
+3. Người trung gian sẹo tai trái rạch túi và rút phần ruột ghi chép khỏi bìa sổ trước khi Lục phát hiện ở chương 3; thư và danh sách vẫn còn trong lớp lót. Phần ruột sổ được bọc dầu, giấu tại lò gạch và thu hồi ở chương 8.
 4. Người trung gian bị giết trong ngõ nhỏ. Lục lấy mẩu giấy: “Bảy. / Lò gạch cũ. / Gạch có dấu ba chấm.”
 5. Chương 8, Lục đối chiếu lời Trần đại nương với cấu trúc lò gạch phía nam: có bảy miệng lò; nhóm thợ xếp gạch cho khoang thứ bảy dùng dấu ba chấm. Một viên gạch có dấu ấy phát tiếng rỗng; sau bức tường xây bít có hốc giấu gói dầu bọc cuốn sổ cái.
 6. Sổ cái được Lục giao cho Trịnh sư thúc/người họ Lưu để niêm phong và đối chiếu; không còn do Lục giữ.
@@ -53,9 +53,9 @@
 
 ## Thời gian và địa điểm
 - Chương 1–5 diễn ra trong khoảng hơn một ngày, từ buổi sáng ở chợ đến xế chiều hôm sau.
-- Chương 6 nối tiếp xế chiều/tối sau sự kiện chương 5.
-- Chương 7 diễn ra vào buổi sáng kế tiếp.
-- Chương 8 bắt đầu vào buổi sáng sau chương 7; Lục thăm Trần, đi lò gạch phía nam, gặp người của Toàn Chân và giải cứu Tống vào buổi xế chiều.
+- Chương 6 nối tiếp xế chiều/tối sau sự kiện chương 5. Trước khi rời nhà họ Từ, Lục mua một bát nước và trả một đồng; còn hai đồng.
+- Chương 7 diễn ra vào buổi sáng kế tiếp. Lục mua cháo cho Trần đại nương, còn một đồng; không đưa đồng cuối cùng cho đứa trẻ chuyển tin.
+- Chương 8 nối tiếp ngay buổi sáng ấy: Lục dùng đồng cuối mua cháo, thăm Trần, đi lò gạch phía nam, gặp người của Toàn Chân và giải cứu Tống vào buổi xế chiều. Sau khi mua cháo, Lục không còn tiền lẻ; đến chương 9 mới nhận ba lượng bạc thưởng.
 - Chương 9 tiếp nối việc giải cứu; quá trình hỏi cung/đối chiếu kéo dài qua ngày kế tiếp. Hứa rời trấn trước khi bị hỏi chính thức.
 - Chương 10 diễn ra sau đó ba ngày; Trần được đưa về quầy, Lục thăm Tống rồi rời trấn vào sáng hôm sau.
 - Địa điểm: chợ dưới chân Chung Nam; quán mì/phòng trọ; tiệm đồ cũ Hứa Bất Nhị; bến cũ và kho phía đông; xưởng xay bột; vườn rau; nhà Mạc tiên sinh; ngõ nhỏ nơi phát hiện thi thể; quầy bánh Trần đại nương và sân sau; nhà họ Từ ở cuối ngõ phía tây; lò gạch cũ phía nam; căn nhà nhỏ phía sau đạo quán; cửa bắc và đường xuống núi.
