@@ -10,7 +10,7 @@ Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. 
 
 ### Quyển 2 — Tiêu Sư Vô Danh
 - Chi tiết: 03-continuity/volume-02-unresolved.md
-- **Đang viết — mới có chương 1/10.** Các điểm còn mở hiện gồm danh tính người phụ nữ áo vải màu tro, bí ẩn quanh xe thứ ba, hàng hóa thực tế, tín vật/khế ước cầm cố, mục đích của Tôn Thành và món nợ cũ của Lão Căn.
+- **Đang viết — đã có chương 1–4/10.** Các điểm còn mở gồm bí ẩn người/vật trong xe thứ ba, lai lịch và động cơ của Lâm Tố, nhóm chặn đường, lời đề nghị của Tôn Thành, vật chứng chưa mở và món nợ cũ của Lão Căn.
 
 ## Thiên II — Quyển 6–10
 - 03-continuity/thien-ii-unresolved.md
