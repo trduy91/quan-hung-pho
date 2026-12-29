@@ -1,28 +1,79 @@
-# Đề cương — Kim Dung: Binh Khí Phổ
+# Đề cương hoàn chỉnh — Kim Dung: Binh Khí Phổ
 
-- Slug: binh-khi-pho
-- Bản thảo: 02-novel/prequels/binh-khi-pho/
-- Continuity: 03-continuity/prequels/binh-khi-pho-continuity.md
-- Unresolved: 03-continuity/prequels/binh-khi-pho-unresolved.md
-- Quy mô dự kiến: 12 chương.
+- **Slug:** `binh-khi-pho`
+- **Bản thảo:** `02-novel/prequels/binh-khi-pho/`
+- **Continuity:** `03-continuity/prequels/binh-khi-pho-continuity.md`
+- **Unresolved:** `03-continuity/prequels/binh-khi-pho-unresolved.md`
+- **Quy mô:** 12 chương chia 3 hồi (khoảng 36.000–48.000 tiếng Việt).
+- **Trục thời gian:** Mùa thu năm Khang Hy thứ 50 (1711) đến mùa xuân năm Khang Hy thứ 53 (1714).
 
-## Quy tắc tối thượng
+---
 
-1. **Độc lập tuyệt đối:** Không cho nhân vật (OC) hay sự kiện của *Quần Hùng Phổ* giao cắt với *Binh Khí Phổ*. Chỉ đồng bộ hình thức và cấu trúc tệp của repository.
-2. **Văn phong chuẩn Kim Dung:** Không tiên hiệp hóa (vũ khí không tự bay, không phát chưởng vỡ núi). Tôn trọng lịch sử, đề cao chữ Tình, chữ Nghĩa và bi kịch thời đại.
+## 1. Quy tắc tối thượng
 
-## Khung bối cảnh & Nhân vật trụ cột
+1. **Độc lập tuyệt đối:** Không cho nhân vật (OC) hay sự kiện của *Quần Hùng Phổ* và các ngoại truyện khác giao cắt với *Binh Khí Phổ*. Chỉ đồng bộ cấu trúc thư mục và quy cách lưu trữ Markdown của repository.
+2. **Văn phong chuẩn Kim Dung:** Không tiên hiệp hóa (vũ khí không tự bay, không phát chưởng vỡ núi, không hồi sinh phi lý). Tôn trọng lịch sử đầu thế kỷ XVIII, đề cao chữ Tình, chữ Nghĩa và bi kịch thời đại.
+3. **Chất lượng chương truyện:** Mỗi chương hoàn chỉnh có cảnh cụ thể, hành động, đối thoại mang hàm ý theo xuất thân nhân vật, thương tích và vật dụng liên tục qua các chương.
 
-- **Thời điểm:** Năm Khang Hy thứ 50 (1711) – thời kỳ hỏa khí lấn át đao kiếm, võ lâm suy vi.
-- **Lục Tri Hành (32 tuổi):** Đệ tử ngoại môn Hoa Sơn, cụt hai ngón tay phải, mắt tinh tường đọc được vết tích binh khí.
-- **A Thiết (28 tuổi):** Thợ rèn câm điếc, hậu nhân thợ rèn thành Tương Dương, vác búa hắc thiết.
-- **Nạp Lan Kiệt (40 tuổi – Phản diện):** Thống lĩnh Thu Binh Ty triều Thanh, thu hồi thần binh thiên hạ về nấu chảy đúc đại bác.
+---
 
-## Bảng tổng hợp 12 chương
+## 2. Khung lịch sử & Thế lực thời đại
+
+- **1691:** Triều Thanh lập Hỏa Khí Doanh chuyên trách súng điểu thương và đại bác đồng/sắt.
+- **1711 (Khang Hy thứ 50):** *Thu Binh Ty* đẩy mạnh thu hồi đao kiếm dân gian dài quá một thước tám để nấu chảy đúc nòng pháo và bi pháo, khiến võ lâm trung nguyên suy vi nhanh chóng.
+- **Hệ quả xã hội:** Người giữ đao kiếm cũ trở thành kẻ lạc thời hoặc bị khép tội tàng trữ quân khí; những phường rèn truyền thống mất dần kế sinh nhai.
+
+---
+
+## 3. Nhân vật trụ cột & Tuyến nhân vật phụ
+
+### Bộ ba trung tâm
+- **Lục Tri Hành (32 tuổi):** Đệ tử ngoại môn Hoa Sơn, cụt ngón áp út và ngón út tay phải (mất tại ải Lũng Tây năm 1704). Không có căn cốt luyện tuyệt học nhưng sở hữu đôi mắt đọc được số lần gấp thép, nước tôi, vết mẻ và tâm trạng người cầm binh khí.
+- **A Thiết (28 tuổi):** Thợ rèn câm điếc, hậu nhân phường rèn thành Tương Dương đời Nam Tống, vác chiếc búa hắc thiết nặng chừng 30 cân quấn vải bố thô. Giao tiếp bằng ánh mắt, cử chỉ và viết chữ nguệch ngoạc bằng than.
+- **Nạp Lan Kiệt (40 tuổi – Phản diện):** Thống lĩnh Thu Binh Ty triều Thanh. Lạnh lùng, tinh thông chiến thuật hỏa khí và pháo binh; tin rằng nấu chảy đao kiếm giang hồ thành đại bác mới mang lại thái bình lâu dài.
+
+### Nhân vật phụ nổi bật theo chặng
+- **Chương 1 (Hoa Sơn):** Lão Lưu (chủ quán trà), Chu Đức Sơn (cựu tiêu sư Trấn Viễn tiêu cục), Mã Trường An (bách hộ Thu Binh Ty), Tống Huyền Chân (người giữ kho khí cụ cuối cùng của Hoa Sơn).
+- **Chương 2 (Khai Phong):** Lão ăn mày mù một mắt giữ Đả Cẩu Bổng bảo vệ đám trẻ mồ côi.
+- **Chương 3 (Võ Đang):** Vị chưởng môn Võ Đang tuổi xế chiều đối đáp mềm dẻo với sứ giả Thu Binh Ty.
+- **Chương 4 (Tuyệt Tình Cốc):** Cặp hậu nhân già bị ngăn cách bởi mối hiểu lầm truyền đời.
+- **Chương 5 (Tuyền Châu):** Hai nhánh gia tộc cựu thù quanh miếu Thiên Hậu.
+- **Chương 7 (Trường Bạch):** Người thợ săn lặng lẽ giữ thanh Lãnh Nguyệt Bảo Đao của Hồ gia.
+- **Chương 9 (Nga Mi):** Lão ni sư trụ trì đỉnh Kim Đỉnh giữ hai mảnh gãy Ỷ Thiên Kiếm.
+- **Chương 12 (Đông Hải):** Thiếu niên mang lòng báo thù tìm học kiếm pháp.
+
+---
+
+## 4. Lộ trình hành trình 3 năm (1711–1714)
+
+`Hoa Sơn (1711)` → `Khai Phong (đông 1711)` → `Võ Đang (đầu xuân 1712)` → `Tuyệt Tình Cốc (cuối xuân 1712)` → `Tuyền Châu (hè 1712)` → `Gia Dụ Quan (thu 1712)` → `Trường Bạch (đông 1712)` → `Sơn Đông (xuân 1713)` → `Nga Mi (cuối xuân 1713)` → `Kiếm Trủng (hè 1713)` → `Lò luyện Thu Binh Ty (thu 1713)` → `Bờ biển Đông Hải (xuân 1714)`.
+
+---
+
+## 5. Bảng kiểm kê 12 binh khí & tâm phổ
+
+| Mã hồ sơ | Tên | Chương | Chất liệu hiện thực | Số phận 1711–1714 |
+|---|---|---|---|---|
+| BKP-1711-01 | Vô Tự Phổ | Ch. 01 | Giấy dó thủ công, bìa gỗ trầm mục, bọc vải dầu | Trao cho Lục Tri Hành tại Hoa Sơn |
+| BKP-1711-02 | Đả Cẩu Bổng | Ch. 02 | Trúc xanh lâu năm lên nước bóng mịn | Tiếp tục lưu truyền trong xóm nghèo Khai Phong |
+| BKP-1712-03 | Chân Vũ Kiếm | Ch. 03 | Đồng cổ pha thiếc tỷ lệ cao, vỏ gỗ trắc | Nằm yên trong điện thờ dưới sắc phong kiểm kê |
+| BKP-1712-04 | Quân Tử & Thục Nữ Kiếm | Ch. 04 | Thép tôi nhẹ, đầu mũi kiếm mài tù, không bén cạnh | Chôn chung dưới gốc cây cổ thụ Tuyệt Tình Cốc |
+| BKP-1712-05 | Kim Xà Kiếm | Ch. 05 | Thép rèn pha đồng vàng, đầu lưỡi chẻ đôi hình rắn | Ném xuống vực biển ngoài cảng Tuyền Châu |
+| BKP-1712-06 | Thánh Hỏa Lệnh | Ch. 06 | Bạch kim pha sắt thiên thạch Ba Tư, khắc chữ Ba Tư | Mảnh vỡ cháy sém lạc lại ngoài ải Gia Dụ Quan |
+| BKP-1712-07 | Lãnh Nguyệt Bảo Đao | Ch. 07 | Thép gấp tôi lạnh trong tuyết tan và dầu hạt cải | Cất giữ yên bình trong ngôi nhà gỗ Trường Bạch |
+| BKP-1713-08 | Đồ Long Đao | Ch. 08 | Thép đen dày bản trộn tinh thiết thiên thạch | Bị Thu Binh Ty đoạt mất; sau chìm vào nham thạch lò đúc |
+| BKP-1713-09 | Ỷ Thiên Kiếm (hai mảnh gãy) | Ch. 09 | Cùng nguồn phôi thép với Đồ Long Đao | Lưu giữ tại kinh viện đỉnh Kim Đỉnh |
+| BKP-1713-10 | Búa Huyền Thiết | Ch. 10 | Huyền Thiết (sắt thiên thạch giàu niken) | Theo A Thiết đập vỡ trụ lò luyện trung tâm |
+| BKP-1713-11 | Lò Luyện Thu Binh Ty | Ch. 11 | Gạch chịu lửa, máng sắt dẫn nước làm mát, bễ hơi | Bị nổ tung do phản ứng hơi nước – sắt lỏng |
+| BKP-1714-12 | Mộc Kiếm & Vô Kiếm | Ch. 12 | Cành trúc khô ven biển – và lòng người | Trôi theo sóng Đông Hải, còn lại Tâm Hiệp |
+
+---
+
+## 6. Mục lục tổng hợp 12 chương
 
 | Chương | Tiêu đề | Binh khí / Tâm phổ | Địa điểm | Chủ đề | Trạng thái |
 |---|---|---|---|---|---|
-| 01 | Khai Bút – Tàn Tích Giang Hồ | Vô Tự Phổ | Chân núi Hoa Sơn, Thiểm Tây | Bi kịch thời đại | Bản thảo |
+| 01 | Khai Bút – Tàn Tích Giang Hồ | Vô Tự Phổ | Chân núi Hoa Sơn, Thiểm Tây | Bi kịch thời đại | Hoàn thành |
 | 02 | Đả Cẩu Bổng | Đả Cẩu Bổng | Khai Phong, Hà Nam | Chữ Nghĩa Cái Bang | Đề cương |
 | 03 | Chân Vũ Kiếm | Chân Vũ Kiếm | Núi Võ Đang, Hồ Bắc | Dĩ nhu khắc cương | Đề cương |
 | 04 | Quân Tử & Thục Nữ Kiếm | Quân Tử & Thục Nữ Kiếm | Hẻm sâu Tuyệt Tình Cốc | Bi kịch ái tình | Đề cương |
@@ -35,184 +86,247 @@
 | 11 | Lò Luyện Ma Quỷ | Lò đúc pháo & Đồ Long Đao | Xưởng đúc trung tâm Thu Binh Ty | Sự hy sinh thầm lặng | Đề cương |
 | 12 | Mộc Kiếm & Vô Kiếm | Mộc Kiếm & Vô Kiếm | Bờ biển Đông Hải | Tâm Hiệp là sắc nhất | Đề cương |
 
-## Chi tiết từng chương
+---
+
+## 7. Đề cương chi tiết từng chương
 
 ### Chương 01: Khai Bút – Tàn Tích Giang Hồ
-- Thời gian: Mùa thu năm Khang Hy thứ 50 (1711)
-- Địa điểm: Chân núi Hoa Sơn, Thiểm Tây
-- Binh khí / Tâm phổ: Vô Tự Phổ
-- Chủ đề: Bi kịch thời đại
-- Tóm tắt: Dưới cơn mưa thu lạnh lẽo bên chân núi Hoa Sơn, Lục Tri Hành – đệ tử ngoại môn cụt hai ngón tay phải – gặp lại A Thiết giữa cuộc truy quét của nha dịch Thu Binh Ty. Một tiếng súng điểu thương xé tan khí tiết giang hồ, để lại trong tay chàng quyển Vô Tự Phổ nhuốm mùi máu và than đá.
-- Ghi chú lịch sử: Năm Khang Hy thứ 50 (1711), triều Thanh đã yên định Tam Phiên và Đài Loan gần ba thập kỷ. Các đội Hỏa Khí Doanh (thành lập năm 1691) trang bị điểu thương và đại bác đồng do các giáo sĩ phương Tây hỗ trợ đúc, khiến võ lâm trung nguyên bước vào thời kỳ suy vi rõ rệt.
+- **Hồi:** Hồi I – Tàn Tích Giang Hồ
+- **Thời gian:** Mùa thu năm Khang Hy thứ 50 (1711)
+- **Địa điểm:** Chân núi Hoa Sơn, Thiểm Tây
+- **Binh khí / Tâm phổ:** Vô Tự Phổ
+- **Chủ đề cốt lõi:** Bi kịch thời đại
+- **Trạng thái:** Hoàn thành (`chapter-01.md`)
+- **Tóm tắt:** Dưới cơn mưa thu dầm dề bên chân núi Hoa Sơn, Lục Tri Hành gặp lão tiêu sư Chu Đức Sơn và chạm trán toán lính Thu Binh Ty do bách hộ Mã Trường An chỉ huy. A Thiết xuất hiện giữa tiếng điểu thương, bị đạn chì sượt vai để mở đường thoát. Đêm ấy tại lò rèn bỏ hoang sườn Bắc, Tống Huyền Chân trao lại Vô Tự Phổ trước khi qua đời, mở ra hành trình ba năm về phía Đông.
+- **Xung đột trọng tâm:** Lục Tri Hành và A Thiết chạm trán bách hộ Mã Trường An tại quán trà Hoa Sơn; Tống Huyền Chân trao lại Vô Tự Phổ trước khi mất.
+- **Điểm nối sang chương sau:** Hai người lên đường về phía Đông – Khai Phong, tìm dấu vết Đả Cẩu Bổng.
+- **Cơ sở lịch sử:** Năm Khang Hy thứ 50 (1711), triều Thanh đã yên định Tam Phiên và Đài Loan gần ba thập kỷ. Các đội Hỏa Khí Doanh (thành lập năm 1691) trang bị điểu thương và pháo Hồng Di do thợ kinh sư đúc, khiến võ lâm trung nguyên bước vào thời kỳ suy vi rõ rệt.
+- **Ghi chú luyện kim / vật lý:** Dao bầu rèn lại từ đoạn kiếm gãy Thiểm Bắc; liễu diệp đao thép gấp 36 lớp mẻ 2 vết; Vô Tự Phổ đóng gáy hồ điệp trang đời Minh.
 
-Các cảnh chính:
-- Quán trà rách dưới chân Hoa Sơn trong mưa thu tháng Chín năm Khang Hy thứ năm mươi.
-- Lục Tri Hành dùng ba ngón tay còn lại lần đọc vết mẻ trên thanh liễu diệp đao cũ, đoán ra người rèn và kẻ sát hại.
-- Quan binh Thu Binh Ty ập đến thu binh khí dân gian; một lão võ sư cầm trường kiếm định cản lại nhưng gục ngã trước phát súng hỏa mai.
-- A Thiết lặng lẽ cõng người thương, búa hắc thiết quấn vải bố thô giắt sau lưng, đưa Lục Tri Hành thoát khỏi vòng vây qua hẻm đá.
-- Trên bậc thềm lò rèn bỏ hoang, ông lão canh kho cuối cùng của Hoa Sơn trao lại Vô Tự Phổ trước khi tắt thở.
+#### Mạch cảnh chính
+1. Quán trà lão Lưu bên đường đá Hoa Sơn – Đồng Quan: Lục Tri Hành đọc thớ thép gấp trên con dao bầu rèn lại từ kiếm gãy và nghe tin Thu Binh Ty.
+2. Lão tiêu sư Chu Đức Sơn (Trấn Viễn tiêu cục) ghé quán; Lục Tri Hành đọc hai vết mẻ trên thanh liễu diệp đao thép gấp 36 lớp, đoán đúng chuyện cũ hẻm Ngư Câu.
+3. Bách hộ Mã Trường An dẫn sáu lính Thu Binh Ty mang điểu thương ập vào kiểm soát vũ khí và toan chém đôi vỏ đao của Chu Đức Sơn.
+4. A Thiết lặng lẽ bước vào giữ lưỡi đao bằng tay không, hứng phát đạn chì sượt vai trái; Lục Tri Hành lật bàn dùng đũa trúc điểm cổ tay xạ thủ để mở đường thoát.
+5. Đêm trên lò rèn bỏ hoang sườn Bắc: A Thiết viết hai chữ "Người còn" bằng than; Tống Huyền Chân kể về người của Nạp Lan Kiệt rồi trao lại Vô Tự Phổ trước khi mất.
+6. Tảng sáng hôm sau: đắp mộ Tống sư thúc dưới gốc thông già, ghi dòng than đầu tiên vào Vô Tự Phổ, hai người lên đường hướng Đông về Khai Phong.
 
 ### Chương 02: Đả Cẩu Bổng
-- Thời gian: Mùa đông năm Khang Hy thứ 50 (1711)
-- Địa điểm: Khai Phong, Hà Nam
-- Binh khí / Tâm phổ: Đả Cẩu Bổng
-- Chủ đề: Chữ Nghĩa Cái Bang
-- Tóm tắt: Tại thành Khai Phong tuyết phủ, Cái Bang chỉ còn là những xóm ăn mày nghèo khổ sống lay lắt bên bến sông. Lục Tri Hành và A Thiết phát hiện cây trúc xanh huyền thoại thực chất không hề quý ở chất gỗ, mà ở thứ tình nghĩa đùm bọc nhau giữa cơn đói rét khi quan quân Thu Binh Ty truy lùng.
-- Ghi chú lịch sử: Khai Phong từng là kinh đô Bắc Tống, đến đầu thế kỷ XVIII nhiều lần chịu lũ lụt sông Hoàng Hà. Dân lưu tán tập trung đông, các bang hội ăn mày hoạt động như mạng lưới tương trợ dân nghèo.
+- **Hồi:** Hồi I – Tàn Tích Giang Hồ
+- **Thời gian:** Mùa đông năm Khang Hy thứ 50 (1711)
+- **Địa điểm:** Khai Phong, Hà Nam
+- **Binh khí / Tâm phổ:** Đả Cẩu Bổng
+- **Chủ đề cốt lõi:** Chữ Nghĩa Cái Bang
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Tại thành Khai Phong tuyết phủ, Cái Bang chỉ còn là những xóm ăn mày nghèo khổ sống lay lắt bên bến sông. Lục Tri Hành và A Thiết phát hiện cây trúc xanh huyền thoại thực chất không hề quý ở chất gỗ, mà ở thứ tình nghĩa đùm bọc nhau giữa cơn đói rét khi quan quân Thu Binh Ty truy lùng.
+- **Xung đột trọng tâm:** Xóm ăn mày nghèo bên bến Hoàng Hà bị lính tuần Thu Binh Ty ép giải tán; lão ăn mày mù giữ cây trúc xanh bảo vệ đám trẻ mồ côi.
+- **Điểm nối sang chương sau:** Lục Tri Hành nhìn thấy cỗ xe ngựa bọc sắt của Nạp Lan Kiệt từ xa; ngược sông Hán Thủy lên Võ Đang.
+- **Cơ sở lịch sử:** Khai Phong từng là kinh đô Bắc Tống, đến đầu thế kỷ XVIII nhiều lần chịu lũ lụt sông Hoàng Hà. Dân lưu tán tập trung đông, các bang hội ăn mày hoạt động như mạng lưới tương trợ dân nghèo.
+- **Ghi chú luyện kim / vật lý:** Trúc xanh tự nhiên không phải kim loại nên thoát khỏi lò đúc pháo.
 
-Các cảnh chính:
-- Xóm ăn mày bên miếu hoang ngoại thành Khai Phong trong trận tuyết đầu mùa.
-- Gặp lão ăn mày cụt chân đang dùng cây gậy trúc xanh xua chó dữ bảo vệ đàn trẻ mồ côi.
-- Lục Tri Hành nhận ra những vết hằn bóng mịn trăm năm trên thân trúc – không phải vết chém giết, mà là dấu tay người già trao lại cho người trẻ.
-- Đội tuần tra Thu Binh Ty đến giải tán đám dân nghèo, Nạp Lan Kiệt lần đầu xuất hiện xa xa trên cỗ xe ngựa bọc sắt.
-- Ghi chép đầu tiên lên trang giấy trắng của Vô Tự Phổ: Chữ Nghĩa.
+#### Mạch cảnh chính
+1. Xóm ăn mày bên miếu hoang ngoại thành Khai Phong trong trận tuyết đầu mùa.
+2. Gặp lão ăn mày cụt chân đang dùng cây gậy trúc xanh xua chó dữ bảo vệ đàn trẻ mồ côi.
+3. Lục Tri Hành nhận ra những vết hằn bóng mịn trăm năm trên thân trúc – không phải vết chém giết, mà là dấu tay người già trao lại cho người trẻ.
+4. Đội tuần tra Thu Binh Ty đến giải tán đám dân nghèo, Nạp Lan Kiệt lần đầu xuất hiện xa xa trên cỗ xe ngựa bọc sắt.
+5. Ghi chép đầu tiên lên trang giấy trắng của Vô Tự Phổ: Chữ Nghĩa.
 
 ### Chương 03: Chân Vũ Kiếm
-- Thời gian: Đầu xuân năm Khang Hy thứ 51 (1712)
-- Địa điểm: Núi Võ Đang, Hồ Bắc
-- Binh khí / Tâm phổ: Chân Vũ Kiếm
-- Chủ đề: Dĩ nhu khắc cương
-- Tóm tắt: Trên đỉnh Võ Đang mây phủ, triều đình gửi sắc phong trọng hậu nhưng âm thầm đòi thâu tóm thanh Chân Vũ Kiếm đồng cổ. Vị chưởng môn tuổi xế chiều lựa chọn thái độ "dĩ nhu khắc cương": không tuốt kiếm máu đổ, mà dùng sự bình thản để tước đi sát khí của kẻ đến thu binh.
-- Ghi chú lịch sử: Triều Thanh đặc biệt kính trọng và đồng thời kiểm soát chặt núi Võ Đang – thánh địa Đạo giáo từng gắn với nhà Minh – bằng chế độ ban sắc phong và kiểm kê pháp khí.
+- **Hồi:** Hồi I – Tàn Tích Giang Hồ
+- **Thời gian:** Đầu xuân năm Khang Hy thứ 51 (1712)
+- **Địa điểm:** Núi Võ Đang, Hồ Bắc
+- **Binh khí / Tâm phổ:** Chân Vũ Kiếm
+- **Chủ đề cốt lõi:** Dĩ nhu khắc cương
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Trên đỉnh Võ Đang mây phủ, triều đình gửi sắc phong trọng hậu nhưng âm thầm đòi thâu tóm thanh Chân Vũ Kiếm đồng cổ. Vị chưởng môn tuổi xế chiều lựa chọn thái độ "dĩ nhu khắc cương": không tuốt kiếm máu đổ, mà dùng sự bình thản để tước đi sát khí của kẻ đến thu binh.
+- **Xung đột trọng tâm:** Sứ giả Thu Binh Ty lên Võ Đang kiểm kê pháp khí; đệ tử trẻ muốn đổ máu giữ kiếm, chưởng môn lựa chọn dĩ nhu khắc cương.
+- **Điểm nối sang chương sau:** Tìm thấy thư tịch rời nhắc tới hẻm núi cũ giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc.
+- **Cơ sở lịch sử:** Triều Thanh đặc biệt kính trọng và đồng thời kiểm soát chặt núi Võ Đang – thánh địa Đạo giáo từng gắn với nhà Minh – bằng chế độ ban sắc phong và kiểm kê pháp khí.
+- **Ghi chú luyện kim / vật lý:** Đồng cổ pha thiếc tỷ lệ cao, phủ gỉ xanh hơn hai trăm năm không nhuốm máu.
 
-Các cảnh chính:
-- Đường đá Võ Đang đầu xuân giữa làn mây ẩm ướt.
-- Tranh luận giữa đạo sĩ trẻ nóng nảy muốn giữ kiếm bằng máu và chưởng môn điềm đạm.
-- Lục Tri Hành được phép chạm mắt vào Chân Vũ Kiếm: nhận ra lưỡi đồng xỉn màu đã sớm được cất kỹ để không bị dùng cho chiến tranh.
-- Màn đấu trí không vũ khí giữa chưởng môn Võ Đang và sứ giả Thu Binh Ty.
-- Ghi chép thứ hai vào Vô Tự Phổ: Dĩ nhu khắc cương.
+#### Mạch cảnh chính
+1. Đường đá Võ Đang đầu xuân giữa làn mây ẩm ướt.
+2. Tranh luận giữa đạo sĩ trẻ nóng nảy muốn giữ kiếm bằng máu và chưởng môn điềm đạm.
+3. Lục Tri Hành được phép chạm mắt vào Chân Vũ Kiếm: nhận ra lưỡi đồng xỉn màu đã sớm được cất kỹ để không bị dùng cho chiến tranh.
+4. Màn đấu trí không vũ khí giữa chưởng môn Võ Đang và sứ giả Thu Binh Ty.
+5. Ghi chép thứ hai vào Vô Tự Phổ: Dĩ nhu khắc cương.
 
 ### Chương 04: Quân Tử & Thục Nữ Kiếm
-- Thời gian: Cuối xuân năm 1712
-- Địa điểm: Hẻm sâu Tuyệt Tình Cốc
-- Binh khí / Tâm phổ: Quân Tử & Thục Nữ Kiếm
-- Chủ đề: Bi kịch ái tình
-- Tóm tắt: Ẩn sâu sau những vách đá um tùm dây hoa tình độc đã tàn lụi từ nhiều thế kỷ, đôi kiếm Quân Tử – Thục Nữ nay nằm phủ bụi trong tay hậu nhân của một mối duyên dang dở. Chẳng cần lính triều đình tới cướp, bi kịch ái tình tự nó đã khiến cặp kiếm song hành phải chia lìa.
-- Ghi chú lịch sử: Vùng sơn cốc hiểm trở giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc từng là nơi nhiều gia tộc lánh nạn từ cuối thời Minh ẩn cư qua hai thế hệ.
+- **Hồi:** Hồi I – Tàn Tích Giang Hồ
+- **Thời gian:** Cuối xuân năm 1712
+- **Địa điểm:** Hẻm sâu Tuyệt Tình Cốc
+- **Binh khí / Tâm phổ:** Quân Tử & Thục Nữ Kiếm
+- **Chủ đề cốt lõi:** Bi kịch ái tình
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Ẩn sâu sau những vách đá um tùm dây hoa tình độc đã tàn lụi từ nhiều thế kỷ, đôi kiếm Quân Tử – Thục Nữ nay nằm phủ bụi trong tay hậu nhân của một mối duyên dang dở. Chẳng cần lính triều đình tới cướp, bi kịch ái tình tự nó đã khiến cặp kiếm song hành phải chia lìa.
+- **Xung đột trọng tâm:** Hai hậu nhân mang hiểu lầm sâu sắc quanh đôi kiếm Quân Tử – Thục Nữ; chẳng cần triều đình đến cướp, oán hận tự chia lìa cặp kiếm.
+- **Điểm nối sang chương sau:** Chôn chung hai thanh kiếm dưới rễ cây cổ thụ; xuôi Nam hướng cảng Tuyền Châu.
+- **Cơ sở lịch sử:** Vùng sơn cốc hiểm trở giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc từng là nơi nhiều gia tộc lánh nạn từ cuối thời Minh ẩn cư qua hai thế hệ.
+- **Ghi chú luyện kim / vật lý:** Đôi kiếm thép tôi nhẹ được mài tù mũi để không gây thương tích chí mạng.
 
-Các cảnh chính:
-- Lạc vào thung lũng đầy hoa tình khô cạn không còn độc tính như xưa.
-- Phát hiện căn nhà gỗ nhỏ và hai chiếc hộp đựng kiếm phủ đầy mạng nhện.
-- Câu chuyện éo le của cặp vợ chồng già từng chia đôi thanh kiếm vì hiểu lầm năm xưa.
-- Lục Tri Hành nhìn ra hai thanh kiếm không có mũi sắc – vốn được mài tù để không làm tổn thương đối phương.
-- Cặp kiếm được chôn chung dưới gốc cây cổ thụ để hoàn trả cho chữ Tình.
+#### Mạch cảnh chính
+1. Lạc vào thung lũng đầy hoa tình khô cạn không còn độc tính như xưa.
+2. Phát hiện căn nhà gỗ nhỏ và hai chiếc hộp đựng kiếm phủ đầy mạng nhện.
+3. Câu chuyện éo le của cặp vợ chồng già từng chia đôi thanh kiếm vì hiểu lầm năm xưa.
+4. Lục Tri Hành nhìn ra hai thanh kiếm không có mũi sắc – vốn được mài tù để không làm tổn thương đối phương.
+5. Cặp kiếm được chôn chung dưới gốc cây cổ thụ để hoàn trả cho chữ Tình.
 
 ### Chương 05: Kim Xà Kiếm
-- Thời gian: Mùa hè năm 1712
-- Địa điểm: Cảng Tuyền Châu, Phúc Kiến
-- Binh khí / Tâm phổ: Kim Xà Kiếm
-- Chủ đề: Xóa bỏ oán thù
-- Tóm tắt: Tại hải cảng Tuyền Châu tấp nập thuyền buôn, thanh kiếm vàng hình rắn uốn lượn vẫn khiến hai gia tộc võ lâm đời đời chém giết nhau vì lời nguyền xưa. Đứng trước mũi tàu đối mặt với làn sóng biển Đông, Lục Tri Hành thuyết phục kẻ nắm giữ ném thanh kiếm xuống biển sâu để chặt đứt vòng xoáy oán thù.
-- Ghi chú lịch sử: Tuyền Châu là hải cảng cổ trứ danh từ thời Tống – Nguyên. Sau lệnh bỏ Hải Cấm dưới thời Khang Hy (1684), thương thuyền qua lại đông đúc, mang theo nhiều vũ khí đồng ngoại quốc.
+- **Hồi:** Hồi II – Bão Cát & Oán Thù
+- **Thời gian:** Mùa hè năm 1712
+- **Địa điểm:** Cảng Tuyền Châu, Phúc Kiến
+- **Binh khí / Tâm phổ:** Kim Xà Kiếm
+- **Chủ đề cốt lõi:** Xóa bỏ oán thù
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Tại hải cảng Tuyền Châu tấp nập thuyền buôn, thanh kiếm vàng hình rắn uốn lượn vẫn khiến hai gia tộc võ lâm đời đời chém giết nhau vì lời nguyền xưa. Đứng trước mũi tàu đối mặt với làn sóng biển Đông, Lục Tri Hành thuyết phục kẻ nắm giữ ném thanh kiếm xuống biển sâu để chặt đứt vòng xoáy oán thù.
+- **Xung đột trọng tâm:** Hai nhánh gia tộc cựu thù truy sát nhau quanh miếu Thiên Hậu để giành thanh Kim Xà Kiếm, đồng thời có mật thám Thu Binh Ty theo dõi.
+- **Điểm nối sang chương sau:** Ném Kim Xà Kiếm xuống vực biển tối ngoài cửa cảng; nhận manh mối thương nhân Tây Vực về Gia Dụ Quan.
+- **Cơ sở lịch sử:** Tuyền Châu là hải cảng cổ trứ danh từ thời Tống – Nguyên. Sau lệnh bỏ Hải Cấm dưới thời Khang Hy (1684), thương thuyền qua lại đông đúc, mang theo nhiều vũ khí đồng ngoại quốc.
+- **Ghi chú luyện kim / vật lý:** Thép rèn pha đồng vàng, đầu lưỡi chẻ đôi dễ kẹt giáp nhưng nguy hiểm khi đánh lén.
 
-Các cảnh chính:
-- Cảng Tuyền Châu mặn gió biển, tàu buôn Tây Dương neo đậu bên bến cũ.
-- Cuộc truy đuổi âm thầm của hai dòng họ cựu thù quanh miếu Thiên Hậu.
-- A Thiết đỡ nhát chém hiểm bằng chiếc búa sắt, cứu một thiếu niên vô tội.
-- Lục Tri Hành chỉ ra những vết mài đi mài lại đầy mỏi mệt trên lưỡi Kim Xà Kiếm.
-- Ném Kim Xà Kiếm xuống vực biển tối ngoài cửa cảng để kết thúc mối hận trăm năm.
+#### Mạch cảnh chính
+1. Cảng Tuyền Châu mặn gió biển, tàu buôn Tây Dương neo đậu bên bến cũ.
+2. Cuộc truy đuổi âm thầm của hai dòng họ cựu thù quanh miếu Thiên Hậu.
+3. A Thiết đỡ nhát chém hiểm bằng chiếc búa sắt, cứu một thiếu niên vô tội.
+4. Lục Tri Hành chỉ ra những vết mài đi mài lại đầy mỏi mệt trên lưỡi Kim Xà Kiếm.
+5. Ném Kim Xà Kiếm xuống vực biển tối ngoài cửa cảng để kết thúc mối hận trăm năm.
 
 ### Chương 06: Thánh Hỏa Lệnh
-- Thời gian: Mùa thu năm 1712
-- Địa điểm: Gia Dụ Quan, Cam Túc
-- Binh khí / Tâm phổ: Thánh Hỏa Lệnh
-- Chủ đề: Kiên trinh giữa bão cát
-- Tóm tắt: Giữa trận bão cát kinh hoàng ngoài ải Gia Dụ Quan, đoàn người của Lục Tri Hành chạm trán trực diện đội tiên phong Thu Binh Ty do Nạp Lan Kiệt thân chinh chỉ huy. Những mảnh lệnh bài bạch kim khắc chữ Ba Tư cổ trở thành tâm điểm cuộc hỗn chiến giữa khói súng và cát đỏ. A Thiết trọng thương để mở đường sống cho bạn.
-- Ghi chú lịch sử: Gia Dụ Quan là cửa ải phía Tây của Vạn Lý Trường Thành, cửa ngõ Con đường Tơ lụa nối Trung Nguyên với Tây Vực, nơi các phái bộ giao thương Ba Tư từng qua lại.
+- **Hồi:** Hồi II – Bão Cát & Oán Thù
+- **Thời gian:** Mùa thu năm 1712
+- **Địa điểm:** Gia Dụ Quan, Cam Túc
+- **Binh khí / Tâm phổ:** Thánh Hỏa Lệnh
+- **Chủ đề cốt lõi:** Kiên trinh giữa bão cát
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Giữa trận bão cát kinh hoàng ngoài ải Gia Dụ Quan, đoàn người của Lục Tri Hành chạm trán trực diện đội tiên phong Thu Binh Ty do Nạp Lan Kiệt thân chinh chỉ huy. Những mảnh lệnh bài bạch kim khắc chữ Ba Tư cổ trở thành tâm điểm cuộc hỗn chiến giữa khói súng và cát đỏ. A Thiết trọng thương để mở đường sống cho bạn.
+- **Xung đột trọng tâm:** Chạm trán trực diện Nạp Lan Kiệt giữa trận bão cát ngoài ải Gia Dụ Quan; tranh luận tư tưởng giữa chữ Hiệp và trật tự hỏa khí.
+- **Điểm nối sang chương sau:** A Thiết lấy thân chắn phát đạn pháo nhỏ cứu bạn, trọng thương; chạy lánh về phía Đông Bắc.
+- **Cơ sở lịch sử:** Gia Dụ Quan là cửa ải phía Tây của Vạn Lý Trường Thành, cửa ngõ Con đường Tơ lụa nối Trung Nguyên với Tây Vực, nơi các phái bộ giao thương Ba Tư từng qua lại.
+- **Ghi chú luyện kim / vật lý:** Thánh Hỏa Lệnh bằng bạch kim pha sắt thiên thạch Ba Tư, chịu nhiệt rất cao.
 
-Các cảnh chính:
-- Cửa ải Gia Dụ Quan cô tịch dưới nắng chiều sa mạc.
-- Chạm mặt Nạp Lan Kiệt: lần đầu diện kiến vị thống lĩnh lạnh lùng, thông minh và tin tuyệt đối vào kỷ luật hỏa khí.
-- Trận bão cát ập đến làm tê liệt tầm nhìn của xạ thủ triều đình, tạo kẽ hở giao tranh.
-- Tranh đoạt mảnh Thánh Hỏa Lệnh khắc chữ cổ bên tường thành hoang.
-- A Thiết lấy thân mình chắn phát đạn pháo nhỏ cự ly gần, trọng thương ngã xuống bãi cát.
+#### Mạch cảnh chính
+1. Cửa ải Gia Dụ Quan cô tịch dưới nắng chiều sa mạc.
+2. Chạm mặt Nạp Lan Kiệt: lần đầu diện kiến vị thống lĩnh lạnh lùng, thông minh và tin tuyệt đối vào kỷ luật hỏa khí.
+3. Trận bão cát ập đến làm tê liệt tầm nhìn của xạ thủ triều đình, tạo kẽ hở giao tranh.
+4. Tranh đoạt mảnh Thánh Hỏa Lệnh khắc chữ cổ bên tường thành hoang.
+5. A Thiết lấy thân mình chắn phát đạn pháo nhỏ cự ly gần, trọng thương ngã xuống bãi cát.
 
 ### Chương 07: Lãnh Nguyệt Bảo Đao
-- Thời gian: Mùa đông năm 1712
-- Địa điểm: Núi Trường Bạch, Quan Ngoại
-- Binh khí / Tâm phổ: Lãnh Nguyệt Bảo Đao
-- Chủ đề: Ký ức dòng họ
-- Tóm tắt: Mang A Thiết trọng thương tìm chốn trú đông nơi biên ải Trường Bạch, Lục Tri Hành bắt gặp người hậu nhân cuối cùng giữ thanh Lãnh Nguyệt Bảo Đao của Hồ gia. Giữa gió tuyết âm hai mươi độ, thứ giữ cho mạng người khỏi tắt không phải lưỡi đao lạnh giá, mà là bát thuốc nóng và sự tha thứ giữa hai thế hệ.
-- Ghi chú lịch sử: Vùng núi Trường Bạch (Đông Bắc) thời Khang Hy được triều Thanh phong tỏa nghiêm ngặt làm "long mạch phát tích", chỉ có người hái sâm và thợ săn lẩn khuất sinh sống.
+- **Hồi:** Hồi II – Bão Cát & Oán Thù
+- **Thời gian:** Mùa đông năm 1712
+- **Địa điểm:** Núi Trường Bạch, Quan Ngoại
+- **Binh khí / Tâm phổ:** Lãnh Nguyệt Bảo Đao
+- **Chủ đề cốt lõi:** Ký ức dòng họ
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Mang A Thiết trọng thương tìm chốn trú đông nơi biên ải Trường Bạch, Lục Tri Hành bắt gặp người hậu nhân cuối cùng giữ thanh Lãnh Nguyệt Bảo Đao của Hồ gia. Giữa gió tuyết âm hai mươi độ, thứ giữ cho mạng người khỏi tắt không phải lưỡi đao lạnh giá, mà là bát thuốc nóng và sự tha thứ giữa hai thế hệ.
+- **Xung đột trọng tâm:** Dưỡng thương mùa đông tuyết âm hai mươi độ tại núi Trường Bạch; hậu nhân Hồ gia đối diện lựa chọn buông bỏ hay giữ mối thù dòng họ.
+- **Điểm nối sang chương sau:** Nghe tin đoàn Thu Binh Ty đang giăng lưới truy tìm Đồ Long Đao ở Sơn Đông.
+- **Cơ sở lịch sử:** Vùng núi Trường Bạch (Đông Bắc) thời Khang Hy được triều Thanh phong tỏa nghiêm ngặt làm "long mạch phát tích", chỉ có người hái sâm và thợ săn lẩn khuất sinh sống.
+- **Ghi chú luyện kim / vật lý:** Thép gấp tôi lạnh trong tuyết tan và dầu hạt cải tạo ánh xanh Lãnh Nguyệt.
 
-Các cảnh chính:
-- Ngôi nhà gỗ săn thú dưới chân núi Trường Bạch giữa cơn tuyết mù.
-- Chăm sóc vết thương nhiễm lạnh cho A Thiết bằng dược liệu dân gian.
-- Xuất hiện hậu nhân Hồ gia mang thanh đao tỏa ánh thép xanh lạnh lẽo.
-- Lục Tri Hành nhìn thấy dấu rèn xưa trên lưỡi đao – từng được tu sửa qua bàn tay một thợ rèn đầy hối hận.
-- Người giữ đao quyết định ở lại núi tuyết làm thợ săn bình thường, khép lại truyền thuyết đao phổ.
+#### Mạch cảnh chính
+1. Ngôi nhà gỗ săn thú dưới chân núi Trường Bạch giữa cơn tuyết mù.
+2. Chăm sóc vết thương nhiễm lạnh cho A Thiết bằng dược liệu dân gian.
+3. Xuất hiện hậu nhân Hồ gia mang thanh đao tỏa ánh thép xanh lạnh lẽo.
+4. Lục Tri Hành nhìn thấy dấu rèn xưa trên lưỡi đao – từng được tu sửa qua bàn tay một thợ rèn đầy hối hận.
+5. Người giữ đao quyết định ở lại núi tuyết làm thợ săn bình thường, khép lại truyền thuyết đao phổ.
 
 ### Chương 08: Đồ Long Đao
-- Thời gian: Mùa xuân năm Khang Hy thứ 52 (1713)
-- Địa điểm: Phủ thành Sơn Đông
-- Binh khí / Tâm phổ: Đồ Long Đao
-- Chủ đề: Thần binh thất thủ
-- Tóm tắt: Bước ngoặt lớn nhất của câu chuyện: Nạp Lan Kiệt giăng lưới mai phục với hàng chục khẩu pháo nhỏ và lưới sắt, thành công đoạt được thanh Đồ Long Đao từng khuynh đảo võ lâm. Hào quang "Hiệu lệnh thiên hạ" sụp đổ trước thực tế tàn khốc của thời đại hỏa khí.
-- Ghi chú lịch sử: Thanh đao nặng hàng chục cân trong truyền thuyết được hình dung như mẫu đại đao chiến trận hợp kim thép – sắt đen dày bản, chịu lực cực mạnh.
+- **Hồi:** Hồi II – Bão Cát & Oán Thù
+- **Thời gian:** Mùa xuân năm Khang Hy thứ 52 (1713)
+- **Địa điểm:** Phủ thành Sơn Đông
+- **Binh khí / Tâm phổ:** Đồ Long Đao
+- **Chủ đề cốt lõi:** Thần binh thất thủ
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Bước ngoặt lớn nhất của câu chuyện: Nạp Lan Kiệt giăng lưới mai phục với hàng chục khẩu pháo nhỏ và lưới sắt, thành công đoạt được thanh Đồ Long Đao từng khuynh đảo võ lâm. Hào quang "Hiệu lệnh thiên hạ" sụp đổ trước thực tế tàn khốc của thời đại hỏa khí.
+- **Xung đột trọng tâm:** Nạp Lan Kiệt dùng ba hàng xạ thủ điểu thương bắn luân phiên công phá miếu hoang Sơn Đông, chính thức đoạt mất Đồ Long Đao.
+- **Điểm nối sang chương sau:** Chiếc xe tù chở thanh bảo đao lăn bánh về phía lò luyện; Lục Tri Hành tuyệt vọng lên Nga Mi.
+- **Cơ sở lịch sử:** Thanh đao nặng hàng chục cân trong truyền thuyết được hình dung như mẫu đại đao chiến trận hợp kim thép – sắt đen dày bản, chịu lực cực mạnh.
+- **Ghi chú luyện kim / vật lý:** Đại đao hợp kim thép đen dày bản chịu chém cực mạnh nhưng không chặn được đạn chì.
 
-Các cảnh chính:
-- Ngôi miếu cũ ngoài thành Sơn Đông nơi những người giữ đao cuối cùng hội tụ.
-- Trận vây hãm khoa học và lạnh lùng của Thu Binh Ty bằng điểu thương xếp hàng bắn luân phiên.
-- A Thiết mới bình phục cầm búa xông ra nhưng không thể chống lại vòng vây sắt thép.
-- Nạp Lan Kiệt đích thân bước vào nhặt thanh Đồ Long Đao nặng trĩu khỏi vũng máu.
-- Chiếc xe tù chở thanh bảo đao lăn bánh về phía lò luyện trung tâm của triều đình.
+#### Mạch cảnh chính
+1. Ngôi miếu cũ ngoài thành Sơn Đông nơi những người giữ đao cuối cùng hội tụ.
+2. Trận vây hãm khoa học và lạnh lùng của Thu Binh Ty bằng điểu thương xếp hàng bắn luân phiên.
+3. A Thiết mới bình phục cầm búa xông ra nhưng không thể chống lại vòng vây sắt thép.
+4. Nạp Lan Kiệt đích thân bước vào nhặt thanh Đồ Long Đao nặng trĩu khỏi vũng máu.
+5. Chiếc xe tù chở thanh bảo đao lăn bánh về phía lò luyện trung tâm của triều đình.
 
 ### Chương 09: Ỷ Thiên Kiếm
-- Thời gian: Cuối xuân năm 1713
-- Địa điểm: Núi Nga Mi, Tứ Xuyên
-- Binh khí / Tâm phổ: Ỷ Thiên Kiếm (hai mảnh gãy)
-- Chủ đề: Di sản vỡ nát
-- Tóm tắt: Tuyệt vọng sau khi mất Đồ Long Đao, Lục Tri Hành leo lên đỉnh Kim Đỉnh cầu cứu thanh Ỷ Thiên Kiếm trong truyền thuyết. Nhưng vị ni sư trụ trì chỉ mở ra một chiếc hộp gỗ trầm – bên trong không phải tuyệt thế thần binh nguyên vẹn, mà chỉ còn hai mảnh thép gãy sẫm màu.
-- Ghi chú lịch sử: Sau biến cố gãy kiếm thời Nguyên mạt, thanh Ỷ Thiên chưa từng thực sự trở lại trọn vẹn như lời đồn giang hồ.
+- **Hồi:** Hồi III – Tro Tàn & Vô Kiếm
+- **Thời gian:** Cuối xuân năm 1713
+- **Địa điểm:** Núi Nga Mi, Tứ Xuyên
+- **Binh khí / Tâm phổ:** Ỷ Thiên Kiếm (hai mảnh gãy)
+- **Chủ đề cốt lõi:** Di sản vỡ nát
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Tuyệt vọng sau khi mất Đồ Long Đao, Lục Tri Hành leo lên đỉnh Kim Đỉnh cầu cứu thanh Ỷ Thiên Kiếm trong truyền thuyết. Nhưng vị ni sư trụ trì chỉ mở ra một chiếc hộp gỗ trầm – bên trong không phải tuyệt thế thần binh nguyên vẹn, mà chỉ còn hai mảnh thép gãy sẫm màu.
+- **Xung đột trọng tâm:** Đứng trước chiếc hộp gỗ trầm đỉnh Kim Đỉnh, Lục Tri Hành đối diện sự thật: Ỷ Thiên Kiếm chỉ còn lại hai mảnh gãy.
+- **Điểm nối sang chương sau:** Đối chiếu mặt cắt kim loại gãy của Ỷ Thiên, phát hiện manh mối dẫn về Kiếm Trủng.
+- **Cơ sở lịch sử:** Sau biến cố gãy kiếm thời Nguyên mạt, thanh Ỷ Thiên chưa từng thực sự trở lại trọn vẹn như lời đồn giang hồ.
+- **Ghi chú luyện kim / vật lý:** Cấu trúc hạt kim loại mịn bất thường đồng nguyên với Đồ Long Đao.
 
-Các cảnh chính:
-- Biển mây đỉnh Kim Đỉnh trong buổi sáng yên ắng lạ thường.
-- Vị lão ni sư Nga Mi bình thản mở chiếc hộp gỗ đóng bụi.
-- Lục Tri Hành sững sờ khi nhìn thấy hai mảnh gãy của Ỷ Thiên Kiếm.
-- Chàng dùng kinh nghiệm đọc thép đối chiếu mặt cắt gãy, phát hiện ra manh mối dẫn về Kiếm Trủng.
-- Quyết định từ bỏ ảo tưởng dùng thần binh chống lại đại bác.
+#### Mạch cảnh chính
+1. Biển mây đỉnh Kim Đỉnh trong buổi sáng yên ắng lạ thường.
+2. Vị lão ni sư Nga Mi bình thản mở chiếc hộp gỗ đóng bụi.
+3. Lục Tri Hành sững sờ khi nhìn thấy hai mảnh gãy của Ỷ Thiên Kiếm.
+4. Chàng dùng kinh nghiệm đọc thép đối chiếu mặt cắt gãy, phát hiện ra manh mối dẫn về Kiếm Trủng.
+5. Quyết định từ bỏ ảo tưởng dùng thần binh chống lại đại bác.
 
 ### Chương 10: Huyền Thiết & Kiếm Trủng
-- Thời gian: Mùa hè năm 1713
-- Địa điểm: Thung lũng hoang Kiếm Trủng
-- Binh khí / Tâm phổ: Búa Huyền Thiết của A Thiết
-- Chủ đề: Chân tướng ẩn giấu
-- Tóm tắt: Lần theo kết cấu thép hiếm của mảnh Ỷ Thiên gãy, Lục Tri Hành đưa A Thiết tìm đến phế tích Kiếm Trủng năm xưa. Tại đây, dưới ánh đuốc bập bùng, chàng sững sờ phát hiện chiếc búa hắc thiết thô kệch mà A Thiết vác suốt bao năm thực chất được rèn từ chính phế liệu Huyền Thiết còn sót lại của người xưa.
-- Ghi chú lịch sử: Giả thiết luyện kim hiện thực: "Huyền Thiết" là loại sắt thiên thạch giàu niken tự nhiên, cực nặng, dẻo dai và gần như không bị gỉ theo thời gian.
+- **Hồi:** Hồi III – Tro Tàn & Vô Kiếm
+- **Thời gian:** Mùa hè năm 1713
+- **Địa điểm:** Thung lũng hoang Kiếm Trủng
+- **Binh khí / Tâm phổ:** Búa Huyền Thiết của A Thiết
+- **Chủ đề cốt lõi:** Chân tướng ẩn giấu
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Lần theo kết cấu thép hiếm của mảnh Ỷ Thiên gãy, Lục Tri Hành đưa A Thiết tìm đến phế tích Kiếm Trủng năm xưa. Tại đây, dưới ánh đuốc bập bùng, chàng sững sờ phát hiện chiếc búa hắc thiết thô kệch mà A Thiết vác suốt bao năm thực chất được rèn từ chính phế liệu Huyền Thiết còn sót lại của người xưa.
+- **Xung đột trọng tâm:** Cạo lớp muội than trăm năm trên cổ chiếc búa hắc thiết của A Thiết tại Kiếm Trủng, lộ dấu triện phường rèn Tương Dương đời Nam Tống.
+- **Điểm nối sang chương sau:** A Thiết lặng lẽ gánh búa theo Lục Tri Hành đột nhập xưởng đúc trung tâm Thu Binh Ty.
+- **Cơ sở lịch sử:** Giả thiết luyện kim hiện thực: "Huyền Thiết" là loại sắt thiên thạch giàu niken tự nhiên, cực nặng, dẻo dai và gần như không bị gỉ theo thời gian.
+- **Ghi chú luyện kim / vật lý:** Huyền Thiết (sắt thiên thạch giàu niken) không gỉ, chịu chấn động cực lớn.
 
-Các cảnh chính:
-- Leo qua thung lũng đá ẩm ướt tìm lại tấm bia khắc chữ mờ của Kiếm Trủng.
-- Những nấm mộ kiếm trống không – dấu hiệu của thời gian trôi qua bốn thế kỷ.
-- Lục Tri Hành lấy mảnh Ỷ Thiên gõ nhẹ vào đầu búa của A Thiết: âm thanh trầm đục cộng hưởng y hệt.
-- Cạo lớp muội than trăm năm trên cổ búa, lộ ra dấu triện của phường rèn thành Tương Dương thời Nam Tống.
-- A Thiết lặng lẽ nhìn bàn tay mình rồi nắm chặt cán búa, hiểu ra sứ mệnh cuối cùng.
+#### Mạch cảnh chính
+1. Leo qua thung lũng đá ẩm ướt tìm lại tấm bia khắc chữ mờ của Kiếm Trủng.
+2. Những nấm mộ kiếm trống không – dấu hiệu của thời gian trôi qua bốn thế kỷ.
+3. Lục Tri Hành lấy mảnh Ỷ Thiên gõ nhẹ vào đầu búa của A Thiết: âm thanh trầm đục cộng hưởng y hệt.
+4. Cạo lớp muội than trăm năm trên cổ búa, lộ ra dấu triện của phường rèn thành Tương Dương thời Nam Tống.
+5. A Thiết lặng lẽ nhìn bàn tay mình rồi nắm chặt cán búa, hiểu ra sứ mệnh cuối cùng.
 
 ### Chương 11: Lò Luyện Ma Quỷ
-- Thời gian: Mùa thu năm 1713
-- Địa điểm: Xưởng đúc trung tâm Thu Binh Ty
-- Binh khí / Tâm phổ: Lò đúc pháo & Đồ Long Đao
-- Chủ đề: Sự hy sinh thầm lặng
-- Tóm tắt: Trong đêm đỏ rực ánh lửa tại lò luyện khổng lồ của Thu Binh Ty, hàng trăm thanh đao kiếm cũ đang chờ bị nung chảy thành nòng đại bác. Để ngăn Đồ Long Đao biến thành công cụ tàn sát dân lành, A Thiết vung búa Huyền Thiết phá vỡ trụ chống lò. Nham thạch sắt lỏng đổ xuống nhấn chìm Đồ Long Đao và nuốt trọn bóng dáng người thợ rèn quả cảm.
-- Ghi chú lịch sử: Cấu trúc lò cao thế kỷ XVIII sử dụng hệ thống bễ nước và cột đá chịu lực; khi nước lạnh gặp sắt nóng chảy tràn ra, sức ép hơi nước tạo nên vụ nổ dữ dội hoàn toàn tuân theo quy luật vật lý.
+- **Hồi:** Hồi III – Tro Tàn & Vô Kiếm
+- **Thời gian:** Mùa thu năm 1713
+- **Địa điểm:** Xưởng đúc trung tâm Thu Binh Ty
+- **Binh khí / Tâm phổ:** Lò đúc pháo & Đồ Long Đao
+- **Chủ đề cốt lõi:** Sự hy sinh thầm lặng
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Trong đêm đỏ rực ánh lửa tại lò luyện khổng lồ của Thu Binh Ty, hàng trăm thanh đao kiếm cũ đang chờ bị nung chảy thành nòng đại bác. Để ngăn Đồ Long Đao biến thành công cụ tàn sát dân lành, A Thiết vung búa Huyền Thiết phá vỡ trụ chống lò. Nham thạch sắt lỏng đổ xuống nhấn chìm Đồ Long Đao và nuốt trọn bóng dáng người thợ rèn quả cảm.
+- **Xung đột trọng tâm:** Đêm lửa đỏ tại lò cao Thu Binh Ty: hàng trăm thanh cổ binh chờ chảy thành nòng đại bác; Nạp Lan Kiệt đối mặt lần cuối hai người.
+- **Điểm nối sang chương sau:** A Thiết đập gãy cột khóa máng nước làm mát lò; phản ứng hơi nước – sắt lỏng nhấn chìm Đồ Long Đao, A Thiết hy sinh.
+- **Cơ sở lịch sử:** Cấu trúc lò cao thế kỷ XVIII sử dụng hệ thống bễ nước và cột đá chịu lực; khi nước lạnh gặp sắt nóng chảy tràn ra, sức ép hơi nước tạo nên vụ nổ dữ dội hoàn toàn tuân theo quy luật vật lý.
+- **Ghi chú luyện kim / vật lý:** Cơ chế nổ hơi nước vật lý khi nước lạnh tràn đột ngột vào bể sắt lỏng trên 1.400°C.
 
-Các cảnh chính:
-- Đột nhập xưởng đúc khổng lồ rực đỏ giữa đêm đen đầy lính gác súng dài.
-- Chứng kiến hàng chồng binh khí cũ – từ kiếm môn phái đến đao nghĩa quân – nằm chờ vào hỏa lò.
-- Cuộc đối mặt cuối cùng giữa Nạp Lan Kiệt, Lục Tri Hành và A Thiết bên mép miệng lò.
-- A Thiết đẩy Lục Tri Hành ra ngoài cửa hầm, dùng búa Huyền Thiết đập sập cột khóa máng nước làm mát lò.
-- Vụ nổ hơi nước và sắt lỏng: Đồ Long Đao chìm hẳn vào biển nham thạch đỏ thẫm, A Thiết hy sinh.
+#### Mạch cảnh chính
+1. Đột nhập xưởng đúc khổng lồ rực đỏ giữa đêm đen đầy lính gác súng dài.
+2. Chứng kiến hàng chồng binh khí cũ – từ kiếm môn phái đến đao nghĩa quân – nằm chờ vào hỏa lò.
+3. Cuộc đối mặt cuối cùng giữa Nạp Lan Kiệt, Lục Tri Hành và A Thiết bên mép miệng lò.
+4. A Thiết đẩy Lục Tri Hành ra ngoài cửa hầm, dùng búa Huyền Thiết đập sập cột khóa máng nước làm mát lò.
+5. Vụ nổ hơi nước và sắt lỏng: Đồ Long Đao chìm hẳn vào biển nham thạch đỏ thẫm, A Thiết hy sinh.
 
 ### Chương 12: Mộc Kiếm & Vô Kiếm
-- Thời gian: Mùa xuân năm Khang Hy thứ 53 (1714)
-- Địa điểm: Bờ biển Đông Hải
-- Binh khí / Tâm phổ: Mộc Kiếm & Vô Kiếm
-- Chủ đề: Tâm Hiệp là sắc nhất
-- Tóm tắt: Một năm sau đêm lửa dữ, Lục Tri Hành một mình đứng bên bờ biển Đông Hải gió lộng. Chàng không còn đi tìm thần binh nữa. Trước mặt một thiếu niên muốn học kiếm báo thù, chàng bẻ một cành trúc khô ven đường rồi đặt xuống cát – thảo mộc trúc thạch đều có thể là binh khí, nhưng thứ sắc bén nhất vượt qua mọi thời đại vẫn là Tâm Hiệp trong lòng người.
-- Ghi chú lịch sử: Khép lại hành trình ba năm qua tám tỉnh Trung Nguyên và biên ải (1711–1714), thời đại kiếm hiệp nhường chỗ cho lịch sử cận đại, nhưng tinh thần trượng nghĩa vẫn sống trong dân gian.
+- **Hồi:** Hồi III – Tro Tàn & Vô Kiếm
+- **Thời gian:** Mùa xuân năm Khang Hy thứ 53 (1714)
+- **Địa điểm:** Bờ biển Đông Hải
+- **Binh khí / Tâm phổ:** Mộc Kiếm & Vô Kiếm
+- **Chủ đề cốt lõi:** Tâm Hiệp là sắc nhất
+- **Trạng thái:** Đề cương
+- **Tóm tắt:** Một năm sau đêm lửa dữ, Lục Tri Hành một mình đứng bên bờ biển Đông Hải gió lộng. Chàng không còn đi tìm thần binh nữa. Trước mặt một thiếu niên muốn học kiếm báo thù, chàng bẻ một cành trúc khô ven đường rồi đặt xuống cát – thảo mộc trúc thạch đều có thể là binh khí, nhưng thứ sắc bén nhất vượt qua mọi thời đại vẫn là Tâm Hiệp trong lòng người.
+- **Xung đột trọng tâm:** Một năm sau, bên bờ Đông Hải, Lục Tri Hành gặp một thiếu niên mang lòng báo thù tìm học kiếm pháp thượng thừa.
+- **Điểm nối sang chương sau:** Bẻ cành trúc khô thả xuống sóng biển, ghi tên A Thiết vào trang cuối Vô Tự Phổ rồi bước vào nắng sớm.
+- **Cơ sở lịch sử:** Khép lại hành trình ba năm qua tám tỉnh Trung Nguyên và biên ải (1711–1714), thời đại kiếm hiệp nhường chỗ cho lịch sử cận đại, nhưng tinh thần trượng nghĩa vẫn sống trong dân gian.
+- **Ghi chú luyện kim / vật lý:** Thảo mộc trúc thạch đều là binh khí; Tâm Hiệp không cần rèn đúc.
 
-Các cảnh chính:
-- Bình minh yên ả trên bãi cát Đông Hải, tiếng sóng vỗ đều vào mỏm đá.
-- Lục Tri Hành hoàn thành trang cuối của quyển Vô Tự Phổ, tay phải cụt hai ngón vẫn cầm bút vững vàng.
-- Gặp một thiếu niên ôm mối hận tìm người dạy tuyệt học kiếm pháp.
-- Chàng bẻ một nhánh trúc, khẽ vạch đường cát rồi thả trôi xuống sóng biển để giải thích cảnh giới Mộc Kiếm và Vô Kiếm.
-- Đoạn kết dư âm: Lục Tri Hành trao lại Vô Tự Phổ cho hậu thế, thong dong bước vào ánh nắng sớm.
+#### Mạch cảnh chính
+1. Bình minh yên ả trên bãi cát Đông Hải, tiếng sóng vỗ đều vào mỏm đá.
+2. Lục Tri Hành hoàn thành trang cuối của quyển Vô Tự Phổ, tay phải cụt hai ngón vẫn cầm bút vững vàng.
+3. Gặp một thiếu niên ôm mối hận tìm người dạy tuyệt học kiếm pháp.
+4. Chàng bẻ một nhánh trúc, khẽ vạch đường cát rồi thả trôi xuống sóng biển để giải thích cảnh giới Mộc Kiếm và Vô Kiếm.
+5. Đoạn kết dư âm: Lục Tri Hành trao lại Vô Tự Phổ cho hậu thế, thong dong bước vào ánh nắng sớm.
