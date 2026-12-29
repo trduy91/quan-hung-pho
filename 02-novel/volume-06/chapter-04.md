@@ -42,17 +42,7 @@ Người đánh xe nhìn ông một lát, rồi kéo sợi dây trên vai xuốn
 
 Hắn đi được vài bước thì người coi trạm gọi lại. Một tiểu đồng từ thôn dưới vừa đến, nói trong xóm có mấy người làm thuê phát sốt, một người khó thở, nhà không có thuốc. Người coi trạm vốn định sai người lên huyện, nhưng đường mưa chưa khô, xe ngựa không muốn đi. Ông ta hỏi Hoài An có thể xem qua hay không.
 
-Hoài An không trả lời ngay. Ông quay vào nhìn Đại Phúc. Bệnh nhân chưa thể bỏ lại lâu. A Tảo có thể trông nom, nhưng không thể tự xử trí nếu người bệnh đột ngột khó thở.
 
-“Thôn ấy cách đây bao xa?” ông hỏi.
-
-“Qua khe nhỏ, men theo bờ ruộng, chưa đầy hai dặm.”
-
-“Có người nào nguy cấp?”
-
-“Người đưa tin nói một ông già thở khò khè, nằm không dậy nổi. Hai người khác sốt.”
-
-Hoài An nhìn gói thuốc trên bàn. Phần thuốc còn lại không đủ chữa nhiều người. Bà Mộc đã nói không có thêm vị hạ sốt. Ông không muốn hứa điều mình không làm được.
 
 “Ta đi xem một người trước. Nếu bệnh nặng hơn lời kể, phải đưa lên huyện.”
 
@@ -406,21 +396,7 @@ Hoài An kể ngắn gọn những gì xảy ra, không thêm suy đoán. A Tả
 
 “Có phải người của Đỗ gia?”
 
-“Ta không biết,” Hoài An đáp. “Họ không nói tên chủ.”
 
-“Nhưng họ tìm người làm ở kho.”
-
-“Đỗ gia có kho, Lương gia cũng có người làm thuê. Chưa đủ để nói họ thuộc nhà nào.”
-
-Tạ Nhị nhấc cánh tay bị thương. “Ta chỉ biết họ đánh người không hỏi trước.”
-
-A Tảo nhìn hắn. “Ông có cần thuốc không?”
-
-“Có tiền thì mua.”
-
-“Bà Mộc có thể xem.”
-
-“Ta không muốn mắc nợ bà ấy.”
 
 Hoài An lấy túi thuốc, chọn một ít thuốc rửa vết thương còn lại. “Ta sẽ rửa và thay băng cho ngươi. Nếu ngày mai sưng nóng, phải đến bà Mộc hoặc lên huyện.”
 
