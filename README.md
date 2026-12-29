@@ -11,6 +11,8 @@ Bộ tiểu thuyết võ hiệp lấy bối cảnh rộng của Thần Điêu Ta
 - `00-world-bible/writing-rules.md`: quy tắc bắt buộc khi sáng tác.
 - `01-outlines/series-outline.md`: đề cương tổng thể 20 quyển.
 - `01-outlines/volume-01-outline.md`: đề cương chi tiết Quyển 1.
+- `01-outlines/thien-i-volume-01-05-outline.md`: đề cương phát triển chi tiết Thiên I, Quyển 1–5.
+- `01-outlines/thien-i-seven-freaks-prequels-outline.md`: đề cương ngoại truyện Giang Nam thất quái.
 - `01-outlines/thien-ii-volume-06-10-outline.md`: đề cương Thiên II, Quyển 6–10.
 - `03-continuity/continuity-log.md`: chỉ mục continuity theo từng phạm vi.
 - `03-continuity/unresolved-details.md`: chỉ mục unresolved details theo từng phạm vi.
