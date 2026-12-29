@@ -154,7 +154,7 @@ Một lúc lâu sau, hắn mới kiểm tra túi.
 
 Túi vẫn còn.
 
-Hắn sờ qua lớp vải. Cuốn sổ ở đó. Phong thư ở đó. Mấy tờ giấy buộc chỉ cũng ở đó.
+Hắn sờ qua lớp vải. Một vật cứng, dài bằng bàn tay, vẫn nằm trong túi; hắn tưởng đó là cuốn sổ. Phong thư và mấy tờ giấy buộc chỉ cũng còn ở đáy. Trong bóng tối, hắn chỉ kiểm tra bằng tay, không mở túi ra xem từng món.
 
 Hắn thở ra.
 
@@ -164,7 +164,7 @@ Nhưng rồi hắn thấy một vết xước mới trên mặt túi. Một đư
 
 Lục Tiểu Lục đưa ngón tay chạm vào. Hắn không nhớ mình đã làm rách túi. Có thể lúc trèo tường. Có thể khi bị người ta kéo áo. Có thể từ trước.
 
-Hắn kéo miệng túi rộng hơn, kiểm tra lại. Cuốn sổ bìa vải vẫn nằm trong đó. Hắn sờ thấy phong thư và giấy buộc chỉ ở đáy.
+Hắn kéo miệng túi rộng hơn. Bìa vải của cuốn sổ vẫn còn, nhưng hắn không mở ra xem ruột sổ. Phong thư và giấy buộc chỉ vẫn nằm sâu dưới lớp lót.
 
 Hắn tự nhủ: người ta tìm thứ gì thì phải biết thứ ấy ở đâu. Có thể hai kẻ kia chỉ muốn tìm tiền. Chúng lục phòng vì nghĩ hắn có bạc.
 
