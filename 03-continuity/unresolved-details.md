@@ -13,7 +13,7 @@ Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. 
 - **Đang viết — đã có chương 1–4/10.** Các điểm còn mở gồm bí ẩn người/vật trong xe thứ ba, lai lịch và động cơ của Lâm Tố, nhóm chặn đường, lời đề nghị của Tôn Thành, vật chứng chưa mở và món nợ cũ của Lão Căn.
 
 ## Thiên II — Quyển 6–10
-- 03-continuity/thien-ii-unresolved.md
+- 03-continuity/thien-ii-unresolved.md\n- **Quyển 6: đang viết — đã có chương 1–5/10; các điểm mới sau Chương 05 gồm lời khai chưa đầy đủ về xe thấp, vai trò điều tra của Hứa tuần kiểm, lối rẽ sau khúc đá và nguồn vệt sơn đỏ chưa rõ.**
 
 ## Các tuyển tập ngoại truyện
 
