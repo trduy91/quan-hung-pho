@@ -22,7 +22,7 @@ Farhad không đáp ngay. Lão nhìn quanh quán vắng — chỉ còn ông ch�
 
 Đặt xuống mặt bàn gỗ thô không phải thanh kiếm hay ngọn đao nào, mà là một **nửa mảnh lệnh bài** dài chừng sáu tấc ta, đen xỉn nhưng dưới ánh lửa lò lại hắt ra một lớp ánh xám bạc rất lạ. Đường gãy ở giữa mảnh lệnh nham nhở mà sắc, trên mặt kim loại khắc chìm những nét chữ **Ba Tư cổ** mảnh như rễ cây, sờ vào lạnh buốt nhưng nặng trĩu vượt xa sắt thường.
 
-Lục Tri Hành xin phép cầm lên bằng hai bàn tay. Ngay giây đầu tiên ngón cái chàng miết dọc mép gãy, đồng tử chàng bỗng co nhẹ.
+Lục Tri Hành xin phép cầm lên bằng hai bàn tay. Ngay khoảnh khắc đầu tiên ngón cái chàng miết dọc mép gãy, đồng tử chàng bỗng co nhẹ.
 
 "Thứ này không phải sắt rèn thông thường," chàng thì thầm, giọng đầy thán phục. "Cũng chẳng phải thép gấp Trung Nguyên. Hơi nóng bàn tay truyền vào rất chậm, mặt ngoài không có dấu búa đập xếp lớp, còn màu xám sáng ở cạnh gãy... phải chăng là **bạch kim pha sắt thiên thạch**?"
 
@@ -44,7 +44,7 @@ Cả quán nghỉ đông cứng trong chớp mắt. Hai phu lạc đà hoảng h
 
 Một giọng nói trầm, đều và không hề vội vã vang lên từ ngoài sân cát. Đám lính lập tức dạt sang hai bên, cúi rạp đầu. Một người đàn ông chừng bốn mươi tuổi bước qua ngưỡng cửa. Y mặc áo dài vải đá đen viền đồng thẫm, dáng người thẳng tắp như mũi tên, khuôn mặt gầy sắc, hàng lông mày rậm không hề nhíu lại dù gió bụi đang cuộn tung ngoài sân. Giống hệt bóng người lạnh lẽo bên cỗ xe bọc sắt ngoài cửa Đông Khai Phong mùa đông năm ngoái — **Nạp Lan Kiệt**.
 
-Y bước chậm đến giữa quán, đôi mắt tinh anh lướt qua mặt bàn gỗ, dừng lại đúng nửa giây trên nửa mảnh lệnh bài đen ánh bạc rồi xoay sang nhìn Lục Tri Hành.
+Y bước chậm đến giữa quán, đôi mắt tinh anh lướt qua mặt bàn gỗ, dừng lại đúng thoáng chốc trên nửa mảnh lệnh bài đen ánh bạc rồi xoay sang nhìn Lục Tri Hành.
 
 "Họ Lục," Nạp Lan Kiệt cất tiếng, giọng nhàn nhạt như đang chuyện phiếm với cố nhân. "Từ Hoa Sơn xuống Khai Phong, ngược lên Võ Đang rồi chạy vòng xuống Tuyền Châu... Mười hai tháng qua, ngươi đi nhanh hơn cả công văn trạm dịch của triều đình. Bản tấu niêm phong thanh đồng cổ ở Tử Tiêu Cung vẫn đang nằm trên bàn ta đây. Ta thấy ngươi không phải phường giặc cướp — vậy hà tất cứ phải đi ngược đường với đại thế?"
 
@@ -92,11 +92,11 @@ Lục Tri Hành còn chưa kịp nhận ra hướng đạn thì đã thấy mộ
 
 Chiếc búa hắc thiết rung lên bần bật khi một mảnh gang dày đập trượt vào mặt búa bắn tung tia lửa trắng. Nhưng hai mảnh vụn nóng bỏng khác đã xé rách tấm áo vải bố dày, cắm ngập vào **bên sườn phải** và vùng gần bả vai phải của A Thiết!
 
-Thân hình vạm vỡ như khối thiết tháp của gã thợ rèn khựng lại một giây rồi đổ ập xuống bãi cát đỏ. Một dòng máu sẫm lập tức trào ra, thấm đặc lên những hạt cát lạnh bay ràn rạt.
+Thân hình vạm vỡ như khối thiết tháp của gã thợ rèn khựng lại một nhịp thở rồi đổ ập xuống bãi cát đỏ. Một dòng máu sẫm lập tức trào ra, thấm đặc lên những hạt cát lạnh bay ràn rạt.
 
 "A Thiết!" Lục Tri Hành hét khản giọng, bò nhào lại ôm lấy bạn. Mùi khét lẹt của thịt cháy và thuốc súng xộc thẳng lên mũi. Ngay lúc ấy, từ trong màn bụi cách đó chục bước, bóng **Mã Trường An** dẫn hai tên lính cầm trường đao vẫn đang mò tới.
 
-Giữa cơn cát mù dữ dội, **Lục Tri Hành** cắn răng vung chân đá tung một thanh xà gỗ đổ chắn ngang đường đuổi, dùng cả sức nặng cánh tay lành còn lại và bờ vai mảnh khảnh xốc mạnh A Thiết lên lưng. Lão Farhad thấy vậy cũng liều mình chạy ngược lại đỡ một bên cánh tay cho chàng.
+Giữa cơn cát mù dữ dội, **Lục Tri Hành** cắn răng vung chân đá tung một thanh xà gỗ đổ chắn ngang đường đuổi, dùng cả sức nặng cánh tay lành còn lại và đôi vai gầy xốc mạnh A Thiết lên lưng. Lão Farhad thấy vậy cũng liều mình chạy ngược lại đỡ một bên cánh tay cho chàng.
 
 "Phía bên kia có rãnh đá dẫn xuống lối lạc đà cổ!" lão hét vào tai Lục Tri Hành giữa tiếng gió rít như sấm. "Cứ men theo hẻm đá mà chạy thẳng ra hướng Bắc! Ngoài đó không có pháo!"
 
@@ -112,7 +112,7 @@ Trong ánh lửa nhỏ đốt bằng phân lạc đà khô lập lòe nơi cửa
 
 Thấy Lục Tri Hành tay run bần bật đến mức suýt làm rơi dải băng vải, A Thiết chậm rãi giơ bàn tay trái dính đầy máu khô và bụi cát đặt nặng lên bả vai chàng — nặng trĩu, ấm nóng và vững chãi như ngọn núi cũ thành Tương Dương.
 
-Lục Tri Hành hít sâu một hơi nén nước mắt vào trong, băng bó thật chặt vết thương cho bạn. Chàng lặng lẽ ngồi tựa lưng vào vách đá lạnh, rút quyển **Vô Tự Phổ** bọc ba lớp vải dầu ra dưới ánh lửa chập chờn. Ngón tay cụt dính bụi cát chấm vào mẩu than đen còn sót lại, viết thêm dòng chữ thứ sáu:
+Lục Tri Hành hít sâu một hơi nén nước mắt vào trong, băng bó thật chặt vết thương cho bạn. Chàng lặng lẽ ngồi tựa lưng vào vách đá lạnh, rút quyển **Vô Tự Phổ** bọc ba lớp vải dầu ra dưới ánh lửa chập chờn. Ba ngón tay còn lành lặn của bàn tay phải dính bụi cát kẹp mẩu than đen còn sót lại, viết thêm dòng chữ thứ sáu:
 
 *Mùa thu năm Khang Hy thứ năm mươi mốt, ngoài ải Gia Dụ Quan. Bão cát có thể vùi lấp cả tòa thành gạch, tiếng pháo có thể làm điếc tai người sống. Mảnh Thánh Hỏa Lệnh vùi lại dưới tro lửa cát đỏ, không chảy trước lò than cũng chẳng khuất phục trước Nạp Lan Kiệt. Nhưng bàn tay A Thiết đặt lên vai ta đêm ấy còn nặng và vững hơn cả khối sắt thiên thạch. Lục Tri Hành ghi.*
 
