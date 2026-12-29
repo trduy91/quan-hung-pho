@@ -44,11 +44,11 @@ Vải chàm mở ra từng lớp. Một thanh đơn đao chuôi bọc lụa đen
 
 "Cậu nhận ra nó?" Hồ Tĩnh Sơn nheo mắt nhìn chàng thư sinh cụt hai ngón tay phải.
 
-"Thanh đao này không chỉ nổi tiếng vì sắc bén," Lục Tri Hành xin phép nâng hai tay lên ngắm thật kỹ dọc sóng đao. "Hơn thế nữa, người rèn ra nó đã dùng kỹ thuật **tôi thép chậm trong nước tuyết tan và dầu hạt cải lạnh**. Làm nguội kiểu ấy khó gấp mười lần tôi nước giếng thông thường, chỉ cần lệch một nhịp là gãy đôi. Nhưng thành công thì vân thép mịn và ánh sáng ngả sang xanh lạnh như ánh trăng đêm đông..."
+"Thanh đao này không chỉ nổi tiếng vì sắc bén," Lục Tri Hành xin phép nâng hai tay lên ngắm thật kỹ dọc sống đao. "Hơn thế nữa, người rèn ra nó đã dùng kỹ thuật **tôi thép chậm trong nước tuyết tan và dầu hạt cải lạnh**. Làm nguội kiểu ấy khó gấp mười lần tôi nước giếng thông thường, chỉ cần lệch một nhịp là gãy đôi. Nhưng thành công thì vân thép mịn và ánh sáng ngả sang xanh lạnh như ánh trăng đêm đông..."
 
 Ánh mắt tinh tường của chàng bỗng khựng lại ngay **đốt thứ hai trên sống đao cách chuôi chừng bốn thốn**. Dưới lớp vân thép xanh mịn màng ấy ẩn một vết nứt mảnh đã được thợ rèn đời sau **hàn vá lại rất khéo** bằng thứ thép mềm hơn — mối hàn còn vương chút không đều tay, lộ rõ tâm trạng vội vã và day dứt của người sửa đao năm nào.
 
-"Lạ thật," Lục Tri Hành ngước mắt nhìn Hồ Tĩnh Sơn. "Cũng đã từng có một người thợ rèn vô cùng hối hận sửa lại thanh đao này. Vết nứt ở đây không phải do chém đá hay trúng giáo mác — nó do người cầm đao tự nện ngang thân đao lên tảng cứng để tự phá hỏng nó, rồi sau đó chẳng biết vì sao lại mềm lòng mang đi hàn lại..."
+"Kỳ lạ thật," Lục Tri Hành ngước mắt nhìn Hồ Tĩnh Sơn. "Từng có một người thợ rèn vô cùng hối hận sửa lại thanh đao này. Vết nứt ở đây không phải do chém đá hay trúng giáo mác — nó do người cầm đao tự nện ngang thân đao lên tảng cứng để tự phá hỏng nó, rồi sau đó chẳng biết vì sao lại mềm lòng mang đi hàn lại..."
 
 Hồ Tĩnh Sơn lặng im hồi lâu, đôi bàn tay chai sần đặt nặng trên vỏ gỗ mun. Lát sau, ông mới trầm giọng kể lại:
 
@@ -60,7 +60,7 @@ Hồ Tĩnh Sơn lặng im hồi lâu, đôi bàn tay chai sần đặt nặng tr
 
 Không gian trong gian nhà gỗ bỗng tĩnh lặng đến mức nghe rõ tiếng tuyết rơi lộp bộp trên mái vỏ cây. Lục Tri Hành đặt thanh đao xuống bàn, nhẹ nhàng đẩy nó trả về phía Hồ Tĩnh Sơn.
 
-"Tiền bối từng thấy nòng đại bác của triều đình chưa?" chàng hỏi khẽ. "Ở Gia Dụ Quan vừa rồi, bạn của cháu không hề rút đao chém ai — vậy mà chỉ một phát pháo bắn mò qua màn bão cát cũng suýt cướp đi mạng sống của huynh ấy. Đao thép gấp sắc nhất thiên hạ cũng không chém đứt nổi một viên đạn chì."
+"Tiền bối từng thấy nòng đại bác của triều đình chưa?" chàng hỏi khẽ. "Ở Gia Dụ Quan vừa rồi, bạn của cháu không hề rút đao chém ai — vậy mà chỉ một phát pháo bắn mò qua màn bão cát cũng suýt cướp đi mạng sống của đệ ấy. Đao thép gấp sắc nhất thiên hạ cũng không chém đứt nổi một viên đạn chì."
 
 Chàng nhìn sang Tiểu Hổ đang ngủ yên rồi nói tiếp: "Người xưa hàn lại vết nứt ấy chẳng phải để con cháu mình cầm đi quyết tử với hỏa khí. Họ giữ nó lại vì lòng kính trọng quá khứ, nhưng chắc chắn mong cháu nội mình được ngủ yên trong nhà gỗ ấm áp này thay vì nằm lạnh ngoài bãi sỏi biên ải."
 
@@ -82,7 +82,7 @@ Bát nước sâm trên tay Lục Tri Hành khựng lại giữa không trung.
 
 Chàng quay sang nhìn A Thiết. Gã thợ rèn không nghe thấy tiếng nói, nhưng nhìn thấy sắc mặt biến đổi đột ngột của bạn và nét chữ Lục Tri Hành vội vạch xuống nền tro bếp: *"Sơn Đông. Đồ Long Đao. Nạp Lan Kiệt."*
 
-A Thiết im lặng nhìn bốn chữ trên tro suốt ba nhịp thở. Sau đó, y lặng lẽ đứng dậy, vác chiếc búa hắc thiết nặng ba mươi cân quấn vải bố đặt gọn lên vai trái — vai phải và vết sẹo sườn còn hơi gượng nhưng ánh mắt đen sâu lại sáng rực kiên định. Y cầm mẩu than nhỏ, viết nguệch ngoạc xuống mảnh vỏ cây bạch dương hai chữ rõ ràng:
+A Thiết im lặng nhìn những chữ trên tro suốt ba nhịp thở. Sau đó, y lặng lẽ đứng dậy, vác chiếc búa hắc thiết nặng ba mươi cân quấn vải bố đặt gọn lên vai trái — vai phải và vết sẹo sườn còn hơi gượng nhưng ánh mắt đen sâu lại sáng rực kiên định. Y cầm mẩu than nhỏ, viết nguệch ngoạc xuống mảnh vỏ cây bạch dương hai chữ rõ ràng:
 
 *"Đi thôi."*
 
