@@ -4,7 +4,7 @@
 - Đề cương: 01-outlines/binh-khi-pho-outline.md
 - Bản thảo: 02-novel/prequels/binh-khi-pho/
 - Quy mô đề cương: 12 chương.
-- Trạng thái hiện tại: **9 chương hoàn thành, 0 bản thảo / 12 chương**.
+- Trạng thái hiện tại: **12 chương hoàn thành, 0 bản thảo / 12 chương**.
 
 ## Phạm vi độc lập
 
@@ -79,6 +79,24 @@ Tuyến truyện độc lập hoàn toàn với *Quần Hùng Phổ* và các tu
 - **Phát hiện luyện kim then chốt:** Mặt cắt gãy của hai mảnh Ỷ Thiên **hoàn toàn không gỉ sét**, cấu trúc hạt kim loại mịn giống hệt vết mẻ trên **Đồ Long Đao**; bên trong mảnh chuôi có ba ký tự triện cổ **"Tương Dương..."** cùng ký hiệu thanh kiếm cắm xuống đá. Lục Tri Hành nghe truyền miệng về thung lũng đá **Kiếm Trủng** và bừng lên linh cảm chấn động khi nhìn thấy chiếc **búa hắc thiết không gỉ** trên vai A Thiết.
 - **Vô Tự Phổ (dòng 9):** *"Cuối xuân năm Khang Hy thứ năm mươi hai, đỉnh Kim Đỉnh núi Nga Mi. Trong hộp gỗ trầm chỉ còn hai mảnh Ỷ Thiên gãy lặng lẽ phủ bụi suốt bốn trăm năm. Chẳng có thanh kiếm nào toàn vẹn vĩnh viễn; khi ảo tưởng về thần binh chống đại bác sụp đổ, ta mới thấy một mối liên hệ đồng nguyên ẩn dưới mặt cắt gãy dẫn thẳng về Kiếm Trủng. Lục Tri Hành ghi."*
 
+### Từ `chapter-10.md` (Mùa hè tháng 6 năm Khang Hy thứ 52 – 1713, thung lũng đá hoang Kiếm Trủng)
+- **Hiện trạng Kiếm Trủng:** Không có bí kíp hay thần kiếm; chỉ còn tấm bia xanh mòn vẹt chữ *Kiếm Trủng*, vài nấm mộ kiếm đất trống rỗng và nền lò rèn cổ chứa hai mẩu phế liệu sắt đen thiên thạch không gỉ.
+- **Giải mã búa A Thiết:** Gõ mẩu **Huyền Thiết** vào đầu búa 30 cân nghe âm thanh trầm đục cộng hưởng y hệt. Tháo vải bố, cạo sạch muội than trăm năm trên cổ búa lộ dấu triện vuông **"Tương Dương Thiết Phường"** đời Nam Tống — xác nhận chiếc búa vốn được rèn từ **phế liệu Huyền Thiết** còn thừa sau khi đúc Đồ Long – Ỷ Thiên.
+- **A Thiết:** Hiểu rõ nguồn gốc dòng họ thợ rèn thành Tương Dương, viết ba chữ than *"Đi tới lò."*
+- **Vô Tự Phổ (dòng 10):** *"Mùa hè năm Khang Hy thứ năm mươi hai, phế tích Kiếm Trủng. Không có bí kíp hay thần kiếm nào ẩn trong mộ đá; thứ quý giá nhất lại nằm yên trên vai người thợ rèn câm điếc suốt hai mươi tám năm. Phế liệu Huyền Thiết năm xưa của thành Tương Dương đã biến thành chiếc búa mưu sinh — nay mang trọng trách cuối cùng của một thời đại sắp tắt. Lục Tri Hành ghi."*
+
+### Từ `chapter-11.md` (Mùa thu cuối tháng 8 năm Khang Hy thứ 52 – 1713, xưởng đúc trung tâm Thu Binh Ty)
+- **Cuộc đối mặt cuối cùng:** Đột nhập qua rãnh xả xỉ than; **Nạp Lan Kiệt** và **Mã Trường An** ra lệnh thả xích **Đồ Long Đao** trượt xuống chảo sắt nóng chảy (>1.400°C). **Lục Tri Hành** trúng đạn điểu thương sượt **bả vai trái**.
+- **A Thiết — ĐÃ HY SINH:** Đẩy Lục Tri Hành ra ngoài cửa hầm thông gió rồi sập cửa gỗ bọc sắt khóa lại; một mình trúng đạn xông vào vung **búa Huyền Thiết** ba nhát đập gãy thanh khóa sắt và cột chống **máng nước làm mát lò**.
+- **Kết cục lò luyện & Đồ Long Đao:** Nước lạnh trút vào bể sắt lỏng gây **vụ nổ hơi nước cơ học** phá sập nửa tòa lò cao ba trượng; **Đồ Long Đao** chìm hẳn vào nham thạch nguội vĩnh viễn, cùng với chiếc búa Huyền Thiết và thân xác A Thiết.
+- **Hệ quả phía Thu Binh Ty:** **Nạp Lan Kiệt** bị sức ép hất văng, đứng lặng cúi đầu trước đống tro tàn (*"Hóa ra... vẫn có thứ thép không chịu khuất phục"*); **Mã Trường An** bị gạch sập đánh gãy chân trái.
+
+### Từ `chapter-12.md` (Mùa xuân năm Khang Hy thứ 53 – 1714, bờ biển Đông Hải)
+- **Dư âm sau đêm lửa dữ:** **Lục Tri Hành** (nay 35 tuổi, tóc điểm sợi bạc sớm, có sẹo vai trái từ Chương 11) nghe tin vụ nổ làm đình trệ mẻ đúc pháo suốt một năm; **Mã Trường An** giải ngũ về quê; **Nạp Lan Kiệt** giảm hẳn những đợt vây ráp đổ máu dân gian.
+- **Thiếu niên ven biển (~16t):** Mang dao gỗ vót vội muốn học kiếm báo thù cho cha bị ác bá ép nợ; sau khi chứng kiến Lục Tri Hành dùng **cành trúc khô** vạch cát rồi thả trôi xuống sóng Đông Hải và giảng về **Mộc Kiếm – Vô Kiếm**, cậu buông dao gỗ trở về bảo vệ xóm chài.
+- **Trang cuối Vô Tự Phổ (tuyệt bút):** Không ghi tên thần binh nào — chỉ tưởng niệm **A Thiết** (*"Thảo mộc trúc thạch đều là binh khí. Đao kiếm rồi sẽ mục, súng pháo rồi sẽ câm. Chỉ có Tâm Hiệp giữa người với người, mới là lưỡi kiếm chẳng bao giờ cùn"*). Cuốn phổ được bọc vải dầu mới đặt lại trên phiến đá khô ven biển cho hậu thế.
+- **Trạng thái tác phẩm:** Hoàn trọn bộ **12/12 chương** (1711–1714).
+
 ## Nhật ký theo chương
 
 | Chương | Nhân vật / sự kiện | Thời gian, địa điểm | Hệ quả continuity |
@@ -92,3 +110,6 @@ Tuyến truyện độc lập hoàn toàn với *Quần Hùng Phổ* và các tu
 | chapter-07.md | Lục Tri Hành, A Thiết, Hồ Tĩnh Sơn, Tiểu Hổ | Mùa đông tháng Chạp 1712, Trường Bạch | Gắp mảnh gang khỏi sườn phải A Thiết; Lãnh Nguyệt Bảo Đao an toàn trên xà gỗ; nhận tin Đồ Long Đao ở Sơn Đông; Vô Tự Phổ ghi dòng thứ 7 |
 | chapter-08.md | Lục Tri Hành, A Thiết, Đặng Chấn Hải, Nạp Lan Kiệt, Mã Trường An | Mùa xuân tháng 3/1713, Sơn Đông | Đồ Long Đao bị Thu Binh Ty đoạt đưa về lò luyện; Đặng Chấn Hải và 6 tráng sĩ tử trận; Vô Tự Phổ ghi dòng thứ 8; hướng lên Nga Mi |
 | chapter-09.md | Lục Tri Hành, A Thiết, Tĩnh Hằng sư thái, Huệ Minh | Cuối xuân tháng 4/1713, đỉnh Kim Đỉnh – Nga Mi | Xác nhận Ỷ Thiên chỉ còn hai mảnh gãy đồng nguyên với Đồ Long Đao; có dấu triện Tương Dương dẫn về Kiếm Trủng; Vô Tự Phổ ghi dòng thứ 9 |
+| chapter-10.md | Lục Tri Hành, A Thiết | Mùa hè tháng 6/1713, Kiếm Trủng | Xác nhận búa hắc thiết của A Thiết là phế liệu Huyền Thiết mang triện Tương Dương Thiết Phường; hướng tới xưởng đúc Thu Binh Ty; Vô Tự Phổ ghi dòng thứ 10 |
+| chapter-11.md | Lục Tri Hành, A Thiết, Nạp Lan Kiệt, Mã Trường An, hai bác phu lò | Cuối tháng 8/1713, xưởng đúc trung tâm Thu Binh Ty | A Thiết hy sinh phá sập lò đúc; Đồ Long Đao chìm vào nham thạch; Lục Tri Hành bị thương vai trái; Nạp Lan Kiệt lặng im cúi đầu |
+| chapter-12.md | Lục Tri Hành (35t), thiếu niên ven biển | Mùa xuân 1714, bờ biển Đông Hải | Hoàn tất Vô Tự Phổ ghi tên A Thiết; khép lại hành trình 3 năm qua 12 chương; kết thúc trọn bộ |
