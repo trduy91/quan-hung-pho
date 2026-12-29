@@ -124,6 +124,6 @@ Lục Tri Hành trân trọng nhận mảnh giấy dó ố vàng, mở quyển *
 
 *Đầu xuân năm Khang Hy thứ năm mươi mốt, núi Võ Đang. Đồng cổ hai trăm năm không nhuốm máu, không sắc bằng mũi súng nhưng cũng chẳng để ai cưỡng đoạt bằng sát khí. Dĩ nhu khắc cương – kiếm nằm yên trong vỏ mới là lúc kiếm giữ được đạo. Lục Tri Hành ghi.*
 
-Rời khỏi cổng đá Thiên Trụ Phong lúc ánh nắng xuân bắt đầu xuyên qua lớp mây dày, A Thiết bước đi vững chãi bên cạnh Lục Tri Hành. Không khí trong lành trên sườn núi dường như đã xua bớt cái nặng nề của máu lửa hoa sơn và tuyết lạnh Khai Phong.
+Rời khỏi cổng đá Thiên Trụ Phong lúc ánh nắng xuân bắt đầu xuyên qua lớp mây dày, A Thiết bước đi vững chãi bên cạnh Lục Tri Hành. Không khí trong lành trên sườn núi dường như đã xua bớt cái nặng nề của máu lửa Hoa Sơn và tuyết lạnh Khai Phong.
 
 Thế nhưng cả hai đều không ngờ rằng sâu bên trong những vách đá um tùm dây leo của **Tuyệt Tình Cốc**, thứ đang chờ đợi họ lại không phải họng điểu thương của triều đình – mà là bi kịch ái tình chẳng lưỡi thép nào có thể cắt đứt nổi.
