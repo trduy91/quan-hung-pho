@@ -1,28 +1,29 @@
 # Quy tắc sáng tác
 
 ## Phạm vi và phối hợp nhiều AI
-- Repository có thể có nhiều AI/tác giả cùng làm việc trên các Thiên hoặc Quyển khác nhau. Mỗi AI chỉ thực hiện phạm vi được giao trong chỉ thị trực tiếp hoặc nhiệm vụ riêng của mình.
+- Repository có thể có nhiều AI/tác giả cùng làm việc trên các Thiên, Quyển hoặc tuyển tập ngoại truyện khác nhau. Mỗi AI chỉ thực hiện phạm vi được giao trong chỉ thị trực tiếp hoặc nhiệm vụ riêng của mình.
 - Lịch viết của một AI không phải lệnh cấm áp dụng cho AI khác.
-- **Task GPT hiện tại chỉ phụ trách Thiên II – Quần Hùng (Quyển 6–10).** Đây là giới hạn phạm vi của task này, không phải lệnh cấm các AI/tác giả khác thực hiện Thiên/Quyển mà họ được giao.
-- Task GPT không viết, sửa, biên tập, di chuyển hoặc xóa nội dung của Thiên I, Thiên III, Thiên IV hay tác phẩm thuộc phạm vi tác giả khác. Không cập nhật continuity/unresolved của các phạm vi đó.
-- Task GPT làm việc trực tiếp trên nhánh `main`, viết theo thứ tự Quyển 6 → 7 → 8 → 9 → 10; trong mỗi quyển viết chương chưa có theo thứ tự tăng dần.
-- Trước khi làm, xác định rõ phạm vi Thiên/Quyển, chương tiếp theo và các tệp thuộc quyền cập nhật. Không tự chuyển phạm vi.
+- **Phạm vi thường trực của Task GPT hiện tại:** Thiên II – Quần Hùng (Quyển 6–10). Phạm vi này không tự động bao gồm các Thiên, Quyển hoặc ngoại truyện độc lập khác; người dùng có thể giao thêm phạm vi cụ thể bằng chỉ thị trực tiếp.
+- Task GPT không tự ý viết, sửa, biên tập, di chuyển hoặc xóa nội dung thuộc phạm vi tác giả khác; không cập nhật continuity/unresolved của phạm vi khác nếu chưa được giao.
+- Task GPT làm việc trực tiếp trên nhánh `main`, viết Thiên II theo thứ tự Quyển 6 → 7 → 8 → 9 → 10; trong mỗi quyển viết chương chưa có theo thứ tự tăng dần.
+- Trước khi làm, xác định rõ phạm vi Thiên/Quyển/tuyển tập, chương hoặc mục tiếp theo và những tệp được phép cập nhật.
 - World Bible, writing rules và series outline là tài liệu dùng chung. Outline chi tiết, bản thảo, continuity và unresolved details thuộc phạm vi riêng.
-- Chỉ cập nhật continuity/unresolved của Thiên II khi đang làm task này. Không sửa hoặc nhập dữ kiện từ continuity của phạm vi khác nếu chưa có thay đổi canon chung được người dùng chấp thuận.
-- Khi cần thay đổi canon dùng chung, nêu rõ ảnh hưởng đến các Thiên/Quyển liên quan và chờ chỉ thị nếu thay đổi vượt quá phạm vi được giao.
+- Chỉ cập nhật continuity/unresolved của phạm vi đang được giao. Không sửa hoặc nhập dữ kiện từ continuity của phạm vi khác nếu chưa có thay đổi canon chung được người dùng chấp thuận.
+- Khi cần thay đổi canon dùng chung, nêu rõ ảnh hưởng đến các Thiên/Quyển liên quan; chỉ thực hiện khi có chỉ thị của người dùng.
 
 ## Quy trình bắt buộc trước khi viết
 1. Đọc phiên bản mới nhất của `README.md`, `AGENTS.md`, toàn bộ World Bible, writing rules và đề cương tổng thể.
-2. Đọc đề cương Thiên II `01-outlines/thien-ii-volume-06-10-outline.md`, continuity `03-continuity/thien-ii-continuity.md`, unresolved `03-continuity/thien-ii-unresolved.md` và toàn bộ chương đã tồn tại thuộc quyển đang viết; tối thiểu đọc các chương liền trước và mọi chương có liên quan đến nhân vật/vật chứng.
-3. Xác định số chương tiếp theo chưa có trên repo. Không dựa riêng vào trí nhớ hội thoại hoặc bản sao cũ.
+2. Đọc đề cương, continuity, unresolved và bản thảo đã tồn tại thuộc đúng phạm vi đang làm; tối thiểu đọc các phần liền trước và mọi phần liên quan đến nhân vật/vật chứng.
+3. Xác định chương hoặc mục tiếp theo chưa có trên repo. Không dựa riêng vào trí nhớ hội thoại hoặc bản sao cũ.
 4. Nếu dữ kiện xung đột, dừng để đối chiếu; không tự ý phá canon đã commit.
-5. Viết đúng thứ tự; sau mỗi chương kiểm tra continuity và cập nhật continuity/unresolved của Thiên II khi cần.
+5. Viết đúng thứ tự và cập nhật continuity/unresolved của đúng phạm vi khi cần.
 
 ## Nhịp và giới hạn mỗi phiên
-- Mục tiêu mỗi ngày ít nhất 5 chương; tối đa 5 chương trong một phiên. Không viết quá 5 chương trong một phiên dù còn thời gian.
-- Mỗi chương mục tiêu 3.000–4.500 từ tiếng Việt. Phải là chương truyện hoàn chỉnh có cảnh, hành động, đối thoại tự nhiên, diễn biến và kết cấu; không dùng tóm tắt, dàn ý hoặc kéo dài câu chữ để đạt số lượng.
-- Nếu không thể hoàn thành đủ 5 chương đạt chuẩn, báo đúng số chương thực tế và lý do; không tuyên bố đủ chỉ tiêu. Phiên sau tiếp tục từ chương chưa hoàn thành đầu tiên.
-- Viết tuần tự trong từng quyển; hoàn tất Quyển 6 mới chuyển Quyển 7, lần lượt đến Quyển 10. Không bỏ qua chương khó hoặc để chương sau thay thế chương trước.
+- Với các quyển chính: tối đa 5 chương trong một phiên; mục tiêu mỗi chương 3.000–4.500 từ tiếng Việt.
+- Ngoại truyện có thể có quy mô ngắn hơn theo đề cương riêng; không áp dụng máy móc định mức chương của quyển chính.
+- Phải viết chương truyện hoàn chỉnh có cảnh, hành động, đối thoại tự nhiên, diễn biến và kết cấu; không dùng tóm tắt, dàn ý hoặc kéo dài câu chữ để đạt số lượng.
+- Nếu không thể hoàn thành đủ số chương đã nhận mà vẫn đạt chuẩn, báo đúng số chương thực tế và lý do; không tuyên bố đủ chỉ tiêu.
+- Viết tuần tự trong phạm vi đã giao; không bỏ qua chương khó hoặc để chương sau thay thế chương trước.
 
 ## Văn phong và nội dung
 - Tiếng Việt tự nhiên, giàu hình ảnh nhưng tiết chế; tránh lạm dụng thành ngữ, triết lý và lời thoại thuyết giáo.
@@ -30,9 +31,16 @@
 - Giữ sắc thái võ hiệp cổ trang; tránh ngôn ngữ hiện đại lạc thời.
 - Nhân vật có động cơ pha trộn, giới hạn hiểu biết, điểm mù và mâu thuẫn nội tâm.
 - Không thần thánh hóa nhân vật chính; chiến thắng phải đến từ quan sát, chuẩn bị, ứng biến, quan hệ, sai lầm của đối thủ hoặc may mắn có giới hạn.
-- Không dùng nhân vật nguyên tác để cứu nguy hay giải quyết xung đột thay nhân vật mới.
 - Không tạo cứu tinh/deus ex machina, không dựng một âm mưu xuyên suốt chi phối nhiều quyển, không viết lại lịch sử hoặc biến nhân vật hư cấu thành người quyết định biến cố lớn.
 - Võ công phải có giới hạn, hao tổn và giá phải trả; người không biết võ không thể đối đầu trực diện cao thủ. Thương tích, bệnh tật, đói rét, mệt mỏi và vật dụng phải liên tục, có hậu quả.
+
+## Nhân vật nguyên tác và sự xuất hiện của đại hiệp
+- Nhân vật nguyên tác có thể xuất hiện trực tiếp, không bị giới hạn chỉ ở lời đồn hoặc bóng dáng lịch sử. Sự xuất hiện có thể là một cảnh ngắn, một cuộc gặp thoáng qua hoặc vài câu thoại, miễn là phù hợp với niên đại, địa điểm và tình huống.
+- Không cần ép đại hiệp xuất hiện trong mọi truyện. Mỗi lần xuất hiện phải có lý do tự nhiên, đóng góp cho cảnh hoặc cho góc nhìn của nhân vật trung tâm; tránh cameo chỉ để điểm danh.
+- Giữ đúng tính cách, giọng nói, kiến thức, quan hệ, năng lực, thương tích và trạng thái sống/chết của nhân vật theo nguyên tác tại thời điểm diễn ra cảnh.
+- Đại hiệp có thể tạo ấn tượng, gây áp lực, giúp người thường nhìn thấy một khía cạnh khác của giang hồ, hoặc tham gia một hành động nhỏ vốn phù hợp với canon.
+- Không để nhân vật nguyên tác giải quyết hộ xung đột trung tâm của nhân vật mới. Không để nhân vật mới làm thay chiến công, lựa chọn hoặc hành động cốt lõi mà nguyên tác đã giao cho nhân vật canon.
+- Không viết lại lời thoại nguyên tác bằng cách sao chép hoặc mô phỏng nguyên văn; hãy sáng tác lời thoại mới phù hợp với tính cách và hoàn cảnh.
 
 ## Hội thoại — tham khảo tinh thần truyện Kim Dung
 - Lấy hội thoại trong truyện Kim Dung làm tham chiếu về **nghệ thuật đối thoại**, không sao chép câu chữ, đoạn thoại, cách diễn đạt đặc trưng hoặc tái tạo nguyên văn một tác phẩm cụ thể.
@@ -53,13 +61,12 @@
 - Địa hình, thương tích, mệt mỏi, vũ khí và tâm lý đều ảnh hưởng kết quả.
 - Môn phái và thế lực không hoàn toàn tốt/xấu; sai phạm của cá nhân không đại diện mặc định cho toàn bộ tổ chức.
 
-## Quy cách bản thảo
-- Mỗi chương là một tệp Markdown riêng: `02-novel/volume-XX/chapter-YY.md`.
-- Dòng đầu là tiêu đề chương dạng `# Chương YY — Tên chương`.
-- Mục tiêu 3.000–4.500 từ tiếng Việt/chương.
-- Không ghi đè chương đã có nếu không được yêu cầu sửa.
-- Sau mỗi chương/lô viết, cập nhật nhân vật, thời gian, địa điểm, vật chứng, thương tích, tiền bạc, món nợ, thông tin đã biết và hệ quả vào continuity Thiên II; cập nhật unresolved khi phát sinh hoặc giải quyết đầu mối.
-- Commit bản thảo và continuity/unresolved tương ứng trực tiếp lên `main`; xác minh commit SHA và nội dung sau commit. Không tuyên bố đã lưu nếu GitHub chưa xác nhận.
+## Quy cách bản thảo và lưu trữ
+- Mỗi chương quyển chính là một tệp Markdown riêng theo cấu trúc `02-novel/volume-XX/chapter-YY.md`.
+- Ngoại truyện độc lập có thể lưu trong thư mục riêng, không đặt nhầm vào thư mục bản thảo của một quyển chính.
+- Không ghi đè chương hoặc tài liệu đã có nếu không được yêu cầu sửa.
+- Sau mỗi chương/lô viết, cập nhật nhân vật, thời gian, địa điểm, vật chứng, thương tích, tiền bạc, món nợ, thông tin đã biết và hệ quả vào continuity của đúng phạm vi; cập nhật unresolved khi phát sinh hoặc giải quyết đầu mối.
+- Commit nội dung trực tiếp lên `main` khi được yêu cầu và xác minh commit SHA cùng nội dung sau commit.
 
 ## Nhịp làm việc tự động
 Mỗi nhiệm vụ tự động tuân theo phạm vi và giới hạn riêng được ghi trong cấu hình nhiệm vụ đó. Không áp dụng lịch của automation này cho AI hoặc nhiệm vụ khác. Trước mỗi phiên phải tải/đọc tài liệu chuẩn mới nhất từ repository.
