@@ -38,7 +38,7 @@ Lão Lưu sững người, cúi xuống xoay con dao qua lại trước ngọn �
 
 "Ấy chết... khách quan nói nhỏ thôi. Đồ sắt cũ người ta bán rong ngoài chợ, tôi mua về cắt đậu chứ biết đâu kiếm với đao. Nhỡ lính Thu Binh Ty nghe thấy lại khép tôi tội tàng trữ quân khí thì khốn."
 
-"Tôi chỉ nhìn quen mắt thôi," Lục Tri Hành khẽ cười, nụ cười nhạt như khói trà. "Lão yên tâm. Thời này, một lưỡi kiếm đã gãy đem cắt đậu phụ, kể ra còn hữu ích hơn nằm trong kho chờ rỉ sét."
+"Tôi chỉ nhìn quen mắt thôi," Lục Tri Hành khẽ cười, nụ cười nhạt như khói trà. "Lão yên tâm. Thời này, một lưỡi kiếm đã gãy đem cắt đậu phụ, kể ra còn hữu ích hơn nằm trong kho chờ gỉ sét."
 
 Chàng vừa dứt lời, bên ngoài cửa quán bỗng xuất hiện một bóng người khom lưng lách qua rèm mưa.
 
@@ -64,7 +64,7 @@ Lão khách thở dài một hơi dài, vẻ căng thẳng trên vai chùng xu�
 
 "Tôi là Chu Đức Sơn. Mắt anh bạn trẻ tinh lắm. Đáng tiếc giải nghệ đã sáu năm rồi, giờ chỉ là một ông già đi đòi mấy món nợ cỏn con của người thân ngoài Đồng Quan để mua thuốc cho con dâu sắp sinh. Chuyến này... có lẽ cũng chẳng còn giữ nổi khúc sắt cũ này nữa đâu."
 
-Chu Đức Sơn vỗ nhẹ lên bọc vải bên hông. "Anh bạn nhìn xem, từ Phượng Tường tới đây qua bốn trạm kiểm soát, trạm nào cũng chăng lưới gỗ, dựng cờ trắng thêu chữ Thu. Bao nhiêu năm hộ hàng qua bao nhiêu hẻm núi cướp bóc, tôi chưa từng để mất một lá tiêu. Ấy thế mà hôm nay chỉ vì sợ mất đầu mà phải giấu thanh đao cha mình để lại như giấu đồ ăn trộm."
+Chu Đức Sơn vỗ nhẹ lên bọc vải bên hông. "Anh bạn nhìn xem, từ Phượng Tường tới đây qua bốn trạm kiểm soát, trạm nào cũng chăng lưới gỗ, dựng cờ xanh viền đen thêu chữ Thu. Bao nhiêu năm hộ hàng qua bao nhiêu hẻm núi cướp bóc, tôi chưa từng để mất một lá tiêu. Ấy thế mà hôm nay chỉ vì sợ mất đầu mà phải giấu thanh đao cha mình để lại như giấu đồ ăn trộm."
 
 "Lão tiêu sư không ngại, cho tại hạ xem qua một chút được chăng?" Lục Tri Hành nhẹ giọng hỏi.
 
@@ -114,7 +114,7 @@ Gã thợ rèn câm điếc chẳng hề nghe thấy tiếng quát "đứng lạ
 
 Một tiếng *kịch* trầm đục vang lên. Lưỡi đao khựng cứng giữa không trung.
 
-Mã Trường An biến sắc, gồng cả hai cánh tay vặn mạnh xuống dưới, gân xanh nổi đầy trên mu bàn tay. Thế nhưng lưỡi thép vẫn bất động như bị kẹp chặt trong chiếc ê-tô gang nặng trăm cân.
+Mã Trường An biến sắc, gồng cả hai cánh tay vặn mạnh xuống dưới, gân xanh nổi đầy trên mu bàn tay. Thế nhưng lưỡi thép vẫn bất động như bị kẹp chặt trong chiếc kìm sắt nặng trăm cân.
 
 "Thằng câm nào đây? Kháng lệnh quan gia à?" Mã Trường An rít lên qua kẽ răng, lập tức lùi lại nửa bước quát lớn: "Nạp thuốc! Bắn cảnh cáo!"
 
@@ -236,7 +236,7 @@ Tảng sáng hôm sau, sương mù phủ trắng cả sườn núi Hoa Sơn.
 
 Lục Tri Hành và A Thiết dùng chính chiếc cuốc gãy trong kho cùng chiếc búa sắt nặng đào một huyệt mộ sâu dưới gốc cây thông già ngay sau lò rèn. Không có kinh kệ, không có vòng hoa tang, hai người chỉ đặt mảnh ván gỗ thông cũ khắc vội năm chữ nhỏ *“Hoa Sơn Tống Huyền Chân”* cùng nửa thanh liễu diệp đao gãy mà Lục Tri Hành nhặt được bên quán trà làm lễ vật tiễn biệt.
 
-Mãi đến khi mặt trời lên quá ngọn thông, soi xuyên qua lớp lá ướt rượt, Lục Tri Hành mới chậm rãi mở trang lót đầu tiên của cuốn **Vô Tự Phổ**. Chàng lấy mẩu than nguội nhỏ ở rìa bếp, bằng ba ngón tay trái tuy hơi run nhưng ngay ngắn, chép lên trang giấy trắng dòng chữ đầu tiên:
+Mãi đến khi mặt trời lên quá ngọn thông, soi xuyên qua lớp lá ướt rượt, Lục Tri Hành mới chậm rãi mở trang lót đầu tiên của cuốn **Vô Tự Phổ**. Chàng lấy mẩu than nguội nhỏ ở rìa bếp, bằng ba ngón tay còn lành lặn của bàn tay phải tuy hơi run vì vết roi nơi vai nhưng vẫn ngay ngắn, chép lên trang giấy trắng dòng chữ đầu tiên:
 
 *Năm Khang Hy thứ năm mươi, mùa thu tháng Chín, chân núi Hoa Sơn. Tống sư thúc giao lại phổ trắng. Người ghi: Lục Tri Hành. Đồng hành: A Thiết.*
 
@@ -248,6 +248,6 @@ Lục Tri Hành hít một hơi sâu cái không khí lạnh sạch sau cơn mư
 
 "Ừ. Đi về phía Đông."
 
-Chàng không biết trước mặt mình còn bao nhiêu trạm gác chữ Thu, bao nhiêu họng điểu thương đang chực sẵn, cũng chẳng biết thống lĩnh **Nạp Lan Kiệt** rốt cuộc là hạng người ra sao. Chàng chỉ biết nơi đầu tiên hai người phải tới là **Khai Phong** – nơi gió mùa đông từ mặt sông Hoàng Hà sắp thổi qua những manh chiếu rách của Cái Bang, và nơi một cây gậy trúc xanh vẫn đang nằm lặng lẽ giữa bần hàn để chờ người giữ nghĩa.
+Chàng chưa biết trước mặt mình còn bao nhiêu trạm gác chữ Thu, bao nhiêu họng điểu thương đang chực sẵn, cũng chẳng biết thống lĩnh **Nạp Lan Kiệt** rốt cuộc là hạng người ra sao. Chàng chỉ biết con đường đá trước mắt đang dẫn về phủ thành **Khai Phong** — nơi gió mùa đông từ mặt sông Hoàng Hà sắp thổi qua những manh chiếu rách của Cái Bang cũ, và nơi một cây gậy trúc xanh vẫn nằm lặng lẽ giữa bần hàn chờ người giữ nghĩa.
 
 Hai bóng người – một cao gầy mặc áo vải chàm bạc màu, một vai rộng lấm lem tro than – chậm rãi bước xuống dốc núi phủ đầy lá thông rụng. Sương sớm tan dần, để lộ phía sau lưng họ dãy vách đá xám sừng sững của Hoa Sơn chìm vào im lặng.
