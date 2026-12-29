@@ -16,6 +16,7 @@ Bộ tiểu thuyết võ hiệp lấy bối cảnh rộng của Thần Điêu Ta
 - `01-outlines/thien-ii-volume-06-10-outline.md`: đề cương Thiên II, Quyển 6–10.
 - `01-outlines/tuong-duong-seven-lives-outline.md`: đề cương tuyển tập ngoại truyện Bảy Đời Người Dưới Thành Tương Dương.
 - `01-outlines/luc-phai-ky-outline.md`: đề cương tuyển tập ngoại truyện Lục Phái Ký.
+- `03-continuity/prequels/README.md`: chỉ mục bản thảo và continuity của ba tuyển tập ngoại truyện.
 - `03-continuity/continuity-log.md`: chỉ mục continuity theo từng phạm vi.
 - `03-continuity/unresolved-details.md`: chỉ mục unresolved details theo từng phạm vi.
 
@@ -24,7 +25,9 @@ Bộ tiểu thuyết võ hiệp lấy bối cảnh rộng của Thần Điêu Ta
 - `00-world-bible/`: bối cảnh, lịch sử, võ học, thế lực, quy tắc.
 - `01-outlines/`: đề cương toàn bộ bộ truyện, từng quyển/Thiên và ngoại truyện.
 - `02-novel/volume-XX/`: bản thảo từng chương của các quyển chính, định dạng Markdown.
+- `02-novel/prequels/<slug>/`: bản thảo chương của từng tuyển tập ngoại truyện, tách riêng theo slug.
 - `03-continuity/`: continuity và unresolved details được tách theo từng phạm vi sáng tác.
+- `03-continuity/prequels/`: continuity/unresolved riêng cho từng tuyển tập ngoại truyện; không dùng chung tệp chi tiết.
 
 ## Phân công và phạm vi viết
 
@@ -37,7 +40,7 @@ Repository có thể được nhiều AI/tác giả sử dụng song song. Phạ
 
 ## Quy trình viết
 
-Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhánh `main` của README, AGENTS, toàn bộ World Bible và writing rules, đề cương đúng phạm vi, continuity/unresolved liên quan và các chương đã tồn tại trong phạm vi đang viết. Không dựa riêng vào trí nhớ hội thoại. Chỉ viết chương chưa có, đúng thứ tự; cập nhật continuity/unresolved của đúng phạm vi. Không ghi đè chương đã có nếu chưa có yêu cầu sửa cụ thể. Commit các thay đổi thuộc phạm vi được giao trực tiếp lên `main` và xác minh sau commit.
+Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhánh `main` của README, AGENTS, toàn bộ World Bible và writing rules, đề cương đúng phạm vi, continuity/unresolved liên quan và các chương đã tồn tại trong phạm vi đang viết. Với ngoại truyện, phải dùng đúng slug trong `03-continuity/prequels/README.md` và đường dẫn `02-novel/prequels/<slug>/`. Không dựa riêng vào trí nhớ hội thoại. Chỉ viết chương chưa có, đúng thứ tự; cập nhật continuity/unresolved của đúng phạm vi. Không ghi đè chương đã có nếu chưa có yêu cầu sửa cụ thể. Commit các thay đổi thuộc phạm vi được giao trực tiếp lên `main` và xác minh sau commit.
 
 ## Quy mô dự kiến
 

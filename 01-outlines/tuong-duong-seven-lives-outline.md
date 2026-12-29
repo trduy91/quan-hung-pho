@@ -3,7 +3,7 @@
 
 > **Trạng thái:** Đã qua rà soát canon Kim Dung — **đã tách rõ khoảng lệch gần 20 năm của tuyến Vương Thập Tam** và bổ sung lưu ý về tuyến Mông Kha / Hốt Tất Liệt. Chưa phải canon bản thảo.
 >
-> **Phạm vi & lưu trữ:** Tuyển tập ngoại truyện độc lập, không thuộc Thiên I–IV và không nằm trong 20 quyển chính. Thư mục đề xuất: `02-novel/spinoffs/tuong-duong/` và continuity riêng tại `03-continuity/tuong-duong-continuity.md`. Nguyên tác Kim Dung là chuẩn canon cao nhất; lịch sử thực tế chỉ là tư liệu tham khảo.
+> **Phạm vi & lưu trữ:** Tuyển tập ngoại truyện độc lập, không thuộc Thiên I–IV và không nằm trong 20 quyển chính. Thư mục đề xuất: `02-novel/prequels/tuong-duong/` và continuity riêng tại `03-continuity/prequels/tuong-duong-continuity.md`. Nguyên tác Kim Dung là chuẩn canon cao nhất; lịch sử thực tế chỉ là tư liệu tham khảo.
 
 ## 1. Định hướng chung
 

@@ -20,7 +20,10 @@ Nếu hai tài liệu cùng cấp mâu thuẫn, không tự chọn tùy tiện: 
 
 ## 3. Ranh giới giữa các AI
 - Tài liệu dùng chung: world bible, quy tắc sáng tác và series outline. Chỉ sửa khi thay đổi áp dụng cho toàn bộ dự án và được người dùng cho phép.
-- Tài liệu riêng: outline, bản thảo, continuity và unresolved details theo từng Thiên/Quyển. Chỉ cập nhật phần thuộc phạm vi được giao.
+- Tài liệu riêng: outline, bản thảo, continuity và unresolved details theo từng Thiên/Quyển/tuyển tập. Chỉ cập nhật phần thuộc phạm vi được giao.
+- Ngoại truyện có namespace độc lập, không nằm trong volume-XX/: bản thảo dùng 02-novel/prequels/<slug>/chapter-YY.md; continuity dùng 03-continuity/prequels/<slug>-continuity.md; unresolved dùng 03-continuity/prequels/<slug>-unresolved.md. Danh mục slug và số chương xem 03-continuity/prequels/README.md.
+- Ba slug hiện được khóa: that-quai-tien-truyen (14 chương), tuong-duong (14 chương), luc-phai-ky (25 chương). Không tự đổi slug hoặc nhập các tuyển tập vào thư mục quyển chính.
+- Chỉ mục 03-continuity/continuity-log.md và 03-continuity/unresolved-details.md là cổng tra cứu; chi tiết từng tuyển tập phải ghi ở đúng cặp tệp trong 03-continuity/prequels/.
 - AI viết Quyển 1 không tự ý sửa continuity của Thiên II; AI viết Thiên II không tự ý sửa continuity Quyển 1.
 - Không đưa nhân vật, sự kiện, vật chứng, bí mật hoặc unresolved của một Quyển sang Quyển khác nếu chưa có căn cứ canon.
 - Không dùng một continuity log chung làm nơi ghi chép chi tiết của nhiều nhóm sáng tác. Dùng các tệp riêng theo phạm vi; tệp tổng chỉ làm chỉ mục và chứa quy tắc canon chung.

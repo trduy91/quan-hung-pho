@@ -13,7 +13,7 @@
 - **Nhân vật mục tiêu:** Kha Trấn Ác, Chu Thông, Hàn Bảo Câu, Nam Hi Nhân, Trương A Sinh, Toàn Kim Phát, Hàn Tiểu Oanh.
 - **Cấu trúc:** Mỗi người một ngoại truyện độc lập, dự kiến 2 chương/truyện; tổng 14 chương.
 - **Độ dài:** Mỗi truyện khoảng 6.000–9.000 từ; đây là ngoại truyện ngắn, không áp dụng máy móc quy mô 10 chương của quyển chính.
-- **Thư mục lưu trữ đề xuất:** `02-novel/spinoffs/that-quai-tien-truyen/` và continuity riêng tại `03-continuity/that-quai-continuity.md`.
+- **Thư mục lưu trữ đề xuất:** `02-novel/prequels/that-quai-tien-truyen/` và continuity riêng tại `03-continuity/prequels/that-quai-tien-truyen-continuity.md`.
 - **Thời gian:** Toàn bộ diễn ra **trước cuộc gặp Giang Nam thất quái với Khưu Xử Cơ tại Gia Hưng (Túy Tiên Lâu)**. Không kể lại cuộc gặp ấy và không lấy nó làm cao trào của bất kỳ truyện nào.
 - **Liên kết:** Có thể thoáng nhắc **địa danh Gia Hưng**, bến đò, chợ cá, quán trà hoặc lời đồn dân gian; không bắt buộc cả bảy cùng xuất hiện. Không dựng âm mưu chung, bảo vật chung hay kẻ thù bí mật chi phối cả bảy.
 - **Tinh thần *Thất Quái* (cốt lõi Kim Dung):** Đừng viết họ như bảy người hiền lành thời hiện đại. Cái duyên bất tử của *Giang Nam Thất Quái* nằm ở chữ **“Quái”** — kẻ nóng nảy, kẻ hẹp hòi, kẻ khoác lác, kẻ si tiền, kẻ cộc lốc — **tật xấu rành rành nhưng hễ chạm tới nghĩa khí thì không bao giờ tính toán thiệt hơn**. Hãy để mỗi truyện lộ rõ *một tật xấu đặc trưng* song song với *một nét nghĩa riêng*.

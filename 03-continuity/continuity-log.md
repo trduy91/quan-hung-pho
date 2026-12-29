@@ -17,6 +17,14 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - Đề cương: 01-outlines/thien-ii-volume-06-10-outline.md
 - Bản thảo: các thư mục 02-novel/volume-06/ đến 02-novel/volume-10/
 
+## Các tuyển tập ngoại truyện
+
+Chi tiết continuity và unresolved được tách theo từng tuyển tập trong 03-continuity/prequels/; xem 03-continuity/prequels/README.md để biết slug, đề cương, đường dẫn bản thảo và số chương dự kiến.
+
+- Thất Quái Tiền Truyện — Bảy Con Đường Giang Hồ: that-quai-tien-truyen (14 chương).
+- Bảy Đời Người Dưới Thành Tương Dương: tuong-duong (14 chương).
+- Lục Phái Ký: luc-phai-ky (25 chương).
+
 ## Quy tắc cập nhật
 - Chỉ cập nhật tệp continuity của phạm vi đang được giao.
 - Ghi nhận sự kiện thực tế trong bản thảo; không biến dự định đề cương thành sự kiện đã xảy ra.

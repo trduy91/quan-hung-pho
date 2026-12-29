@@ -9,6 +9,10 @@ Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. 
 ## Thiên II — Quyển 6–10
 - 03-continuity/thien-ii-unresolved.md
 
+## Các tuyển tập ngoại truyện
+
+Mỗi tuyển tập có unresolved riêng trong 03-continuity/prequels/; tra slug và đường dẫn tại 03-continuity/prequels/README.md. Không đưa unresolved của ngoại truyện vào danh sách Thiên/Quyển chính.
+
 ## Quy tắc xử lý
 - Không coi unresolved của phạm vi khác là chỉ thị phải xử lý trong chương hiện tại.
 - Không tự biến giả thuyết, lời đồn hoặc đầu mối thành sự thật đã xác lập.
