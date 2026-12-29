@@ -12,6 +12,7 @@
 5. **Sức khỏe Tống Viễn:** đã được giải cứu, cổ tay và chân trái còn cần nghỉ ngơi; chưa có kết luận hồi phục hoàn toàn. Ông dự định tiếp tục viết thư khi tay đỡ đau.
 6. **Sức khỏe Trần đại nương:** sau ba ngày sưng giảm nhưng vai trái vẫn đau, chưa giơ cao được; cần tiếp tục đỡ tay, tránh xách nặng và có người phụ giúp quầy bánh. Không coi bà đã khỏi hẳn.
 7. **Lục Tiểu Lục sau khi rời Chung Nam:** đã đi về phía nam với số bạc còn lại sau khi trả tiền phòng và mua vài vật dụng. Ước mơ mở quán ăn vẫn còn; không xác lập địa điểm hay thời điểm mở quán.
+8. **Con trai Trần đại nương:** từng đi làm phu ở phương bắc; sau hai lần tin tức thưa dần thì bặt vô âm tín. Quyển 1 không xác định tung tích hay số phận của anh ta. Đây là hoàn cảnh gia đình nền, không phải nhiệm vụ tự động mở thêm chương.
 
 ## Những điểm đã được giải quyết trong bản thảo
 - **Mẩu giấy “Bảy. / Lò gạch cũ. / Gạch có dấu ba chấm.”** được giải mã bằng đối chiếu lời Trần đại nương và quan sát thực địa: bảy là khoang lò thứ bảy; dấu ba chấm là dấu nhóm thợ. Sổ được giấu sau viên gạch có dấu ba chấm phát tiếng rỗng trong hốc tường gần khoang ấy.
