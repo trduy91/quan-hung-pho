@@ -106,23 +106,7 @@ Hắn định ném cả túi vào giếng cạn, nhưng nghĩ lại. Cuốn sổ
 
 Hắn cân túi trong tay. Một cuốn sổ cũ, một phong thư, vài tờ giấy. Nếu đem đến tiệm giấy vụn, có lẽ được vài đồng. Nếu đem đến người biết chữ, có thể biết chúng có giá trị gì. Nhưng hắn không muốn để người khác biết mình vừa lấy được thứ này. Một khi tin đồn lan ra, hắn sẽ phải chia phần cho những kẻ có dao nhanh hơn tay hắn.
 
-Hắn nhét túi vào trong áo, định rời khỏi sân bằng cửa sau. Đúng lúc ấy, một bóng người xuất hiện ở đầu ngõ. Chạy là tự nhận mình có tội. Hắn đi chậm qua quầy bánh, dừng lại hỏi giá một cái bánh hấp, chê đắt, rồi đi tiếp. Đến cuối con ngõ, hắn mới rẽ vào khoảng sân bỏ hoang cạnh tiệm nhuộm.
-
-Hắn lấy túi ra.
-
-Túi nặng hơn hắn tưởng. Không có tiếng tiền. Không có mùi thuốc. Hắn mở miệng túi, nhìn thấy một cuốn sổ bìa vải, một phong thư gấp tư và mấy tờ giấy buộc bằng sợi chỉ gai.
-
-Lục Tiểu Lục cau mày.
-
-“Đạo sĩ bây giờ cũng mang sổ sách?”
-
-Hắn lật cuốn sổ. Bên trong toàn những hàng chữ nhỏ, tên người, số tiền, ngày tháng. Chữ viết gọn và đều. Hắn không đọc kỹ, chỉ nhìn thấy vài con số lớn. Có một trang ghi tiền gạo, tiền thuốc, tiền sửa mái. Trang khác có dấu mực đỏ. Hắn không hiểu.
-
-Hắn mở phong thư. Trên mặt ngoài không ghi người nhận, chỉ có hai chữ “Kính trình”. Hắn không bóc thư. Hắn không biết chữ nhiều, nhưng biết thư chưa gửi thường mang lại phiền phức. Nếu thư có tiền, người ta đã nhét tiền vào chứ không viết thư.
-
-Hắn định ném cả túi vào giếng cạn, nhưng nghĩ lại. Cuốn sổ có thể bán giấy. Bìa vải còn tốt. Sợi chỉ gai cũng có người mua. Hắn đang cần tiền, không thể khinh thường bất cứ thứ gì có thể đổi thành tiền.
-
-Vừa nghĩ đến tiền, hắn nghe tiếng người nói phía sau.
+Hắn nhét túi vào trong áo, vừa định rời khỏi sân thì nghe tiếng người nói phía sau.
 
 “Huynh đài.”
 
