@@ -74,7 +74,7 @@ Túi nhẹ hơn.
 
 Hắn mở ra.
 
-Cuốn sổ bìa vải vẫn còn, nhưng mỏng hơn. Hắn lật qua vài trang. Có những trang bị xé mất, mép giấy còn mới. Không, không phải vài trang. Cả phần giữa cuốn sổ đã bị rút ra, chỉ còn bìa và mấy tờ đầu cuối dính lại.
+Cuốn sổ bìa vải vẫn còn, nhưng khi mở ra, hắn mới hiểu thứ mình sờ thấy trong đêm chỉ là cái bìa. Phần ruột ghi chép đã bị rút khỏi gáy; chỉ còn vài tờ đầu cuối dính lại, mép chỉ bị cắt gọn. Kẻ lấy nó không cần mang cả túi, chỉ cần rút đúng thứ mình muốn.
 
 Hắn lật nhanh hơn. Những trang ghi tiền quyên góp, chi tiêu, tên người nhận đã biến mất. Hắn sờ xuống đáy túi. Phong thư còn. Mấy tờ giấy buộc chỉ còn. Nhưng cuốn sổ không còn nguyên.
 
