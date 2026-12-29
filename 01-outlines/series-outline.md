@@ -11,6 +11,8 @@ Thời Thần Điêu/Nam Tống; các câu chuyện ở vùng chân núi, thị 
 4. **Bà Chủ Quán Trọ** — góa phụ điều hành quán trọ, biết quá nhiều bí mật của khách qua đường.
 5. **Kẻ Bị Trục Xuất** — đệ tử bị đuổi khỏi môn phái tìm cách sống ngoài danh phận cũ.
 
+Đề cương phát triển chi tiết năm quyển: `01-outlines/thien-i-volume-01-05-outline.md`. Ngoại truyện Giang Nam thất quái: `01-outlines/thien-i-seven-freaks-prequels-outline.md`. Ngoại truyện có thể được đặt xen theo thứ tự đọc; thời gian câu chuyện vẫn phải tuân thủ mốc riêng ghi trong tài liệu.
+
 ## Thiên II — Quần hùng
 Cuối Nam Tống và thời chuyển giao sang Nguyên; quyền lực thay đổi, những người bình thường chịu hậu quả.
 
