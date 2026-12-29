@@ -34,8 +34,8 @@
 
 ### Nhân vật phụ nổi bật theo chặng
 - **Chương 1 (Hoa Sơn):** Lão Lưu (chủ quán trà), Chu Đức Sơn (cựu tiêu sư Trấn Viễn tiêu cục), Mã Trường An (bách hộ Thu Binh Ty), Tống Huyền Chân (người giữ kho khí cụ cuối cùng của Hoa Sơn).
-- **Chương 2 (Khai Phong):** Lão ăn mày mù một mắt giữ Đả Cẩu Bổng bảo vệ đám trẻ mồ côi.
-- **Chương 3 (Võ Đang):** Vị chưởng môn Võ Đang tuổi xế chiều đối đáp mềm dẻo với sứ giả Thu Binh Ty.
+- **Chương 2 (Khai Phong):** Trần lão tứ (lão ăn mày chột mắt giữ Đả Cẩu Bổng), Tiểu Thạch (chú bé canh bếp giữ lửa).
+- **Chương 3 (Võ Đang):** Thanh Hư đạo trưởng (chưởng môn tuổi ngoài 70), Minh Viễn (đệ tử trẻ nóng nảy), Chu Bỉnh Nghĩa (phái viên văn thư Thu Binh Ty).
 - **Chương 4 (Tuyệt Tình Cốc):** Cặp hậu nhân già bị ngăn cách bởi mối hiểu lầm truyền đời.
 - **Chương 5 (Tuyền Châu):** Hai nhánh gia tộc cựu thù quanh miếu Thiên Hậu.
 - **Chương 7 (Trường Bạch):** Người thợ săn lặng lẽ giữ thanh Lãnh Nguyệt Bảo Đao của Hồ gia.
