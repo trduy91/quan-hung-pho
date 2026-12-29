@@ -52,7 +52,7 @@ Thằng bé canh bếp thở phào, rụt rè vỗ nhẹ lên đầu con chó m�
 
 "Vẫn còn đi lại được, Tiểu Thạch à," ông lão cười móm mém, ho khẽ hai tiếng rồi khom lưng đỡ một bà cụ vừa bị xô ngã dậy. "Mau múc cháo đi, trời lạnh thế này để nguội là đám nhỏ lại đau bụng đấy."
 
-Lục Tri Hành đứng yên dưới mái hiên một lát, đoạn mới chắp bàn tay trái vái nhẹ. "Tại hạ họ Lục, đường xa ghé qua trú tuyết. Thấy lão bá ra tay gọn ghẽ, đường gậy vừa rồi tuy không dùng nhiều lực nhưng rõ ràng có bóng dáng của **Bát Cương** giữ chân. Chẳng hay lão bá còn nhận người cũ chốn giang hồ chăng?"
+Lục Tri Hành đứng yên dưới mái hiên một lát, đoạn mới chắp bàn tay trái vái nhẹ. "Tại hạ họ Lục, đường xa ghé qua trú tuyết. Thấy lão bá ra tay gọn ghẽ, đường gậy vừa rồi tuy không dùng nhiều lực nhưng rõ ràng giữ trọn phép dẫn lực mượn thế của **Đả Cẩu Bổng Pháp**. Chẳng hay lão bá còn nhận người cũ chốn giang hồ chăng?"
 
 Trần lão tứ dừng tay lại, con mắt lành nheo nhẹ nhìn lên khuôn mặt Lục Tri Hành, rồi liếc xuống ống tay áo phải buông nhẹ bên sườn chàng.
 
@@ -64,13 +64,13 @@ Lục Tri Hành không từ chối. Chàng cùng A Thiết ngồi xuống mép b
 
 Trần lão tứ đặt gáo cháo xuống đầu gối, bàn tay khô gầy vuốt nhẹ qua ba vòng dây đồng đỏ quấn quanh vết nứt trên thân trúc. Im lặng chừng năm nhịp thở, lão mới khẽ cười.
 
-"Ngày trẻ tôi từng nghe sư phụ cũ kể lại: Cái Bang ngày trước gọi nó là **Đả Cẩu Bổng**. Cậu thử sờ thử xem – nó chẳng cứng bằng thép trăm luyện, càng chẳng chém đứt nổi lá giáp đồng. Người ta sợ cây gậy này, không phải vì chất trúc hiếm có ở núi nào."
+"Ngày trẻ tôi từng nghe sư phụ cũ kể lại: Cái Bang ngày trước gọi nó là **Đả Cẩu Bổng**. Cậu sờ thử xem — nó chẳng cứng bằng thép trăm luyện, càng chẳng chém đứt nổi lá giáp đồng. Người ta sợ cây gậy này, không phải vì chất trúc hiếm có ở núi nào."
 
 Lão dừng lại, ngước mắt nhìn đám trẻ con đang chia nhau từng mẩu bánh cũ quanh bếp lửa. "Thứ khiến cả thiên hạ từng kính nể, là vì bất cứ ai nắm cây gậy này đều phải nhớ một điều: có bát cháo loãng thì người già và trẻ nhỏ ăn trước. Có gió tuyết thì đứng phía trước che gió. Đến khi sức tàn rồi, không giữ nổi đao kiếm nữa, thì vẫn phải truyền lại một khúc trúc cho người kế tiếp."
 
 "Thế còn bây giờ?" Lục Tri Hành khẽ hỏi.
 
-"Bây giờ người ta mang súng điểu thương với pháo sắt đi ngang đường cái mỗi ngày," Trần lão tứ thở dài. "Chẳng ai còn gọi chúng tôi là đại bang nữa. Đám trẻ này lớn lên cũng chẳng biết đả cẩu bổng pháp là cái gì. Miễn sao mùa đông năm nay không có đứa nào chết rét ngoài bờ đê Hoàng Hà, thế là cây gậy này còn giữ được nghĩa."
+"Bây giờ người ta mang súng điểu thương với pháo sắt đi ngang đường cái mỗi ngày," Trần lão tứ thở dài. "Chẳng ai còn gọi chúng tôi là đại bang nữa. Đám trẻ này lớn lên cũng chẳng biết **Đả Cẩu Bổng Pháp** là cái gì. Miễn sao mùa đông năm nay không có đứa nào chết rét ngoài bờ đê Hoàng Hà, thế là cây gậy này còn giữ được nghĩa."
 
 Lục Tri Hành nghe xong lặng đi hồi lâu. Khi ngẩng đầu nhìn sang, chàng thấy A Thiết đã lặng lẽ đứng dậy, nhặt chiếc búa hắc thiết bước ra mép bờ sông phía sau miếu.
 
@@ -126,7 +126,7 @@ Trần lão tứ vẫn ngồi yên bên bậc cửa, lắng nghe tiếng gió r�
 
 "Ngược dòng Hán Thủy mùa xuân năm nay sương dày lắm đấy. Đã đi đến đó, đừng mang tâm khí muốn đấu thép với quan binh." Trần lão tứ xoay nhẹ cây gậy trúc xanh đặt ngang đầu gối. "Có những thứ chỉ giữ được khi mình không cố giơ cao nó lên."
 
-Lục Tri Hành cúi đầu ghi nhớ từng lời. Đêm khuya hôm ấy, nhân lúc ngọn đèn dầu trong miếu còn hắt chút ánh sáng leo lét, chàng cẩn thận mở ba lớp vải dầu, lật sang trang trắng thứ hai của cuốn **Vô Tự Phổ**, cầm mẩu than nguội viết bằng tay trái:
+Lục Tri Hành cúi đầu ghi nhớ từng lời. Đêm khuya hôm ấy, nhân lúc ngọn đèn dầu trong miếu còn hắt chút ánh sáng leo lét, chàng cẩn thận mở ba lớp vải dầu, lật sang trang trắng thứ hai của cuốn **Vô Tự Phổ**, kẹp mẩu than nguội giữa ba ngón tay còn lành lặn của bàn tay phải viết:
 
 *Mùa đông năm Khang Hy thứ năm mươi, bến Đông thành Khai Phong. Trúc xanh không chảy thành pháo sắt; thứ giữ cho người nghèo khỏi chết rét chẳng phải lưỡi thép sắc, mà là chữ Nghĩa truyền tay từ kẻ già sang kẻ trẻ. Lục Tri Hành ghi.*
 
