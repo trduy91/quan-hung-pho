@@ -1,150 +1,119 @@
 # Bảy Đời Người Dưới Thành Tương Dương
-## Đề cương tuyển tập ngoại truyện trong thế giới Thần Điêu Hiệp Lữ
+## Đề cương tuyển tập ngoại truyện trong thế giới *Thần Điêu Hiệp Lữ* *(bản rà soát & chau chuốt)*
 
-> **Trạng thái:** Đề cương đã được duyệt ở cấp ý tưởng và cấu trúc; chưa phải canon bản thảo. Các cảnh, ngày tháng và lời thoại có nhân vật nguyên tác phải được đối chiếu nguyên tác trước khi viết.
+> **Trạng thái:** Đã qua rà soát canon Kim Dung — **đã tách rõ khoảng lệch gần 20 năm của tuyến Vương Thập Tam** và bổ sung lưu ý về tuyến Mông Kha / Hốt Tất Liệt. Chưa phải canon bản thảo.
 >
-> **Phạm vi:** Tuyển tập ngoại truyện độc lập, không thuộc Thiên I–IV và không nằm trong chuỗi 20 quyển chính. Bối cảnh thuộc thế giới truyện Kim Dung, trọng tâm là Tương Dương và những người sống quanh thành trong giai đoạn các sự kiện liên quan đến Quách Tương. Nguyên tác Kim Dung là chuẩn cao nhất; lịch sử thực tế chỉ là tư liệu tham khảo.
+> **Phạm vi & lưu trữ:** Tuyển tập ngoại truyện độc lập, không thuộc Thiên I–IV và không nằm trong 20 quyển chính. Thư mục đề xuất: `02-novel/spinoffs/tuong-duong/` và continuity riêng tại `03-continuity/tuong-duong-continuity.md`. Nguyên tác Kim Dung là chuẩn canon cao nhất; lịch sử thực tế chỉ là tư liệu tham khảo.
 
 ## 1. Định hướng chung
 
 - **Tên tuyển tập:** Bảy Đời Người Dưới Thành Tương Dương.
-- **Cấu trúc:** Bảy truyện độc lập, mỗi truyện dự kiến hai chương; tổng cộng 14 chương.
-- **Nhân vật trung tâm:** Những người nhỏ bé ở cả phía Nam Tống, phía Mông Cổ và vùng đứng giữa: người giữ thành, người chuyển thư, người làm thuê, người thông ngôn, người chăm ngựa, người thu dọn thi thể.
-- **Góc nhìn:** Không kể lại trận đánh bằng góc nhìn của đại hiệp. Trọng tâm là công việc, miếng ăn, món nợ, nỗi sợ và lựa chọn của người thường khi lịch sử đi ngang qua.
-- **Đại hiệp nguyên tác:** Có thể xuất hiện trực tiếp đôi lần qua một cảnh ngắn hoặc vài câu thoại khi đúng thời điểm và có lý do tự nhiên. Họ không cần đánh võ; có thể hỏi thăm, dặn dò, trách mắng, trò chuyện hoặc chỉ đi ngang. Mỗi lần xuất hiện phải đúng cá tính và canon, để lại dấu ấn nhưng không chiếm vai trò trung tâm.
-- **Giới hạn:** Nhân vật mới không được thay đại hiệp thực hiện hành động quan trọng, quyết định kết quả chiến sự, cứu hoặc bắt nhân vật canon, hay thay đổi kết cục nguyên tác.
-- **Liên kết:** Các truyện nối nhau bằng không gian, vật dụng, công việc hoặc dư âm của biến cố; không có vụ án, âm mưu, phản diện hay vật báu thống nhất xuyên suốt.
-- **Niên đại:** Không tự gán năm Tây lịch cho những mốc mà nguyên tác không xác định. Khi cần dùng ngày âm lịch, phải giữ đúng thứ tự sự kiện và đối chiếu văn bản gốc.
+- **Cấu trúc:** Bảy truyện độc lập, mỗi truyện dự kiến 2 chương; tổng 14 chương.
+- **Nhân vật trung tâm:** Những người nhỏ bé ở cả phía Nam Tống, phía Mông Cổ và khoảng xám đứng giữa: đệ tử Cái Bang cấp thấp, lính gác cổng thành, người đưa thư, người dắt thú thuê, người thông ngôn, người giữ ngựa và kẻ thu dọn thi thể.
+- **Góc nhìn:** Không kể lại trận chiến bằng tầm nhìn trên cao của đại hiệp. Trọng tâm là chén cơm, nỗi sợ, mệnh lệnh ngắn, món nợ và lựa chọn của người thường khi bánh xe lịch sử nghiến ngang qua.
+- **Sợi chỉ liên kết ngầm (tinh thần Kim Dung, không phải âm mưu):** Không tạo phản diện, vụ án hay bảo vật chung. Chỉ cần để **một chi tiết nhỏ hoặc một lời đồn vô tình** trôi dạt qua các phận người (chẳng hạn một tin đồn sai lệch từ cổng thành lọt sang tai gã thông ngôn, hay mảnh vải cũ / nắm gạo vương lại bên nấm mộ vô danh) — gợi lên sự vô thường của thời loạn mà không ép buộc.
+- **Đại hiệp nguyên tác:** Có thể xuất hiện trực tiếp qua cảnh ngắn hoặc vài câu thoại đúng tính cách, đúng thời điểm, nhưng không giải quyết hộ xung đột của nhân vật mới và không thay đổi kết cục canon.
+- **Niên đại:** Không tự gán năm Tây lịch cho những mốc nguyên tác không ấn định. Luôn ghi rõ **mốc tương đối so với T0**.
 
-## 2. Trục canon và nguyên tắc thời gian
+## 2. Trục canon và đính chính mốc thời gian bắt buộc
 
-Tuyển tập lấy các sự kiện quanh sinh nhật mười sáu tuổi của Quách Tương làm một trục tham chiếu, nhưng không đồng nhất chúng với cuộc vây hãm Tương Dương trong lịch sử thực tế.
+### CẢNH BÁO ĐỎ — Hai giai đoạn cách nhau gần hai thập kỷ!
+Tuyển tập có **hai trục thời gian tách biệt tuyệt đối**, không được gộp chung như thể diễn ra cùng một mùa thu:
 
-- Mốc T0 là ngày 24 tháng Mười âm lịch, sinh nhật mười sáu tuổi của Quách Tương trong *Thần Điêu Hiệp Lữ*. Không gán năm Tây lịch cho T0 nếu không có căn cứ chắc chắn từ nguyên tác.
-- Trước ngày 13/10: Quách Tĩnh mời quần hùng về Tương Dương; Lỗ Hữu Cước và Gia Luật Tề phụ trách tiếp đón.
-- Ngày 13/10: Quách Tĩnh, Hoàng Dung cùng một số bằng hữu dùng tiệc nhỏ; Lỗ Hữu Cước không đến.
-- Ngày 15/10: Anh hùng đại yến dự kiến khai mạc.
-- Trong những ngày tiếp theo: quần hùng bàn việc liên lạc, tập kích hậu quân và hỗ trợ giữ thành.
-- Trước ngày 24/10: Lỗ Hữu Cước bị Hoắc Đô sát hại; Bành trưởng lão đã phản bang và bị Từ Ân giết. Không sử dụng họ như những nhân vật còn hoạt động sau các mốc tử vong này.
-- Ngày 24/10: sinh nhật Quách Tương; Sử gia Ngũ huynh đệ mang quà; Dương Quá cùng quần hùng tập kích quân tiên phong; sau đó diễn ra đại hội Cái Bang bầu bang chủ.
-- Sau biến cố: Quách Tương bị Kim Luân Pháp Vương đưa vào quân doanh Mông Cổ. Nguyên tác phân biệt doanh trại phía nam của Hốt Tất Liệt và phía bắc của Mông Kha; không nhập hai tuyến này làm một.
+- **Mốc Tiền Khúc (`T0 - ~16–20 năm`, *Thần Điêu* hồi 11–12 — Đại Thắng Quan / Lục Gia Trang):**
+  - Thời điểm diễn ra tuyến **Vương Thập Tam** (Truyện 1).
+  - Lúc này **Dương Quá vẫn là chàng thiếu niên cơ hàn lang bạt**, Quách Tương **chưa ra đời**. Đại hội anh hùng tổ chức tại **Lục Gia Trang ở Đại Thắng Quan** (Hà Nam), **KHÔNG phải Tương Dương**.
+- **Mốc Chính Trục (`T0` = ngày 24 tháng Mười âm lịch, *Thần Điêu* hồi 35–39 — Sinh nhật 16 tuổi của Quách Tương tại Tương Dương):**
+  - **Trước 13/10:** Quách Tĩnh, Hoàng Dung gửi thiếp mời quần hùng tụ họp; Lỗ Hữu Cước (bang chủ Cái Bang) và Gia Luật Tề lo tiếp đón.
+  - **Đêm 13/10:** Quách Tĩnh, Hoàng Dung mở tiệc nhỏ cùng bằng hữu; **Lỗ Hữu Cước không tới** (lúc này đã bị **Hoắc Đô / Hà Sư Ngã** ám sát cướp *Đả Cẩu Bổng*, hoặc gặp nạn đúng trước giờ tiệc).
+  - **Ngày 15/10:** Anh hùng đại yến khai mạc.
+  - **Trước 24/10:** Khẳng định **Bành trưởng lão đã phản bang và bị Từ Ân** (*tức Cừu Thiên Nhận đang tu hành cùng Nhất Đăng đại sư*) **đánh chết**. Không dùng Bành trưởng lão hay Lỗ Hữu Cước như nhân vật còn sống sau các mốc tử vong này.
+  - **Ngày 24/10 (`T0`):** Sinh nhật 16 tuổi của Quách Tương. **Sử gia Ngũ huynh đệ** cùng quần hùng dâng lễ; **Dương Quá** tặng ba món đại lễ (tập kích 2.000 quân tiên phong, đốt kho lương/quân khí và lật mặt Hoắc Đô tại đại hội bầu bang chủ Cái Bang).
+  - **Sau T0 (hồi 37–39 — Đại chiến Tương Dương):** **Quách Tương** bị **Kim Luân Pháp Vương** bắt đưa về quân doanh Mông Cổ. **Lưu ý canon bắt buộc:** phải đối chiếu kỹ bản văn hồi 37–39 về sự phân chia giữa **đại quân Mông Kha** (trực tiếp công thành, nơi dựng cao đài bắt trói Quách Tương uy hiếp Quách Tĩnh) và **cánh quân Hốt Tất Liệt** — tuyệt đối không nhập hai tuyến làm một, và không nhầm với lần Quách Tương mới chào đời (hồi 22).
 
-Các điểm phụ cần giữ:
-- Vương Thập Tam là đệ tử hai túi Cái Bang, gặp Dương Quá tại tuyến ải Đại Thắng và đưa chàng đến trang viện. Đây là tuyến tiền đề, không mặc định diễn ra trong mười ngày đại yến.
-- Sử gia Ngũ huynh đệ là nhân vật nguyên tác. Người làm thuê/tùy tùng chăm sóc thú hoặc vận chuyển hành lý trong ngoại truyện là nhân vật sáng tạo, không được giới thiệu như một nhân vật đã có sẵn trong nguyên tác.
-- Lã Văn Đức là An phủ sứ Tương Dương trong tiểu thuyết; không nhầm với Lã Văn Hoán/Lü Wenhuan trong lịch sử.
-- Lịch sử thực tế ghi nhận cuộc vây hãm Tương Dương 1268–1273, nhưng không được lấy mốc ấy để tự động định năm cho T0. Nếu muốn kể một tuyến thuần về cuộc vây hãm lịch sử, phải tách khỏi các sự kiện sinh nhật Quách Tương.
-- Canon tiểu thuyết được ưu tiên hơn dữ liệu lịch sử khi hai nguồn không trùng khớp.
+Các điểm phụ phải khóa:
+- **Lã Văn Đức** là An phủ sứ Tương Dương trong tiểu thuyết Kim Dung (khắc họa rõ tính tham công, sợ trách nhiệm, vừa nể vừa dè chừng Quách Tĩnh) — **không nhầm với Lã Văn Hoán** trong lịch sử.
+- **Sử gia Ngũ huynh đệ** là nhân vật canon; người dắt thú/phụ vận chuyển ở Truyện 4 là nhân vật sáng tạo hoàn toàn.
+- Khi lịch sử thực tế (cuộc vây hãm 1268–1273) lệch với tiểu thuyết, **canon Kim Dung luôn được ưu tiên tuyệt đối**.
 
 ## 3. Bảy ngoại truyện
 
-### 1. Túi Gạo Của Vương Thập Tam
+### 1. Túi Gạo Của Vương Thập Tam *(Tiền khúc — Hơn mười sáu năm trước T0)*
 **Loại nhân vật:** Canon — Vương Thập Tam, đệ tử hai túi Cái Bang.  
-**Thời điểm:** Trước T0, trên tuyến ải Đại Thắng.
+**Bối cảnh & thời điểm:** **Đại Thắng Quan / đường tới Lục Gia Trang** (*Thần Điêu* hồi 11–12), khi **Dương Quá hãy còn là thiếu niên rách rưới** và **Quách Tương chưa chào đời**. *(Cần gắn rõ phụ đề niên đại để tránh độc giả nhầm với các truyện quanh 24/10 ở Tương Dương.)*
 
-Vương Thập Tam nhận việc tiếp đãi một vị khách mà anh chỉ biết là người có lai lịch đặc biệt. Chuyến đi vốn chỉ là một việc nhỏ trong bang: tìm đường, kiếm thức ăn và đưa khách đến đúng nơi. Anh không biết hết thân phận hay mục đích của người mình hộ tống. Khi gặp Dương Quá, sự chênh lệch giữa một đệ tử thấp cấp và một đại hiệp bộc lộ qua cách họ nhìn cùng một con đường.
+Vương Thập Tam chỉ là đệ tử hai túi hiền lành, nhận việc lo cơm nước và dẫn đường cho một thiếu niên áo quần tả tơi. Chàng đệ tử không hề biết người mình nhường nửa túi gạo kia về sau sẽ thành *Thần Điêu Đại Hiệp* lừng lẫy. Sự ấm áp, hào sảng ở tầng đáy Cái Bang được đặt cạnh khí chất ngang tàng, cô độc của Dương Quá thuở cơ hàn.
 
-- **Chương 1 — Người khách qua ải:** Vương Thập Tam xoay xở với đường đi, bữa ăn và những rắc rối nhỏ để hoàn thành việc dẫn đường.
-- **Chương 2 — Túi gạo còn nửa:** Anh đưa Dương Quá đến trang viện theo đúng tuyến sự kiện nguyên tác. Kết thúc ở việc nhỏ của mình, không nhận công hay chiến tích của người khác.
-- **Giới hạn canon:** Không biến Vương Thập Tam thành nhân vật quân sự quan trọng hoặc người quyết định hành trình, chiến công của Dương Quá.
+- **Chương 1 — Người khách qua ải:** Xoay xở giữa đường đi bụi bặm, bữa cơm đạm bạc và sự ngờ vực của người quanh ải Đại Thắng. Dư âm tinh thần Cái Bang nằm ở câu chuyện nhỏ bên bếp lửa.
+- **Chương 2 — Túi gạo còn nửa:** Đưa thiếu niên Dương Quá tới Lục Gia Trang kịp lúc đại hội. Kết thúc bằng một cái vẫy tay nhẹ tênh; hơn mười sáu năm sau, câu chuyện ấy chỉ còn là dư âm của hai kỳ Đại Hội Anh Hùng cách nhau nửa đời người.
+- **Giới hạn canon:** Không biến Vương Thập Tam thành nhân vật quân sự hay người thay đổi quyết định của Dương Quá.
 
 ### 2. Lệnh Bài Của Lã Đại Nhân
-**Loại nhân vật:** Sáng tạo — một lính canh cổng thành.  
-**Thời điểm:** Trước T0; ngày cụ thể chưa khóa.
+**Loại nhân vật:** Sáng tạo — lính canh cổng thành Tương Dương.  
+**Thời điểm:** Trước T0, trong không khí căng thẳng chuẩn bị đại yến tại Tương Dương.
 
-Người lính canh chỉ muốn hết phiên trực yên ổn. Một lần Quách Phù hoặc Hoàng Dung ra vào cổng, lệnh bài của Lã Văn Đức được đưa ra để thông đường. Người lính phải cân nhắc giữa quy củ mình được giao và uy tín của người cầm lệnh. Anh không hiểu hết việc của các đại hiệp, chỉ nhìn thấy cách một vật nhỏ có thể khiến người giữ cổng phải chịu trách nhiệm.
+Người lính canh chỉ mong hết phiên trực yên ổn để về với vợ con. Khi Quách Phù hoặc người phủ Quách Tĩnh xuất trình **lệnh bài của An phủ sứ Lã Văn Đức** để thông cổng, anh bị kẹp giữa *quân quy nghiêm ngặt* và *quyền uy chập chờn của viên quan lớn sợ mất ghế*. Chiều sâu Kim Dung nằm ở **sự tương phản giữa bóng dáng Lã Văn Đức (tham công, hách dịch, sợ trách nhiệm) với tấm lòng vì dân của vợ chồng Quách đại hiệp** nhìn qua đôi mắt người gác cổng.
 
-- **Chương 1 — Người giữ then thành:** Dựng đời sống và nỗi lo của lính canh, cùng quy trình kiểm tra người ra vào.
-- **Chương 2 — Tấm lệnh bài:** Anh chứng kiến lệnh bài được sử dụng và phải giải trình với cấp trên. Cảnh canon chỉ được tái hiện trong giới hạn tương thích, không sửa hành động hay lời nói cốt lõi của nhân vật nguyên tác.
-- **Giới hạn canon:** Lệnh bài là chi tiết nền, không biến thành vật chứng của đại án hoặc chìa khóa quyết định vận mệnh thành.
+- **Chương 1 — Người giữ then thành:** Đời sống thường nhật nơi cửa thành, cách đám lính rỉ tai nhau về triều đình, quan An phủ và vợ chồng Quách đại hiệp.
+- **Chương 2 — Tấm lệnh bài:** Một cảnh thông cổng đầy sức ép khiến người lính phải giải trình trước cấp trên và hiểu rõ phận mình: giữa đại hiệp và quan lớn, kẻ chịu trận cuối cùng vẫn là người lính gác cổng.
+- **Giới hạn canon:** Lệnh bài chỉ là chi tiết nền, không biến thành vật chứng đại án hay chìa khóa mở cổng thành.
 
 ### 3. Bức Thư Chưa Kịp Gửi
-**Loại nhân vật:** Sáng tạo — một đệ tử Cái Bang cấp thấp làm việc chuyển thư và vật dụng.  
-**Thời điểm:** Trước 13/10, khi Lỗ Hữu Cước còn sống.
+**Loại nhân vật:** Sáng tạo — đệ tử Cái Bang cấp thấp chuyên chạy thư.  
+**Thời điểm:** **Sát ngày 13/10** — buổi chiều cuối cùng trước khi Lỗ Hữu Cước vắng mặt tại buổi tiệc nhỏ của Quách Tĩnh, Hoàng Dung.
 
-Nhân vật được giao chuyển một bức thư hoặc gói đồ phục vụ việc tiếp đón quần hùng. Anh không biết toàn bộ nội dung và cũng không được tham gia bàn việc lớn. Khi công việc bị gián đoạn bởi biến cố xảy đến với Lỗ Hữu Cước, bức thư trở thành món nợ chưa hoàn thành. Anh phải quyết định nên giao lại cho người có trách nhiệm hay giữ nó vì sợ mình bị quy lỗi.
+Được giao chuyển một phong thư vụn vặt phục vụ đón khách, gã đệ tử không hay biết bóng đen **Hoắc Đô** (dưới lốt *Hà Sư Ngã*) đang âm thầm rình rập. Đang đi tìm bang chủ giao thư thì **biến cố Lỗ Hữu Cước bị sát hại** nổ ra — bức thư nóng hơi mực bỗng hóa thành món nợ với người đã khuất.
 
-- **Chương 1 — Việc của người đưa thư:** Một nhiệm vụ nhỏ cho thấy cách Cái Bang vận hành ở tầng thấp, với thiếu thốn, phân công và những người chỉ biết một phần sự việc.
-- **Chương 2 — Người nhận không còn ở đó:** Sau khi Lỗ Hữu Cước gặp nạn, nhân vật tìm cách xử lý bức thư mà không hiểu hết biến cố. Có thể gặp Gia Luật Tề trong một tương tác ngắn, đúng vai trò và thời điểm.
-- **Giới hạn canon:** Không dựng quan hệ thân cận với Bành trưởng lão; không thay đổi nội dung thư, kế hoạch của quần hùng hoặc cái chết của Lỗ Hữu Cước.
+- **Chương 1 — Việc của người đưa thư:** Cho thấy tầng thấp Cái Bang vận hành ra sao giữa đói kém, phân công và sự quý mến mộc mạc dành cho lão bang chủ chân chất Lỗ Hữu Cước.
+- **Chương 2 — Người nhận không còn ở đó:** Tin dữ ập tới giữa đêm 13/10; thấp thoáng nghe lời đồn về Bành trưởng lão bị một hòa thượng lạ (*Từ Ân*) hạ sát từ trước. Nhân vật chọn giao lại bức thư cho người có trách nhiệm (có thể thoáng gặp **Gia Luật Tề** đúng vai trò) dù sợ bị nghi ngờ liên lụy.
+- **Giới hạn canon:** Không thay đổi nội dung thư, không dựng quan hệ thân với Bành trưởng lão, không cản được cái chết của Lỗ Hữu Cước.
 
 ### 4. Người Dắt Thú Của Sử Gia
-**Loại nhân vật:** Sáng tạo — người làm thuê chăm sóc thú và phụ vận chuyển hành lý.  
-**Thời điểm:** Ngày 24/10.
+**Loại nhân vật:** Sáng tạo — phu dắt thú và trông hành lý thuê.  
+**Thời điểm:** **Ngày 24/10 (`T0`)**.
 
-Người làm thuê đi theo đoàn Sử gia Ngũ huynh đệ, lo chuyện thức ăn cho thú, dây buộc và hành lý. Anh biết chủ thuê của mình là năm người có võ công, nhưng không hiểu những việc họ sắp tham gia. Khi đoàn người mang quà đến sinh nhật Quách Tương và các biến cố dồn dập xảy ra, anh chỉ cố giữ đàn thú khỏi hoảng loạn và không để đồ đạc thất lạc.
+Gã làm thuê chỉ biết năm vị khách của mình tính khí quái gở, mỗi người một nết (sự khác biệt rõ nét của **Sử gia Ngũ huynh đệ**), lại mang theo đàn mãnh thú hung dữ khó bảo. Giữa lúc Tương Dương náo nhiệt vì sinh nhật Quách Tương rồi rộ tin quân Mông Cổ và Hoắc Đô, gã chẳng bận tâm tới vinh quang — chỉ lo đàn thú đừng hoảng loạn giẫm chết người qua đường và túi hành lý không bị thất lạc.
 
-- **Chương 1 — Năm vị khách và đàn thú:** Dựng công việc hậu cần, tính khí khác nhau của những người thuê và áp lực khi vào thành.
-- **Chương 2 — Món quà không phải của ta:** Đoàn người tham gia sự kiện theo nguyên tác; người làm thuê đứng ở rìa, chứng kiến vài khoảnh khắc nhưng không hiểu hết. Có thể có một câu trao đổi ngắn với một nhân vật canon nếu tự nhiên.
-- **Giới hạn canon:** Không biến người làm thuê thành thành viên thứ sáu của Sử gia Ngũ huynh đệ, không làm thay chiến công hay quyết định của họ và Dương Quá.
+- **Chương 1 — Năm vị khách và đàn thú:** Công việc hậu cần vất vả, mùi thú, dây cương, tiếng càu nhàu và cái nhìn đầy hài hước thực tế của kẻ làm thuê trước năm vị cao thủ kỳ quái.
+- **Chương 2 — Món quà không phải của ta:** Khi biến cố lớn nổ ra, gã đứng ở rìa đám đông chứng kiến khoảnh khắc dâng lễ mà chẳng hiểu trọn ý nghĩa. Kết bằng việc lặng lẽ giữ yên một con thú hoang và quay về lo bữa cơm công nhật.
+- **Giới hạn canon:** Không trở thành người thứ sáu của Sử gia Ngũ huynh đệ, không làm thay chiến công của họ và Dương Quá.
 
 ### 5. Người Dịch Lời Trong Trướng
-**Loại nhân vật:** Sáng tạo — thông ngôn người Hán phục vụ trong doanh trại Mông Cổ.  
-**Thời điểm:** Quanh T0, theo đúng thứ tự sự kiện trong nguyên tác.
+**Loại nhân vật:** Sáng tạo — thông ngôn người Hán làm công trong quân trướng Mông Cổ.  
+**Thời điểm:** Quanh T0 (phải khóa rõ thuộc trướng phía nào khi đối chiếu bản văn hồi 37–38).
 
-Thông ngôn phải chuyển lời giữa những người không cùng ngôn ngữ hoặc không cùng cách diễn đạt. Một câu nói qua nhiều miệng có thể đổi sắc thái, khiến người nghe hiểu khác ý người nói. Nhân vật nhận ra quyền lực của mình nằm ở chỗ lựa chọn từ ngữ, nhưng cũng hiểu mình không có quyền quyết định chiến lược. Anh phải chọn dịch sát lời hay làm mềm một câu nói có thể gây hậu quả cho người cấp dưới.
+Một câu nói dịch sát từng chữ có thể khiến một gã lính quèn bay đầu; nói mềm đi một tấc lại có nguy cơ bị nghi phản bội. Chiều sâu nằm ở **bi kịch lơ lửng của kẻ đứng giữa hai ngôn ngữ**: người Mông Cổ coi thường là tay sai, người Hán khinh ghét là Việt gian, còn bản thân chỉ cố sống sót qua từng ngày gió bụi biên ải.
 
-- **Chương 1 — Một câu qua ba miệng:** Những sai lệch nhỏ trong giao tiếp và nỗi sợ bị quy trách nhiệm.
-- **Chương 2 — Lời nào là lời thật:** Nhân vật phải chịu hậu quả từ một lựa chọn dịch thuật; kết thúc ở phạm vi công việc của mình.
-- **Giới hạn canon:** Không tạo âm mưu bí mật, không làm sai lệch mệnh lệnh chiến lược của Hốt Tất Liệt/Mông Kha, không thay đổi diễn biến chiến sự.
+- **Chương 1 — Một câu qua ba miệng:** Nhịp làm việc ngột ngạt, những sai lệch nhỏ giữa ý gốc và lời dịch làm nổi lên nỗi sợ bị trút giận.
+- **Chương 2 — Lời nào là lời thật:** Một lần cố chọn từ để cứu một mạng người cấp dưới và cái giá phải trả ngay sau đó. Kết thúc lặng lẽ trong đúng phận sự thấp bé của mình.
+- **Giới hạn canon:** Không tạo âm mưu gián điệp, không bóp méo mệnh lệnh chiến lược của Hốt Tất Liệt hay Mông Kha.
 
 ### 6. Một Đêm Không Đốt Đuốc
-**Loại nhân vật:** Sáng tạo — người giữ ngựa kiêm dẫn đường ngắn trong doanh trại Mông Cổ.  
-**Thời điểm:** Sau khi Quách Tương được đưa đến doanh trại phía nam.
+**Loại nhân vật:** Sáng tạo — phu giữ ngựa kiêm dẫn đường trong doanh trại Mông Cổ.  
+**Thời điểm:** **Sau T0**, khi **Quách Tương** bị **Kim Luân Pháp Vương** bắt đưa vào doanh trại Mông Cổ *(phải đối chiếu kỹ hồi 37–39 về việc chuyển tiếp giữa cánh quân Hốt Tất Liệt và đại doanh Mông Kha trước cao đài uy hiếp Quách Tĩnh)*.
 
-Nhân vật được giao giữ ngựa và dẫn một quãng đường trong doanh trại. Anh chứng kiến đoàn người đưa Quách Tương đến nơi, nhưng không biết rõ thân phận hay ý nghĩa của việc ấy. Đêm tối, tiếng vó ngựa và mệnh lệnh ngắn khiến anh hiểu rằng người bị đưa đến có địa vị khác thường. Anh có thể làm một việc tử tế nhỏ, nhưng không thể cứu nàng hay thay đổi hành trình.
+Một đêm lạnh buốt không dám thắp đuốc, tiếng vó ngựa trầm đục và ánh mắt uy nghiêm đến ngạt thở của vị quốc sư Tây Tạng. Gã giữ ngựa chẳng biết cô thiếu nữ bị buộc yên kia là ai — chỉ thấy giữa vòng vây ngàn vạn giáo mác, đôi mắt nàng vẫn sáng lạ thường không hề run sợ.
 
-- **Chương 1 — Người mới trong doanh trại:** Công việc giữ ngựa, quy củ và nỗi lo của người làm thuê giữa một đội quân đông người.
-- **Chương 2 — Đường không có đuốc:** Nhân vật chứng kiến việc chuyển người đến doanh trại phía nam; kết thúc bằng lựa chọn nghề nghiệp và sự im lặng của anh.
-- **Giới hạn canon:** Không cứu Quách Tương, không làm Kim Luân Pháp Vương đổi quyết định, không nhập doanh trại phía nam và phía bắc làm một.
+- **Chương 1 — Người mới trong doanh trại:** Công việc chăm ngựa khắc nghiệt, luật lệ tàn nhẫn và sự nhỏ bé của người làm thuê giữa đại quân.
+- **Chương 2 — Đường không có đuốc:** Chứng kiến đoàn kỵ binh đưa con tin áp sát doanh trại trong đêm tối. Gã lén làm một việc tử tế bé mọn (tấm chăn mỏng hoặc gáo nước ấm) rồi chìm vào im lặng — không thể giải cứu, không đổi được cục diện, nhưng còn giữ lại chút lương tri dưới bầu trời đầy giáo mác.
+- **Giới hạn canon:** Không cứu Quách Tương, không làm Kim Luân Pháp Vương đổi quyết định, không nhập tuyến đại quân Mông Kha và Hốt Tất Liệt làm một.
 
 ### 7. Người Chôn Người Chết
-**Loại nhân vật:** Sáng tạo — người thu dọn thi thể và sơ cứu, đứng giữa hai phía.  
-**Thời điểm:** Sau cuộc tập kích quân tiên phong ngày 24/10.
+**Loại nhân vật:** Sáng tạo — kẻ thu dọn thi thể và sơ cứu sau chiến trận.  
+**Thời điểm:** **Sau cuộc tập kích quân tiên phong đêm/ngày 24/10**.
 
-Nhân vật kiếm sống bằng việc thu dọn chiến trường, chôn cất người chết và giúp người bị thương khi không còn ai chăm sóc. Anh không phân biệt thi thể theo phe khi làm công việc của mình, nhưng người sống lại luôn muốn anh phân biệt. Một người bị thương phía Mông Cổ và một người thuộc phía thành khiến anh phải lựa chọn cách chia sẻ ít thuốc men còn lại.
+Đây là truyện nặng sức ám ảnh nhất để khép tuyển tập. Trên bãi chiến trường ngổn ngang sau ánh hào quang chiến thắng của các đại hiệp, anh ta chẳng thấy anh hùng hay giặc dữ — chỉ thấy những đôi tay còn nắm chặt mẩu bánh khô hay lá thư nhà chưa gửi. Khi chỉ còn đúng **một gói thuốc cầm máu cuối cùng** giữa một người lính Tống và một kỵ binh Mông Cổ trẻ măng sắp tắt thở, anh phải đưa ra lựa chọn không hề dễ chịu.
 
-- **Chương 1 — Những người không ai nhận:** Người thu dọn bước vào bãi chiến trường sau giao tranh, tìm cách xác định người chết và tránh bị cuốn vào tranh chấp.
-- **Chương 2 — Một nấm mộ không cờ:** Anh chôn cất người vô danh và giữ lại một vật nhỏ để trả cho thân nhân nếu có dịp. Kết thúc không hòa giải hai phe, chỉ xác nhận phẩm giá của người chết.
-- **Giới hạn canon:** Không thay đổi kết quả cuộc tập kích, không cứu hoặc giết nhân vật canon, không biến nhân vật thành người quyết định cục diện.
+- **Chương 1 — Những người không ai nhận:** Bãi đất cháy sém sau cuộc tập kích; cách người thu dọn phân loại người chết trong khi kẻ sống liên tục quát tháo bắt anh phân biệt phe phái.
+- **Chương 2 — Một nấm mộ không cờ:** Lựa chọn khó khăn, chôn cất kẻ vô danh và giữ lại một vật dụng nhỏ hy vọng trả cho thân nhân nếu có dịp. Không giảng đạo hòa giải giả tạo — chỉ lặng lẽ khẳng định phẩm giá của con người khi tắt thở.
+- **Giới hạn canon:** Không thay đổi kết quả cuộc tập kích, không cứu hay hạ sát nhân vật canon nào.
 
-## 4. Thứ tự thời gian đề xuất
+## 4. Quy tắc xuất hiện của đại hiệp & điểm kiểm tra cuối
 
-1. Túi Gạo Của Vương Thập Tam — trước T0, tuyến ải Đại Thắng.
-2. Lệnh Bài Của Lã Đại Nhân — trước T0, ngày cụ thể chưa khóa.
-3. Bức Thư Chưa Kịp Gửi — trước 13/10, khi Lỗ Hữu Cước còn sống.
-4. Người Dắt Thú Của Sử Gia — ngày 24/10.
-5. Người Dịch Lời Trong Trướng — quanh T0, cần khóa chính xác vị trí theo văn bản nguyên tác.
-6. Một Đêm Không Đốt Đuốc — sau khi Quách Tương được đưa đến doanh trại phía nam.
-7. Người Chôn Người Chết — sau cuộc tập kích quân tiên phong ngày 24/10.
-
-Thứ tự trên là trục thời gian tương đối, không phải thứ tự bắt buộc để xuất bản. Những truyện có mốc chưa khóa phải được đối chiếu văn bản gốc trước khi viết.
-
-## 5. Quy tắc xuất hiện của đại hiệp
-
-- Chỉ đưa nhân vật nguyên tác vào khi có lý do cảnh huống rõ ràng và đúng vị trí của họ trong nguyên tác.
-- Có thể cho Quách Tĩnh, Hoàng Dung, Dương Quá, Gia Luật Tề, Quách Phù, Quách Tương, Sử gia Ngũ huynh đệ và nhân vật canon khác xuất hiện nếu đúng thời điểm.
-- Một cảnh ngắn hoặc vài câu thoại là đủ. Không cần ép mỗi truyện phải có đại hiệp xuất hiện.
-- Lời nói và hành vi phải phản ánh đúng tính cách, tri thức, quan hệ và trạng thái của nhân vật tại thời điểm đó.
-- Đại hiệp không được giải quyết hộ xung đột riêng của nhân vật mới. Họ có thể tạo áp lực, truyền cảm hứng, gây hiểu lầm hoặc để lại ấn tượng, nhưng lựa chọn và hệ quả của truyện vẫn thuộc về nhân vật trung tâm.
-- Không tái tạo nguyên văn lời thoại trong nguyên tác; chỉ viết lời thoại mới phù hợp với nhân vật.
-
-## 6. Checklist trước khi viết
-
-- [ ] Đối chiếu toàn bộ mốc sinh nhật Quách Tương, đại yến, cái chết của Lỗ Hữu Cước và Bành trưởng lão, đại hội Cái Bang, cuộc tập kích và tuyến doanh trại với văn bản nguyên tác.
-- [ ] Không gán năm Tây lịch cho T0 khi nguyên tác không xác định.
-- [ ] Phân biệt rõ canon tiểu thuyết với lịch sử thực tế; không lấy niên đại lịch sử để sửa canon.
-- [ ] Kiểm tra địa điểm, thời gian di chuyển, tình trạng sống/chết và vị trí của từng nhân vật nguyên tác trong từng cảnh.
-- [ ] Không biến nhân vật hư cấu thành người quyết định chiến sự hoặc thay thế chiến công của đại hiệp.
-- [ ] Không dựng âm mưu, vật chứng hay phản diện chung để nối cả bảy truyện.
-- [ ] Giữ hiểu biết của nhân vật ở giới hạn nghề nghiệp và vị trí xã hội; họ không biết toàn bộ đại cục.
-- [ ] Đại hiệp xuất hiện có lý do, đúng cá tính, không chiếm vai trò trung tâm.
-- [ ] Mỗi truyện có xung đột và kết thúc riêng, dựa trên lựa chọn cụ thể của nhân vật nhỏ bé.
-
-## 7. Trạng thái duyệt
-
-- Tên tuyển tập, cấu trúc bảy truyện và quy mô hai chương/truyện: **được duyệt**.
-- Bối cảnh thuộc thế giới *Thần Điêu Hiệp Lữ*, nguyên tác Kim Dung là chuẩn canon cao nhất: **được xác nhận**.
-- Đại hiệp có thể xuất hiện trực tiếp qua cảnh ngắn hoặc vài câu thoại khi phù hợp: **được xác nhận**; nguyên tắc này đồng thời được đưa vào World Bible để áp dụng toàn dự án.
-- Timeline chi tiết, ngày tháng của các cảnh chưa có mốc chắc chắn, lời thoại và cách đặt nhân vật canon: **chưa khóa**, phải kiểm chứng nguyên tác trước khi viết.
-- Tuyển tập là ngoại truyện độc lập, không thuộc Thiên I–IV và không tự động cập nhật continuity của các quyển chính.
+- Các đại hiệp (Quách Tĩnh, Hoàng Dung, Dương Quá, Gia Luật Tề, Quách Phù, Quách Tương, Sử gia Ngũ huynh đệ, Kim Luân Pháp Vương…) chỉ xuất hiện thoáng qua với đúng thần thái canon; lời thoại sáng tác mới hoàn toàn, không chép nguyên văn.
+- **Checklist bắt buộc trước khi viết:**
+  - [ ] Ghi nhãn niên đại rõ ràng tách **Truyện 1 (Đại Thắng Quan — hơn 16 năm trước)** khỏi **Truyện 2–7 (Tương Dương quanh 24/10)**.
+  - [ ] Đối chiếu kỹ bản văn *Thần Điêu* hồi 35–39 về: đêm 13/10 (Lỗ Hữu Cước), cái chết Bành trưởng lão dưới tay Từ Ân, sự kiện 24/10, và **vị trí doanh trại Mông Kha vs Hốt Tất Liệt** trong Truyện 6.
+  - [ ] Phân biệt rạch ròi **Lã Văn Đức** (tiểu thuyết) với Lã Văn Hoán (lịch sử).
+  - [ ] Đảm bảo *độ nặng bi kịch* và *chất nhân văn* không bị biến thành truyện giáo huấn hòa giải hai phe giả tạo.
+  - [ ] Cài nhẹ **dư âm liên kết** (một tin đồn, một vật dụng vụn vặt) mà tuyệt đối không biến thành âm mưu chung.
