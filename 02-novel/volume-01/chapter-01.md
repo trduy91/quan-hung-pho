@@ -1,215 +1,197 @@
 # Chương 01 — Một ngày kiếm ăn
 
-Buổi sáng dưới chân núi Chung Nam thường bắt đầu bằng tiếng chuông.
+Buổi sáng dưới chân núi Chung Nam bao giờ cũng mở màn bằng tiếng chuông.
 
-Tiếng chuông từ đạo quán trên núi vọng qua rặng tùng, lướt trên những mái ngói ẩm sương rồi tan vào khu chợ nhỏ. Người trong trấn nghe tiếng chuông thì biết giờ mở hàng. Người bán đậu phụ bắt đầu nhóm bếp. Người gánh nước thôi ngáp. Đám trẻ con chạy chân đất qua con đường đất nện, miệng còn ngậm nửa cái bánh.
+Tiếng chuông đồng từ đạo quán trên cao vọng qua rặng tùng, lướt là là trên những mái ngói đẫm sương mai rồi tan dần vào phiên chợ sớm dưới thung lũng. Dân trấn nghe chuông là biết giờ mở hàng. Nhà làm đậu phụ nhóm lò đỏ lửa. Kẻ gánh nước thôi ngáp dài, quảy đôi thùng kẽo kẹt qua bậc đá. Đám trẻ con chân đất chạy rầm rập trên con đường đất nện, miệng còn ngoạm nửa chiếc bánh nướng.
 
-Lục Tiểu Lục nghe tiếng chuông, mở mắt, rồi lập tức nhắm lại.
+Lục Tiểu Lục nghe tiếng chuông, mở mắt nhìn trân trân lên trần rồi lập tức nhắm lại.
 
-Hắn không tin vào điềm lành. Tiếng chuông chỉ có nghĩa là những người có tiền đã thức dậy, còn những người muốn lấy tiền của họ thì phải nhanh chân.
+Hắn chẳng tin vào điềm lành hay lời chúc tụng. Tiếng chuông sớm chỉ báo một điều giản dị: kẻ có bạc đã thức dậy, còn kẻ muốn lấy bạc trong túi họ thì phải nhanh chân.
 
-Hắn nằm trên chiếc giường gỗ ọp ẹp trong căn phòng thuê phía sau quán mì, nhìn lên mái nhà có một vết nứt dài bằng ngón tay. Hôm qua trời mưa, nước nhỏ qua vết nứt, rơi đúng vào cái bát sứ hắn đặt dưới đất. Đêm qua hắn đã phải thức dậy ba lần để đổ nước. Nếu chủ quán trọ chịu sửa mái, hắn đã không cần dậy. Nhưng chủ quán nói mái nhà không dột, chỉ là mưa đi nhầm đường.
+Hắn nằm co trên chiếc giường gỗ ọp ẹp trong buồng trọ nhỏ phía sau quán mì, mắt dán lên vết nứt dài bằng ngón tay trên mái ngói. Đêm qua trời đổ mưa, nước men theo khe nứt nhỏ tí tách, rơi trúng lòng chiếc bát sành hắn kê sẵn dưới nền. Cả đêm hắn phải trở dậy ba bận để đổ nước. Giá bà chủ quán chịu lợp lại mấy viên ngói, hắn đã chẳng mất giấc. Ngặt nỗi bà bảo mái nhà chẳng hề dột, chỉ là nước mưa đi nhầm đường.
 
-Lục Tiểu Lục thấy câu ấy rất có lý. Người nghèo thường là người bị mưa tìm nhầm.
+Lục Tiểu Lục ngẫm thấy câu ấy cũng chẳng sai. Phàm kẻ nghèo thì ngay đến hạt mưa cũng dễ tìm nhầm.
 
-Hắn ngồi dậy, sờ dưới gối. Ba đồng tiền. Một đồng bị mẻ cạnh. Hai đồng còn lại nhẹ đến mức hắn nghi ngờ chúng là tiền giả.
+Hắn ngồi dậy, thò tay lục dưới gối. Ba đồng tiền. Một đồng mẻ cạnh, hai đồng kia nhẹ bẫng, cầm lên mà nghi ngờ là tiền đúc lậu.
 
-Hắn đếm lại.
+Hắn đếm lại. Vẫn ba đồng. Đếm lần nữa, cũng chẳng chịu đẻ thêm.
 
-Ba đồng.
+“Thôi,” hắn lẩm bẩm, nhét tiền vào cạp quần. “Đếm đến trưa cũng chẳng nặn ra đồng thứ tư.”
 
-Đếm lần nữa.
+Vốc tạm chút nước lạnh còn sót trong chậu rửa mặt, vuốt lại mái tóc rối bù như tổ quạ, hắn khoác chiếc áo vải xanh đã bạc trắng hai vai rồi lững thững xuống lầu. Dưới bếp, bà chủ quán mì đang lớn tiếng kỳ kèo với gã giao củi. Liếc thấy hắn ló mặt ra, bà tiện tay ném tới một chiếc bánh nguội.
 
-Vẫn ba đồng.
+“Tiền phòng đâu?”
 
-“Đủ rồi,” hắn tự nhủ. “Đếm thêm cũng không sinh ra đồng thứ tư.”
+“Chiều nay con trả.”
 
-Hắn rửa mặt bằng nước thừa trong chậu, vuốt mái tóc rối, khoác chiếc áo xanh đã bạc màu rồi đi xuống. Bà chủ quán mì đang cãi nhau với người giao củi. Thấy hắn, bà ném cho một cái bánh nguội.
+“Chiều qua ngươi cũng hẹn chiều nay.”
 
-“Tiền phòng?”
+“Thì nay mới đúng là cái chiều qua con hẹn.”
 
-“Chiều nay.”
+Bà chủ trợn mắt, vung chiếc vá gỗ to bản. Lục Tiểu Lục đã nhanh chân lùi ra tận bậc cửa, ngoác miệng cười rồi chuồn thẳng.
 
-“Chiều hôm qua ngươi cũng nói chiều nay.”
+Hắn vừa gặm bánh vừa nhẩm tính trong đầu. Muốn rời khỏi trấn này, phải có bạc. Muốn mở một quán ăn nho nhỏ, lại càng cần nhiều bạc. Còn muốn đêm nay không bị tống cổ ra ngủ gầm hiên, thì phải trả tiền phòng ngay lập tức. Cả ba chuyện đều trông cậy vào hai chữ bạc tiền, trong khi vốn liếng của hắn chỉ có đúng ba đồng mẻ. Đắn đo một hồi, hắn quyết định dẹp chuyện tiền phòng lại sau cùng — dẫu sao hai việc kia nghe cũng bùi tai và có đường xoay xở hơn.
 
-“Vậy hôm nay là chiều nay thật.”
+Phiên chợ dưới chân núi đã nhóm đông nghịt. Hôm nay có một đoàn buôn từ mạn tây kéo tới, chở theo vải vóc, muối hột và mấy cỗ xe gỗ kẽo kẹt. Xen giữa đoàn người là khách hành hương lỉnh kỉnh giỏ lễ lên núi dâng hương. Một đạo sĩ trẻ nét mặt nghiêm nghị đang đứng cạnh sạp bánh bao hỏi đường lên quán. Dưới mái hiên quán tạp hóa đối diện, một lão hành khất ngồi co ro, mắt lim dim ra chiều ngủ gật, nhưng bàn tay đặt trên miệng bát sành lại tỉnh táo lạ thường.
 
-Bà chủ giơ cái vá gỗ. Lục Tiểu Lục đã lùi ra cửa.
+Lục Tiểu Lục dạo chợ bao giờ cũng nhìn người, không nhìn hàng.
 
-Hắn ăn bánh vừa đi vừa tính. Muốn rời khỏi trấn, hắn cần tiền. Muốn mở quán ăn, hắn cần nhiều tiền hơn. Muốn không bị người ta đuổi khỏi phòng, hắn cần trả tiền ngay. Ba việc ấy đều cần tiền, mà hắn chỉ có ba đồng. Hắn quyết định giải quyết việc thứ ba sau cùng, bởi hai việc đầu nghe có vẻ có tương lai hơn.
+Thói quen ấy ngấm vào máu từ thuở hắn còn cuộn mình ngủ dưới mái hiên người ta. Hàng hóa bày ra đều có giá niêm yết, còn người qua kẻ lại thì chẳng ai treo biển trên trán. Một gánh rau đổi được vài đồng lẻ, một chiếc áo bông cũ đổi được bữa cơm nóng; nhưng chỉ cần nhìn nhầm một người thôi, đôi khi cái giá phải trả là cả hàm răng.
 
-Chợ dưới chân núi đã đông. Hôm nay có một đoàn người từ phía tây đến, mang theo vải vóc, muối và mấy chiếc xe chở hàng. Trong đám người ấy có cả khách hành hương lên núi thắp hương. Một đạo sĩ trẻ đứng bên quầy bánh hấp, hỏi đường bằng giọng nghiêm nghị. Một lão ăn mày ngồi dưới mái hiên, hai mắt lim dim nhưng bàn tay đặt trên miệng bát rất tỉnh táo.
+Hắn chậm rãi đi vòng quanh chợ, chẳng vội ra tay. Trước sạp lụa, một gã thương nhân bụng phệ đang vạch từng xấp vải, tay trái giữ khư khư túi bạc nặng trĩu nơi thắt lưng. Theo sát sau lưng gã là hai tên gia đinh lực lưỡng: một gã chống gậy sắt, gã kia mắt đảo như rang lạc. Lục Tiểu Lục thử lách lại gần, vờ săm soi tấm vải xanh chàm. Vừa mới nghiêng vai, tên cầm gậy đã lặng lẽ nhích nửa bước, chắn kín kẽ hở giữa hắn và lão nhà giàu.
 
-Lục Tiểu Lục nhìn người, không nhìn hàng.
+Hắn thản nhiên lùi ra, cúi xuống nhặt một mẩu vải thừa dưới đất, làm bộ đang tìm đồ đánh rơi. Tên gia đinh kia vẫn không rời mắt khỏi lưng hắn.
 
-Hắn đã học được thói quen ấy từ những ngày còn ngủ dưới mái hiên. Hàng hóa có giá ghi trên bảng, người thì không. Một gánh rau có thể đổi vài đồng, một chiếc áo bông có thể đổi một bữa cơm; nhưng chỉ cần nhìn nhầm người, đôi khi phải trả bằng cả hàm răng.
+“Tiểu ca định cắt vải may áo à?” gã chủ sạp cười hỏi.
 
-Hắn đi một vòng quanh chợ, không vội chọn mục tiêu. Gã thương nhân bụng phệ đang đứng trước quầy vải, tay trái giữ túi tiền, tay phải sờ từng thước lụa. Hai gia đinh đi sau, một người cầm gậy, người kia có đôi mắt luôn đảo quanh. Lục Tiểu Lục thử tiến gần, giả vờ ngắm tấm vải xanh. Hắn vừa nghiêng vai, người cầm gậy đã dịch nửa bước, chắn đúng khoảng trống giữa hắn và thương nhân.
+“Ta cũng muốn lắm, ngặt nỗi hầu bao không ưng.”
 
-Hắn lùi ra, nhặt một mảnh vải vụn dưới đất, làm như đang tìm thứ gì. Gia đinh kia vẫn nhìn hắn.
+“Thế thì chờ bao giờ hầu bao ưng rồi ghé lại.”
 
-“Tiểu ca muốn mua vải?” người bán hàng hỏi.
+Lục Tiểu Lục cười trừ, quay lưng đi tiếp. Hắn chẳng hề tiếc một món mồi chưa với tới. Kẻ trộm khôn ngoan không phải kẻ thò tay lấy được mọi thứ, mà là kẻ biết lúc nào nên rụt gọn bàn tay vào trong ống tay áo.
 
-“Ta muốn mua, nhưng túi tiền không muốn.”
+Đi thêm một quãng, một mụ bán trứng đang cãi nhau om sòm với khách vì thiếu một quả. Đám đông xúm lại xem chật ních, song chen vào cũng chỉ toàn người lam lũ. Cạnh đó, một người phu xe vừa hạ càng xuống đất, lưng áo ướt đẫm mồ hôi, túi vải căng phồng buộc lủng lẳng bên hông. Lấy cái túi ấy dễ như trở bàn tay, nhưng ngay bên cạnh là thằng bé con đen nhẻm đang bám chặt lấy gấu quần cha nó. Lục Tiểu Lục liếc hai cha con một cái rồi quay đi. Hắn chẳng tự nhận mình là người tốt, chỉ là không muốn vừa nuốt cơm vừa phải nghe tiếng trẻ con khóc đòi ăn.
 
-“Vậy đợi khi nào túi tiền muốn thì quay lại.”
+Bấy giờ ánh mắt hắn dừng lại trên một đạo sĩ trung niên mặc đạo bào vải xám. Người ấy dáng gầy, bước chân thư thả, đi cùng một gã bán thuốc nam vừa đi vừa hỏi thăm đường lên núi. Không có vẻ gì là cao thủ võ lâm, cũng chẳng có dáng dấp của kẻ dư dả bạc tiền. Bên hông đạo sĩ buộc một chiếc túi vải màu nâu sẫm; dây đeo đã cũ sờn nhưng nút thắt rất gọn, lại lỏng vừa đủ để có thể mở phăng khi cần lấy giấy tờ.
 
-Lục Tiểu Lục cười, đi tiếp. Hắn không tiếc một món hàng chưa lấy được. Kẻ trộm giỏi không phải kẻ lấy được mọi thứ, mà là kẻ biết lúc nào nên để tay trong tay áo.
+Người có tiền hễ chen qua chỗ đông là tay vô thức sờ ngay vào thắt lưng. Kẻ lạ mặt lần đầu tới chợ thường ngước nhìn bảng giá trước khi ngó xuống chân. Người luyện võ thì ít khi cúi đầu tránh đá, bởi họ chẳng ngại vấp ngã. Còn kiểu túi buộc hờ thế kia, hẳn là đồ dùng thường ngày, không phải hầu bao cất bạc.
 
-Một bà bán trứng đang cãi nhau với khách vì thiếu một quả. Đám đông tụ lại, nhưng quanh bà không có người giàu. Một người phu xe vừa đặt gánh xuống, lưng áo ướt mồ hôi, túi vải buộc sau thắt lưng. Hắn có thể lấy được, nhưng bên cạnh là đứa con trai nhỏ đang ôm chân cha. Lục Tiểu Lục nhìn hai cha con, rồi quay đi. Hắn không phải người tốt, chỉ là không muốn nghe tiếng trẻ con khóc khi mình đang ăn.
-
-Hắn lại nhìn thấy đạo sĩ trung niên. Người ấy đi chậm, không có tùy tùng, túi vải buộc bên hông. Nút dây được thắt gọn nhưng không quá chặt, vừa đủ để người mang dễ mở khi cần lấy giấy tờ. Đó là kiểu túi của người thường xuyên dùng đến, không phải túi đựng tiền.
-
-Lục Tiểu Lục theo sau một quãng, chờ đạo sĩ dừng lại hỏi đường. Người bán thuốc chỉ tay về phía bắc. Đạo sĩ quay đầu, để lộ bên hông một khoảng trống. Hắn vẫn chưa ra tay. Hắn đợi thêm một người gánh rau chen ngang, rồi mới bước tới.
-
-Người có tiền thường sờ túi khi bước qua chỗ đông. Người mới đến thường nhìn bảng giá trước khi nhìn đường. Người sợ bị trộm thường giữ tay trên thắt lưng. Người có võ thì ít khi nhìn chân mình, bởi họ không sợ vấp.
-
-Hắn nhìn thấy một đạo sĩ trung niên mặc áo vải xám, dáng người gầy, bước chân không nhanh. Túi vải màu nâu buộc bên hông, dây buộc cũ nhưng nút thắt gọn. Đạo sĩ đi cùng một người bán thuốc, vừa đi vừa hỏi chuyện đường núi. Không có vẻ gì là cao thủ. Cũng không có vẻ gì là người giàu.
-
-Lục Tiểu Lục vốn không định lấy túi của đạo sĩ. Hắn đã nhìn thấy một thương nhân bụng phệ có túi tiền phồng ở thắt lưng. Nhưng thương nhân ấy đi cùng hai gia đinh, một người tay cầm gậy sắt. Đạo sĩ thì chỉ có một mình.
+Ban đầu Lục Tiểu Lục vốn chẳng định đụng tới đạo sĩ. Hắn vẫn tiếc túi bạc phồng của lão thương nhân sạp vải. Nhưng lão ấy có hai tên gia đinh hộ tống, lại thêm cây gậy sắt to bằng cổ tay. Đạo sĩ này thì chỉ có một thân một mình.
 
 Hắn đổi ý.
 
-Đổi ý là một trong những tài năng hiếm hoi của Lục Tiểu Lục. Hắn thường đổi ý trước khi làm điều ngu ngốc, chỉ tiếc đôi khi đổi hơi muộn.
+Biết đổi ý đúng lúc là tài lẻ hiếm hoi của Lục Tiểu Lục. Nhờ vậy hắn tránh được vô số phen ngu dại — chỉ tiếc đôi khi hắn đổi ý hơi muộn.
 
-Hắn chen qua đám người, giả vờ vấp vào gánh rau. Một bó cải rơi xuống. Người bán rau mắng. Người mua né. Đạo sĩ quay đầu nhìn. Lục Tiểu Lục cúi xuống nhặt rau, miệng xin lỗi, tay trái đỡ lấy khuỷu tay người kia như thể sợ ông ngã.
+Hắn bám theo đạo sĩ một quãng ngắn. Chờ đúng lúc người bán thuốc chỉ tay về phía bắc khiến đạo sĩ ngoảnh đầu nhìn theo, để lộ khoảng trống bên hông, Lục Tiểu Lục mới chen sát vào đám đông. Hắn giả vờ vấp trúng một gánh rau cải. Cả bó cải xanh rơi lăn lóc xuống đất. Người bán rau quát ầm lên, khách qua đường dạt ra tránh. Đạo sĩ quay đầu nhìn sang. Lục Tiểu Lục vội cúi xuống nhặt rau, miệng rối rít xin lỗi, tay trái tinh tế đỡ lấy khuỷu tay đạo sĩ như thể sợ người ta trượt chân ngã theo.
 
-Ngón tay phải của hắn lướt qua nút dây.
+Cùng lúc ấy, đầu ngón tay phải của hắn lướt nhẹ qua nút dây vải.
 
-Một nhịp.
+Một nhịp. Hai nhịp.
 
-Hai nhịp.
+Nút thắt bung rời. Chiếc túi nâu êm ái tụt thẳng vào ống tay áo rộng của hắn.
 
-Nút dây lỏng ra.
+Hắn đứng thẳng dậy, cười hề hề rồi nhường lối. Đạo sĩ gật đầu đáp lễ, cất bước đi tiếp.
 
-Túi vải trượt vào tay áo hắn.
+Lục Tiểu Lục chẳng hề ba chân bốn cẳng bỏ chạy. Hắn đi thong thả thêm vài chục bước, nán lại bên sạp kim chỉ, cúi nhặt một cây kim rơi trên nền đất. Tai hắn vẫn dỏng lên nghe ngóng: tiếng mụ bán rau tiếp tục càu nhàu, tiếng đạo sĩ hỏi giá vị thuốc bắc, tiếng bánh xe gỗ nghiến qua đá dăm. Không một tiếng hô hoán. Không một tiếng bước chân đuổi theo. Bấy giờ hắn mới lẳng lặng rẽ vào khoảng sân bỏ hoang sát tiệm nhuộm vải.
 
-Hắn đứng dậy, cười hề hề, nhường đường. Đạo sĩ gật đầu, tiếp tục đi.
+Cầm chiếc túi trong tay nhưng hắn chưa vội mở. Đầu tiên hắn liếc nhìn cả hai đầu ngõ. Dưới hiên nhà đối diện, một con chó vàng đang cuộn tròn ngủ trưa; xa hơn, một người đàn bà quảy nước ngang qua, một gã hàng bánh đang bày khay lên chõng tre. Chẳng ai buồn nhìn sang phía này.
 
-Lục Tiểu Lục không chạy. Hắn đi thêm một quãng, dừng trước quầy bán kim chỉ, cúi xuống nhặt một chiếc kim rơi. Hắn nghe tiếng người bán rau tiếp tục mắng, tiếng đạo sĩ hỏi giá thuốc, tiếng bánh xe nghiến qua đá. Không có ai gọi hắn. Không có tiếng chân đuổi. Hắn mới rẽ vào khoảng sân bỏ hoang cạnh tiệm nhuộm.
+Bấy giờ hắn mới tháo dây mở túi.
 
-Túi vải nằm trong tay, nhưng hắn không mở ngay. Trước tiên hắn nhìn hai đầu ngõ. Một con chó vàng đang ngủ dưới mái hiên; một người đàn bà gánh nước đi qua; xa hơn có một gã bán bánh đang xếp hàng. Không ai nhìn về phía hắn.
+Chiếc túi nặng tay hơn hắn tưởng. Nhưng bên trong không hề có tiếng bạc va lách cách, cũng chẳng có mùi thuốc men. Lục Tiểu Lục banh rộng miệng túi, nhìn thấy một cuốn sổ bìa vải cũ, một phong thư gấp làm tư và mấy tờ giấy rời buộc chặt bằng sợi chỉ gai.
 
-Hắn mở túi.
+Hắn cau mày. “Đạo sĩ bây giờ xuống núi cũng kè kè sổ sách thế này sao?”
 
-Túi nặng hơn hắn tưởng. Không có tiếng tiền. Không có mùi thuốc. Hắn mở miệng túi, nhìn thấy một cuốn sổ bìa vải, một phong thư gấp tư và mấy tờ giấy buộc bằng sợi chỉ gai.
+Hắn lật thử cuốn sổ. Trên mặt giấy toàn những dòng chữ nhỏ li ti, tên người, con số cùng ngày tháng năm ghi ngay ngắn gọn gàng. Hắn đọc chẳng thông, chỉ lướt qua mấy con số lớn và nhận ra đôi chữ quen mắt: tiền gạo, tiền thuốc, tiền sửa mái. Vài trang còn đóng dấu mực đỏ sẫm. Chịu, chẳng hiểu mô tê gì.
 
-Lục Tiểu Lục cau mày.
+Hắn rút phong thư ra ngắm nghía. Ngoài bì chẳng đề tên người nhận, chỉ có vỏn vẹn hai chữ “Kính trình”. Hắn không dám bóc. Hắn dốt chữ, nhưng thừa biết phong thư chưa gửi thường lắm chuyện phiền toái. Phàm trong thư mà có tiền, người ta đã nhét thẳng tiền vào tay nhau chứ đời nào lại mất công viết lách.
 
-“Đạo sĩ bây giờ cũng mang sổ sách?”
+Thoáng nghĩ hay là quẳng quách cả túi xuống giếng cạn cho khuất mắt, nhưng rồi hắn lại tiếc. Giấy này còn dày, đem bán giấy vụn cũng được mấy đồng; mảnh vải bìa sổ còn chắc chắn, sợi chỉ gai cũng có người hỏi mua. Người đang túng bấn như hắn chẳng nỡ khinh thứ gì có thể quy ra tiền.
 
-Hắn lật cuốn sổ. Bên trong toàn những hàng chữ nhỏ, tên người, số tiền, ngày tháng. Chữ viết gọn và đều. Hắn không đọc kỹ, chỉ nhìn thấy vài con số lớn. Có một trang ghi tiền gạo, tiền thuốc, tiền sửa mái. Trang khác có dấu mực đỏ. Hắn không hiểu.
+Hắn nâng niu chiếc túi trên tay, lòng nhẩm tính. Nếu đem ra hiệu giấy cũ, giỏi lắm đổi được dăm ba đồng lẻ. Còn muốn biết mớ chữ này có giá trị gì không thì phải tìm người đọc thông viết thạo. Nhưng để người khác biết mình vừa móc được thứ này lại lắm rủi ro — gió lọt đến tai những kẻ có dao nhanh hơn tay, e rằng chẳng tới phần hắn hưởng.
 
-Hắn mở phong thư. Trên mặt ngoài không ghi người nhận, chỉ có hai chữ “Kính trình”. Hắn không bóc thư. Hắn không biết chữ nhiều, nhưng biết thư chưa gửi thường mang lại phiền phức. Nếu thư có tiền, người ta đã nhét tiền vào chứ không viết thư.
-
-Hắn định ném cả túi vào giếng cạn, nhưng nghĩ lại. Cuốn sổ có thể bán giấy. Bìa vải còn tốt. Sợi chỉ gai cũng có người mua. Hắn đang cần tiền, không thể khinh thường bất cứ thứ gì có thể đổi thành tiền.
-
-Hắn cân túi trong tay. Một cuốn sổ cũ, một phong thư, vài tờ giấy. Nếu đem đến tiệm giấy vụn, có lẽ được vài đồng. Nếu đem đến người biết chữ, có thể biết chúng có giá trị gì. Nhưng hắn không muốn để người khác biết mình vừa lấy được thứ này. Một khi tin đồn lan ra, hắn sẽ phải chia phần cho những kẻ có dao nhanh hơn tay hắn.
-
-Hắn nhét túi vào trong áo, vừa định rời khỏi sân thì nghe tiếng người nói phía sau.
+Hắn nhét gọn chiếc túi vào vạt áo, vừa quay người định bước ra khỏi sân hoang thì sau lưng bỗng vang lên một tiếng gọi rất khẽ:
 
 “Huynh đài.”
 
-Lục Tiểu Lục quay lại. Một người đàn ông đứng ở đầu sân. Người này khoảng ngoài ba mươi, mặc áo nâu sạch sẽ, khuôn mặt bình thường đến mức nếu đi qua lần thứ hai, người ta vẫn không nhớ. Hắn không có vẻ là đạo sĩ, cũng không giống thương nhân.
+Lục Tiểu Lục giật mình ngoảnh lại.
 
-“Gọi ta?”
+Ở đầu lối vào sân đứng một người đàn ông trạc ngoài ba mươi tuổi, khoác áo vải nâu sạch sẽ. Khuôn mặt người ấy bình thường đến mức có đi sượt qua nhau hai lượt ngoài chợ cũng chẳng để lại chút ấn tượng nào. Nhìn chẳng giống đạo sĩ, cũng chẳng ra dáng khách buôn.
 
-“Ở đây còn ai nữa?”
+“Ngươi gọi ta?”
 
-“Có thể ngươi gọi cái cây.”
+“Trong sân này còn ai khác nữa sao?”
 
-Người đàn ông cười. “Ta nghe nói ngươi vừa nhặt được một túi đồ.”
+“Biết đâu ngươi gọi gốc cây kia.”
 
-Lục Tiểu Lục lập tức thấy túi trong tay nặng thêm.
+Người áo nâu khẽ cười, nụ cười mỏng như khói. “Ta nghe phong thanh huynh đài vừa nhặt được một chiếc túi.”
 
-“Ta nhặt được một cái lá.”
+Lục Tiểu Lục tức khắc cảm thấy gói vải trong ngực nặng thêm mấy phần.
+
+“Ta nhặt được một chiếc lá.”
 
 “Lá ấy có bìa vải?”
 
-“Lá lớn.”
+“Lá loại to.”
 
-“Có chữ viết bên trong?”
+“Bên trong lại có chữ viết?”
 
-“Lá biết chữ thì hiếm thật.”
+“Lá mà biết viết chữ thì quả là chuyện lạ đời.”
 
-Người đàn ông không giận. Hắn nhìn túi, rồi nhìn Lục Tiểu Lục. “Ta không hỏi ngươi lấy ở đâu. Ta chỉ muốn mua thứ trong đó.”
+Người đàn ông không hề nổi nóng. Hắn đưa mắt liếc qua ngực áo Lục Tiểu Lục rồi lại ngước nhìn thẳng mặt hắn. “Ta không hỏi huynh đài lấy ở đâu. Ta chỉ muốn mua thứ bên trong.”
 
 “Trong đó có gì?”
 
 “Có thể là thứ đáng giá.”
 
-“Thứ đáng giá thường có chủ.”
+“Thứ đáng giá thì thường có chủ.”
 
-“Đúng. Nhưng chủ của nó có thể không còn muốn giữ.”
+“Phải. Nhưng đôi khi chính chủ nhân lại chẳng còn muốn giữ nữa.”
 
-Lục Tiểu Lục nheo mắt. Người này nói chuyện như người đã biết bên trong có gì, nhưng lại không dám nói rõ. Hắn bèn ôm túi sát vào ngực.
+Lục Tiểu Lục nheo mắt dò xét. Kẻ này ăn nói cứ như đã biết rõ tường tận trong túi có những gì, song lại cố tình giấu nửa câu sau. Hắn bèn vòng tay ép chặt chiếc túi vào sát sườn.
 
 “Ta không bán.”
 
-“Ta chưa ra giá.”
+“Ta còn chưa ra giá.”
 
-“Không bán thì không cần nghe giá.”
+“Đã không bán thì nghe giá làm gì cho tốn hơi.”
 
-Người đàn ông im lặng một lát. “Mười lượng.”
+Người áo nâu im lặng trong chốc lát, rồi thong thả nhả ra hai chữ:
 
-Lục Tiểu Lục tưởng mình nghe nhầm.
+“Mười lượng.”
 
-Hắn đã từng thấy mười lượng bạc. Một lần, trong tiệm cầm đồ, khi một viên quan đánh rơi túi. Hắn cũng từng nghe người ta nói mười lượng có thể mua một căn nhà nhỏ ở vùng xa. Còn hắn, nếu có mười lượng, có thể thuê một gian bếp, mua nồi, mua bàn, mua ghế, mua gạo, mua thịt, thậm chí thuê người rửa bát trong ba tháng.
+Lục Tiểu Lục thoáng ngờ tai mình nghe lầm.
 
-Hắn cố không để mắt sáng lên.
+Hắn từng thấy mười lượng bạc đúng một lần trong đời — ấy là ở hiệu cầm đồ, khi một vị quan lại lỡ tay đánh rơi túi tiền xuống nền gạch. Người trong trấn vẫn truyền tai nhau rằng mười lượng đủ tậu một nếp nhà tranh ở vùng xa. Với hắn, mười lượng bạc dư sức thuê một gian bếp mặt đường, sắm đủ nồi niêu, bàn ghế, gạo muối, thịt cá, thậm chí còn thuê thêm được một người rửa bát suốt ba tháng trời.
 
-“Ngươi nhầm rồi,” hắn nói. “Ta chỉ có một cái túi rách.”
+Hắn vội ghìm xuống, cố không để hai con ngươi sáng rực lên.
 
-“Ta mua cái túi.”
+“Huynh đài nhìn nhầm người rồi,” hắn nói, giọng bình thản hết mức có thể. “Ta chỉ có mỗi cái túi rách.”
 
-“Cái túi không đáng mười lượng.”
+“Thì ta mua cái túi.”
 
-“Vậy thứ trong túi.”
+“Cái túi cũ rích này chẳng đáng mười lượng.”
 
-“Trong túi có sổ sách. Sổ sách càng không đáng.”
+“Vậy ta mua thứ đựng trong túi.”
 
-Người đàn ông nhìn hắn thêm một lần. “Mười lượng. Ta sẽ chờ đến hết giờ ngọ. Nếu đổi ý, đến tiệm đồ cũ ở đầu phố hỏi Hứa Bất Nhị.”
+“Bên trong toàn sổ sách cũ. Đem bán cân cũng chẳng đáng mấy đồng.”
 
-Hắn quay đi, không chờ trả lời.
+Người áo nâu nhìn sâu vào mắt hắn một lần nữa, giọng vẫn đều đều không vội vã: “Mười lượng bạc. Ta chờ huynh đài đến hết giờ ngọ. Nếu đổi ý, cứ tới tiệm đồ cũ đầu phố đông, hỏi tìm Hứa Bất Nhị.”
 
-Lục Tiểu Lục đứng yên một lúc. Hắn không đuổi theo hỏi tên, cũng không gọi người kia lại. Trong chuyện làm ăn, người đưa giá trước thường muốn người nghe quên mất mình có quyền từ chối. Hắn từng thấy một người bán dao bị ép bán rẻ chỉ vì khách đặt tiền lên bàn rồi quay lưng. Người bán dao đuổi theo, cuối cùng còn bị lấy mất cả tiền lẫn dao.
+Nói dứt câu, người ấy xoay lưng bước thẳng ra ngõ, chẳng thèm chờ tiếng trả lời.
 
-Mười lượng không phải giá của một cuốn sổ giấy. Đó là giá của một việc mà người mua không muốn nói rõ. Nếu hắn đem túi đến tiệm đồ cũ, Hứa Bất Nhị sẽ biết hắn đang giữ thứ gì. Nếu hắn không đến, người áo nâu có thể tìm hắn lần nữa. Nếu hắn đem trả cho đạo sĩ, người của Toàn Chân có thể hỏi vì sao hắn lấy túi.
+Lục Tiểu Lục đứng chôn chân một lát. Hắn không gọi giật lại, cũng chẳng bám theo hỏi tên. Trong chuyện mua bán ngoài chợ, kẻ nào vội ra giá trước rồi quay đi thường là muốn đối phương cuống quýt mà quên mất mình có quyền lắc đầu. Hắn từng tận mắt thấy một lão thợ rèn bị ép bán rẻ con dao tốt chỉ vì khách ném nắm tiền lên sạp rồi bỏ đi; lão hấp tấp đuổi theo kỳ kèo, rốt cuộc mất cả tiền lẫn dao.
 
-Hắn đứng giữa ba con đường, cả ba đều dẫn đến phiền phức.
+Mười lượng bạc tuyệt đối không phải giá của một cuốn sổ giấy vụn. Đó là cái giá của một chuyện mà kẻ mua không muốn ai nói toạc ra. Nếu đem túi tới tiệm đồ cũ, Hứa Bất Nhị sẽ nắm đằng chuôi. Nếu chẳng tới, người áo nâu biết đâu lại tìm hắn lần nữa. Còn nếu mang trả lại cho đạo sĩ, người của Toàn Chân giáo chắc gì đã bỏ qua cho kẻ móc túi.
 
-Lục Tiểu Lục nhìn về phía chợ. Người ta vẫn chen nhau mua bán. Một đứa trẻ cầm chiếc bánh hấp chạy qua, suýt va vào chân hắn. Hắn tránh sang bên, rồi chợt nghĩ nếu có mười lượng bạc, hắn sẽ không phải tránh ai nữa. Hắn có thể thuê một gian nhà, đặt nồi lên bếp, bán mì nóng từ sáng đến tối. Khách đến thì trả tiền, khách đi thì không ai hỏi hắn đã lấy túi của ai.
+Đứng giữa ba ngả đường, ngả nào trông cũng sặc mùi rắc rối.
 
-Hắn quyết định trước tiên đi ăn một bát mì. Hắn nhìn túi, rồi nhìn con ngõ người kia vừa rời khỏi.
+Hắn phóng mắt nhìn ra phía chợ. Người đời vẫn chen vai thích cánh mua bán rộn ràng. Một thằng bé ôm chiếc bánh hấp chạy vụt qua, suýt đụng vào cẳng chân hắn. Hắn lách mình tránh sang bên, bất giác lại nghĩ: giá có mười lượng bạc trong tay, đời này chẳng cần phải lách mình tránh ai nữa. Hắn sẽ thuê một gian nhà nhỏ, bắc nồi nước dùng sôi sùng sục từ tinh mơ đến sập tối. Khách vào thì ăn, ăn xong thì trả tiền, chẳng ai hơi đâu tra hỏi hắn từng thò tay vào túi của ai.
 
-Mười lượng.
+Mười lượng bạc… Nếu người kia nói thật, đời hắn đổi vận. Nếu kẻ kia giở trò, cùng lắm hắn chỉ phí mất một buổi sáng. Song nghĩ đi nghĩ lại, một món đồ khiến người ta sẵn sàng chồng ra mười lượng bạc, hẳn người vừa bị mất túi cũng chẳng dễ dàng bỏ qua đâu.
 
-Nếu người kia nói thật, hắn có thể đổi đời. Nếu người kia nói dối, hắn chỉ mất một buổi sáng. Nhưng nếu trong túi có thứ khiến người ta trả mười lượng, vậy người vừa bị hắn móc túi có thể sẽ không vui.
+Hắn nhét kỹ chiếc túi sâu vào trong áo.
 
-Hắn nhét túi vào trong áo.
+Ngoài chợ, hồi chuông thứ hai từ trên núi lại ngân vang. Lục Tiểu Lục chợt nhớ ra đạo sĩ áo xám kia vẫn chưa hề quay lại tìm túi. Có thể ông chưa hay biết. Cũng có thể ông phát hiện rồi nhưng e ngại không dám làm rùm beng. Và rất có thể, gã đàn ông áo nâu lúc nãy chẳng phải kẻ duy nhất đang để mắt tới món đồ này.
 
-Ở ngoài chợ, tiếng chuông thứ hai vang lên. Lục Tiểu Lục bỗng nhớ ra đạo sĩ kia chưa hề quay lại tìm túi. Có lẽ ông chưa phát hiện. Có lẽ ông phát hiện rồi nhưng không muốn làm ầm. Có lẽ người đàn ông áo nâu đang chờ hắn không phải người duy nhất biết chuyện.
+Thôi mặc. Trước hết phải đi ăn một bát mì nóng đã. Người sắp phát tài chẳng nên để bụng đói, mà kẻ sắp dính vào đại họa lại càng không thể để ruột réo.
 
-Hắn quyết định trước tiên đi ăn một bát mì.
+Vừa lách ra khỏi đầu con ngõ, Lục Tiểu Lục chợt khựng mắt. Một gã gánh hàng đang ngồi bệt nghỉ chân bên cột gỗ đầu phố. Áo ngắn màu tro, trên vai vắt chiếc khăn lau cáu bẩn, nơi vành tai trái in rõ một vết sẹo tròn cỡ hạt đậu. Gã lặng lẽ nhìn con chó gầy đang giành khúc xương với đứa trẻ bên đường. Đúng khoảnh khắc Lục Tiểu Lục bước ngang qua, gã khẽ ngẩng đầu; ánh mắt dừng lại trên vạt áo trước ngực hắn trong đúng một nhịp thở.
 
-Người sắp giàu có không nên để bụng đói. Người sắp gặp rắc rối càng không nên để bụng đói.
+“Đường trơn đấy,” gã buông một câu lửng lơ.
 
-Hắn vừa bước ra khỏi ngõ thì thấy một gã gánh hàng ngồi bên cột gỗ. Tai trái gã có một vết sẹo tròn như hạt đậu, áo ngắn màu tro, trên vai vắt chiếc khăn lau. Gã đang nhìn một con chó tranh xương với đứa trẻ. Khi Lục Tiểu Lục đi ngang, gã ngẩng lên, ánh mắt chạm vào túi áo hắn trong thoáng chốc.
+“Trời nắng thế này.”
 
-“Đường trơn,” gã nói.
+“Có những thứ trơn trượt đâu cần phải có mưa.”
 
-“Trời nắng.”
+Lục Tiểu Lục chẳng buồn đáp lại. Hắn sải chân nhanh hơn nửa nhịp, nhưng tuyệt nhiên không ngoảnh cổ nhìn lại.
 
-“Có những thứ trơn không cần mưa.”
+Sau lưng, gã gánh hàng lại cúi đầu, bình thản ngắm con chó giành xương.
 
-Lục Tiểu Lục không đáp. Hắn bước nhanh hơn nửa bước, nhưng không quay đầu.
+Giữa phiên chợ ồn ã, dòng người vẫn mải miết bán mua. Chẳng ai biết một chiếc túi vải vừa lặng lẽ đổi chủ. Cũng chẳng ai hay có một kẻ cả gia tài chỉ vỏn vẹn ba đồng tiền mẻ đang nâng niu ý nghĩ về mười lượng bạc như nâng niu cả phần đời còn lại của mình.
 
-Gã gánh hàng cúi xuống, tiếp tục nhìn con chó.
+Lục Tiểu Lục thầm nghĩ, nếu chuyến này trót lọt, hắn sẽ chẳng bao giờ phải nghe tiếng chuông dưới chân núi Chung Nam nữa.
 
-Ở chợ, người ta vẫn mua bán như thường. Không ai biết một cái túi vải vừa đổi chủ. Cũng không ai biết một người chỉ có ba đồng tiền đang cân nhắc mười lượng bạc như cân nhắc cả đời mình.
+Nghĩ thêm một giây, hắn lại tự sửa lời trong bụng:
 
-Lục Tiểu Lục nghĩ, nếu mọi chuyện thuận lợi, hắn sẽ không bao giờ phải nghe tiếng chuông dưới chân núi nữa.
-
-Rồi hắn tự sửa lại.
-
-Nếu mọi chuyện thuận lợi, hắn sẽ nghe tiếng chuông trong lúc ngồi ăn mì ở quán của chính mình. Đó mới là một đời đáng sống.
+Nếu trót lọt thật, hắn vẫn muốn nghe tiếng chuông ấy — nhưng phải là nghe trong lúc ngồi xì xụp ăn bát mì nóng ở chính quán ăn của mình. Thế mới thật là một đời đáng sống.

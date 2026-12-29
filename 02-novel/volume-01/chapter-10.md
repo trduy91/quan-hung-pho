@@ -1,575 +1,557 @@
 # Chương 10 — Đường xuống núi
 
-Ba ngày sau, Trần đại nương mới chịu rời nhà họ Từ.
+Ba ngày sau, Trần đại nương mới chịu rời khỏi nhà họ Từ.
 
-Thầy thuốc xem lại vai trái, sờ nhẹ quanh chỗ sưng rồi bảo tình hình đã khá hơn. Cánh tay không còn đau nhói khi đặt yên, nhưng vẫn chưa thể giơ cao. Bà phải tiếp tục đỡ tay, tránh xách nặng, không được tự mình khiêng bao bột hay bê nồi hấp. Nếu đau tăng hoặc tê các ngón tay thì phải quay lại ngay.
+Thầy thuốc nắn kiểm lại chỗ vai trái lần cuối, khẽ ấn quanh vùng sưng rồi bảo vết thương đã chuyển biến khá hơn. Cánh tay để yên không còn đau buốt như trước, song bà vẫn chưa giơ cao lên nổi; vẫn phải tiếp tục treo đỡ tay, tuyệt đối tránh xách nặng, chớ tự ý bê bao bột hay nhấc nồi hấp. Nếu thấy đau tăng hoặc tê đầu ngón tay thì phải quay lại khám ngay.
 
-Trần đại nương nghe hết, chỉ hỏi:
+Nghe hết một tràng lời dặn, Trần đại nương chỉ buông đúng một câu: “Bao lâu thì nhào bột lại được?”
 
-“Bao lâu mới nhào bột được?”
+“Chưa rõ.”
 
-“Chưa biết.”
+“Bao lâu thì bưng nổi nồi hấp?”
 
-“Bao lâu mới bưng nồi?”
+“Cũng chưa rõ.”
 
-“Cũng chưa biết.”
+“Thế rốt cuộc ông biết chữa được cái gì?”
 
-“Vậy ông biết chữa cái gì?”
+Ông thầy thuốc bất lực thở dài: “Ta biết chắc hễ bà cứ gặng hỏi mấy việc ấy, cái vai lại càng lâu khỏi hơn.”
 
-Người thầy thuốc thở dài. “Ta biết nếu bà cứ hỏi những việc ấy, vai sẽ lâu khỏi hơn.”
+Đứng cạnh mép giường, Lục Tiểu Lục gật gù phụ họa: “Đấy, con đã nói với bà rồi mà.”
 
-Lục Tiểu Lục đứng bên cạnh, gật đầu phụ họa. “Con đã bảo bà rồi.”
+Bà cụ ngoắt đầu lườm hắn: “Ngươi câm mồm lại.”
 
-Bà quay sang hắn. “Ngươi im.”
+Hắn lập tức ngậm chặt miệng.
 
-Hắn lập tức im.
+Người nhà họ Từ lấy chiếc xe gỗ nhỏ đẩy bà về tận quầy bánh. Lục Tiểu Lục lẽo đẽo đi sát bên, một tay xách giỏ đồ, một tay vịn lưng ghế. Quầy hàng vẫn nguyên vẹn, chiếc nồi hấp còn nguyên chỗ cũ, mấy bao bột phủ kín tấm vải dầu; chỉ có mặt bàn gỗ phủ một lớp bụi mỏng. Hàng xóm xung quanh đã thương tình quét hộ sân, còn khách quen những ngày qua đành ghé sạp khác mua bánh.
 
-Người nhà họ Từ đưa bà về quầy bánh bằng một chiếc xe nhỏ. Lục Tiểu Lục đi bên cạnh, một tay giữ giỏ đồ, một tay đỡ lưng ghế. Quầy bánh vẫn nguyên, nồi hấp còn đó, mấy bao bột được che kín bằng tấm vải dầu. Nhưng bụi đã phủ một lớp mỏng trên mặt bàn. Có người hàng xóm giúp quét sân, còn khách mua bánh thì sang quầy khác.
+Trông thấy chiếc nồi hấp quen thuộc, ánh mắt Trần đại nương dịu lại hệt gặp lại cố nhân.
 
-Trần đại nương nhìn nồi hấp, vẻ mặt như gặp lại người thân.
+“Ngươi đã lau qua chưa đấy?” bà hỏi.
 
-“Ngươi đã lau chưa?” bà hỏi.
+“Con có biết lau nồi hấp đâu.”
 
-“Con không biết lau nồi hấp.”
+“Biết thò tay móc túi người ta mà không biết lau cái nồi?”
 
-“Ngươi biết trộm túi mà không biết lau nồi?”
+“Móc túi chỉ cần khéo ngón tay. Lau nồi còn phải có tay nghề chứ bộ.”
 
-“Trộm túi cần ngón tay. Lau nồi cần kinh nghiệm.”
+“Thế thì đứng yên đó mà học.”
 
-“Vậy ngươi đứng đó mà học.”
+Bà toan nhấc người bước tới, nhưng vai trái chợt nhói lên buộc bà phải dừng lại. Lục Tiểu Lục cuống quýt đỡ ngay khuỷu tay phải: “Thầy thuốc dặn cấm làm việc nặng rồi mà.”
 
-Bà định bước tới, nhưng cánh tay trái đau khiến bà dừng lại. Lục Tiểu Lục vội đỡ.
+“Ta chỉ ngó thôi.”
 
-“Thầy thuốc dặn không được làm việc nặng.”
+“Ngồi đây ngó cũng rõ mồn một.”
 
-“Ta chỉ nhìn.”
+Trần đại nương đành ngồi phịch xuống chiếc ghế đẩu thấp, lặng lẽ ngắm chiếc nồi hấp giây lát rồi quay mặt sang hướng khác.
 
-“Bà nhìn từ đây cũng thấy.”
+“Ngươi vẫn tính rời khỏi trấn à?”
 
-Trần đại nương ngồi xuống chiếc ghế thấp. Bà nhìn nồi hấp một lúc, rồi quay đi.
+Lục Tiểu Lục chưa vội đáp. Chỗ bạc Trịnh sư thúc thưởng đã vơi đi kha khá sau khi hắn thanh toán sạch nợ tiền trọ, mua gói thuốc rửa vết thương cùng đôi giày vải cũ còn chắc chắn. Phần sót lại tuy chẳng nhiều nhưng cũng dư dả cho vài ngày đi đường nếu hắn ăn uống dè sẻn.
 
-“Ngươi có định rời trấn không?”
+“Con định đi thật,” hắn đáp nhỏ.
 
-Lục Tiểu Lục không đáp ngay. Số bạc Trịnh sư thúc đưa đã vơi đi sau khi hắn trả tiền phòng, mua thuốc rửa vết thương và một đôi giày cũ còn dùng được. Phần còn lại không nhiều, nhưng đủ cho vài ngày đường nếu hắn không ăn quá tay.
+“Tính đi đâu?”
 
-“Con định đi,” hắn nói.
+“Xuôi về phía nam trước đã. Nghe đồn dưới thị trấn nọ có quán ăn đang tuyển người phụ bếp.”
 
-“Đi đâu?”
-
-“Về phía nam trước. Nghe nói có thị trấn đang cần người phụ bếp.”
-
-“Ngươi biết nấu ăn?”
+“Ngươi biết nấu nướng chắc?”
 
 “Con biết ăn.”
 
-“Người ta thuê ngươi để ăn à?”
+“Thiên hạ rảnh hơi thuê ngươi về ăn chắc?”
 
-“Con có thể rửa bát, nhóm bếp, thái rau.”
+“Con rửa bát, nhóm lò, thái rau đều được hết.”
 
-“Ngươi có biết thái rau không?”
+“Thái được rau không đấy?”
 
-“Con biết dùng dao.”
+“Con biết cầm dao.”
 
-“Đó không phải câu trả lời.”
+“Câu ấy có phải câu trả lời đâu.”
 
-Lục Tiểu Lục cười. “Con sẽ học.”
+Lục Tiểu Lục cười trừ: “Chưa biết thì con học.”
 
-Trần đại nương nhìn hắn. “Ngươi đi cũng được. Nhưng đừng nghĩ vì ta bị thương mà ngươi phải ở lại. Ta có người giúp. Nhà họ Từ sẽ giới thiệu một cô gái đến phụ mấy ngày. Ta không cần ngươi đứng đây làm vướng chân.”
+Trần đại nương chậm rãi dõi mắt nhìn hắn: “Ngươi muốn đi thì cứ đi. Đừng vì thấy ta đau vai mà cắn rứt ở lại làm gì. Ta có người phụ rồi — bên nhà họ Từ hứa giới thiệu một cô nương sang đỡ đần ít bữa. Chẳng cần ngươi loanh quanh ở đây vướng chân.”
 
-“Con không ở lại vì bà bị thương.”
+“Con có ở lại vì vai bà đau đâu.”
 
-“Vậy vì sao?”
+“Thế nấn ná vì cái gì?”
 
-“Con muốn đợi Tống Viễn viết xong thư.”
+“Con đợi Tống Viễn viết xong bức thư.”
 
 “Thư gì?”
 
-“Thư trình lên người có trách nhiệm. Ông ấy nói phải đối chiếu thêm vài khoản rồi mới viết.”
+“Thư bẩm báo lên người nắm quyền trên núi. Ông ấy bảo còn phải đối chiếu nốt vài khoản rồi mới đặt bút.”
 
-“Ngươi muốn xem người ta có xử lý đúng không?”
+“Ngươi nán lại để ngóng xem họ có xử trí công bằng không à?”
 
-“Con muốn biết mười lượng bạc ấy đáng giá bao nhiêu.”
+“Con chỉ muốn xem thử mười lượng bạc kia rốt cuộc đáng giá tới đâu thôi.”
 
-Trần đại nương nhìn hắn, không cười. “Ngươi đã nhận ba lượng.”
+Trần đại nương nhìn thẳng vào hắn, chẳng hề nhếch môi cười: “Ngươi nhận ba lượng rồi còn gì.”
 
 “Ba lượng là tiền thưởng.”
 
-“Còn mười lượng?”
+“Còn mười lượng của Hứa?”
 
-“Con không nhận.”
+“Con có nhận đâu.”
 
-“Ngươi tiếc không?”
+“Có tiếc không?”
 
-Lục Tiểu Lục nhìn nồi hấp. “Có.”
+Lục Tiểu Lục liếc nhìn chiếc nồi hấp lặng thinh: “Có chứ.”
 
-“Thật thà đấy.”
+“Được cái thật thà.”
 
-“Con đã nghĩ đến một quán ăn có mái ngói mới, có ba cái bàn, một cái bếp lớn, một người rửa bát và một người bưng thức ăn. Mười lượng đủ làm được nhiều thứ.”
+“Con đã mơ tới một gian quán lợp ngói mới tinh, kê ba bộ bàn ghế, một bếp lửa to, một người phụ rửa bát, một người bưng bê. Mười lượng bạc dư sức làm biết bao nhiêu việc.”
 
-“Vậy sao không lấy?”
+“Biết thế sao không lấy?”
 
-“Vì nếu lấy, con sẽ không biết người ta có phát gạo thật hay không. Con cũng không biết Tống Viễn có ra khỏi kho được không.”
+“Vì nếu cầm bạc của gã, con sẽ chẳng bao giờ biết dân làng có thực sự lĩnh đủ gạo không. Cũng chẳng biết Tống Viễn có còn sống để bước chân ra khỏi kho không.”
 
-“Ngươi có thể lấy tiền rồi báo tin.”
+“Sao không cầm tiền rồi vẫn báo tin?”
 
-“Con không nghĩ được nhanh như thế.”
+“Đầu óc con đâu nhanh nhạy tới mức nghĩ ra được cả hai đường cùng lúc.”
 
-“Ngươi có thể nghĩ bây giờ.”
+“Thì giờ ngươi thử nghĩ đi.”
 
-Lục Tiểu Lục im lặng. Trần đại nương đưa tay phải chỉnh lại tấm vải trên vai trái.
+Lục Tiểu Lục lặng thinh không đáp. Trần đại nương khẽ lấy bàn tay phải chỉnh lại dải vải treo vai trái.
 
-“Ngươi không cần biến mình thành người tốt,” bà nói. “Người tốt cũng phải ăn cơm. Nhưng nếu đã làm một việc, hãy biết mình làm vì điều gì. Đừng sau này gặp ai cũng kể rằng ngươi cứu người.”
+“Ngươi chẳng việc gì phải cố gồng lên làm người tốt đâu,” bà chậm rãi dặn. “Người tốt rồi cũng phải ăn cơm. Nhưng hễ đã làm xong việc gì, nhớ tự biết rõ mình làm vì điều chi. Chớ sau này đi tới đâu cũng bô bô kể công rằng mình từng cứu mạng người ta.”
 
-“Con chưa định kể.”
+“Con có định khoe đâu.”
 
-“Ngươi sẽ kể. Ngươi nói nhiều.”
+“Ngươi sẽ khoe. Cái miệng ngươi hay nói nhiều lắm.”
 
-“Con có thể kể ít hơn.”
+“Con sẽ bớt mồm lại.”
 
-“Ta không tin.”
+“Ta chẳng tin.”
 
-Họ ngồi yên một lúc. Ngoài phố có tiếng người bán cá rao, tiếng xe bò qua cầu gỗ, tiếng trẻ con gọi nhau. Trấn nhỏ đã trở lại nhịp sống thường ngày. Chuyện tiền cứu tế vẫn được bàn tán, nhưng người ta không còn tụ tập ở ngõ nơi gã gánh hàng chết. Cái xác đã được chôn, tên thật của gã cũng chưa ai biết chắc.
+Cả hai im lặng ngồi nghe âm thanh phố xá dội lại. Tiếng rao cá tươi đầu chợ, tiếng xe bò kẽo kẹt qua cầu gỗ, tiếng trẻ nhỏ đuổi nhau cười vang. Trấn nhỏ đã dần quay lại nếp sinh hoạt yên ả vốn có. Chuyện tiền cứu tế vẫn còn râm ran đầu đường cuối ngõ, nhưng thiên hạ chẳng còn tụ tập ở con ngõ có xác chết nữa. Thi thể gã sẹo tai đã được chôn cất qua loa, tên thật của gã rốt cuộc vẫn chẳng một ai hay.
 
-Lục Tiểu Lục hỏi:
-
-“Bà có biết tên người gánh hàng ấy không?”
+“Bà có biết tên gã gánh hàng ấy không?” Lục Tiểu Lục đột nhiên hỏi.
 
 “Không.”
 
-“Ông ta chết mà không ai biết tên.”
+“Chết đi mà chẳng ai biết nổi cái tên.”
 
-“Có thể có người biết.”
+“Có thể ở đâu đó vẫn có người biết.”
 
-“Nhưng không ai nói.”
+“Ngặt nỗi chẳng ai buồn nhắc tới.”
 
-Trần đại nương nhìn hắn. “Ngươi muốn làm gì?”
+Trần đại nương dõi mắt nhìn hắn: “Ngươi nghĩ chuyện gì thế?”
 
-“Ta chỉ nghĩ người ta thường nhớ một người bằng việc người ấy đã làm. Gã ấy lấy sổ, rồi bị giết. Nhưng có thể hắn cũng từng gánh gạo cho người đói.”
+“Con chỉ nghĩ người đời hay nhớ về một kẻ bằng đúng điều hắn vừa làm. Gã đó cuỗm cuốn sổ rồi bị hạ sát. Biết đâu trước đây gã cũng từng còng lưng gánh gạo cho người đói thì sao.”
 
-“Có thể. Cũng có thể hắn từng lấy tiền của người khác. Ngươi không biết thì đừng tự viết thêm một đời cho hắn.”
+“Cũng có thể. Mà cũng có thể gã từng móc tiền của người khác. Chuyện chưa biết rõ thì chớ tự thêu dệt thêm một cuộc đời cho gã.”
 
-Lục Tiểu Lục gật đầu. Hắn hiểu lời ấy. Một người không thể chỉ được nhớ bằng điều có lợi cho câu chuyện của người sống.
+Lục Tiểu Lục khẽ gật đầu. Hắn ngấm được lời răn ấy: một con người chẳng bao giờ nên bị định đoạt chỉ qua những mảnh có lợi cho câu chuyện của người đang sống.
 
-Buổi chiều, Mạc tiên sinh đến thăm. Ông mang theo một bản sao thư và một tờ ghi kết quả đối chiếu sơ bộ. Trần đại nương mời ông ngồi, nhưng không rót trà vì tay trái chưa cử động thuận tiện. Lục Tiểu Lục tự rót.
+Xế chiều, Mạc tiên sinh chống gậy tới thăm, mang theo một bản sao bức thư cùng tờ giấy ghi tóm tắt kết quả đối chiếu bước đầu. Trần đại nương đon đả mời lão ngồi, tay trái vướng nên không tiện rót nước; Lục Tiểu Lục lật đật đứng dậy pha trà.
 
-“Đặng Quý vẫn chưa tìm được?” hắn hỏi.
+“Đặng Quý vẫn bặt tăm à tiên sinh?” hắn sốt ruột hỏi.
 
-“Chưa,” Mạc tiên sinh đáp. “Người ta đã hỏi ở mấy thôn, cũng đã gửi tin đến những nơi ông ta từng lui tới. Không có dấu vết chắc chắn.”
+“Vẫn chưa thấy,” Mạc tiên sinh nhấp ngụm trà đáp. “Đã hỏi thăm khắp các thôn lân cận và đánh tiếng tới những chốn hắn từng lui tới, nhưng chẳng có tung tích chắc chắn.”
 
-“Phùng Kế thì sao?”
+“Thế còn Phùng Kế?”
 
-“Đã thừa nhận sửa sổ và nhận một phần tiền. Người của Toàn Chân sẽ xử lý theo phần việc hắn đã làm. Hắn không được coi là người vô can, nhưng cũng không thể gánh thay mọi khoản thất thoát.”
+“Hắn đã thừa nhận sửa sổ và bỏ túi một phần bạc. Đạo quán sẽ xử lý đúng theo phần việc hắn làm — không tha bổng, nhưng cũng chẳng bắt hắn gánh thay hết thảy số hàng thất thoát.”
 
 “Còn Hồ Tam?”
 
-“Lời khai của hắn khớp với giấy giao hàng. Chưa có bằng chứng hắn biết số gạo bị chuyển đi nơi khác. Người ta đã ghi rõ hắn chỉ là người vận chuyển.”
+“Lời khai ăn khớp hoàn toàn với phiếu giao hàng. Chưa thấy dấu hiệu hắn hay biết số gạo bị tuồn sang chỗ khác; sổ biên bản đã ghi rõ hắn chỉ là phu chở thuê.”
 
-“Còn bà Lưu?”
+“Còn bà lão Lưu thị?”
 
-“Nhận thiếu một phần, nhưng không biết số lượng ghi trong sổ. Bà ấy không bị coi là người tham gia.”
+“Nhận thiếu một bao mà chẳng biết con số ghi trên sổ. Đã xác nhận bà hoàn toàn vô can.”
 
-Lục Tiểu Lục nhìn tờ giấy. “Vậy danh sách không phải danh sách người xấu.”
+Lục Tiểu Lục cúi nhìn tờ giấy chi chít chữ: “Vậy đúng là danh sách ấy chẳng phải danh sách kẻ xấu.”
 
-“Ta đã nói với ngươi từ đầu.”
+“Ta đã răn ngươi từ buổi đầu rồi mà.”
 
-“Con nhớ. Chỉ là lúc ấy con không thích nghe.”
+“Con nhớ chứ. Có điều lúc đó con chẳng thích nghe.”
 
-Mạc tiên sinh mỉm cười. “Bây giờ thì sao?”
+Mạc tiên sinh khẽ mỉm cười: “Thế còn bây giờ?”
 
-“Bây giờ con vẫn không thích. Nhưng con hiểu.”
+“Giờ con vẫn chẳng thích, nhưng hiểu ra rồi.”
 
-Ông đặt tờ giấy xuống bàn. “Trịnh sư thúc đã gửi bản sao sổ và lời khai lên người có trách nhiệm cao hơn. Đặng Quý phải được tìm thấy. Nếu ông ta không xuất hiện, cuộc điều tra vẫn chưa kết thúc.”
+Lão đặt gọn tờ giấy xuống bàn gỗ: “Trịnh sư thúc đã sai người chuyển bản sao cuốn sổ cùng lời khai lên bậc trưởng bối cao hơn. Chừng nào chưa tóm được Đặng Quý thì việc tra xét này vẫn chưa thể khép lại.”
 
-“Còn Hứa Bất Nhị?”
+“Còn Hứa Bất Nhị thì sao?”
 
-Mạc tiên sinh thở dài. “Tiệm đồ cũ đã đóng. Có người nói hắn đi về phía đông, có người nói hắn đã lên đường núi. Không ai xác nhận. Tờ giấy ghi tiền thuê người gánh hàng là chứng cứ hắn có liên hệ với vụ lấy sổ. Nhưng không đủ chứng minh hắn giết người trung gian hoặc trực tiếp ra lệnh bắt Tống Viễn. Hai người canh kho cũng không nhận được lệnh từ chính hắn.”
+Mạc tiên sinh thở hắt ra một hơi dài: “Tiệm đồ cũ đã đóng cửa then cài. Kẻ bảo gã xuôi về hướng đông, người đồn gã đã vượt đường núi; chẳng ai kiểm chứng được. Tờ giấy chi tiền thuê gã gánh hàng chứng minh được gã dính dáng vụ lấy sổ, song chưa đủ căn cứ kết tội gã giết người trung gian hay đích thân ra lệnh bắt giữ Tống Viễn. Hai tên canh kho cũng khai chẳng hề nhận lệnh trực tiếp từ miệng gã.”
 
-“Vậy hắn thoát?”
+“Vậy là gã thoát nạn?”
 
-“Trong lúc này, hắn không bị giữ lại. Đó không có nghĩa mọi việc của hắn được xóa sạch. Nhưng muốn kết tội một người, phải có chứng cứ.”
+“Tạm thời chưa thể giữ gã lại được. Thoát trước mắt không có nghĩa mọi chuyện đã được xóa sạch — chỉ là muốn khép tội ai thì bắt buộc phải có chứng cứ.”
 
-Lục Tiểu Lục nhìn ra ngoài. “Ông ta sẽ sống tốt.”
+Lục Tiểu Lục phóng tầm mắt ra phía con đường tấp nập ngoài hiên: “Hạng người như gã, đi tới đâu chẳng sống sướng.”
 
-“Có thể.”
+“Cũng có thể.”
 
-“Người như ông ta lúc nào cũng có đường đi.”
+“Lúc nào gã cũng chừa sẵn một lối đi.”
 
-“Người như ngươi cũng có đường đi.”
+“Còn ngươi cũng có lối đi riêng của ngươi đấy chứ.”
 
-“Con không có tiền bằng ông ta.”
+“Con làm gì có nhiều bạc như gã.”
 
-“Nhưng ngươi có thể đi mà không phải mang theo người bị trói trong kho.”
+“Nhưng ngươi bước đi thanh thản, chẳng phải kè kè mang theo người bị trói dưới kho.”
 
-Lục Tiểu Lục bật cười. “Ông nói như thể đó là hành lý.”
+Lục Tiểu Lục bật cười thành tiếng: “Tiên sinh ví von nghe cứ như nói về đống hành lý.”
 
-Mạc tiên sinh không cười theo. “Tống Viễn muốn gặp ngươi trước khi ngươi rời trấn.”
+Mạc tiên sinh giữ vẻ mặt nghiêm túc không cười theo: “À, Tống Viễn muốn gặp ngươi một lần trước lúc ngươi rời khỏi trấn.”
 
-“Ông ấy đã khỏe chưa?”
+“Ông ấy khỏe lại rồi à?”
 
-“Chưa. Nhưng có thể ngồi một lúc.”
+“Chưa hẳn, nhưng cũng gượng ngồi dậy được đôi chút.”
 
-“Vậy con sẽ đến.”
+“Thế thì để con qua thăm.”
 
-Mạc tiên sinh đứng lên. Trần đại nương giữ ông lại, hỏi:
+Mạc tiên sinh chống gậy đứng dậy. Trần đại nương vội gọi giữ lại: “Tiên sinh này, bên Toàn Chân có ghé qua quầy bánh tính chuyện giúp đỡ gì không?”
 
-“Người của Toàn Chân có giúp quầy bánh không?”
+“Trịnh sư thúc đã gửi lại một ít bạc thuốc men và tiền công người phụ việc cho bà. Bà cứ yên tâm giữ lấy.”
 
-“Trịnh sư thúc đã gửi một ít tiền thuốc và tiền công người phụ việc. Bà không cần trả.”
+“Ta chẳng nhận tiền cứu tế đâu.”
 
-“Ta không nhận tiền cứu tế.”
+“Đây không phải tiền cứu tế. Đây là khoản bồi hoàn vì bà bị liên lụy khi che giấu người khác. Nếu bà ngại, cứ coi như đó là tiền sửa lại cái bàn nhào bột bị gãy.”
 
-“Đây không phải tiền cứu tế. Là khoản bồi hoàn cho việc bà bị liên lụy trong lúc che giấu người khác. Nếu bà không muốn nhận, có thể coi đó là tiền sửa cái bàn gãy.”
+Trần đại nương suy nghĩ trong giây lát rồi khẽ gật đầu: “Nếu là tiền sửa bàn thì ta nhận. Cái bàn đó dùng cũng cũ lắm rồi.”
 
-Trần đại nương suy nghĩ, rồi gật đầu. “Nếu là tiền sửa bàn thì ta nhận. Cái bàn ấy dùng lâu rồi.”
+Lục Tiểu Lục liếc sang bà: “Cái bàn gãy là do người ta đẩy bà ngã chứ đâu phải tại nó cũ.”
 
-Lục Tiểu Lục nhìn bà. “Bàn gãy là do người ta đẩy bà.”
+“Ta biết thừa. Có điều nó cũng cũ thật rồi.”
 
-“Ta biết. Nhưng cái bàn cũng đã cũ.”
+Mạc tiên sinh cáo từ ra về. Ngồi nán lại chốc lát, Lục Tiểu Lục cũng đứng phắt dậy: “Con sang chào Tống Viễn một tiếng.”
 
-Mạc tiên sinh ra về. Lục Tiểu Lục ngồi thêm một lúc, rồi đứng dậy.
+“Đi rồi nhớ về sớm.”
 
-“Con đi gặp Tống Viễn.”
+“Bà có cần con mua thêm gì không?”
 
-“Đi đi. Đừng về muộn.”
+“Mua giúp ta một nhánh gừng tươi.”
 
-“Bà cần gì không?”
+“Bà nấu gì thế?”
 
-“Có. Một ít gừng.”
+“Nấu nước ấm uống cho đỡ lạnh vai.”
 
-“Để làm gì?”
+“Để con mua.”
 
-“Để nấu nước.”
+“Nhớ đừng mua loại đắt quá.”
 
-“Con mua.”
+“Con biết rồi.”
 
-“Đừng mua thứ đắt.”
+“Biết cái gì mà biết. Ngươi lúc nào cũng chọn loại rẻ mạt nhất rồi tha về thứ chẳng dùng được.”
 
-“Con biết.”
+“Lần này con sẽ hỏi kỹ người bán.”
 
-“Ngươi không biết. Ngươi luôn chọn thứ rẻ nhất rồi mang về thứ không dùng được.”
+“Kẻ bán hàng nó lại chẳng nói dối chắc.”
 
-“Lần này con sẽ hỏi người bán.”
+Lục Tiểu Lục thở dài bất lực: “Thế thì con tự cúi xuống ngửi xem.”
 
-“Người bán cũng có thể nói dối.”
+“Ừ, đi mau đi.”
 
-Lục Tiểu Lục thở dài. “Vậy con tự ngửi.”
+Hắn tìm sang căn nhà nhỏ tĩnh mịch phía sau đạo quán. Tống Viễn đã ngồi tựa lưng vững hơn trên đống gối mềm. Hai cổ tay còn quấn kín dải vải trắng, cẳng chân trái gác nhẹ lên chiếc đệm thấp. Bên bàn cạnh cửa, Triệu Thanh đang cặm cụi chép lại mấy dòng trong cuốn sổ, nét bút nghiêng mạnh rắn rỏi.
 
-“Đi đi.”
+“Ngươi tới rồi đấy à,” Tống Viễn cất giọng ôn tồn.
 
-Hắn đến căn nhà nhỏ phía sau đạo quán. Tống Viễn đã ngồi dậy, lưng dựa vào gối. Cổ tay còn quấn vải, chân trái đặt trên một chiếc đệm thấp. Triệu Thanh đang chép lại vài dòng trong sổ, nét chữ nghiêng và mạnh.
+“Con tới xem thử ông có định đòi lại chiếc túi vải không.”
 
-“Ngươi đến rồi,” Tống Viễn nói.
+“Túi thì ta chẳng cần nữa. Ta chỉ cần bức thư thôi.”
 
-“Con đến xem ông có định đòi lại cái túi không.”
+Lục Tiểu Lục thò tay lấy phong thư cùng bản danh sách đặt ngay ngắn lên mặt bàn. Cả hai vẫn được gói kỹ trong miếng vải sạch, mép giấy hơi nhàu nếp nhưng tuyệt không sứt rách.
 
-“Ta không cần túi nữa. Ta cần thư.”
+Tống Viễn chưa vội bóc ra, trầm ngâm nhìn giây lát rồi hỏi: “Ngươi đã ngó qua nội dung chưa?”
 
-Lục Tiểu Lục lấy phong thư và danh sách ra. Chúng vẫn được bọc trong lớp vải, mép giấy hơi nhàu nhưng không rách. Hắn đặt lên bàn.
+“Con mù chữ mà.”
 
-Tống Viễn không mở ngay. Ông nhìn chúng một lúc, rồi hỏi:
+“Nhờ người khác đọc hộ cũng được chứ sao.”
 
-“Ngươi có đọc nội dung chưa?”
+“Con nghe Mạc tiên sinh giảng qua rồi.”
 
-“Con không biết chữ.”
+“Vậy ngươi hiểu rõ đầu đuôi chuyện này rồi.”
 
-“Ngươi có thể nhờ người đọc.”
+“Hiểu được đôi phần.”
 
-“Con đã nghe Mạc tiên sinh đọc.”
+“Có muốn giữ lại một bản sao không?”
 
-“Vậy ngươi biết đây là việc gì.”
+“Không đâu. Con chẳng cần.”
 
-“Biết một phần.”
+Tống Viễn dùng tay phải cầm lấy lá thư, nhưng cổ tay vẫn còn nhức nên đành nâng đỡ bằng cả hai tay vuốt phẳng từng nếp gấp giấy.
 
-“Ngươi có thể giữ lại một bản?”
+“Ta đặt bút viết lá thư này vì thấy có những hộ dân không nhận đủ gạo cứu tế. Trước đây ta vẫn ngây thơ nghĩ hễ ghi chép hết con số lại là lôi ra được sự thật. Nào ngờ sổ sách đâu biết tự mở miệng nói. Người ta phải đi hỏi, phải lắng nghe, phải đem ra đối chiếu — bằng không, một nét mực vô tình cũng đủ giết chết người ngay thẳng.”
 
-“Không. Con không cần.”
+“Ông vốn hiểu chuyện đó từ trước lúc viết chưa?”
 
-Tống Viễn cầm thư bằng tay phải, nhưng cổ tay còn đau nên phải dùng cả hai tay. Ông không mở ra, chỉ vuốt phẳng nếp gấp.
+“Trước chỉ hiểu một nửa. Giờ mới thấm thía thêm.”
 
-“Ta viết lá thư này vì có những người nhận gạo không đủ. Ta từng nghĩ chỉ cần ghi lại con số là có thể đưa ra sự thật. Nhưng sổ sách không tự nói. Người ta phải hỏi, phải nghe, phải đối chiếu. Nếu không, một dòng chữ có thể hại người vô tội.”
+Lục Tiểu Lục kéo ghế ngồi xuống: “Rồi ông vẫn tính ở lại Toàn Chân giáo chứ?”
 
-“Ông đã biết điều ấy trước khi viết?”
+“Ta vốn chỉ là đệ tử hạng thấp, vẫn phải làm tiếp việc của mình.”
 
-“Ta biết một phần. Bây giờ biết thêm.”
+“Sau vụ lùm xùm này, ông có sợ bị đuổi đi không?”
 
-Lục Tiểu Lục ngồi xuống. “Ông có định tiếp tục ở Toàn Chân không?”
+Tống Viễn thoáng nở nụ cười nhẹ: “Ta không phải kẻ bị tố cáo. Ngặt nỗi vẫn có thể bị khiển trách vì tự ý ôm giữ giấy tờ quá lâu mà chẳng bẩm trình đúng cấp. Lỗi phần nào ta xin gánh phần nấy.”
 
-“Ta là đệ tử cấp thấp. Ta còn phải làm việc.”
+“Ông không thấy sợ à?”
 
-“Vậy sau chuyện này ông có bị đuổi không?”
+“Có sợ chứ. Nhưng nỗi sợ không thể biến việc đúng thành việc sai được.”
 
-Tống Viễn cười nhẹ. “Ta không phải người bị tố cáo. Nhưng có thể bị trách vì đã tự giữ giấy tờ quá lâu, không báo đúng người. Ta sẽ chịu phần trách nhiệm ấy.”
+Đang ngồi chép sổ, Triệu Thanh ngẩng lên xen lời: “Sư huynh đã bẩm rõ với Trịnh sư thúc rồi. Đạo quán sẽ soát lại hết đường dây phát gạo. Đặng Quý nhất định phải lùng cho bằng được, còn Phùng Kế đang bị giữ chờ tra rõ.”
 
-“Ông không sợ?”
+Lục Tiểu Lục liếc mắt sang thiếu niên đạo sĩ: “Chữ ngươi dạo này coi bộ đẹp hơn trước rồi đấy.”
 
-“Có. Nhưng sợ không làm cho việc đúng trở thành sai.”
+“Ta vốn xưa nay viết vẫn đẹp.”
 
-Triệu Thanh ngẩng lên. “Sư huynh đã nói chuyện này với Trịnh sư thúc. Người trong đạo quán sẽ kiểm tra lại cách phát gạo. Đặng Quý phải được tìm thấy. Phùng Kế đã bị giữ để tiếp tục làm rõ.”
+“Lúc trước ta thoáng thấy cứ y như chân gà bới.”
 
-Lục Tiểu Lục nhìn cậu. “Ngươi viết chữ đẹp hơn trước.”
+Triệu Thanh đặt phịch cây bút lông xuống nghiên mực: “Ngươi muốn ăn đòn à?”
 
-“Ta vẫn viết đẹp.”
+“Ta tới thăm bệnh chứ có tới xin đòn đâu.”
 
-“Lúc trước ta thấy chữ ngươi giống chân gà.”
+Tống Viễn bật cười khẽ, ngay sau đó lại ho sù sụ; Triệu Thanh cuống quýt bưng chén nước ấm đưa tận miệng sư huynh. Đợi ông uống xong ổn định hơi thở, Lục Tiểu Lục mới nhẹ giọng:
 
-Triệu Thanh đặt bút xuống. “Ngươi muốn bị đánh?”
+“Con sắp rời khỏi trấn này rồi.”
 
-“Ta đến thăm bệnh, không đến xin ăn đòn.”
+“Ta nghe nói rồi.”
 
-Tống Viễn bật cười, rồi ho. Triệu Thanh vội rót nước. Lục Tiểu Lục đợi ông uống xong mới nói:
+“Con không muốn nhập môn đâu.”
 
-“Ta sắp rời trấn.”
+“Ta cũng có định mời ngươi nhập môn đâu.”
 
-“Ta biết.”
+“Thế thì tốt quá.”
 
-“Ta không muốn nhập môn.”
+Tống Viễn đăm đăm nhìn hắn: “Tuy vậy, nếu mai này ngươi đổi ý muốn học chữ thì cứ tìm tới nhà Mạc tiên sinh. Chẳng phải học để làm người Toàn Chân, chỉ để sau này tự mắt đọc rõ thứ người khác nhét vào tay mình.”
 
-“Ta cũng không định mời ngươi.”
+Lục Tiểu Lục gãi đầu nhăn mặt: “Học chữ tốn thì giờ lắm.”
 
-“Vậy tốt.”
+“Dốt chữ đôi khi còn tốn tiền hơn. Dễ bị thiên hạ gạt lắm.”
 
-Tống Viễn nhìn hắn. “Nhưng nếu sau này ngươi muốn học chữ, có thể đến tìm Mạc tiên sinh. Không phải để làm người của Toàn Chân, chỉ để tự đọc được thứ người ta đưa cho mình.”
+“Người biết chữ cũng bị gạt đầy ra đấy thôi.”
 
-Lục Tiểu Lục gãi đầu. “Học chữ tốn thời gian.”
+“Phải. Nhưng ít ra họ còn biết rõ mình bị gạt bằng chính câu chữ nào.”
 
-“Không học chữ cũng tốn tiền. Ngươi có thể bị người ta lừa.”
+Lục Tiểu Lục ngẫm nghĩ giây lát: “Thế thì con xin ngẫm lại.”
 
-“Người biết chữ cũng bị lừa.”
+Tống Viễn chìa ra trước mặt hắn một mẩu giấy nhỏ, trên mặt giấy ghi vài dòng nét bút còn xiêu vẹo run rẩy do phải viết bằng tay trái. Đó là tờ giấy xác nhận Lục Tiểu Lục đã hoàn trả nguyên vẹn thư mật, danh sách cùng cuốn sổ cái, đồng thời ghi rõ công lao báo tin giải cứu Tống Viễn; phía dưới có chữ ký đóng dấu của Trịnh sư thúc.
 
-“Đúng. Nhưng ít nhất họ biết mình bị lừa bằng câu nào.”
+“Cầm lấy đi,” Tống Viễn dặn dò. “Mai sau có kẻ nào hạch hỏi thì lấy ra đưa cho họ xem. Cũng để tự ngươi nhớ mình đã từng làm được điều gì — không phải để mang đi khoe khoang.”
 
-Lục Tiểu Lục nghĩ một lúc. “Ta sẽ cân nhắc.”
+Lục Tiểu Lục gấp gọn tờ giấy cất sâu vào trong áo: “Con vốn chẳng ưa giấy tờ.”
 
-Tống Viễn đưa cho hắn một mảnh giấy nhỏ. Trên giấy có vài chữ viết bằng tay trái, nét còn run. Đó là lời xác nhận rằng Lục Tiểu Lục đã giao lại thư, danh sách và bản sổ cái; đồng thời ghi rõ hắn đã báo tin về nơi giam giữ Tống Viễn và giúp người của Toàn Chân đưa ông ra. Trịnh sư thúc đã ký tên bên dưới.
+“Nhưng chính giấy tờ lại cứu ngươi khỏi mấy lời vu vạ đấy.”
 
-“Giữ lấy,” Tống Viễn nói. “Nếu có người hỏi, ngươi có thể cho họ xem. Cũng để ngươi nhớ mình đã làm gì, không phải để khoe.”
+“Con vẫn khoái bạc trắng hơn.”
 
-Lục Tiểu Lục gấp giấy, cất vào áo. “Ta không thích giấy tờ.”
+“Ta biết thừa.”
 
-“Nhưng giấy tờ đã cứu ngươi khỏi một vài lời vu cáo.”
+Bước ra tới cổng sân, Triệu Thanh lẳng lặng tiễn theo. Thiếu niên không mở miệng cảm ơn câu nào, chỉ chìa ra chiếc túi vải cũ đã được khâu vá gọn gàng lại đường rách bên hông. Bên trong trống trơn chẳng còn giấy tờ gì, chỉ sót một sợi dây gai buộc cùng chút bụi vải.
 
-“Con vẫn thích bạc hơn.”
+“Cái này trả lại ngươi.”
 
-“Ta biết.”
+“Đây vốn là túi của sư huynh ngươi mà.”
 
-Khi rời căn nhà, Triệu Thanh tiễn hắn đến cổng. Cậu không nói lời cảm ơn, chỉ đưa lại chiếc túi vải cũ đã được vá tạm ở đường rách. Bên trong không còn giấy tờ, chỉ có một sợi dây buộc và ít bụi.
+“Sư huynh bảo cho ngươi luôn đấy. Huynh ấy chẳng dùng tới nữa.”
 
-“Cái này trả ngươi,” Triệu Thanh nói.
+Lục Tiểu Lục đón lấy tung nhẹ: “Thế con đem đựng bánh bao ăn đường.”
 
-“Đây vốn là túi của sư huynh ngươi.”
+“Đừng có đựng bánh ăn trộm của người khác.”
 
-“Sư huynh bảo đưa cho ngươi. Ông ấy không cần nữa.”
+“Con trả tiền đàng hoàng.”
 
-Lục Tiểu Lục cầm lấy. “Ta có thể dùng nó đựng bánh.”
+Khóe miệng Triệu Thanh thoáng nhếch lên một đường cong rất nhẹ: “Đi đường cẩn thận.”
 
-“Đừng lấy bánh của người khác.”
-
-“Ta sẽ trả tiền.”
-
-Triệu Thanh nhìn hắn, lần này khóe miệng hơi nhếch. “Đi đường cẩn thận.”
-
-“Ngươi cũng vậy. Đừng xông vào kho một mình.”
+“Ngươi cũng thế. Lần sau chớ có vác kiếm xông vào kho một mình nữa.”
 
 “Ta biết rồi.”
 
-“Biết thật không?”
+“Biết thật không đấy?”
 
-Triệu Thanh không trả lời. Lục Tiểu Lục cười, quay đi.
+Triệu Thanh không buồn trả lời thêm. Lục Tiểu Lục bật cười xòa, xoay lưng rảo bước đi mất.
 
-Chiều hôm ấy, hắn trở lại quầy bánh. Trần đại nương đã nhờ người hàng xóm lau nồi hấp, nhưng không cho nhóm bếp. Bà ngồi ở ghế, tay trái vẫn đỡ bằng dải vải, tay phải gấp mấy tờ giấy gói bánh.
+Xế chiều hôm ấy, hắn quay trở lại quầy bánh. Hàng xóm đã lau rửa sạch bong chiếc nồi hấp, nhưng tuyệt chưa ai dám nhóm bếp. Trần đại nương ngồi tựa ghế đẩu, tay trái treo dải vải, bàn tay phải thoăn thoắt gấp mấy tờ giấy gói bánh.
 
-“Con mua gừng,” Lục Tiểu Lục nói.
+“Con mua gừng về rồi đây,” hắn đặt nhánh gừng tươi lên góc bàn.
 
-“Có bị người ta lừa không?”
+“Có bị lão bán hàng gạt không đấy?”
 
-“Con ngửi rồi.”
+“Con tự tay ngửi thử rồi.”
 
-“Có thơm không?”
+“Thơm không?”
 
-“Thơm.”
+“Thơm nức.”
 
-“Vậy được.”
+“Thế thì tạm được.”
 
-Hắn đặt gừng lên bàn. Rồi hắn lấy số bạc còn lại ra, đếm một lần, cất vào túi. Trần đại nương nhìn thấy.
+Hắn lôi gói bạc còn lại ra đếm gọn một lượt rồi chia ra cất kín. Trần đại nương dõi mắt nhìn theo:
 
-“Ngươi định mang hết đi?”
+“Định gom mang hết đi à?”
 
-“Con phải ăn đường.”
+“Con còn phải ăn dọc đường chứ.”
 
-“Để lại một ít.”
+“Bớt lại lấy một ít đi.”
 
-“Bà cần gì?”
+“Bà còn thiếu thứ gì à?”
 
-“Ta không cần. Nhưng ngươi có thể để lại một đồng để sau này còn nhớ đường quay về.”
+“Ta chẳng thiếu gì. Chỉ muốn ngươi để lại một đồng lẻ cho còn nhớ đường quay về.”
 
-Lục Tiểu Lục nhìn bà. “Con sẽ quay lại.”
+Lục Tiểu Lục ngẩng nhìn bà cụ: “Rồi con sẽ quay về mà.”
 
-“Người đi thường nói vậy.”
+“Kẻ cất bước rời đi đứa nào chả hứa câu đó.”
 
-“Con khác.”
+“Con khác bọn họ.”
 
-“Ngươi cũng từng nói sẽ trả tiền phòng vào chiều hôm sau.”
+“Chính cái mồm ngươi cũng từng hứa chiều hôm sau sẽ trả tiền phòng trọ đấy thôi.”
 
-Hắn cười. “Lần này con sẽ viết giấy.”
+Hắn bật cười giòn tan: “Vậy chuyến này con viết giấy để lại hẳn hoi.”
 
-“Ngươi biết viết gì?”
+“Ngươi biết viết chữ quái gì?”
 
-“Tên mình.”
+“Biết viết tên mình.”
 
-“Vậy viết đi.”
+“Thế thì viết đi.”
 
-Hắn lấy một mảnh giấy cũ, mượn bút của người hàng xóm. Nét chữ của hắn xiêu vẹo, nhưng ba chữ “Lục Tiểu Lục” vẫn nhận ra được. Hắn đặt tờ giấy dưới chiếc hộp gỗ ở quầy.
+Mượn cây bút cùn của nhà hàng xóm chấm mực viết lên mẩu giấy thừa, ba chữ *“Lục Tiểu Lục”* hiện ra xiêu vẹo méo mó nhưng vẫn đọc ra rõ ràng. Hắn trịnh trọng kẹp mảnh giấy xuống dưới đáy chiếc hộp gỗ trên quầy.
 
-Trần đại nương nhìn chữ, gật đầu. “Tiến bộ.”
+Trần đại nương cúi xuống ngắm ba chữ hồi lâu rồi gật đầu: “Coi bộ tiến bộ rồi đấy.”
 
-“Con đã nói rồi.”
+“Con đã khoe rồi mà.”
 
-“Ngươi chỉ biết viết tên mình. Đừng vội tự đắc.”
+“Mới viết nổi cái tên mình thôi, chớ vội đắc ý.”
 
-“Ít nhất con không cần người khác viết hộ.”
+“Chí ít cũng chẳng phải nhờ ai viết giùm.”
 
-Bà không đáp. Một lúc sau, bà lấy từ trong ngăn kéo ra một chiếc bánh bao nhỏ, đặt vào tay hắn.
+Bà lão không cãi nữa, thò tay vào ngăn kéo gỗ lôi ra một chiếc bánh bao nóng gói trong mảnh vải sạch dúi thẳng vào tay hắn: “Cầm ăn dọc đường.”
 
-“Ăn trên đường.”
+“Con có tiền tự mua được mà.”
 
-“Con có tiền.”
+“Ta biết. Nhưng chiếc bánh này ta không bán.”
 
-“Ta biết. Nhưng bánh này không bán.”
+Hơi ấm từ chiếc bánh xuyên qua lớp vải thấm dần vào lòng bàn tay chai sần của hắn. Chợt ùa về hình ảnh buổi chiều bà ngã đập vai vào cạnh bàn, cảnh hắn hì hục dìu bà trèo tường giữa màn bột mì trắng xóa. Lục Tiểu Lục chợt thấy lòng chùng xuống — không biết suốt quãng đời lang bạt phía trước, liệu hắn còn gặp được ai đối đãi với mình ân cần đến thế nữa hay không.
 
-Lục Tiểu Lục cầm chiếc bánh. Hơi ấm còn vương trong lớp vải gói. Hắn bỗng nhớ buổi chiều hôm bà bị thương, nhớ mình đã dìu bà qua sân sau, nhớ bột mì bay trắng cả bức tường. Hắn không biết sau này có còn gặp được người nào đối xử với mình như thế hay không.
-
-“Đại nương,” hắn nói, “khi vai khỏi, bà đừng tự bê nồi.”
+“Đại nương,” hắn khẽ dặn, “chừng nào cái vai đỡ hẳn cũng chớ tự mình bê cái nồi hấp nặng.”
 
 “Ta biết.”
 
-“Đừng xách bao bột.”
+“Đừng tự vác bao bột.”
 
 “Ta biết.”
 
-“Đừng để người ta đẩy.”
+“Cũng đừng để kẻ nào xô ngã nữa.”
 
-“Ngươi tưởng ta là bao bột à?”
+“Ngươi coi ta là bao bột không biết chống cự à?”
 
-“Con chỉ dặn.”
+“Con chỉ dặn thế thôi.”
 
-“Vậy ngươi cũng nhớ. Đừng lấy túi của người khác.”
+“Đã thế thì ngươi cũng phải nhớ lấy: chớ có thò tay móc túi của thiên hạ nữa.”
 
 “Con sẽ cố.”
 
-“Không phải cố. Đừng lấy.”
+“Chẳng có cố kiếc gì cả. Cấm không được lấy!”
 
-Lục Tiểu Lục cúi đầu. “Vâng.”
+Lục Tiểu Lục ngoan ngoãn cúi đầu: “Vâng ạ.”
 
-Sáng hôm sau, hắn rời trấn.
+Sáng sớm hôm sau, khi sương mù còn giăng trắng khắp triền núi, Lục Tiểu Lục lặng lẽ rời trấn.
 
-Hắn không đi qua chợ chính. Hắn chọn con đường men theo bờ mương, nơi có những bụi lau và mấy cây duối già. Túi vải cũ đeo bên hông, trong đó có một ít bánh khô, chiếc áo dự phòng, con dao nhỏ và mảnh giấy xác nhận của Tống Viễn. Số bạc còn lại được chia làm hai phần: một phần giấu trong thắt lưng, một phần để trong túi áo. Hắn đã học được rằng không nên để tất cả tiền ở một chỗ.
+Hắn không băng qua chợ chính ồn ào mà chọn lối mòn ven bờ mương vắng, lẩn khuất dưới những lùm lau và hàng duối già. Chiếc túi vải cũ đeo gọn bên hông, đựng chút bánh khô, manh áo dự phòng, con dao nhỏ cắt dây cùng tờ giấy xác nhận của Tống Viễn. Chỗ bạc vụn còn lại được chia làm hai phần: một nửa nhét kỹ trong thắt lưng vải, nửa kia giấu sâu đáy túi áo — hắn đã rút kinh nghiệm xương máu rằng chẳng bao giờ nên gom hết gia tài vào một chỗ.
 
-Trời sáng nhưng sương chưa tan. Từ phía đạo quán, tiếng chuông vọng xuống. Lục Tiểu Lục dừng chân, quay đầu nhìn núi Chung Nam.
+Tia nắng ban mai vừa hé, tiếng chuông sớm từ đạo quán trên đỉnh Chung Nam lại trầm mặc vọng xuống. Lục Tiểu Lục dừng chân, chậm rãi ngoảnh đầu ngắm lại dãy núi xanh sẫm trong sương.
 
-Hắn từng nghĩ chỉ cần có mười lượng bạc là có thể rời khỏi nơi này. Cuối cùng hắn rời đi với chưa đầy ba lượng, một chiếc bánh bao và một mảnh giấy viết tên mình. Hắn không có võ công, không có danh tiếng, cũng chẳng có bí kíp nào trong tay. Người trên núi sẽ tiếp tục điều tra những khoản tiền thất thoát. Đặng Quý chưa bị bắt. Hứa Bất Nhị đã biến mất. Người gánh hàng sẹo tai trái vẫn chưa có tên thật. Một phần sự thật đã được tìm ra, một phần còn nằm trong những lời khai chưa đối chiếu.
+Thuở mới đầu, hắn từng đinh ninh chỉ cần kiếm đủ mười lượng bạc là rảnh chân rời bỏ chốn này. Cuối cùng, thứ hắn mang theo rời núi chưa đầy ba lượng bạc vụn, một chiếc bánh bao nóng và một tờ giấy nhỏ viết tên mình. Chẳng có võ công cái thế, không danh tiếng giang hồ, cũng chẳng hề nắm trong tay cuốn bí kíp nào. Trên núi, người của Toàn Chân vẫn sẽ tiếp tục truy soát các khoản thất thoát. Đặng Quý chưa bắt được. Hứa Bất Nhị đã biến mất. Gã gánh hàng sẹo tai vẫn nằm dưới đất lạnh mà chưa rõ họ tên. Một nửa sự thật đã lộ ra, nửa kia vẫn còn vùi sâu trong những lời khai chưa kịp đối chiếu.
 
-Nhưng Tống Viễn đã được cứu. Cuốn sổ đã trở về tay người có trách nhiệm. Những người chỉ vận chuyển hoặc nhận thay không bị vội vàng kết tội. Trần đại nương có người giúp trong lúc dưỡng thương. Đối với một kẻ chỉ muốn kiếm tiền mở quán ăn, những việc ấy đã đủ khiến con đường dưới chân núi dài thêm vài ngày.
+Nhưng Tống Viễn đã được cứu sống. Cuốn sổ cái đã trở về tay người đáng tin. Những kẻ chỉ gánh thuê hay ký thay đã không bị oan uổng kết tội. Trần đại nương đã có người sang phụ việc dưỡng thương. Đối với một kẻ chỉ mơ ước mở một quán ăn nho nhỏ, những chuyện đó đã đủ làm quãng đường dưới chân Chung Nam kéo dài thêm mấy ngày nắng mưa.
 
-Hắn quay lại, tiếp tục đi.
+Hắn quay lưng lại, cất bước tiếp tục đi về phương nam.
 
-Qua khỏi bãi đất phơi gạch, hắn thấy một đứa trẻ đang ngồi bên vệ đường, dùng cành cây vẽ vòng tròn trên đất. Đứa trẻ khoảng mười tuổi, áo vá ở khuỷu tay, chân đi đôi dép cỏ đã đứt quai. Thấy Lục Tiểu Lục, nó ngẩng lên.
+Vượt qua bãi đất phơi gạch cũ kỹ, bên vệ đường đất thấp thoáng một đứa trẻ trạc mười tuổi đang ngồi bệt, tay cầm nhánh cây khô vẽ những vòng tròn vô nghĩa trên nền bụi. Manh áo vải vá chằng vá đụp nơi khuỷu tay, đôi dép cỏ dưới chân sắp đứt phăng một bên quai. Thấy có bóng người đi ngang, nó ngước đôi mắt lanh lợi lên nhìn:
 
-“Huynh đi đâu?”
+“Huynh đi đâu thế?”
 
 “Đi kiếm cơm.”
 
-“Ở đâu có cơm?”
+“Đằng trước có cơm à?”
 
-“Ở nơi có người nấu.”
+“Chỗ nào có người nấu là chỗ ấy có cơm.”
 
-Đứa trẻ nghĩ một lúc. “Ta muốn theo huynh.”
+Đứa trẻ nghiêng đầu ngẫm nghĩ: “Cho đệ đi theo huynh được không?”
 
-“Ngươi biết làm gì?”
+“Ngươi biết làm cái gì?”
 
-“Ta chạy nhanh.”
+“Đệ chạy nhanh lắm.”
 
 “Chạy nhanh để làm gì?”
 
-“Để lấy đồ.”
+“Để lấy đồ của thiên hạ.”
 
-Lục Tiểu Lục dừng lại. “Ai dạy ngươi?”
+Lục Tiểu Lục khựng bước nhìn săm soi đứa trẻ: “Ai dạy ngươi trò ấy?”
 
-“Không ai. Ta thấy người ta làm.”
+“Chẳng ai dạy. Tự đệ nhìn thiên hạ làm rồi học lỏm.”
 
-Hắn nhìn đôi dép cỏ của đứa trẻ. Một bên quai sắp đứt. Trên cổ tay nó có vết bẩn đen, có thể do nghịch than. Nó nhìn túi bên hông hắn, ánh mắt nhanh nhẹn hơn vẻ ngoài.
+Ánh mắt hắn trượt xuống đôi dép cỏ sờn rách, vệt nhọ than lem luốc nơi cổ tay và cái nhìn thoắt đã liếc trộm về phía chiếc túi vải đeo bên hông hắn — nhanh nhẹn đến đáng ngại.
 
-“Ngươi đói à?” hắn hỏi.
+“Đói bụng rồi phải không?” hắn khẽ hỏi.
 
-Đứa trẻ gật đầu.
+Đứa trẻ gật đầu cái rụp.
 
-Lục Tiểu Lục lấy nửa chiếc bánh bao, đưa cho nó. “Ăn đi.”
+Lục Tiểu Lục rút chiếc bánh bao gói vải, bẻ gọn một nửa đưa cho nó: “Ăn đi.”
 
-Đứa trẻ nhận lấy, cắn một miếng lớn. Nó vừa nhai vừa hỏi:
+Đứa trẻ đón vội, cắn ngập một miếng lớn. Vừa nhai nhồm nhoàm nó vừa dò hỏi: “Huynh là người trong giang hồ à?”
 
-“Huynh là người trong giang hồ?”
+“Không phải.”
 
-“Không.”
-
-“Vậy sao huynh có dao?”
+“Thế sao bên hông lại giắt dao?”
 
 “Để cắt dây.”
 
 “Cắt dây làm gì?”
 
-“Buộc bánh.”
+“Buộc gói bánh.”
 
-Đứa trẻ không tin, nhưng không hỏi nữa. Từ phía đường đất bên kia có tiếng quát. Một người đàn ông mặc áo ngắn, tay cầm con dao nhỏ, đang đuổi theo một gã phu xe. Hai người cãi nhau vì chiếc bao hàng rơi xuống bùn. Gã cầm dao vung tay, không nhắm vào ai cụ thể, nhưng đứa trẻ lập tức ngẩng đầu nhìn.
+Ánh mắt thằng bé tỏ rõ vẻ chẳng tin nhưng cũng không vặn vẹo thêm. Bỗng từ con đường đất phía trước rộ lên tiếng quát tháo chửi rủa ầm ĩ. Một gã đàn ông mặc áo ngắn lăm lăm con dao nhỏ đang hằm hằm đuổi theo một phu kéo xe vì bao hàng đánh rơi xuống rãnh bùn. Lưỡi dao loang loáng vung vẩy loạn xạ; thằng bé liền ngước cổ chăm chú dõi theo.
 
-Lục Tiểu Lục kéo nó lùi vào sau gốc cây.
+Lục Tiểu Lục tức khắc túm tay áo kéo nó lùi gọn ra sau gốc cây to: “Đừng nhìn.”
 
-“Đừng nhìn.”
+“Nhưng gã ấy cầm dao.”
 
-“Nhưng hắn có dao.”
+“Có dao thì lại càng cấm được nhìn.”
 
-“Có dao thì càng đừng nhìn.”
+Gã đàn ông chửi thêm mấy câu rồi khuất dần theo chiếc xe thồ ra hướng đường cái. Thằng bé vẫn ngoái nhìn theo bóng dáng kia, đôi mắt sáng rực:
 
-Người đàn ông chửi thêm một câu, rồi đuổi theo phu xe về phía đường lớn. Đứa trẻ nhìn theo, mắt vẫn sáng.
+“Đệ chạy nhanh hơn gã đó đấy.”
 
-“Ta chạy nhanh hơn hắn,” nó nói.
+“Chạy nhanh hơn thì càng phải chạy xa khỏi gã.”
 
-“Vậy càng phải chạy khỏi hắn.”
+“Sao lại thế?”
 
-“Vì sao?”
+Lục Tiểu Lục ngồi thụp xuống ngang tầm mắt nó, giọng bỗng nghiêm hẳn lại:
 
-Lục Tiểu Lục ngồi xổm xuống, nhìn thẳng vào nó.
+“Nghe ta dặn cho kỹ này. Hễ gặp kẻ cầm đao trên tay, chớ đứng nán lại dòm xem hắn định chém ai. Chớ hỏi han vì cớ gì hắn nổi giận. Càng chớ ảo tưởng mình có thể cướp lấy con dao ấy. Cứ cắm đầu chạy cho thật nhanh. Chạy tới chỗ đông người, chạy vào nhà mở rộng cửa, chạy tới nơi có người lớn. Không biết đường nào thì cứ chạy tránh xa lưỡi đao trước đã.”
 
-“Nghe cho rõ. Khi gặp kẻ cầm đao, đừng đứng lại xem hắn có chém ai không. Đừng hỏi hắn vì sao tức giận. Đừng nghĩ mình có thể lấy được con dao. Hãy chạy thật nhanh. Chạy đến chỗ đông người, chạy đến nhà có cửa mở, chạy đến nơi có người lớn. Nếu không biết đường, cứ chạy khỏi lưỡi dao trước đã.”
+Thằng bé nuốt khan miếng bánh trong cổ: “Nhỡ hắn đuổi theo thì sao?”
 
-Đứa trẻ nuốt miếng bánh. “Nếu hắn đuổi theo?”
+“Thì cứ chạy tiếp.”
 
-“Thì chạy tiếp.”
+“Chạy tới bao giờ mới thôi?”
 
-“Đến bao giờ?”
+“Tới khi hắn chẳng còn đuổi kịp nữa.”
 
-“Đến khi hắn không còn đuổi được.”
+“Huynh cũng từng chạy thế nhiều rồi à?”
 
-“Huynh từng chạy như vậy?”
+Lục Tiểu Lục cúi nhìn đôi giày vải cũ sờn của mình, cười nhẹ: “Nhiều lần lắm.”
 
-Lục Tiểu Lục nhìn xuống đôi giày cũ của mình. “Nhiều lần.”
+Đứa trẻ cúi mắt ngắm nửa chiếc bánh bao trên tay, ngước lên hỏi ngây thơ: “Thế huynh là người tốt phải không?”
 
-Đứa trẻ cúi đầu nhìn chiếc bánh. “Huynh có phải người tốt không?”
+Hắn bật cười thành tiếng: “Ta từng trộm túi của người ta đấy.”
 
-Hắn bật cười. “Ta từng trộm túi của người khác.”
+“Thế thì không phải người tốt.”
 
-“Vậy không tốt.”
+“Đúng thế. Nhưng sau rồi ta đã trả lại.”
 
-“Đúng. Nhưng ta đã trả lại.”
+“Vậy giờ huynh thành người tốt rồi?”
 
-“Vậy bây giờ tốt?”
+“Chẳng biết nữa. Ta vẫn còn phải học nhiều lắm.”
 
-“Không biết. Ta còn phải học nhiều.”
+Nhấm nháp nốt mẩu bánh cuối, thằng bé phủi sạch vụn bột bám trên tay. Lục Tiểu Lục đứng thẳng người, chỉnh lại dây đeo túi vải bên hông. Hắn không hỏi tên đứa trẻ, cũng chẳng rủ nó theo cùng. Trên đường dài thiên hạ, có những người chỉ lướt qua nhau đúng một quãng ngắn ngủi — đâu nhất thiết phải biết tên nhau mới để lại cho nhau một lời dặn.
 
-Đứa trẻ ăn hết bánh, phủi tay. Lục Tiểu Lục đứng lên, sửa lại dây túi bên hông. Hắn không hỏi tên đứa trẻ, cũng không bảo nó đi theo. Trên đường đời, có những người chỉ gặp nhau trong một đoạn ngắn. Không phải ai cũng cần biết tên nhau mới có thể để lại một lời.
+Hắn xoay người tiếp tục bước về phía nam.
 
-Hắn tiếp tục đi về phía nam.
+Sau lưng, hồi chuông đạo quán trên núi Chung Nam tan dần trong gió sớm. Trước mắt, con đường đất nện trải dài vô tận giữa những thửa ruộng kê chín và rặng cây thấp lưa thưa. Hắn vẫn ấp ủ ước mơ dựng một quán ăn nhỏ: mái ngói kín không dột mưa, một nồi nước dùng nghi ngút khói và mấy bộ bàn gỗ đủ chỗ cho khách ghé chân. Tiền trong túi vẫn chưa đủ để mở quán — song hắn đã kịp học thêm được một lẽ: ở đời, muốn sống lâu đôi khi phải biết quay đầu trở lại; mà muốn sống yên ổn, đôi khi lại phải biết dứt áo rời đi.
 
-Sau lưng, tiếng chuông trên núi tan dần trong gió. Trước mặt, con đường đất mở ra giữa những ruộng kê và hàng cây thấp. Hắn vẫn muốn có một quán ăn. Vẫn muốn có mái ngói không dột, một nồi nước dùng lớn và mấy chiếc bàn đủ cho khách ngồi. Hắn chưa có tiền để làm điều ấy. Nhưng hắn đã biết một việc: nếu muốn sống lâu, đôi khi phải biết quay lại; nếu muốn sống yên, đôi khi phải biết rời đi.
+Lục Tiểu Lục không trở thành bậc đại hiệp lừng lẫy võ lâm.
 
-Lục Tiểu Lục không trở thành đại hiệp.
-
-Hắn chỉ là một kẻ trộm vặt đã trả lại những thứ mình không nên giữ, mang theo số bạc ít ỏi và một chiếc bánh bao. Đường xuống núi còn dài. Hắn đi, không quay đầu nữa.
+Hắn chỉ là một kẻ trộm vặt đã trả lại những thứ mình không nên giữ, mang theo mấy mảnh bạc lẻ cùng nửa chiếc bánh bao ấm còn lại mà bước đi. Con đường xuống núi hãy còn dài lắm. Hắn cứ thế rảo bước, tuyệt nhiên không ngoảnh đầu lại nữa.

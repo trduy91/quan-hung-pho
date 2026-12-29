@@ -1,243 +1,231 @@
 # Chương 02 — Mười lượng bạc
 
-Đến giờ ngọ, Lục Tiểu Lục vẫn chưa ăn mì.
+Mãi đến quá ngọ, Lục Tiểu Lục vẫn chưa được miếng mì nào vào bụng.
 
-Hắn đã đi ngang quán mì ba lần, mỗi lần đều ngửi thấy mùi nước dùng và tự nhủ mình phải thận trọng. Lần thứ tư, chủ quán nhìn hắn bằng ánh mắt của người đã nhận ra một kẻ nợ tiền. Lục Tiểu Lục bèn rẽ sang con đường khác.
+Hắn đã lượn qua quán mì tới ba lượt. Lần nào mùi nước dùng hầm xương béo ngậy cũng xộc thẳng vào mũi, buộc hắn phải nuốt khan rồi tự nhủ hai chữ cẩn trọng. Đến lượt thứ tư, bà chủ quán đứng chống nạnh sau nồi nước sôi, quắc mắt nhìn hắn đúng kiểu chủ nợ nhìn con nợ lì mặt. Lục Tiểu Lục đành ngoặt chân rẽ sang ngõ khác.
 
-Hắn không đến tiệm đồ cũ ngay. Người đàn ông áo nâu đã bảo hắn tìm Hứa Bất Nhị, nhưng người ta càng chỉ đường, hắn càng muốn đi đường vòng. Đó là phép sống còn của kẻ trộm. Nếu có người muốn ngươi đến một nơi, ít nhất hãy thử xem nơi ấy có cửa sau hay không.
+Hắn không tìm đến tiệm đồ cũ ngay. Gã áo nâu chỉ đường nào, hắn cứ phải đi vòng đường nấy. Đó là phép giữ mạng của kẻ hành nghề móc túi: người lạ đã ân cần mời vào một chốn nào đó, thì ít ra cũng phải ngó xem chốn ấy có cửa sau hay không.
 
-Tiệm đồ cũ nằm ở đầu phố phía đông, giữa cửa hàng bán dây thừng và một quán rượu nhỏ. Biển hiệu đã bạc, chỉ còn hai chữ “Tạp Hóa” nhìn rõ. Trước cửa bày mấy cái bình sứ mẻ miệng, một chiếc bàn gỗ gãy chân và một thanh đao không có vỏ. Lục Tiểu Lục đứng bên kia đường nhìn một lúc.
+Tiệm đồ cũ nằm ở đầu phố phía đông, kẹp giữa một sạp bán dây thừng và quán rượu bình dân. Tấm biển gỗ treo cao đã bạc phếch gió mưa, chỉ còn lờ mờ hai chữ “Tạp Hóa”. Trước hiên bày la liệt bình sứ sứt miệng, một chiếc bàn gỗ gãy chân và một thanh đao cũ trơ lưỡi không vỏ. Lục Tiểu Lục đứng nép dưới mái hiên đối diện quan sát hồi lâu.
 
-Hứa Bất Nhị đang ngồi sau quầy, dùng khăn lau một chiếc nghiên mực. Hắn khoảng bốn mươi, mặt dài, râu thưa, ngón tay trắng sạch. Người làm đồ cũ thường có tay bẩn, nhưng tay Hứa Bất Nhị sạch như tay người chưa từng chạm vào món đồ nào mình bán.
+Sau quầy hàng, Hứa Bất Nhị đang thong thả dùng khăn vải lau một chiếc nghiên mực đá. Hắn chừng ngoài bốn mươi, gương mặt dài, chòm râu lưa thưa dưới cằm. Đôi bàn tay hắn lại trắng trẻo, sạch sẽ lạ thường. Kẻ buôn đồ cũ thường bám đầy bụi đất, riêng đôi tay Hứa Bất Nhị nom cứ như chưa từng chạm qua bất cứ món đồ nào bày trong tiệm.
 
-Lục Tiểu Lục bước vào.
+Đoán chừng không có ai phục sẵn, Lục Tiểu Lục mới rảo bước qua đường, bước chân qua ngưỡng cửa.
 
-“Khách mua hay bán?” Hứa Bất Nhị hỏi.
+“Khách mua hay khách bán?” Hứa Bất Nhị không ngẩng đầu, giọng đều đều.
 
-“Ta muốn hỏi đường.”
+“Ta ghé hỏi đường.”
 
-“Đường ở ngoài cửa.”
+“Đường nằm ngoài cửa.”
 
-“Ta muốn hỏi đường đến chỗ người tên Hứa Bất Nhị.”
+“Ta hỏi đường đến chỗ người tên Hứa Bất Nhị.”
 
-Hứa Bất Nhị đặt nghiên mực xuống. “Ngươi tìm đúng rồi.”
+Hứa Bất Nhị đặt chiếc nghiên mực xuống mặt quầy, ngước mắt nhìn hắn. “Ngươi tìm đúng chỗ rồi.”
 
-“Người ta bảo ông mua sổ sách.”
+“Có người bảo ông thích thu mua sổ sách cũ.”
 
-“Ta mua nhiều thứ.”
+“Tiệm này thứ gì ta cũng mua.”
 
-“Có mua một cuốn sổ bìa vải không?”
+“Thế ông có mua một cuốn sổ bìa vải không?”
 
-Hứa Bất Nhị không trả lời ngay. Hắn lấy khăn phủ lên nghiên mực, rồi mới nhìn Lục Tiểu Lục. “Ngươi có?”
+Hứa Bất Nhị không đáp ngay. Hắn thong thả kéo tấm khăn phủ kín chiếc nghiên mực, đoạn mới dõi mắt nhìn Lục Tiểu Lục: “Ngươi có thứ ấy?”
 
-“Ta hỏi hộ người khác.”
+“Ta hỏi hộ người ta.”
 
-“Người khác là ai?”
+“Người ta là ai?”
 
-“Người không muốn nói tên.”
+“Người chẳng thích nêu tên.”
 
-“Vậy ngươi hỏi hộ người không muốn nói tên, về thứ không chắc có thật, ở một tiệm không chắc mua.”
+“Hóa ra ngươi chạy việc hộ một kẻ giấu tên, dò hỏi một món đồ chưa chắc có thật, ở một cái tiệm chưa chắc đã muốn mua.”
 
-“Ông nói chuyện làm ăn nghe chẳng vui.”
+“Ông chủ ăn nói kiểu làm ăn thế này nghe chẳng vui tai chút nào.”
 
-“Làm ăn không phải để vui.”
+“Buôn bán là để kiếm lời, có phải để mua vui đâu.”
 
-Hứa Bất Nhị rót trà. Lục Tiểu Lục không ngồi. Hắn đứng gần cửa, nơi có thể chạy ra nhanh nhất. Hứa Bất Nhị nhìn thấy điều đó, nhưng không nhắc.
+Hứa Bất Nhị nhấc ấm sành rót một chén trà nóng đẩy sang phía trước. Lục Tiểu Lục đứng yên cạnh cửa, không buồn bước tới ngồi, dáng vẻ hễ có động tĩnh là vọt thẳng ra phố. Hứa Bất Nhị thu hết vào mắt song tuyệt nhiên không nói gì.
 
-“Ngươi nghe giá bao nhiêu?” Hứa hỏi.
+“Ngươi nghe người ta trả giá bao nhiêu?” Hứa hỏi.
 
 “Mười lượng.”
 
-Hứa Bất Nhị nhấc chén trà, thổi một hơi. “Người ra giá ấy không biết thứ mình mua.”
+Hứa Bất Nhị bưng chén trà, thổi nhẹ lớp lá nổi trên mặt. “Kẻ ra cái giá đó chẳng hiểu gì về thứ mình định mua.”
 
-“Ông biết?”
+“Vậy ông hiểu?”
 
-“Ta biết có người đang tìm một cuốn sổ. Ta biết cuốn sổ có thể khiến vài người mất ngủ. Ta cũng biết người mang nó không muốn để nó rơi vào tay bất kỳ ai.”
+“Ta biết có người đang ráo riết tìm một cuốn sổ. Ta biết cuốn sổ ấy đủ sức khiến vài người đêm nằm không yên. Và ta cũng biết kẻ đang cầm nó hẳn chẳng dại gì để nó rơi vào tay bất cứ ai.”
 
-“Vậy sao ông còn mua?”
+“Thế sao ông vẫn muốn mua?”
 
-“Bởi vì có người trả tiền để ta mua.”
+“Vì có người bỏ tiền ra nhờ ta mua lại.”
 
-Lục Tiểu Lục cười. “Ông nói thật quá, ta không quen.”
+Lục Tiểu Lục bật cười nhạt. “Ông nói thật thế này, ta nghe lại không quen.”
 
-“Ta chưa nói người trả tiền là ai.”
+“Ta đâu có nói người bỏ tiền là ai.”
 
-“Ta cũng chưa hỏi.”
+“Ta cũng chưa có ý định hỏi.”
 
-Hứa Bất Nhị đặt chén xuống. “Mười lượng là giá của một câu chuyện. Còn món đồ, phải xem mới định.”
+Hứa Bất Nhị đặt chén trà xuống, tiếng đáy sứ chạm mặt gỗ khẽ cạch một tiếng. “Mười lượng bạc là cái giá của một câu chuyện truyền tai. Còn riêng món đồ, chưa tận mắt trông thấy thì chưa thể định giá.”
 
-“Người áo nâu nói mười lượng.”
+“Nhưng gã áo nâu kia đã nói chắc nịch mười lượng.”
 
-“Người áo nâu?”
+“Gã áo nâu?”
 
-“Ta không biết tên.”
+“Ta chẳng rõ tên gã.”
 
-“Vậy ngươi nên cẩn thận. Người không biết tên thường không chịu nhận trách nhiệm.”
+“Vậy ngươi càng phải coi chừng. Kẻ giấu tên thường chẳng bao giờ chịu gánh hậu quả.”
 
-Lục Tiểu Lục không muốn để lộ thêm. Hắn kéo ghế ngồi xuống, nhưng vẫn để một chân hướng ra cửa. “Nếu ta có cuốn sổ, ông trả bao nhiêu?”
+Lục Tiểu Lục không muốn để lộ thêm sơ hở. Hắn kéo chiếc ghế đẩu ngồi xuống mép ngoài, vẫn để một chân co lại chĩa thẳng ra cửa. “Cứ cho là ta có cuốn sổ ấy thật, ông trả được bao nhiêu?”
 
-“Ngươi có thật?”
+“Ngươi có thật không?”
 
-“Ta hỏi giả sử.”
+“Ta hỏi giả sử thôi.”
 
-“Giả sử thì một lượng.”
+“Đã giả sử thì ta trả một lượng.”
 
 “Mười lượng.”
 
 “Một lượng.”
 
-“Người khác trả mười.”
+“Có người trả gấp mười ông đấy.”
 
-“Người khác có thể trả mười để ngươi đem mạng đến cửa nhà hắn.”
+“Người ta trả ngươi mười lượng,” Hứa Bất Nhị chậm rãi, “biết đâu là để ngươi tự vác cái mạng mình đem nộp tận cửa nhà hắn.”
 
-Lục Tiểu Lục thấy câu ấy không dễ nghe. Nhưng Hứa Bất Nhị nói không sai. Mười lượng quá lớn đối với một cuốn sổ cũ. Nếu trong đó không có bí mật, chẳng ai trả giá ấy. Nếu có bí mật, người mua không chỉ muốn sở hữu mà còn muốn ngăn người khác sở hữu.
+Câu nói chẳng dễ lọt tai chút nào, nhưng ngẫm kỹ thì Hứa Bất Nhị không hề dọa hão. Mười lượng bạc quá sức lớn đối với một cuốn sổ giấy cũ. Nếu bên trong không chứa bí mật động trời, chẳng kẻ điên nào chịu móc hầu bao như thế; còn nếu quả thực ẩn giấu cơ mật, kẻ mua đâu chỉ muốn chiếm lấy cuốn sổ mà còn muốn bịt miệng hết thảy những người từng nhòm ngó nó.
 
-“Ta không bán,” hắn nói.
+“Thế thì ta không bán,” Lục Tiểu Lục đứng phắt dậy.
 
-“Vậy sao còn đến?”
+“Không bán còn mò tới đây làm gì?”
 
-“Ta muốn xem ông có phải người biết mua bán không.”
+“Tới xem ông chủ có phải người biết cách làm ăn hay không.”
 
-Hứa Bất Nhị mỉm cười. “Ngươi chưa đủ khôn để nói câu ấy.”
+Hứa Bất Nhị nhếch môi cười nhạt. “Ngươi chưa đủ khôn để buông câu ấy đâu.”
 
-“Ta đủ khôn để biết mình chưa đủ khôn.”
+“Nhưng ta đủ khôn để biết mình còn chưa đủ khôn.”
 
-“Vậy là tốt.”
+“Biết được thế là tốt.”
 
-Lục Tiểu Lục đứng dậy. Hứa Bất Nhị không giữ. Hắn chỉ nói khi người kia đã đến cửa:
+Lục Tiểu Lục xoay người bước ra. Hứa Bất Nhị không hề níu kéo. Chỉ đến khi bước chân hắn sắp qua khỏi bậu cửa, giọng nói trầm thấp sau quầy mới vọng theo:
 
 “Đêm nay đừng ngủ ở chỗ cũ.”
 
-Lục Tiểu Lục quay đầu.
+Lục Tiểu Lục khựng lại, ngoái đầu. “Vì sao?”
 
-“Vì sao?”
+“Có thể ngươi chẳng hề giữ cuốn sổ ấy. Ngặt nỗi người khác lại đinh ninh ngươi đang giữ nó. Đôi khi kẻ tin nhầm còn nguy hiểm gấp bội kẻ biết rõ sự thật.”
 
-“Ngươi có thể không có cuốn sổ. Nhưng người khác tin ngươi có. Người tin ấy đôi khi nguy hiểm hơn người biết sự thật.”
+Lục Tiểu Lục bước thẳng ra đường phố. Hắn xưa nay chẳng ưa gì những lời khuyên chẳng mất đồng nào. Trên đời không có ai tự dưng tốt bụng nhắc nhở một kẻ xa lạ, trừ phi họ còn toan tính lấy lại thứ gì khác.
 
-Lục Tiểu Lục bước ra ngoài. Hắn không thích lời khuyên miễn phí. Người ta không tự nhiên giúp kẻ lạ nếu không muốn lấy lại thứ gì đó.
+Hắn không quay về quán mì ngay mà tạt sang sạp dây thừng kế bên, giả vờ nâng lên đặt xuống một cuộn dây gai. Qua mặt nước trong chiếc chậu đồng đặt cạnh sạp để hắt nắng, hắn thoáng thấy bóng một gã áo xám dừng lại nơi đầu phố. Kẻ ấy không hề nhìn thẳng về phía hắn, chỉ cúi lom khom sửa lại quai giày cỏ.
 
-Hắn không đi ngay về phía quán mì. Hắn rẽ sang cửa hàng dây thừng, đứng xem một cuộn gai như thể đang cân nhắc mua. Qua mặt gương đồng treo trước quầy, hắn thấy một người áo xám dừng ở đầu phố. Người ấy không nhìn thẳng, chỉ cúi xuống sửa quai giày.
+Lục Tiểu Lục lặng lẽ rẽ hướng. Hắn vòng qua quán rượu, luồn ra con hẻm sau tiệm nhuộm rồi lại trổ ra phố lớn. Bóng áo xám kia vẫn thấp thoáng đâu đó phía sau, khi khuất khi hiện. Chưa chắc chắn gã bám theo mình, nhưng hắn chẳng dại gì đem cái ổ ngủ của mình ra đánh cược.
 
-Lục Tiểu Lục đổi chỗ. Hắn đi qua quán rượu, vòng ra con đường sau tiệm nhuộm rồi lại quay về phố chính. Người áo xám vẫn xuất hiện ở phía xa, khi gần khi mất. Hắn không chắc người ấy theo mình, nhưng cũng không muốn thử bằng cách đi thẳng về phòng trọ.
+Hắn tạt vào một quán nước ven đường, gọi chén trà rẻ tiền nhất. Bà quán hỏi có lấy thêm chiếc bánh không, hắn lắc đầu. Qua làn khói hơi nước mỏng bốc lên từ miệng chén, hắn bắt gặp hai gã đàn ông đang đứng tựa cột dưới mái hiên đối diện — một gã mặc áo xám lúc nãy, gã kia đội nón rộng vành che khuất nửa mặt. Hai kẻ đứng cách nhau vài bước chẳng buồn trò chuyện, thế nhưng ngay khi Lục Tiểu Lục đặt chén trà xuống mặt bàn, cả hai cùng ngoái đầu nhìn đúng về một hướng.
 
-Hắn ghé một quán nước, gọi chén trà rẻ nhất. Người bán nước hỏi có cần thêm bánh không. Hắn lắc đầu. Qua lớp hơi nước, hắn nhìn thấy hai người đàn ông đứng dưới mái hiên đối diện. Một người mặc áo xám, người kia đội nón rộng vành. Họ không nói chuyện với nhau, nhưng khi hắn đặt chén xuống, cả hai cùng đổi hướng nhìn.
+Hắn đặt gọn một đồng tiền lên bàn rồi lẳng lặng bước vòng ra cửa hậu quán nước. Men qua khoảng sân phơi rộng, hắn lẩn gọn vào tốp phu khuân vác đang khệ nệ chuyển bao bột mì. Mãi đến khi chắc mẩm đã cắt đứt hai cái đuôi kia, hắn mới dám lộn về phía quán mì.
 
-Lục Tiểu Lục để lại một đồng tiền, bước ra bằng cửa sau quán nước. Hắn vòng qua một sân phơi, lẫn vào đám người đang chuyển bao bột. Đến khi không còn thấy hai bóng người kia, hắn mới đi về phía quán mì.
+Gọi một bát mì nhỏ ăn vội được nửa chừng, hắn sực nhớ ra lúc chiều nấn ná ở tiệm đồ cũ không biết có để lộ dấu vết chỗ trọ hay không. Lục Tiểu Lục đặt đũa xuống, vét đồng tiền lẻ trả bà quán rồi lật đật đứng dậy.
 
-Hắn gọi một bát nhỏ. Ăn được nửa bát, hắn mới nhận ra mình đã để lộ chỗ trọ cho Hứa Bất Nhị. Hắn đặt đũa xuống, trả tiền rồi đứng dậy.
+Chập tối, hắn quay lên buồng trọ định thu dọn chút đồ đạc tùy thân. Hắn chẳng có gì đáng giá: một chiếc áo cũ, đôi giày vải đã vá mũi, con dao nhỏ dùng cắt dây gai và mấy đồng tiền lẻ. Chiếc túi vải nâu của đạo sĩ kia vẫn giấu kỹ dưới lớp áo trong, cột chặt bằng dây lưng.
 
-Chiều xuống, hắn quay về phòng lấy vài thứ. Hắn không mang nhiều đồ: một chiếc áo cũ, đôi giày vá, con dao nhỏ dùng cắt dây, và ba đồng tiền. Hắn nhét túi vải của Tống Viễn vào dưới lớp áo, buộc lại dây lưng.
+Cánh cửa gỗ chưa hề cài then. Hắn xưa nay chẳng bao giờ khóa cửa, vì cái chốt mục có khóa cũng chẳng ngăn được kẻ muốn xông vào. Song hôm nay, bàn tay vừa đặt lên mặt gỗ, hắn chợt khựng lại.
 
-Cửa phòng không khóa. Hắn chưa bao giờ khóa, vì khóa cũng chẳng ngăn được người muốn vào. Nhưng hôm nay, trước khi đẩy cửa, hắn dừng lại.
+Bên trong phòng có tiếng động rất khẽ.
 
-Trong phòng có tiếng động rất khẽ.
+Lục Tiểu Lục ép sát người, nheo mắt dòm qua khe cửa. Chiếc ghế đẩu đã bị xê lệch khỏi vị trí cũ. Chiếc bát sành hứng nước mưa nằm lăn lóc nghiêng ngả. Dưới gầm giường, một bóng người đang lom khom thò tay lục lọi.
 
-Lục Tiểu Lục cúi xuống, nhìn qua khe cửa. Chiếc ghế gỗ bị kéo khỏi chỗ cũ. Cái bát hứng nước nằm nghiêng. Một người đang cúi dưới gầm giường, lục tìm.
+Hắn nín thở rụt lùi lại.
 
-Hắn lùi lại.
+Có tới hai kẻ. Một tên lục trong phòng, tên còn lại nép ngoài bậu cửa sổ, chỉ để lộ nửa khuôn mặt khuất trong bóng tối. Gã trong phòng mặc áo vải xám, đôi vai rộng bản. Chẳng biết chúng là người của phe nào, nhưng hắn hiểu quá rõ một điều: cứ xông vào giờ này là mất cả túi lẫn hàm răng.
 
-Có hai người. Một người trong phòng, người còn lại đứng ngoài cửa sổ. Người trong phòng mặc áo xám, vai rộng. Người ngoài cửa sổ chỉ lộ nửa mặt.
+Lục Tiểu Lục nhẹ chân lùi dọc hành lang. Vừa đặt gót tới bậc thang gỗ, một tiếng cót két khẽ bật lên dưới đế giày. Kẻ trong phòng ngoắt đầu lại ngay.
 
-Lục Tiểu Lục không biết họ là ai. Nhưng hắn biết nếu đi vào, hắn sẽ mất cả túi lẫn răng.
+“Ai ngoài đó?”
 
-Hắn rón rén lùi ra hành lang. Vừa tới cầu thang, một tiếng gỗ kêu cót két vang lên phía sau. Người trong phòng ngẩng đầu.
+Lục Tiểu Lục cắm đầu chạy thục mạng.
 
-“Ai?”
-
-Lục Tiểu Lục lập tức chạy.
-
-Hắn lao xuống cầu thang, đâm sầm vào bà chủ quán. Bà chửi một câu, hắn không dừng. Hắn chạy qua bếp, chui qua cửa sau, đạp đổ một rổ hành. Tiếng người đuổi theo vọng đến.
+Hắn lao vút xuống cầu thang, va sầm vào hông bà chủ quán đang bưng rổ rau. Bà chửi um lên một tràng, hắn chẳng dám dừng lại tạ lỗi. Luồn thẳng qua gian bếp ám khói, tung cửa sau rồi đạp đổ cả một sọt hành tươi, hắn nghe tiếng chân rầm rập đuổi sát phía sau lưng.
 
 “Đứng lại!”
 
-Lục Tiểu Lục nghĩ bụng: lời mời nghe không thành khẩn, ta không thể nhận.
+Lục Tiểu Lục vừa chạy vừa thầm nghĩ bụng: lời mời chẳng có chút thành ý nào, ta đành xin kiếu.
 
-Hắn vòng qua sân phơi, trèo lên bờ tường thấp, nhảy xuống con ngõ phía sau. Chân trái đau nhói vì tiếp đất lệch. Hắn cắn răng chạy tiếp, rẽ qua một tiệm nhuộm, luồn dưới giàn phơi vải. Mùi thuốc nhuộm nồng đến cay mắt. Hắn nghe tiếng chân đuổi gần, bèn giật một tấm vải ướt quấn quanh vai rồi lẫn vào đám thợ.
+Hắn cắt ngang sân phơi, vút lên bờ tường đất thấp rồi phóng phắt xuống con ngõ sau. Chân trái tiếp đất lệch, đau nhói lên tận háng, nhưng hắn nghiến răng cắn chặt môi chạy tiếp. Ngoặt vào sân tiệm nhuộm, hắn cúi rạp người luồn dưới những giàn vải phơi dài. Mùi chàm thuốc nhuộm hăng nồng xộc lên cay xè khóe mắt. Tiếng chân đuổi sát ngay sau lưng, hắn nhanh tay giật phắt một tấm vải ướt còn nhỏ nước vắt qua vai, cúi gằm mặt lẫn vào tốp thợ đang đi tới đi lui.
 
-Một người đàn ông xách thùng nước chửi hắn. Lục Tiểu Lục cúi đầu xin lỗi, đi thêm mười bước rồi mới chạy.
+Một anh thợ xách hai thùng nước quát mắng xối xả vì bị hắn va phải. Lục Tiểu Lục liên tục cúi đầu nhận lỗi, đi chậm đúng mười bước khuất khỏi tầm mắt gã mới lại guồng chân bỏ chạy.
 
-Hắn không dừng cho đến khi tới khu bến cũ. Ở đó có một nhà kho bỏ trống, cửa gỗ bị mọt ăn. Hắn chui vào, ngồi bệt xuống nền, thở như người vừa nuốt phải cả con đường.
+Hắn chạy một mạch mãi tới khu bến cũ ven mương mới dám dừng. Nơi đây có một ngôi nhà kho bỏ hoang, cánh cửa gỗ mục bị mối ăn rỗ chằng chịt. Hắn lách mình vào trong, ngồi bệt xuống nền đất ẩm, thở dốc như kẻ vừa nuốt gọn cả con đường dài.
 
-Hắn không lập tức ngồi yên. Trước hết hắn áp tai vào cánh cửa, nghe ngóng phía ngoài. Tiếng chân chạy qua rồi xa dần. Có người mắng nhau vì rổ hành bị đổ. Một con chó sủa hai tiếng. Không có ai dừng trước kho.
+Tuy mệt đứt hơi nhưng hắn chưa dám yên vị. Việc đầu tiên là áp sát tai vào cánh cửa nghe ngóng. Ngoài đường vẳng lại tiếng bước chân lướt qua rồi xa dần. Có tiếng ai đó mắng mỏ om sòm vì cái sọt hành bị hất đổ. Con chó đầu xóm sủa váng lên hai tiếng. Tuyệt không có ai dừng chân trước cửa kho.
 
-Hắn đi một vòng quanh vách, tìm chỗ có thể thoát nếu cửa trước bị chặn. Mái kho thủng, nhưng quá cao để trèo lên. Bức tường phía sau có một ô thông gió bị ván che. Hắn thử đẩy, ván không nhúc nhích. Hắn ghi nhớ vị trí ấy, rồi mới ngồi xuống.
+Hắn đứng dậy men một vòng dọc bốn bức vách tìm đường lui phòng khi cửa trước bị chặn đứng. Mái kho thủng lỗ chỗ nhưng xà quá cao, không tài nào với tới. Bức tường hậu có một ô thông gió đặt thấp, bị mấy tấm ván cũ đóng bịt. Hắn thử ấn vai đẩy nhẹ, ván không nhúc nhích. Hắn ghi tạc vị trí ô cửa ấy vào đầu rồi mới lùi về góc tối ngồi xuống.
 
-Trong đời Lục Tiểu Lục, chạy trốn chưa bao giờ là việc kết thúc sau khi khuất mắt người đuổi. Phải tìm nơi có hai lối ra, phải nghe xem họ có gọi thêm người không, phải chờ một lúc đủ lâu để người ta tưởng mình đã đi xa. Hắn không giỏi đánh nhau, nhưng biết rằng kẻ bị bắt thường là kẻ vui mừng quá sớm.
+Trong kiếp chạy trốn của Lục Tiểu Lục, thoát khỏi tầm mắt kẻ đuổi chưa bao giờ là hết chuyện. Phải nắm chắc hai lối ra, phải dỏng tai xem đối phương có gọi thêm người hay không, và phải đủ kiên nhẫn chờ cho tới khi thiên hạ tưởng hắn đã bỏ đi rất xa. Hắn chẳng biết chút võ nghệ nào, song hắn thừa hiểu: kẻ bị tóm cổ thường là kẻ mừng thầm hơi sớm.
 
-Một lúc lâu sau, hắn mới kiểm tra túi.
+Đợi chừng một tuần trà, hắn mới thò tay sờ chiếc túi vải giấu trong ngực.
 
-Một lúc lâu sau, hắn mới kiểm tra túi.
+Túi vẫn còn nguyên.
 
-Túi vẫn còn.
+Lần tay qua lớp vải thô, hắn vẫn cảm nhận rõ một vật cứng dài cỡ bàn tay nằm yên bên trong, đinh ninh đó là cuốn sổ. Phong thư và mấy tờ giấy buộc chỉ vẫn ép gọn ở đáy. Trong bóng tối đặc quánh, hắn chỉ kiểm qua bằng cảm giác đầu ngón tay chứ không lôi từng món ra soi.
 
-Hắn sờ qua lớp vải. Một vật cứng, dài bằng bàn tay, vẫn nằm trong túi; hắn tưởng đó là cuốn sổ. Phong thư và mấy tờ giấy buộc chỉ cũng còn ở đáy. Trong bóng tối, hắn chỉ kiểm tra bằng tay, không mở túi ra xem từng món.
+Hắn thở hắt ra một hơi nhẹ nhõm. “Còn may.”
 
-Hắn thở ra.
+Thế nhưng ngay sau đó, đầu ngón tay hắn chợt vướng phải một gờ lạ trên mặt vải. Một vết rạch mảnh, dài độ hai đốt ngón tay, chạy sát theo đường may bên hông túi. Vết rạch không đâm thủng vào trong, chỉ làm vài sợi vải xơ bung ra.
 
-“May.”
+Lục Tiểu Lục khẽ miết ngón tay dọc vết xước. Hắn không nhớ mình từng làm rách túi ở đâu — lúc leo tường, lúc bị mắc đinh, hay có sẵn từ trước khi lọt vào tay hắn? Hắn hơi banh miệng túi ra sờ thử: tấm bìa vải của cuốn sổ vẫn nằm nguyên đấy, còn hắn chẳng buồn giở ra kiểm tra ruột giấy bên trong. Phong thư cùng xấp giấy buộc chỉ vẫn nằm sâu trong lớp lót đáy.
 
-Nhưng rồi hắn thấy một vết xước mới trên mặt túi. Một đường rạch mảnh, dài chừng hai đốt ngón tay, nằm sát đường may bên hông. Vết rạch không xuyên sâu, chỉ làm sợi vải bung ra.
+Hắn tự trấn an: kẻ muốn tìm thứ gì thì ắt phải biết rõ thứ đó hình dạng ra sao. Biết đâu hai tên lục phòng lúc tối chỉ tưởng hắn giấu bạc vụn dưới gầm giường thôi.
 
-Lục Tiểu Lục đưa ngón tay chạm vào. Hắn không nhớ mình đã làm rách túi. Có thể lúc trèo tường. Có thể khi bị người ta kéo áo. Có thể từ trước.
+Nhưng lời dặn của Hứa Bất Nhị lại văng vẳng bên tai: *“Đêm nay đừng ngủ ở chỗ cũ.”*
 
-Hắn kéo miệng túi rộng hơn. Bìa vải của cuốn sổ vẫn còn, nhưng hắn không mở ra xem ruột sổ. Phong thư và giấy buộc chỉ vẫn nằm sâu dưới lớp lót.
+Rõ ràng Hứa Bất Nhị biết trước sẽ có kẻ mò tới tìm hắn.
 
-Hắn tự nhủ: người ta tìm thứ gì thì phải biết thứ ấy ở đâu. Có thể hai kẻ kia chỉ muốn tìm tiền. Chúng lục phòng vì nghĩ hắn có bạc.
+Lục Tiểu Lục tựa lưng vào vách kho ẩm lạnh chờ đến khi ánh sáng cuối ngày tắt hẳn. Hắn chẳng dám chợp mắt. Cứ mỗi tiếng chuột rúc qua đống gỗ mục là năm ngón tay hắn lại siết chặt chuôi con dao nhỏ.
 
-Nhưng Hứa Bất Nhị đã bảo đừng ngủ ở chỗ cũ.
+Khoảng gần canh hai, ngoài cửa bỗng vang lên tiếng bước chân rất gọn, dừng lại ngay trước ngưỡng kho.
 
-Hứa Bất Nhị biết có người sẽ tìm hắn.
+Một giọng nói trẻ tuổi, gấp gáp và đanh sắc cất lên:
 
-Lục Tiểu Lục ngồi trong kho đến khi ánh sáng ngoài cửa tối hẳn. Hắn không dám ngủ. Mỗi lần nghe tiếng chuột chạy, hắn lại nắm chặt con dao nhỏ.
+“Người trong đó. Bước ra ngoài.”
 
-Gần canh hai, có tiếng bước chân dừng ngoài cửa.
+Lục Tiểu Lục nín bặt hơi thở.
 
-Một giọng nói trẻ, gấp gáp:
+“Ta biết ngươi đang trốn ở bên trong.”
 
-“Người trong đó. Ra đây.”
+Giọng nói này khác hẳn người của Hứa Bất Nhị — trẻ hơn, nóng nảy hơn, lại mang theo một thứ tự tin bề trên khiến người nghe phát bực.
 
-Lục Tiểu Lục nín thở.
+“Ta là đệ tử Toàn Chân giáo. Ta chỉ muốn thu lại món đồ của sư huynh ta.”
 
-“Ta biết ngươi ở đó.”
+Lục Tiểu Lục cúi xuống nhìn chiếc túi nâu trong lòng.
 
-Giọng nói ấy không giống người của Hứa Bất Nhị. Nó trẻ hơn, nóng hơn, và có một thứ tự tin khiến người nghe khó chịu.
+Lần đầu tiên kể từ buổi sáng nhộn nhịp ngoài chợ, hắn mới sực nhớ rằng chính người bị mình móc túi cũng đang lùng sục khắp nơi để tìm lại nó. Hắn vẫn ngồi im phăng phắc, không hé nửa lời.
 
-“Ta là người của Toàn Chân. Ta chỉ muốn lấy lại đồ của sư huynh.”
-
-Lục Tiểu Lục nhìn túi vải trong lòng.
-
-Lần đầu tiên trong ngày, hắn nhớ ra người bị mình móc túi có thể cũng đang đi tìm nó.
-
-Hắn không trả lời.
-
-Ngoài cửa, người trẻ tuổi nói tiếp:
+Ngoài cửa, giọng thiếu niên lại vang lên:
 
 “Ta đếm đến ba.”
 
-Lục Tiểu Lục thầm nghĩ: người biết đếm thường không cần nói ra. Hắn nhìn quanh nhà kho, tìm lối thoát. Phía sau có một ô cửa thấp bị ván che. Ván mục, nhưng đủ rộng cho một người gầy.
+Lục Tiểu Lục thầm chửi bụng: người đã định làm thật thì chẳng ai rảnh hơi đứng đếm. Hắn nhẹ nhàng trườn người dọc vách đất tới ô thông gió thấp phía sau. Mấy tấm ván bịt tuy gắn chặt nhưng gỗ đã mục ải nhiều phần, đủ lách lọt một thân người gầy gò như hắn.
 
-Hắn bò tới, tháo từng chiếc đinh lỏng.
+Hắn quỳ xuống, cạy lần lượt từng chiếc đinh rỉ lỏng lẻo.
 
-Ngoài cửa, giọng nói bắt đầu đếm.
+Bên ngoài, tiếng đếm lạnh lùng cất lên.
 
 “Một.”
 
-Lục Tiểu Lục đẩy tấm ván.
+Lục Tiểu Lục tì vai đẩy mạnh tấm ván mục.
 
 “Hai.”
 
-Tấm ván kêu răng rắc.
+Gỗ cũ rạn răng rắc.
 
 “Ba!”
 
-Cửa kho bật mở. Một bóng người lao vào.
+Cánh cửa trước bật tung. Một bóng người lao vút vào trong kho.
 
-Lục Tiểu Lục chui qua ô cửa, áo mắc vào đinh, rách một đường dài. Hắn giật mạnh, rơi xuống nền đất bên ngoài, lăn qua đống rơm rồi chạy vào bóng tối.
+Đúng khoảnh khắc ấy, Lục Tiểu Lục trườn thoát qua ô cửa thấp phía sau. Vạt áo xanh móc ngoặt vào đầu đinh rỉ, xé toạc một đường dài nghe xoẹt một tiếng. Hắn giật mạnh người, rơi uỵch xuống nền đất ướt ngoài vách, lăn liền hai vòng qua đống rơm khô rồi cắm cổ lao thẳng vào màn đêm.
 
-Phía sau, tiếng người trẻ tuổi quát lớn:
+Sau lưng vang lên tiếng quát lớn của gã đạo sĩ trẻ:
 
 “Đứng lại!”
 
-Lục Tiểu Lục không đứng.
+Lục Tiểu Lục đâu đời nào đứng lại.
 
-Đêm dưới chân Chung Nam rất rộng. Nhưng những người muốn lấy lại đồ của mình dường như có chân nhanh hơn hắn tưởng.
+Đêm dưới chân núi Chung Nam mênh mông thăm thẳm. Ngặt nỗi những kẻ quyết đòi lại món đồ của họ dường như cũng chạy nhanh hơn hắn tưởng nhiều.

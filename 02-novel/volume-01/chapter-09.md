@@ -1,473 +1,463 @@
 # Chương 09 — Người của Toàn Chân
 
-Tống Viễn được đưa về một căn nhà nhỏ phía sau đạo quán, không phải đại điện trên núi.
+Tống Viễn không được đưa thẳng lên đại điện trên đỉnh núi mà được khiêng về một căn nhà nhỏ khuất sau đạo quán dưới chân dốc.
 
-Trịnh sư thúc nói nơi ấy yên tĩnh, tiện cho thầy thuốc xem thương tích và tránh để người ngoài biết ông đã được cứu. Người họ Lưu đi cùng suốt quãng đường, một tay đỡ lưng, một tay giữ cánh tay Tống Viễn. Triệu Thanh đi bên kia, thỉnh thoảng nhìn vết bầm trên mặt sư huynh, quai hàm siết chặt.
+Trịnh sư thúc giải thích nơi này tĩnh mịch, tiện cho thầy thuốc ra vào chăm sóc thương tích, lại tránh để kẻ ngoài sớm đánh hơi biết tin Tống Viễn đã thoát nạn. Suốt quãng đường đi, người họ Lưu một tay nâng lưng một tay đỡ cánh tay Tống Viễn; Triệu Thanh sải bước sát bên cạnh, ánh mắt thỉnh thoảng lướt qua vết bầm trên má sư huynh, quai hàm bạnh ra siết chặt.
 
-Lục Tiểu Lục đi sau họ, cách một quãng vừa đủ để không bị xem là người nhà.
+Lục Tiểu Lục lủi thủi theo sau cùng, cố ý giữ một khoảng cách vừa đủ để người ngoài nhìn vào không nhầm hắn là người trong môn.
 
-Đến cửa, một đạo sĩ trẻ mang nước nóng ra. Thầy thuốc kiểm tra cổ tay bị dây trói siết sưng, xem chân trái rồi bảo Tống Viễn chưa nên đi lại nhiều. Chân ấy vốn có thương cũ, lần này bị ép đứng lâu và đánh vào đầu gối, cần nghỉ ngơi. Ông không nói sẽ khỏi trong mấy ngày. Chỉ dặn nếu sưng tăng, đau dữ hoặc không chịu được sức nặng thì phải xem lại.
+Tới trước thềm, một đạo sĩ trẻ nhanh nhẹn bưng chậu nước nóng ra đón. Thầy thuốc tỉ mỉ săm soi hai cổ tay bị dây thừng siết sưng tấy, kiểm tra lại cẳng chân trái rồi căn dặn Tống Viễn tuyệt đối không được đi lại nhiều. Cẳng chân ấy vốn có vết thương cũ từ trước, phen này bị ép đứng lâu lại dính thêm đòn đánh vào gối nên phải nằm nghỉ dài ngày mới mong hồi phục. Lão thầy thuốc không dám hẹn chắc mấy ngày sẽ lành, chỉ dặn hễ thấy sưng nặng hơn, nhức buốt dữ dội hoặc không chịu nổi trọng lượng cơ thể thì phải gọi lão tới khám lại.
 
-Tống Viễn nghe xong, gật đầu.
+Tống Viễn nghe xong khẽ gật đầu: “Vậy ta còn cầm bút viết được không?”
 
-“Ta còn viết được không?” ông hỏi.
-
-“Ngươi có thể viết bằng tay còn lại.”
+“Ông muốn viết thì cứ viết bằng tay còn lại.”
 
 “Ta thuận tay phải.”
 
-“Vậy thì đợi.”
+“Thế thì đành chờ.”
 
-Triệu Thanh đứng cạnh giường, không nhịn được: “Sư huynh còn nghĩ đến viết thư?”
+Đứng cạnh giường, Triệu Thanh không nhịn nổi buột miệng: “Sư huynh, mình mẩy đang thế này mà huynh còn nghĩ tới chuyện viết thư?”
 
-Tống Viễn nhìn cậu. “Nếu ta không viết, người khác sẽ viết thay. Khi ấy chưa chắc họ viết đúng.”
+Tống Viễn chậm rãi ngước nhìn sư đệ: “Nếu ta không tự tay viết, người khác sẽ viết thay. Mà khi kẻ khác viết hộ thì chưa chắc đã giữ đúng sự thật.”
 
-Triệu Thanh cúi đầu. Lục Tiểu Lục thấy cậu muốn nói gì đó, nhưng cuối cùng chỉ kéo chiếc ghế lại gần.
+Triệu Thanh cụp mắt lặng thinh. Lục Tiểu Lục đứng ngoài liếc thấy gã thiếu niên mấp máy môi định nói gì đó, sau cùng chỉ lẳng lặng kéo chiếc ghế gỗ tới gần mép giường.
 
-Trịnh sư thúc gọi Lục Tiểu Lục ra ngoài. Họ đứng dưới mái hiên, nơi có một cây hòe già mọc nghiêng qua tường. Người họ Lưu mang cuốn sổ đã tìm được đến, đặt trên chiếc bàn thấp. Trịnh sư thúc không mở ngay.
+Lúc ấy Trịnh sư thúc khẽ vẫy tay gọi Lục Tiểu Lục bước ra khoảng hiên rộng bên ngoài, nơi có tán cây hòe cổ thụ nghiêng bóng qua mặt tường. Người họ Lưu đã đặt sẵn cuốn sổ cái bọc vải ngay trên chiếc bàn thấp. Trịnh sư thúc chưa vội lật mở.
 
-“Ngươi đã nói tìm thấy nó trong lò gạch phía nam,” ông hỏi. “Có ai nhìn thấy ngươi lấy ra không?”
+“Ngươi bảo đã móc được nó ra từ trong lò gạch phía nam,” ông mở lời ôn tồn. “Lúc ấy có ai tận mắt chứng kiến không?”
 
-“Có Hứa Bất Nhị và hai người đi cùng. Họ đuổi theo con. Một người bị khói làm sặc, người kia chạy vòng qua rặng cây. Con chui qua rãnh thoát nước.”
+“Có Hứa Bất Nhị và hai tên tay chân đi cùng. Chúng rượt đuổi con chí tử. Một gã bị khói rơm làm sặc ho, gã kia chạy vòng ra rặng cây. Con liều mạng chui qua rãnh thoát nước trốn ra bờ mương.”
 
-“Ngươi có đốt lò?”
+“Ngươi có nổi lửa đốt lò không?”
 
-“Chỉ đốt một bó rơm nhỏ để tạo khói. Con không đốt đống rơm lớn, cũng không đốt tường lò.”
+“Con chỉ châm đúng một bó rơm nhỏ cho bốc khói che mắt. Tuyệt không đốt đống rơm lớn hay động tới tường lò.”
 
-“Có ai bị thương?”
+“Có ai bị lửa làm bỏng không?”
 
-“Con không biết. Con không thấy họ bị bỏng.”
+“Con không rõ, chỉ biết lúc chui đi chẳng thấy ai kêu bỏng.”
 
-Trịnh sư thúc gật đầu. “Ta sẽ cho người kiểm tra. Nếu có thiệt hại, phải ghi rõ.”
+Trịnh sư thúc khẽ gật đầu: “Ta sẽ cử người ra đó xem lại hiện trường. Nếu có hư hại gì cũng phải ghi nhận rành mạch.”
 
-Lục Tiểu Lục nhìn ông. “Ông định bắt con vì đốt rơm?”
+Lục Tiểu Lục chau mày nhìn ông: “Ngài định bắt giam con vì tội đốt một bó rơm à?”
 
-“Ta định hỏi để biết sự việc. Nếu ngươi không nói, ta mới phải đoán.”
+“Ta chỉ hỏi cho tỏ tường đầu đuôi. Nếu ngươi không nói, ta mới phải tự đoán mò.”
 
-“Người trong đạo quán nói chuyện cũng giống Mạc tiên sinh.”
+“Người trong đạo quán các ngài ăn nói y chang Mạc tiên sinh vậy.”
 
-“Ta từng đọc sách của ông ấy.”
+“Xưa ta cũng từng đọc sách của lão ấy.”
 
-“Vậy ông học được cách làm người khác lo lắng?”
+“Hèn chi ngài cũng giỏi khiến người nghe phải lo ngay ngáy.”
 
-Trịnh sư thúc không cười, nhưng nét mặt dịu đi. “Ngươi đã giữ được sổ, lại đưa Tống Viễn ra. Công ấy không nhỏ. Nhưng việc ngươi lấy túi của người khác vẫn là việc cần nói rõ. Hai việc không xóa nhau.”
+Trịnh sư thúc không cười thành tiếng, song nếp nhăn nơi khóe mắt cũng giãn ra đôi phần: “Phen này ngươi giữ được cuốn sổ, lại dẫn đường cứu sống Tống Viễn — công ấy chẳng nhỏ. Nhưng chuyện ngươi lén móc túi người ta vẫn là chuyện cần phân định rõ ràng. Công và tội chẳng thể tự xóa cho nhau.”
 
-“Con biết.”
+“Con hiểu.”
 
-“Ngươi có thể rời đi sau khi khai hết những gì mình biết. Không ai giữ ngươi ở đây.”
+“Khai xong hết những gì ngươi biết thì ngươi cứ việc rời đi, chẳng ai giữ chân ngươi lại làm gì.”
 
-“Ta muốn nghe Tống Viễn kể trước.”
+“Con muốn nghe chính miệng Tống Viễn kể trước đã.”
 
-“Vì sao?”
+“Sao lại thế?”
 
-“Vì người bị trói là ông ấy. Con không muốn người khác kể thay.”
+“Vì người bị trói hành hạ trong kho là ông ấy. Con không muốn nghe kẻ khác kể lại thay.”
 
-Trịnh sư thúc nhìn hắn một lúc rồi gật đầu. “Được. Nhưng đừng hỏi khi ông ấy đang nghỉ.”
+Trịnh sư thúc nhìn săm soi vào mắt hắn hồi lâu rồi gật đầu chấp thuận: “Được. Có điều đợi thầy thuốc ra ngoài đã rồi hãy vào.”
 
-Lục Tiểu Lục không vào ngay. Hắn đợi đến khi thầy thuốc rời phòng, rồi mới bước qua cửa. Tống Viễn đang nằm nghiêng, cổ tay được quấn vải. Triệu Thanh ngồi cạnh, hai tay đặt trên đầu gối.
+Lục Tiểu Lục kiên nhẫn đợi tới lúc lão thầy thuốc xách túi thuốc rảo bước qua cổng rồi mới khẽ bước vào buồng. Tống Viễn đang nằm nghiêng mình, hai cổ tay quấn gọn dải vải trắng. Triệu Thanh ngồi bất động bên ghế, hai bàn tay tì chặt lên đầu gối.
 
-“Tống đạo trưởng,” Lục Tiểu Lục nói.
+“Tống đạo trưởng,” Lục Tiểu Lục khẽ gọi.
 
-Tống Viễn quay đầu. “Ngươi là người lấy túi của ta?”
+Tống Viễn ngoảnh đầu lại: “Ngươi chính là kẻ móc túi ta ngoài chợ?”
 
-“Phải.”
+“Dạ phải.”
 
-“Ngươi có biết ta đã tìm nó bao lâu không?”
+“Ngươi có biết ta đã cuống cuồng tìm nó bao lâu không?”
 
-“Con đoán là lâu.”
+“Con đoán chắc là lâu lắm.”
 
-“Ta tìm từ lúc phát hiện túi không còn ở bên hông. Sau đó có người báo thấy một kẻ áo xanh chạy qua chợ. Ta không biết đó là ngươi.”
+“Ta lùng khắp nơi ngay lúc phát giác túi tuột khỏi hông. Có người bảo thoáng thấy một gã áo xanh chạy vụt qua góc chợ, song nào biết mặt mũi ngươi ra sao.”
 
-Lục Tiểu Lục gãi đầu. “Con không cố ý lấy nhầm.”
+Lục Tiểu Lục gãi đầu cười gượng: “Con đâu có cố ý móc nhầm.”
 
-“Ngươi định lấy gì?”
+“Thế ngươi định móc cái gì?”
 
 “Tiền.”
 
-“Trong túi có tiền không?”
+“Trong túi có lấy một đồng nào không?”
 
 “Không.”
 
-“Vậy ngươi lấy nhầm thật.”
+“Vậy đúng là lấy nhầm thật.”
 
-Triệu Thanh nhìn hắn, vẻ mặt khó chịu. “Sư huynh, hắn đã khiến huynh bị mất sổ.”
+Ngồi bên cạnh, Triệu Thanh hầm hầm khó chịu: “Sư huynh, chính hắn gây ra chuyện khiến huynh mất sổ.”
 
-Tống Viễn không nổi giận. “Sổ bị mất trước khi ta biết hắn lấy túi. Ta không thể đổ hết cho hắn.”
+Tống Viễn không hề trách mắng, giọng vẫn bình thản: “Sổ bị rút mất trước cả khi ta biết hắn lấy túi. Đổ hết tội lên đầu hắn cũng chẳng công bằng.”
 
-“Nhưng nếu hắn không lấy—”
+“Nhưng nhỡ hắn đừng lấy—”
 
-“Nếu hắn không lấy, có thể người khác đã lấy. Nếu người trung gian không rạch túi, sổ vẫn còn. Nếu ta không để túi ở bên hông giữa chợ, có lẽ đã không xảy ra. Chuyện đã rồi, nói chữ ‘nếu’ không giúp ta đứng dậy.”
+“Nếu hắn không lấy thì biết đâu kẻ khác cũng móc mất. Nếu gã trung gian không rạch túi thì sổ đã chẳng thất lạc. Giá ta cẩn trọng đừng đeo túi hớ hênh bên hông giữa chợ thì đã chẳng sinh sự. Chuyện đã lỡ rồi, ngồi nói chữ ‘nếu’ cũng chẳng giúp ta đứng thẳng dậy được.”
 
-Lục Tiểu Lục ngồi xuống chiếc ghế cạnh cửa. “Con muốn biết ông bị bắt thế nào.”
+Lục Tiểu Lục kéo chiếc ghế đẩu sát cửa ngồi xuống: “Con muốn hỏi vì sao ông bị chúng bắt vào kho.”
 
-Tống Viễn nhìn Triệu Thanh. “Cậu ở đây, nghe cho rõ.”
+Tống Viễn quay mắt sang Triệu Thanh: “Sư đệ ngồi đó nghe cho kỹ vào.”
 
-Ông kể rằng sau khi phát hiện mất túi, ông đã tìm quanh chợ. Ông không báo lên trên ngay vì trong túi có thư chưa gửi và một số ghi chép chưa được đối chiếu. Ông sợ nếu báo nhầm người, bản sổ sẽ bị thu giữ trước khi có cơ hội kiểm tra. Ông từng gặp một người đưa tin ở cửa bắc, nói có người biết tung tích chiếc túi và muốn gặp riêng.
+Đoạn ông chậm rãi kể lại: sau khi mất túi ngoài chợ, ông không dám vội bẩm báo ngay lên trên vì bên trong giấu bức thư chưa gửi cùng mấy tờ ghi chép chưa đối chiếu kỹ. Ông sợ nếu báo nhầm vào tay kẻ gian, chứng cứ sẽ bị thu mất trước khi kịp kiểm chứng. Mãi sau ông gặp một gã đưa tin che nửa mặt bằng khăn ở gần cổng bắc; gã bảo có kẻ biết tung tích chiếc túi muốn hẹn gặp riêng.
 
-“Người ấy nói có thể giúp ta tìm lại sổ,” Tống Viễn nói. “Hắn bảo có một người đã lấy túi nhưng không biết giá trị của nó. Ta đi theo vì nghĩ có thể lấy lại trước khi người kia bán.”
+“Gã bảo có thể giúp ta chuộc lại sổ,” Tống Viễn thở dài. “Tưởng sẽ thu hồi được trước khi kẻ trộm đem bán, ta bèn cả tin đi theo.”
 
-“Ông có nhận ra người đưa tin không?” Lục Tiểu Lục hỏi.
+“Ông có nhận ra mặt mũi gã đưa tin không?” Lục Tiểu Lục gặng hỏi.
 
-“Không. Hắn che nửa mặt bằng khăn. Ta chỉ nhớ giọng.”
+“Không. Hắn che kín mặt, ta chỉ nhớ mang máng giọng nói.”
 
-“Rồi sao?”
+“Rồi sao nữa?”
 
-“Ta đến kho phía đông. Có hai người chờ sẵn. Họ nói người giữ túi đang ở gần đó. Ta vừa bước vào thì cửa đóng. Họ hỏi sổ ở đâu. Ta nói không biết. Họ không tin.”
+“Ta vừa bước chân vào kho phía đông thì cánh cửa sập chặt. Hai kẻ chực sẵn trong bóng tối đòi ta giao nộp cuốn sổ. Ta bảo chẳng biết, chúng nhất quyết không tin.”
 
-“Ông có biết người nào đứng sau không?”
+“Ông có đoán ra kẻ nào đứng sau sai khiến không?”
 
-“Trong lúc bị giữ, ta nghe một người nhắc đến Hứa Bất Nhị. Hắn nói ‘Hứa tiên sinh bảo phải giữ người sống’. Nhưng ta không biết Hứa là người ra lệnh hay chỉ là người chuyển lời.”
+“Lúc bị giam, ta thoáng nghe một gã canh buột miệng nhắc tới Hứa Bất Nhị — bảo *‘Hứa tiên sinh dặn phải giữ cho nó còn sống’*. Song ta không tận mắt thấy Hứa ra lệnh, cũng chẳng dám khẳng định gã là chủ mưu hay chỉ là người truyền lời.”
 
-Triệu Thanh đập tay lên đầu gối. “Đủ rồi. Ta sẽ đi tìm hắn.”
+Triệu Thanh đập mạnh lòng bàn tay xuống đầu gối: “Đủ rồi! Để đệ đi lôi cổ hắn về.”
 
-“Ngươi không đi đâu cả,” Tống Viễn nói.
+“Ngồi yên đấy!” Tống Viễn quát khẽ.
 
 “Nhưng hắn—”
 
-“Ngươi đã đến kho một mình, suýt làm họ chuyển ta đi. Nếu không có người báo tin và Trịnh sư thúc đến, ta vẫn còn bị trói. Đừng để nóng giận làm hỏng việc thứ hai.”
+“Ngươi xông liều tới kho một mình, suýt chút nữa làm bọn chúng kinh động dời ta sang chỗ khác. Nhờ có người báo tin kịp thời và Trịnh sư thúc kéo tới thì ta mới thoát ra được. Đừng để tính nóng nảy làm hỏng thêm lần thứ hai.”
 
-Triệu Thanh im bặt.
+Triệu Thanh đành cụp mắt im bặt.
 
-Lục Tiểu Lục nhìn Tống Viễn. “Ông có biết người gánh hàng sẹo tai trái không?”
+Lục Tiểu Lục quay sang hỏi tiếp: “Thế ông có quen gã gánh hàng bị sẹo tròn nơi tai trái không?”
 
-“Ta thấy hắn một lần ở chợ. Hắn hỏi mua dây buộc túi. Ta không nhớ tên.”
+“Có chạm mặt một lần ngoài chợ. Gã ghé hỏi mua dây gai buộc túi. Tên họ gì thì ta chẳng rõ.”
 
-“Có phải ông ta lấy sổ?”
+“Phải chăng chính gã đã lấy cuốn sổ?”
 
-“Ta không tận mắt thấy. Nhưng túi bị rạch sau khi ta mất nó. Người ấy có thể đã lấy.”
+“Ta không tận mắt chứng kiến, song đường rạch trên miệng túi xuất hiện sau lúc ta mất đồ. Rất có khả năng gã ra tay.”
 
-“Ông có biết sổ được giấu ở lò gạch?”
+“Vậy ông có đoán ra gã giấu sổ ở lò gạch cũ không?”
 
-Tống Viễn lắc đầu. “Không. Ta không biết hắn lấy sổ rồi đem đi đâu. Ta chỉ biết khi phát hiện túi, thư và danh sách vẫn còn. Ta đã nghĩ sổ bị một người khác giữ.”
+Tống Viễn lắc đầu: “Không hề. Khi nhận lại tin, ta còn ngỡ sổ đang nằm gọn trong tay một kẻ khác.”
 
-Lục Tiểu Lục đặt mẩu giấy ba dòng lên bàn. Tống Viễn nhìn nó, sắc mặt thay đổi.
+Lục Tiểu Lục lấy mẩu giấy ba dòng đặt lên mặt bàn gỗ. Tống Viễn cúi nhìn, thần sắc khẽ biến đổi: “Ngươi nhặt thứ này ở đâu?”
 
-“Ngươi tìm được ở đâu?”
+“Bên cạnh bàn tay thi thể gã sẹo tai trong ngõ nhỏ.”
 
-“Bên cạnh thi thể người sẹo tai.”
+Tống Viễn lần lượt đọc lại ba dòng mực nhạt, khẽ nhắm mắt thở hắt: “Vậy đích thị gã đã giấu sổ ở đó rồi.”
 
-Tống Viễn đọc từng dòng, rồi nhắm mắt. “Vậy hắn đã giấu sổ.”
+“Ông có hiểu vì sao gã lại chọn cái lò gạch ấy không?”
 
-“Ông biết vì sao chọn lò gạch ấy?”
+“Ta không biết chắc. Có điều trong những chuyến phát gạo năm trước, từng có một người làm thuê ở lò gạch cũ nhận thay cho thôn mình. Người ấy có thói quen đánh dấu ba chấm lên viên gạch làm ký hiệu riêng phần hàng. Chẳng hay giờ người đó còn ở trấn hay đã đi nơi khác.”
 
-“Không. Nhưng trong những lần chuyển gạo, có một người làm ở lò gạch cũ từng nhận hàng thay thôn. Người ấy dùng dấu ba chấm trên gạch để đánh dấu phần hàng của mình. Ta không biết hắn còn sống hay đã đi nơi khác.”
+“Ông nhớ tên người đó không?”
 
-“Ông có tên?”
+“Biết đâu có ghi trong danh sách. Để ta xem lại cho chắc đã rồi hẵng nói.”
 
-“Có thể nằm trong danh sách. Nhưng ta không muốn nói khi chưa xem lại.”
+Tống Viễn mệt mỏi không ngồi lâu nổi nữa. Lục Tiểu Lục cẩn thận cất lại mẩu giấy, vừa đứng dậy định rút lui thì sau lưng chợt vang lên tiếng gọi:
 
-Tống Viễn không thể tự ngồi dậy lâu. Lục Tiểu Lục cất mẩu giấy, định ra ngoài thì ông gọi.
+“Ngươi đã bóc lá thư ra chưa?”
 
-“Ngươi đã mở thư chưa?”
+“Chưa.”
 
-“Không.”
+“Còn bản danh sách?”
 
-“Đã đọc danh sách?”
+“Con có biết chữ đâu mà đọc.”
 
-“Con không biết chữ.”
+“Hiện vẫn đang giữ cả chứ?”
 
-“Vậy ngươi còn giữ?”
+“Vẫn còn đây.”
 
-“Còn.”
+“Chớ có đưa bừa cho ai trước khi bọn ta đối chiếu rành mạch. Ta chẳng muốn những người vô tội phải chịu vạ lây.”
 
-“Đừng giao cho người khác trước khi chúng ta đối chiếu. Ta không muốn những người vô can bị lôi vào.”
+“Con cũng không muốn thế.”
 
-“Con cũng không muốn.”
+Tống Viễn dõi mắt nhìn hắn đầy ngạc nhiên: “Vì sao?”
 
-Tống Viễn nhìn hắn. “Vì sao?”
+Lục Tiểu Lục ngẫm nghĩ giây lát rồi đáp: “Vì con từng ăn bánh bao của dân chợ này. Nhỡ những cái tên ghi trên giấy cũng là người bán bánh, người gánh nước, hay có con nhỏ nheo nhóc trong nhà. Nếu chỉ vì một dòng chữ mà họ bị lôi ra đánh đập thì con chẳng nỡ mang chuyện đó quay lại quầy bánh đâu.”
 
-Lục Tiểu Lục nghĩ một lúc. “Vì con từng ăn bánh của người ta. Có thể tên trong danh sách là người bán bánh, người gánh nước, người có con nhỏ. Nếu họ bị đánh chỉ vì một dòng chữ, con không muốn mang chuyện ấy về quầy bánh.”
+Tống Viễn khẽ gật đầu, không nói thêm lời nào nữa.
 
-Tống Viễn gật đầu, không nói thêm.
+Mãi gần tới đứng bóng, Trịnh sư thúc mới cho người mời Mạc tiên sinh tới. Ông lão đồ nho mang theo bức thư cùng bản danh sách, song tuyệt nhiên giữ kỹ trong tay không trao cho ai. Ngồi đối diện giường bệnh Tống Viễn, lão tỉ mỉ hỏi lại từng quy ước ghi sổ, ngày tháng xuất kho và người ký nhận. Tống Viễn yếu sức phải đáp từng hồi chậm rãi.
 
-Đến gần trưa, Trịnh sư thúc cho mời Mạc tiên sinh đến. Mạc tiên sinh mang theo bản thư và danh sách, nhưng không giao cho ai. Ông ngồi đối diện Tống Viễn, hỏi từng chi tiết về cách ghi sổ, ngày tháng và người nhận. Tống Viễn trả lời chậm, có lúc phải dừng để nghỉ.
+Cuốn sổ cái được trải cẩn thận lên tấm vải sạch phủ trên bàn. Người họ Lưu lật từng trang bằng đầu ngón tay khô ráo. Mạc tiên sinh đọc to từng khoản đáng ngờ, Tống Viễn đối chiếu lại với ký hiệu ghi nhớ trong đầu; hai bên tuyệt không vội vàng luận tội ai mà chỉ cẩn thận đánh dấu những mục cần xác minh.
 
-Cuốn sổ được mở trên bàn. Người họ Lưu dùng một tấm vải sạch lót bên dưới, lật từng trang bằng đầu ngón tay. Mạc tiên sinh đọc những dòng quan trọng, Tống Viễn đối chiếu với ký hiệu mình đã ghi nhớ. Họ không kết luận ngay. Chỉ đánh dấu những khoản cần hỏi.
+Ba khoản gạo được ghi đã phát xuống thôn nam, nhưng người nhận trong thôn chỉ thừa nhận nhận đúng một chuyến. Một khoản thuốc thang ghi đủ liều, song nhà người bệnh lại chỉ lĩnh về được một nửa. Hai tờ biên nhận có chữ ký hao hao nhau, riêng nét sổ cuối lại hoàn toàn khác lạ. Thậm chí còn một khoản bạc sửa mái nhà được ghi trả cho ba hộ dân, trong đó có một hộ đã bỏ làng đi tha phương trước cả mùa lũ.
 
-Có ba khoản gạo được ghi đã chuyển đến thôn phía nam, nhưng người nhận ở thôn chỉ xác nhận một chuyến. Một khoản thuốc được ghi đủ số lượng, song nhà người bệnh chỉ nhận một nửa. Hai biên nhận có chữ ký gần giống nhau, nhưng nét cuối khác hẳn. Một dòng tiền sửa mái được ghi đã trả cho ba hộ, trong đó có một hộ đã bỏ làng từ trước mùa lũ.
+“Hay do người ghi nhầm sổ?” Triệu Thanh buột miệng.
 
-“Có thể người ta ghi nhầm,” Triệu Thanh nói.
+“Cũng có thể,” Mạc tiên sinh điềm tĩnh đáp. “Lại cũng có thể có kẻ cố tình ghi đúng tên mà sửa sai số lượng. Chỉ còn cách đi hỏi từng người nhận mới rõ.”
 
-“Có thể,” Mạc tiên sinh đáp. “Cũng có thể có người ghi đúng tên nhưng sai số lượng. Ta chỉ có thể hỏi người nhận.”
+Tống Viễn chỉ tay vào một dòng mực: “Chính khoản này ta từng chất vấn. Phùng Kế ký nhận thay phía kho, bảo số gạo đã bàn giao hết cho phu chở hàng.”
 
-Tống Viễn chỉ vào một dòng. “Đây là khoản ta từng hỏi. Phùng Kế ký nhận thay kho. Hắn nói số gạo đã chuyển cho người vận chuyển.”
+Trịnh sư thúc ngước nhìn: “Phùng Kế là ai?”
 
-Trịnh sư thúc nhìn lên. “Phùng Kế là ai?”
+“Người giữ kho tại đạo quán nhỏ phía nam. Hắn không phải đạo sĩ, chỉ là người làm công lâu năm chuyên cầm chìa khóa kho và ghi chép nhập xuất.”
 
-“Người coi kho ở đạo quán nhỏ phía nam. Không phải đạo sĩ, là người làm công lâu năm. Hắn giữ chìa khóa kho và ghi sổ nhập xuất.”
+“Có bằng chứng gì khẳng định hắn biển thủ gạo không?”
 
-“Ngươi có bằng chứng hắn lấy gạo?”
+“Chưa có. Chỉ thấy chữ ký của hắn xuất hiện đúng ở những khoản không khớp.”
 
-“Chưa. Ta chỉ thấy chữ ký của hắn xuất hiện ở những khoản không khớp.”
+Mạc tiên sinh khép bản danh sách lại: “Thế thì phải gọi cả người chở hàng lẫn hộ dân tới đối chất. Chớ vội chụp mũ hắn là kẻ biển thủ khi chưa nghe lời khai.”
 
-Mạc tiên sinh gấp danh sách. “Vậy phải hỏi người vận chuyển và người nhận. Đừng gọi hắn là kẻ biển thủ trước khi nghe lời.”
+Trịnh sư thúc tức khắc cử người đi mời Phùng Kế, đồng thời phái thêm toán khác xuống thôn nam gọi các hộ có tên trong danh sách. Ông cẩn trọng không để đệ tử trẻ đi một mình — toán nào cũng có một người rành việc kho đi kèm một người ghi chép.
 
-Trịnh sư thúc lập tức cử người đi mời Phùng Kế, đồng thời cho người đến thôn phía nam tìm những người có tên trong danh sách. Ông không dùng đệ tử trẻ đi một mình. Mỗi nhóm có một người biết việc kho và một người ghi chép.
+Ngồi thu lu ngoài hiên ngắm người ra người vào tất bật, Lục Tiểu Lục thấy mình thật lạc lõng giữa cảnh người ta bày sổ sách tranh luận bằng hàng trăm con số. Đối với hắn, một đồng tiền là một bát mì nóng, hai đồng mua đủ chiếc bánh, ba đồng đủ trả thêm một đêm ngủ giường gỗ. Những con số trong sổ lớn gấp trăm ngàn lần — thế nhưng cái đói của người dân thiếu gạo thì lại giống hệt nhau.
 
-Lục Tiểu Lục ngồi ở hiên, nhìn người ra vào. Hắn không quen cảnh người ta đem sổ sách đặt giữa bàn rồi tranh luận bằng những con số. Hắn chỉ biết một đồng có thể mua một bát mì, hai đồng mua được bánh, ba đồng đủ khiến hắn ngủ thêm một đêm trong phòng trọ. Những con số trong sổ lớn hơn nhiều, nhưng cái đói của người nhận gạo lại giống nhau.
+Chốc sau, người nhà họ Từ dìu Trần đại nương sang thăm. Bà cụ không tự rảo nhanh nổi, một bên phải có người đàn bà đỡ, tay trái vẫn buộc gọn trong dải vải treo. Thầy thuốc xem lại bảo chỗ sưng đã xẹp bớt nhưng bả vai vẫn cần tĩnh dưỡng, cấm xách nặng. Vừa nghe tin Tống Viễn đã được cứu sống, câu đầu tiên bà cụ hỏi lại vẫn là:
 
-Một lúc sau, Trần đại nương được người nhà họ Từ đưa đến thăm. Bà không tự đi nhanh; một người đàn bà đỡ bên phải, tay trái vẫn được treo trong dải vải. Thầy thuốc đã xem lại, nói sưng có giảm chút ít nhưng vai vẫn cần nghỉ, chưa được xách nặng. Bà nghe tin Tống Viễn được cứu, liền hỏi:
+“Người thoát nạn thế là phúc rồi. Thế còn cái nồi hấp của ta thì sao?”
 
-“Người còn sống là tốt. Còn nồi hấp của ta thì sao?”
-
-Lục Tiểu Lục đứng bật dậy. “Con đã nhờ người xem quầy. Chưa ai động vào.”
+Lục Tiểu Lục bật phắt dậy: “Con nhờ người trông coi quầy rồi, chưa ai đụng vào đâu.”
 
 “Ngươi nhờ ai?”
 
 “Người nhà họ Từ.”
 
-“Người ta có biết bán bánh không?”
+“Họ có biết bán bánh bao không?”
 
 “Không.”
 
-“Vậy ngươi nhờ họ làm gì?”
+“Không biết bán thì nhờ làm gì?”
 
-“Nhờ trông cửa.”
+“Nhờ đứng canh cửa thôi ạ.”
 
-Trần đại nương nhìn hắn, rồi nhìn Tống Viễn. “Đạo trưởng, người ta nói tiền cứu tế bị lấy mất. Ta không biết ai lấy, nhưng năm kia nhà ta nhận được gạo. Có nhà bên cạnh không nhận, vì người phát bảo họ không có tên. Ta nhớ chuyện ấy.”
+Bà cụ liếc xéo hắn một cái rồi hướng sang phía Tống Viễn: “Đạo trưởng này, ngoài chợ đang đồn tiền cứu tế bị kẻ xấu bòn rút. Ta chẳng rõ ai lấy, chỉ nhớ hồi năm kia nhà ta có nhận được gạo phát, song nhà bên cạnh lại chẳng được hạt nào vì người phát bảo họ không có tên trong sổ.”
 
-Mạc tiên sinh hỏi: “Bà có thể kể rõ hôm đó ai phát gạo, ai ghi tên không?”
+Mạc tiên sinh vội hỏi: “Bà lão còn nhớ rõ hôm ấy ai đứng phát gạo, ai cầm bút ghi tên không?”
 
-“Ta chỉ nhớ có một người coi kho và một người gánh hàng. Người coi kho đeo thẻ gỗ. Người gánh hàng bị cà nhắc. Ta không biết tên.”
+“Chỉ mang máng có một gã giữ kho đeo thẻ gỗ bên hông với một gã gánh hàng bước đi hơi cà nhắc. Tên tuổi thì ta chịu.”
 
-Tống Viễn ngẩng lên. “Có phải Phùng Kế không?”
+Tống Viễn ngước mắt lên ngay: “Có phải Phùng Kế không?”
 
-“Ta không biết. Người ấy mặt tròn, tóc cắt ngắn.”
+“Ta có biết Phùng Kế là gã nào đâu. Nhớ láng máng gã mặt tròn xoe, tóc húi ngắn thôi.”
 
-Mạc tiên sinh ghi lại lời bà, không thêm kết luận.
+Mạc tiên sinh lẳng lặng chép lại nguyên lời bà, tuyệt không thêm bớt suy đoán.
 
-Đến đầu giờ chiều, Phùng Kế được đưa đến. Hắn ngoài bốn mươi, thân hình thấp, áo vải sạch nhưng cổ tay có vết chai của người thường nâng bao. Khi thấy cuốn sổ trên bàn, mặt hắn tái đi. Nhưng hắn vẫn cúi chào Trịnh sư thúc.
+Đầu giờ chiều, Phùng Kế được dẫn tới căn nhà nhỏ. Hắn ngoài bốn mươi, vóc dáng lùn đậm, mặc áo vải sạch sẽ nhưng hai cổ tay đầy vết chai của kẻ quen bốc vác bao tải. Nhác thấy cuốn sổ cái bày chình ình trên mặt bàn, sắc mặt hắn lập tức trắng bệch, song vẫn ráng cúi gập lưng chào Trịnh sư thúc.
 
-“Ta nghe nói có người tìm ta.”
+“Con nghe báo có việc gọi tới.”
 
-Trịnh sư thúc chỉ ghế. “Ngồi xuống. Chúng ta cần hỏi về các khoản gạo và thuốc trong sổ.”
+Trịnh sư thúc hất tay chỉ chiếc ghế đối diện: “Ngồi xuống đi. Bọn ta cần hỏi lại mấy khoản gạo và thuốc ghi trong cuốn sổ này.”
 
-Phùng Kế nhìn Tống Viễn. “Ngươi còn sống?”
+Phùng Kế liếc nhanh sang Tống Viễn: “Ngươi… vẫn còn sống à?”
 
-Tống Viễn không đáp.
+Tống Viễn lạnh nhạt không buồn đáp.
 
-“Ngươi biết sổ ở đâu?” Trịnh sư thúc hỏi.
+“Ngươi có biết cuốn sổ này trước nay nằm ở đâu không?” Trịnh sư thúc đi thẳng vào vấn đề.
 
-“Ta không biết.”
+“Con nào biết.”
 
-“Có người đã giấu nó trong lò gạch phía nam.”
+“Có kẻ đã giấu nó ở lò gạch cũ phía nam.”
 
-Phùng Kế nhìn xuống. Bàn tay hắn siết chặt đầu gối.
+Phùng Kế tức khắc cụp mắt nhìn xuống nền đất, năm ngón tay bóp chặt lấy đầu gối.
 
-Mạc tiên sinh mở một trang, đọc ngày tháng và số lượng. “Ở đây ghi hai mươi bao gạo đã phát cho thôn Đông. Người nhận ký tên là Hồ Tam. Nhưng Hồ Tam nói chỉ chở mười hai bao. Tám bao còn lại đi đâu?”
+Mạc tiên sinh lật tới trang được đánh dấu, đọc rõ ngày tháng và con số: “Trong này ghi hai mươi bao gạo cấp về thôn Đông, tên người nhận ký là Hồ Tam. Ngặt nỗi chính miệng Hồ Tam khai chỉ chở đúng mười hai bao. Tám bao còn lại biến đi đằng nào?”
 
-Phùng Kế nuốt nước bọt. “Có thể bị thất thoát.”
+Phùng Kế nuốt khan một ngụm nước bọt: “Có thể… thất thoát dọc đường.”
 
 “Thất thoát ở đâu?”
 
-“Trên đường.”
+“Trên đường vận chuyển.”
 
-“Ai nhận?”
+“Ai đứng nhận bàn giao?”
 
-“Ta không nhớ.”
+“Con không nhớ nổi.”
 
-Trịnh sư thúc không quát. “Ngươi có thể nhớ lại. Chúng ta chưa kết luận.”
+Trịnh sư thúc không quát mắng, giọng vẫn đều đều bình thản: “Cứ bình tĩnh mà nhớ lại. Bọn ta chưa kết tội ai hết.”
 
-Phùng Kế nhìn từng người. Cuối cùng hắn nói rằng tám bao gạo được chuyển đến một kho phụ theo lệnh của người quản sự. Hắn không biết kho ấy thuộc về ai. Hắn chỉ ghi theo lệnh, không giữ chìa khóa kho phụ. Khi được hỏi tên người ra lệnh, hắn im lặng.
+Phùng Kế đảo mắt dáo dác nhìn khắp lượt mọi người trong phòng. Cuối cùng, vai hắn sụp xuống, khai nhận tám bao gạo ấy quả thật được chuyển sang một gian kho phụ theo lệnh người quản sự. Hắn bảo không rõ kho phụ đó thuộc sở hữu ai, chỉ tuân lệnh ghi sổ chứ không giữ chìa khóa. Hễ bị gặng hỏi tên kẻ ra lệnh, hắn lại câm như hến.
 
-Tống Viễn nói: “Ngươi từng bảo ta ký nhận đủ hai mươi bao.”
+Tống Viễn bấy giờ mới lên tiếng: “Năm ngoái chính ngươi giục ta ký xác nhận đã phát đủ hai mươi bao.”
 
-“Ta không bảo ngươi ký. Ta đưa giấy.”
+“Ta đâu ép ngươi ký, ta chỉ chìa giấy cho ngươi.”
 
-“Ngươi nói hàng đã phát.”
+“Chính miệng ngươi nói hàng đã chuyển đi hết.”
 
-“Ta chỉ đọc sổ.”
+“Ta chỉ đọc lại đúng những gì ghi trên sổ.”
 
-“Ngươi đọc sổ do chính ngươi ghi.”
+“Cuốn sổ do tự tay ngươi viết ra đấy!”
 
-Phùng Kế cúi đầu.
+Phùng Kế cúi gằm mặt không dám ngẩng lên.
 
-Mạc tiên sinh không cho cuộc hỏi cung biến thành cãi vã. Ông hỏi tiếp về khoản thuốc, khoản tiền sửa mái và hai chữ ký giống nhau. Phùng Kế thừa nhận có sửa số lượng ở một số dòng, nhưng nói hắn làm theo chỉ thị của người quản sự. Hắn nhận một phần tiền để im lặng, nhưng không biết toàn bộ số gạo đã đi đâu.
+Mạc tiên sinh kịp thời ghìm lại không cho buổi đối chất biến thành cãi vã, tiếp tục gặng hỏi sang khoản thuốc men, tiền lợp mái cùng hai chữ ký na ná nhau. Phùng Kế rốt cuộc phải cúi đầu thừa nhận đã sửa số lượng ở một số mục theo chỉ thị của người quản sự, và có nhận một khoản bạc nhỏ để ngậm miệng, song quả quyết không hề biết toàn bộ số gạo bị tuồn đi đâu.
 
-“Người quản sự là ai?” Trịnh sư thúc hỏi.
+“Kẻ quản sự ấy tên là gì?” Trịnh sư thúc trầm giọng.
 
-Phùng Kế nói tên: Đặng Quý, người phụ trách việc phân phối của đạo quán nhỏ. Đặng Quý không phải người giữ kho, nhưng có quyền ký lệnh xuất. Hắn thường nói hàng thiếu do đường xa, dân nhận không đủ vì có người nhận thay. Phùng Kế đã nhận tiền để ghi sổ theo số lượng trên lệnh, dù biết thực tế ít hơn.
+Phùng Kế thở hắt ra, buột miệng khai: **Đặng Quý**, người nắm quyền phân phối của nhánh đạo quán nhỏ và được quyền ký lệnh xuất kho. Đặng Quý thường viện cớ đường xa hao hụt hoặc có hộ lĩnh hộ để lấp liếm số lượng thiếu. Phùng Kế vì tham chút bạc lẻ và nghe lời hứa sau này sẽ bù hàng nên mới nhắm mắt ghi sổ cao hơn thực tế.
 
-“Ngươi có biết người bệnh không nhận đủ thuốc?” Mạc tiên sinh hỏi.
+“Ngươi có hay biết dân bệnh thiếu thuốc uống không?” Mạc tiên sinh gặng hỏi.
 
-“Ta biết một phần.”
+“Con có biết đôi phần.”
 
-“Vậy vì sao vẫn ghi đủ?”
+“Biết sao vẫn nhẫn tâm ghi phát đủ?”
 
-Phùng Kế cúi mặt. “Ta có con nhỏ. Đặng Quý nói nếu không làm, ta mất việc. Hắn còn nói số hàng thiếu sẽ được bù vào đợt sau.”
+Phùng Kế ôm mặt giọng run rẩy: “Nhà con còn con nhỏ phải nuôi. Đặng Quý dọa nếu không nghe lời sẽ đuổi việc ngay. Hắn lại còn cam đoan đợt hàng sau sẽ bù đủ cả.”
 
-“Ngươi có nhận tiền riêng?”
+“Ngươi nhận riêng bao nhiêu bạc?”
 
-“Có.”
+“Có nhận một ít.”
 
-“Bao nhiêu?”
+Phùng Kế lí nhí đọc một con số thấp hơn xa khoản thất thoát trên sổ. Mạc tiên sinh lặng lẽ chép lại, chẳng phán đó là lời thật hay lời gian.
 
-Phùng Kế nói một con số nhỏ hơn khoản chênh lệch trong sổ. Mạc tiên sinh ghi lại, không nói đó là thật hay giả.
+Trịnh sư thúc lập tức sai người chạy thẳng tới chỗ ở của Đặng Quý, nhưng tới nơi cửa đã khóa kín mít. Hàng xóm láng giềng bảo ngay từ sớm Đặng Quý đã xách tay nải rời khỏi trấn, tuyệt chẳng hé lộ đi đâu.
 
-Trịnh sư thúc cho người đi tìm Đặng Quý. Nhưng khi người của đạo quán đến nơi, căn phòng ông ta ở đã khóa. Người hàng xóm nói ông ta rời đi từ sáng, mang theo một túi áo và không nói sẽ về đâu. Không ai biết ông ta đi hướng nào.
+Triệu Thanh tức tối đập mạnh xuống mặt bàn: “Lại để hắn chạy thoát rồi!”
 
-Triệu Thanh đập bàn. “Lại để hắn chạy!”
+Trịnh sư thúc nhìn sư đệ đầy điềm đạm: “Không có mặt ở đây thì ngươi định trói bằng cách nào?”
 
-Trịnh sư thúc nhìn cậu. “Ngươi muốn bắt một người chưa có mặt bằng cách nào?”
+“Cử người đuổi theo ngay đi sư thúc!”
 
-“Cho người đuổi theo!”
+“Ta đã sai người lần theo rồi. Nhưng đừng biến cuộc tra xét thành màn săn lùng mù quáng chỉ vì ngươi nóng ruột.”
 
-“Đã có người đi. Nhưng đừng biến việc điều tra thành cuộc săn người chỉ vì ngươi tức giận.”
+Phùng Kế bị giữ lại để chờ tiếp tục làm rõ phần trách nhiệm hắn đã thừa nhận, không bị quy chụp hết thảy khoản thất thoát. Liền sau đó, người chở hàng tên Hồ Tam được gọi vào xác minh: y khẳng định chỉ chở đúng mười hai bao gạo, hôm đó Phùng Kế chỉ đưa y tờ phiếu giao nhận để điểm chỉ xác nhận nhận lệnh chứ y chưa từng đặt bút ký vào sổ cái. Đối chiếu nét chữ quả đúng không phải của Hồ Tam; Trịnh sư thúc liền ghi rõ y chưa có dấu hiệu thông đồng biển thủ.
 
-Phùng Kế được giữ lại để tiếp tục đối chiếu lời khai. Hắn không bị kết luận là người lấy toàn bộ tiền, nhưng đã thừa nhận sửa sổ và nhận tiền riêng. Trịnh sư thúc nói hắn phải chịu trách nhiệm về phần việc mình làm, còn lời khai về Đặng Quý cần kiểm chứng.
+Bà lão Lưu thị ở thôn Đông cũng được mời tới hỏi chuyện. Bà thật thà kể nhà mình chỉ lĩnh đúng một bao gạo thay vì hai bao như sổ ghi, do mù chữ nên con trai phải ký hộ. Từ lời khai ấy, con số chênh lệch buộc phải tính toán đối chiếu lại chứ không thể quy chụp toàn bộ là mất trắng.
 
-Một người vận chuyển tên Hồ Tam được mời đến sau đó. Hắn xác nhận đã chở mười hai bao. Hôm ấy, Phùng Kế đưa cho hắn một tờ phiếu giao hàng để điểm chỉ xác nhận đã nhận lệnh; hắn không ký vào cuốn sổ đang đặt trên bàn. Hắn không nhận tiền, cũng không biết tám bao còn lại đi đâu. Dấu trong sổ bị ghi thành chữ ký của hắn, nhưng nét chữ không phải do hắn viết. Sau khi đối chiếu, Trịnh sư thúc ghi rõ Hồ Tam chưa có dấu hiệu tham gia việc biển thủ.
+Mãi tới sẩm tối, các lời khai thu thập vẫn chưa đủ vạch rõ hết thảy số hàng hóa và bạc tiền bị biển thủ — nhưng đường dây sai phạm đã phần nào sáng tỏ: Đặng Quý ra lệnh kê khống số lượng; Phùng Kế biết chuyện vẫn sửa sổ và nhận bạc riêng; phu chở hàng chỉ làm theo giấy tờ; còn dân làng lĩnh thiếu mà chẳng hay mình bị ghi khống.
 
-Một bà lão ở thôn Đông tên Lưu thị cũng được hỏi. Bà nói nhà mình có nhận gạo, nhưng chỉ nhận một bao thay vì hai. Người con trai ký thay bà vì bà không biết chữ. Bà không biết số lượng ghi trong sổ. Lời khai ấy khiến khoản chênh lệch phải được tính lại, không thể coi toàn bộ là mất trắng.
+Trịnh sư thúc cho niêm phong kỹ cuốn sổ cái cùng toàn bộ giấy tờ liên quan, sai chép thêm một bản sao lưu tại đạo quán và gửi một bản lên cấp trên cao hơn. Mạc tiên sinh giữ tạm bản thư và danh sách để tiếp tục đối chiếu.
 
-Đến tối, các lời khai vẫn chưa đủ để xác định toàn bộ số tiền và hàng hóa bị lấy. Nhưng ít nhất, có một phần sai phạm đã hiện rõ: Đặng Quý ra lệnh ghi số lượng cao hơn thực tế; Phùng Kế biết mà vẫn sửa sổ và nhận tiền; một số người vận chuyển chỉ làm theo giấy tờ, không biết hàng bị chuyển đi đâu; vài hộ nhận thiếu nhưng không thể nói họ bị lấy mất toàn bộ.
+Sáng hôm sau, Toàn Chân giáo cho người tới mời Hứa Bất Nhị.
 
-Trịnh sư thúc cho niêm phong sổ cái và các giấy tờ liên quan. Ông yêu cầu lập bản sao, một bản giữ tại đạo quán, một bản gửi người có trách nhiệm cao hơn. Mạc tiên sinh giữ thư và danh sách để đối chiếu, không giao cho người ngoài.
+Nhưng khi tới đầu phố đông, tiệm đồ cũ đã đóng chặt cửa im lìm. Cạy then bước vào trong chỉ còn trơ trọi chiếc nghiên mực đá cũ, một cái ghế gỗ cùng vài món đồ sứt sẹo rẻ tiền. Hàng xóm kể ngay trong đêm trước Hứa Bất Nhị đã lặng lẽ dọn đi, tay nải nhẹ tênh, tuyệt chẳng ai biết gã rẽ về phương nào.
 
-Hứa Bất Nhị được mời đến vào sáng hôm sau.
+Người gác lục dưới gầm quầy thì moi ra được một mẩu giấy nhỏ ghi rõ số tiền đã trả cho gã gánh hàng sẹo tai trái — không chữ ký, chỉ đóng con dấu mực nhỏ của tiệm. Tờ giấy xác nhận rõ rành Hứa Bất Nhị đã bỏ tiền thuê người lấy đồ trong túi, ngặt nỗi vẫn chưa đủ để khép tội gã giết người trung gian hay đích thân ra lệnh bắt giữ Tống Viễn.
 
-Nhưng khi người của Toàn Chân đến tiệm đồ cũ, cửa đã đóng. Bên trong chỉ còn chiếc nghiên mực cũ, một chiếc ghế và mấy món hàng rẻ tiền. Người hàng xóm nói Hứa Bất Nhị rời đi từ đêm, không mang theo nhiều đồ. Không ai biết hắn đi về phía nào.
+Cầm mẩu giấy mỏng trong tay, Trịnh sư thúc trầm ngâm hồi lâu.
 
-Một người gác tìm thấy dưới quầy một tờ giấy ghi khoản tiền đã trả cho người gánh hàng sẹo tai trái. Không có chữ ký, chỉ có dấu mực nhỏ của tiệm. Tờ giấy chứng minh Hứa đã thuê người lấy túi, nhưng không chứng minh hắn giết người trung gian. Cũng không chứng minh hắn ra lệnh bắt Tống Viễn.
+“Hắn chuồn mất rồi,” Triệu Thanh sốt ruột. “Phải đuổi theo ngay!”
 
-Trịnh sư thúc cầm tờ giấy, trầm ngâm.
+“Đuổi thì có thể đuổi,” Trịnh sư thúc ôn tồn. “Nhưng bọn ta chưa có lời khai nào xác nhận chính miệng gã ra lệnh giết người. Đám canh kho chỉ khai nhận bạc qua một kẻ trung gian không rõ mặt; Tống Viễn nghe nhắc tên gã chứ chẳng tận mắt thấy mặt người truyền lệnh. Muốn luận tội, vẫn phải có thêm chứng cứ xác đáng.”
 
-“Người ấy đã rời đi,” Triệu Thanh nói. “Chúng ta phải đuổi.”
+“Chẳng lẽ cứ khoanh tay để mặc gã cao chạy xa bay sao?”
 
-“Có thể đuổi,” Trịnh sư thúc đáp. “Nhưng chúng ta chưa có lời khai chứng minh hắn ra lệnh giết người. Hai kẻ canh kho chỉ nói nhận tiền từ một người trung gian, không biết chủ cuối cùng. Tống Viễn nghe nhắc tên Hứa, nhưng không nhìn thấy người đưa lệnh. Nếu muốn kết tội, cần thêm chứng cứ.”
+“Rời khỏi trấn không có nghĩa là vô tội. Có điều không bao giờ được lấy nỗi nghi ngờ thay thế cho chứng cứ rõ ràng.”
 
-“Chẳng lẽ cứ để hắn đi?”
+Đứng dựa mép cửa ngoài nghe trọn câu chuyện, Lục Tiểu Lục nhớ rõ nét mặt bình thản của Hứa Bất Nhị trước hốc gạch lò nung, nhớ cách gã chỉ đường tới kho phía đông và biết rõ Tống Viễn còn sống. Trong bụng hắn tin chắc Hứa dính líu không ít — song tin là một chuyện, chứng cứ rành rành lại là chuyện khác.
 
-“Không phải cứ đi là vô tội. Nhưng không thể dùng điều ta nghi ngờ thay cho điều ta chứng minh được.”
+“Gã đó nhất định còn quay lại,” Lục Tiểu Lục bất chợt buột miệng.
 
-Lục Tiểu Lục đứng ngoài cửa, nghe hết. Hắn nhớ Hứa Bất Nhị đứng trước lò gạch, bình tĩnh bảo hắn đưa gói giấy. Hắn nhớ người ấy đã chỉ kho phía đông, đã biết Tống Viễn còn sống. Hắn tin Hứa có liên quan. Nhưng tin không phải chứng cứ.
+Trịnh sư thúc ngước nhìn hắn: “Có thể. Mà cũng có thể gã chẳng bao giờ bén mảng về trấn này nữa.”
 
-“Ông ta sẽ còn quay lại,” Lục Tiểu Lục nói.
+“Kẻ buôn bán như gã không dễ gì buông bỏ một món hàng chưa xong đâu.”
 
-Trịnh sư thúc nhìn hắn. “Có thể. Cũng có thể hắn sẽ không bao giờ quay lại trấn này.”
+“Nếu sau này có thêm chứng cứ, bọn ta tự khắc sẽ xử lý.”
 
-“Người như ông ta không dễ bỏ một món hàng.”
+Bấy giờ Tống Viễn được dìu ra ngồi hóng gió ngoài hiên. Sức đã khá hơn nhưng cẳng chân trái vẫn còn nhức. Nghe tin Hứa Bất Nhị đã biến mất trong đêm, nét mặt ông chẳng hề tỏ ra bất ngờ.
 
-“Vậy lần sau, nếu có chứng cứ, chúng ta sẽ xử lý.”
+“Xưa ta cứ đinh ninh chỉ cần tìm được cuốn sổ cái là sáng tỏ hết thảy,” Tống Viễn khẽ cười mệt mỏi. “Nào ngờ cuốn sổ chỉ chỉ cho ta biết cần gọi những ai lên hỏi. Mà miệng người đời thì có thể nói thật, nói dối, hoặc chỉ biết đúng một nửa sự thật.”
 
-Tống Viễn được đưa ra hiên vào lúc ấy. Ông đã có thể ngồi lâu hơn, nhưng chân trái vẫn đau. Ông nghe chuyện Hứa rời đi, không tỏ vẻ bất ngờ.
+Mạc tiên sinh vuốt râu gật đầu: “Bởi thế mới cần phải đối chiếu.”
 
-“Ta từng nghĩ chỉ cần tìm được sổ, mọi chuyện sẽ rõ,” ông nói. “Hóa ra sổ chỉ cho ta biết phải hỏi ai. Còn người trả lời có thể nói thật, nói dối, hoặc chỉ biết một nửa.”
+Trịnh sư thúc xoay hẳn người về phía Lục Tiểu Lục: “Chuyến này ngươi góp công lớn tìm lại sổ cái và báo tin cứu Tống Viễn. Ta xin thay mặt những hộ dân được hưởng tiền cứu tế cảm ơn ngươi.”
 
-Mạc tiên sinh gật đầu. “Đó là lý do phải đối chiếu.”
+“Đừng cảm ơn,” Lục Tiểu Lục xua tay ngay tắp lự.
 
-Trịnh sư thúc quay sang Lục Tiểu Lục. “Ngươi đã giúp tìm lại sổ và báo tin về Tống Viễn. Ta thay mặt những người được nhận cứu tế cảm ơn ngươi.”
+“Ta còn chưa nói hết câu mà.”
 
-Lục Tiểu Lục lập tức nói: “Không cần.”
+“Lời cảm ơn suông thường chẳng đổi nổi thành tiền ăn cơm.”
 
-“Ngươi chưa nghe ta nói hết.”
+Trịnh sư thúc khẽ nhếch môi, thò tay vào tay áo lấy ra một chiếc túi vải nhỏ đặt xuống mặt bàn gỗ: “Trong này có ba lượng bạc. Không phải bạc bịt miệng, cũng không phải tiền mua chiếc túi. Đây là khoản thưởng trích đúng phần quỹ dành cho người có công tìm lại vật chứng. Có người chứng kiến ngươi giao sổ, có giấy tờ ghi nhận rõ lời khai của ngươi. Nếu ngươi không nhận, ta đành phải nộp lại quỹ.”
 
-“Cảm ơn thường không đổi được thành tiền.”
+Lục Tiểu Lục chăm chú nhìn chiếc túi bạc nhỏ. Ba lượng bạc! Tuy chưa được mười lượng như Hứa Bất Nhị từng bày ra, nhưng thừa sức thanh toán sạch nợ tiền phòng, sắm thêm mấy bộ áo mới mà vẫn còn để dành được một khoản kha khá.
 
-Trịnh sư thúc nhìn hắn, rồi lấy ra một túi nhỏ đặt lên bàn. “Ba lượng bạc. Không phải tiền mua sự im lặng, cũng không phải tiền mua túi. Là khoản thưởng từ phần quỹ được phép chi cho người giúp tìm vật chứng. Có người chứng kiến việc ngươi giao sổ, có người ghi nhận lời khai của ngươi. Nếu ngươi không nhận, ta sẽ phải trả lại.”
-
-Lục Tiểu Lục nhìn túi bạc. Ba lượng. Không phải mười lượng, nhưng cũng đủ trả tiền trọ, mua vài bộ đồ mới và để dành một phần.
-
-“Ta nhận thì có phải vào Toàn Chân không?”
+“Con nhận bạc thì có bắt con phải nhập môn Toàn Chân không?”
 
 “Không.”
 
-“Có phải học võ không?”
+“Có bắt phải luyện võ không?”
 
 “Không.”
 
-“Có phải ngày nào cũng lên núi nghe chuông không?”
+“Có bắt sáng nào cũng phải lên núi nghe chuông không?”
 
-Triệu Thanh bật cười. “Ngươi sợ tiếng chuông?”
+Triệu Thanh nghe tới đó không nhịn nổi bật cười: “Ngươi sợ tiếng chuông à?”
 
-“Ta sợ người ta bắt dậy sớm.”
+“Ta sợ người ta bắt thức dậy sớm thôi.”
 
-Trịnh sư thúc đẩy túi bạc về phía hắn. “Ngươi không cần nhập môn. Ta chỉ muốn hỏi, nếu ngươi có ý, đạo quán có thể thuê ngươi làm người đưa tin hoặc giúp ghi chép. Ngươi biết đường, nhớ mặt người, lại không ngại hỏi chuyện.”
+Trịnh sư thúc đẩy nhẹ túi bạc trượt tới sát tay hắn: “Ngươi chẳng phải nhập môn làm đạo sĩ đâu. Ta chỉ định hỏi thăm, nhỡ ngươi có hứng thì đạo quán có thể thuê ngươi chạy việc đưa tin hoặc ghi chép vặt. Ngươi thuộc đường nhớ mặt người, lại lanh lợi dám hỏi han.”
 
-Lục Tiểu Lục cầm túi bạc, cân trong lòng bàn tay. “Ta không biết chữ.”
+Lục Tiểu Lục nhặt chiếc túi bạc, khẽ tung nhẹ ước lượng trọng lượng trong lòng bàn tay: “Con dốt chữ lắm.”
 
-“Có thể học.”
+“Dốt thì học thêm.”
 
-“Ta không muốn học để làm người của đạo quán.”
+“Con chẳng ham học chữ để làm chân sai vặt cho đạo quán.”
 
-“Vậy ngươi muốn làm gì?”
+“Vậy ngươi rốt cuộc định làm gì?”
 
-“Ta muốn mở quán ăn.”
+“Con muốn mở một quán ăn nhỏ.”
 
-Mạc tiên sinh nhìn hắn. “Ngươi vẫn nhớ chuyện ấy?”
+Mạc tiên sinh mỉm cười nhìn hắn: “Vẫn chưa quên giấc mộng ấy à?”
 
-“Con nhớ từ trước khi biết trong túi có sổ.”
+“Con nhớ từ trước cả lúc biết trong cái túi có cuốn sổ.”
 
-Tống Viễn khẽ cười. “Một người muốn mở quán ăn mà lại bị cuốn vào chuyện tiền cứu tế. Giang hồ quả thật không biết chọn người.”
+Tống Viễn bật cười khẽ: “Một kẻ chỉ khao khát mở quán ăn mà lại bị cuốn phăng vào vụ tiền cứu tế. Quả thật giang hồ không có mắt chọn người.”
 
-“Con cũng nghĩ vậy,” Lục Tiểu Lục nói. “Nếu giang hồ có mắt, nó nên tìm người khác.”
+“Con cũng nghĩ hệt thế,” Lục Tiểu Lục gật gù. “Nếu giang hồ có mắt thì nó nên kiếm đứa khác mà quấy.”
 
-Trịnh sư thúc không ép. Ông chỉ bảo hắn giữ ba lượng bạc, sau này nếu cần xác nhận lời khai thì có thể quay lại. Lục Tiểu Lục gật đầu.
+Trịnh sư thúc không cố ép nữa, chỉ dặn hắn cất kỹ ba lượng bạc, nếu mai sau cần xác nhận lại lời khai thì ghé qua đạo quán. Lục Tiểu Lục vui vẻ gật đầu.
 
-Trước khi rời đi, hắn đến bên giường Tống Viễn.
+Trước lúc từ biệt, hắn bước lại gần bên giường Tống Viễn.
 
-“Ông có cần ta mang thư đi đâu không?”
+“Ông có cần con chuyển lá thư nào hộ không?”
 
-“Không. Ta sẽ tự viết khi tay đỡ đau.”
+“Không cần đâu. Đợi tay đỡ sưng ta sẽ tự viết.”
 
-“Còn túi?”
+“Còn cái túi vải này?”
 
-“Ngươi giữ lại cũng được. Nhưng đừng dùng nó để móc túi người khác.”
+“Ngươi cứ giữ lấy. Chỉ đừng dùng nó đi móc túi người ta nữa.”
 
-“Cái túi cũ ấy rách rồi.”
+“Túi cũ rách toạc thế này rồi.”
 
-“Vậy càng không nên dùng.”
+“Rách thì lại càng đừng dùng.”
 
-Lục Tiểu Lục cười. “Đạo trưởng nói câu nào cũng như dặn dò.”
+Lục Tiểu Lục cười trừ: “Đạo trưởng nói câu nào nghe cũng hệt như đang dặn dò trẻ con.”
 
-“Ta đã mất một cuốn sổ, không muốn mất thêm một người.”
+“Ta đã suýt mất cả cuốn sổ cái, chẳng muốn mất thêm một người nữa đâu.”
 
-Hắn cúi đầu. “Ta sẽ nhớ.”
+Hắn thoáng chùng xuống, khẽ cúi đầu: “Con nhớ rồi.”
 
-Khi bước ra sân, Triệu Thanh đi theo. Cậu đứng dưới cây hòe, hai tay khoanh trước ngực.
+Bước ra tới khoảng sân nhỏ, Triệu Thanh lặng lẽ đi theo sau, đứng khoanh tay dưới gốc cây hòe già.
 
-“Ta vẫn chưa thích ngươi,” cậu nói.
+“Ta vẫn chưa ưa được ngươi đâu,” thiếu niên đạo sĩ buông gọn.
 
-“Ta cũng chưa thích ngươi.”
+“Ta cũng chưa ưa được ngươi.”
 
-“Nhưng sư huynh nói ngươi đã giúp.”
+“Nhưng sư huynh bảo ngươi đã giúp đỡ rất nhiều.”
 
-“Ông ấy có thể cảm ơn bằng bạc.”
+“Huynh ấy có thể trả ơn bằng bạc trắng.”
 
-Triệu Thanh nhíu mày. “Ngươi chỉ nghĩ đến bạc.”
+Triệu Thanh cau mày: “Đầu ngươi chỉ toàn mỗi chữ bạc.”
 
-“Ngươi chỉ nghĩ đến kiếm. Mỗi người có một sở trường.”
+“Còn đầu ngươi chỉ toàn mỗi chữ kiếm. Mỗi kẻ một sở trường riêng chứ.”
 
-Cậu nhìn hắn một lúc, rồi đưa ra một gói vải nhỏ. “Thuốc rửa vết thương. Tay ngươi bị rách.”
+Triệu Thanh im lặng nhìn hắn một lúc, đoạn thò tay rút trong ngực áo một gói vải nhỏ chìa ra: “Thuốc rửa vết thương đấy. Bàn tay ngươi rách rồi.”
 
-Lục Tiểu Lục nhận lấy, ngạc nhiên. “Ngươi lấy ở đâu?”
+Lục Tiểu Lục đón lấy, mắt thoáng ngạc nhiên: “Ngươi lấy ở đâu ra?”
 
-“Nhà thuốc.”
+“Hiệu thuốc dưới trấn.”
 
-“Có trả tiền không?”
+“Có phải trả tiền không?”
 
 “Có.”
 
-“Vậy ta nợ ngươi.”
+“Thế thì ta nợ ngươi rồi.”
 
-“Không cần.”
+“Chẳng cần trả.”
 
-“Không được. Ta không thích nợ người khác.”
+“Không được. Ta chúa ghét mắc nợ người khác.”
 
-Triệu Thanh quay đi. “Vậy lần sau đừng để ta phải đưa.”
+Triệu Thanh xoay mặt nhìn hướng khác: “Vậy lần sau chớ có để ta phải đưa nữa.”
 
-Lục Tiểu Lục cất gói thuốc. Hắn không biết đó có phải lời xin lỗi hay không. Nhưng trong giang hồ, có lẽ lời xin lỗi đôi khi không cần nói thành tiếng.
+Lục Tiểu Lục cẩn thận giấu gói thuốc vào vạt áo. Không rõ đó có phải là một lời xin lỗi không — chỉ biết ở chốn giang hồ, đôi khi lời xin lỗi đâu nhất thiết phải mở miệng nói thành tiếng.
 
-Hắn rời đạo quán khi trời đã tối. Ba lượng bạc nằm trong túi áo, cuốn túi vải cũ nằm dưới cánh tay. Hắn đi qua chợ, nhìn quầy bánh của Trần đại nương đã đóng cửa. Trong lòng hắn bỗng thấy nhẹ hơn, nhưng không phải vì mọi chuyện đã được giải quyết hết.
+Rời khỏi đạo quán thì trời đã tối mịt. Ba lượng bạc nặng trĩu trong túi áo, chiếc túi vải cũ kẹp gọn dưới cánh tay. Hắn lững thững bước qua góc chợ vắng, thoáng nhìn quầy bánh bao của Trần đại nương đã đóng kín cửa. Lòng hắn bỗng nhẹ tênh hẳn đi, dù mọi rắc rối chưa hề tan biến hết.
 
-Đặng Quý vẫn chưa bị bắt. Hứa Bất Nhị đã rời trấn. Một số khoản tiền vẫn chưa rõ đi đâu. Có người đã nhận thiếu, có người đã ký thay, có người chỉ làm theo lệnh. Những dòng chữ trong sổ không thể thay tất cả lời khai.
+Đặng Quý vẫn bặt tăm. Hứa Bất Nhị đã cao chạy xa bay. Khối khoản bạc vẫn chưa tìm ra dấu vết. Người lĩnh thiếu gạo, kẻ phải ký thay, người làm theo lệnh sai — mấy dòng chữ trên giấy nào thay nổi hết lời khai.
 
-Nhưng có những người đã được minh oan. Có người phải chịu trách nhiệm. Và Tống Viễn còn sống để viết tiếp lá thư của mình.
+Nhưng chí ít, những người vô can đã được minh oan. Kẻ phạm tội đã phải cúi đầu gánh phần mình. Và Tống Viễn vẫn còn sống để tự tay viết tiếp bức thư chưa gửi.
 
-Lục Tiểu Lục nghĩ, như thế đã là một kết quả không tệ.
+Với Lục Tiểu Lục, kết cục ấy đã là quá đỗi không tệ.
 
-Hắn đi về phía nhà họ Từ, định sáng mai thăm Trần đại nương. Có lẽ bà sẽ hỏi ba lượng bạc có mua được nồi hấp mới không. Hắn sẽ nói chưa, rồi bị bà mắng là đồ vô dụng.
+Hắn rảo bước về phía nhà họ Từ, tính bụng sáng mai ghé thăm Trần đại nương. Hẳn bà lão sẽ liếc hỏi ba lượng bạc có đủ sắm nồi hấp mới không; hắn sẽ thật thà đáp chưa đủ, rồi lại bị bà mắng là đồ vô dụng. Nghĩ đến đó, hắn tự nhiên bật cười thành tiếng.
 
-Nghĩ đến đó, hắn bật cười.
-
-Đêm dưới chân Chung Nam vẫn lạnh. Nhưng lần này, hắn không phải chạy trốn trong bóng tối.
+Đêm dưới chân núi Chung Nam vẫn se sắt gió lạnh. Nhưng đêm nay, hắn chẳng còn phải lẩn trốn trong bóng tối nữa.

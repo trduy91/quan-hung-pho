@@ -1,169 +1,159 @@
 # Chương 03 — Đạo sĩ đòi túi
 
-Lục Tiểu Lục chạy đến khi phổi đau như bị ai dùng móc sắt kéo ra.
+Lục Tiểu Lục chạy thục mạng đến khi buồng phổi nóng rát, cứ tưởng như có kẻ nào dùng móc sắt lôi xốc ra khỏi lồng ngực.
 
-Hắn không biết mình đã chạy bao xa. Con đường từ bến cũ vòng qua ruộng rau, qua một bãi đất chôn ngựa chết, rồi men theo con mương cạn. Khi tiếng người đuổi phía sau biến mất, hắn vẫn chạy thêm một đoạn. Đến lúc vấp phải rễ cây, ngã sấp xuống bùn, hắn mới chịu tin rằng mình tạm thời thoát.
+Hắn chẳng nhớ mình đã quẹo qua những ngã nào. Con đường từ khu bến cũ vòng quanh đám ruộng rau cải, cắt ngang bãi đất vùi xác ngựa rồi men dọc con mương cạn. Mãi khi tiếng bước chân đuổi sau lưng chìm hẳn vào đêm vắng, hắn vẫn ráng guồng thêm một đoạn nữa mới chịu vấp phải rễ cây, ngã sấp mặt xuống bùn non mà dừng lại.
 
-Trời chưa sáng. Sương đọng trên cỏ, lạnh ngấm qua đầu gối. Hắn ngồi dậy, phủi bùn trên mặt, nhìn chiếc áo rách và thở dài.
+Trời chưa tỏ mặt người. Sương đêm đọng dày trên ngọn cỏ, lạnh buốt ngấm thẳng qua đầu gối rách. Hắn lồm cồm ngồi dậy, quệt vệt bùn dính trên má, cúi nhìn vạt áo xé toạc bên hông mà thở hắt ra:
 
-“Áo này còn chưa trả tiền.”
+“Áo này ta còn chưa trả xong tiền.”
 
-Hắn tìm một bụi cây thấp, chui vào ngồi. Túi vải vẫn ở trong ngực. Hắn ôm nó như ôm một đứa trẻ không chịu ngủ.
+Hắn lùi vào lùm cây thấp rậm lá, co chân ngồi nép vào trong. Chiếc túi vải vẫn kẹp chặt trước ngực như thể đang ôm một đứa trẻ khó bảo.
 
-Người vừa đuổi hắn là đệ tử Toàn Chân. Hắn nghe rõ. Người ấy nói lấy lại đồ của sư huynh. Vậy túi này quả nhiên có chủ, mà chủ của nó không phải người bình thường. Lục Tiểu Lục bắt đầu hối hận vì đã không ném túi xuống giếng ngay từ đầu.
+Kẻ vừa đuổi theo hẳn là đệ tử Toàn Chân. Hắn nghe rõ từng chữ: “đồ của sư huynh”. Vậy là chiếc túi này có lai lịch đàng hoàng, mà chủ nhân cũng chẳng phải hạng dân thường dễ bắt nạt. Lục Tiểu Lục bắt đầu hối hận sao hồi sáng không thẳng tay ném phắt xuống giếng cạn cho rồi.
 
-Nhưng mười lượng bạc lại hiện lên trong đầu hắn.
+Nhưng ngay sau đó, hai chữ *mười lượng bạc* lại chập chờn hiện lên trong óc.
 
-Hắn lấy túi ra, mở miệng. Trong bóng tối, hắn sờ thấy cuốn sổ bìa vải, phong thư và mấy tờ giấy buộc chỉ. Hắn không biết thứ nào đáng giá. Có lẽ cả ba. Có lẽ không thứ nào. Hắn quyết định đợi trời sáng, tìm người biết chữ xem thử.
+Hắn lôi chiếc túi ra, khẽ banh miệng túi trong bóng tối mờ đục. Bàn tay lần mò chạm phải lớp bìa vải cứng, phong thư gấp tư cùng mấy tờ giấy buộc chỉ gai. Hắn không tài nào đoán nổi món nào đáng tiền hơn. Biết đâu cả ba đều quý, mà cũng biết đâu chẳng món nào ra hồn. Đành đợi trời sáng hẳn, kiếm một người biết chữ xem qua cho rõ trắng đen.
 
-Vừa định cất túi, hắn nghe tiếng cành cây gãy.
+Vừa định nhét túi vào lại trong ngực, tai hắn chợt vểnh lên vì tiếng cành cây khô gãy rắc.
 
-Lục Tiểu Lục lập tức nằm rạp xuống.
+Lục Tiểu Lục tức khắc nằm rạp xuống cỏ ẩm.
 
-Một bóng người bước qua bãi cỏ. Không phải người trẻ tuổi tối qua. Người này mặc áo xám của đạo sĩ, vóc dáng mảnh, tay cầm kiếm gỗ. Dáng đi không vội nhưng từng bước rất chắc. Hắn dừng bên bụi cây cách Lục Tiểu Lục chưa đầy mười bước.
+Một bóng người sải bước băng qua bãi đất trống. Ánh sương mờ mịt khiến thoạt nhìn hắn ngỡ không phải người hồi tối, mãi khi bóng dáng ấy tiến lại gần mới rõ: tấm đạo bào màu xám tro, vóc dáng thanh mảnh, bàn tay nắm chặt một thanh kiếm gỗ. Dáng đi chẳng vội vàng, song bước nào đặt xuống đất cũng vững chãi gọn gàng. Người ấy dừng lại ngay trước bụi cây, cách chỗ Lục Tiểu Lục nấp chưa đầy mười bước chân.
 
-“Ta biết ngươi ở đây.”
+“Ta biết ngươi trốn trong đó.”
 
-Lục Tiểu Lục nhắm mắt, giả làm gốc cây.
+Đúng chất giọng trẻ tuổi nóng nảy đêm qua ngoài nhà kho! Lục Tiểu Lục nhắm tịt hai mắt, cố nín thở giả làm gốc cây mục.
 
-“Ta không muốn làm ngươi bị thương,” người kia nói. “Chỉ cần trả túi.”
+“Ta không muốn làm ngươi bị thương,” thiếu niên đạo sĩ nói tiếp. “Chỉ cần giao trả chiếc túi.”
 
-Lục Tiểu Lục không đáp.
+Lục Tiểu Lục vẫn im re không nhúc nhích.
 
-“Ta là Triệu Thanh, đệ tử Toàn Chân. Túi ấy thuộc về sư huynh Tống Viễn. Trong đó có giấy tờ của đạo quán. Ngươi lấy nhầm thì trả lại, chuyện này có thể bỏ qua.”
+“Ta tên Triệu Thanh, đệ tử Toàn Chân giáo. Túi ấy của sư huynh Tống Viễn, bên trong chỉ đựng giấy tờ đạo quán. Nếu ngươi lỡ lấy nhầm thì mau trả lại, mọi chuyện có thể bỏ qua.”
 
-Lục Tiểu Lục hé mắt. Người này còn trẻ, chắc chưa đến hai mươi. Mặt sáng, lông mày thẳng, ánh mắt nóng. Kiếm gỗ cầm trong tay nhưng bàn tay đặt trên chuôi rất tự nhiên. Hắn không biết võ, nhưng nhìn cách Triệu Thanh đứng, hắn biết mình không nên thử.
+Lục Tiểu Lục hé một bên mắt dòm ra. Đúng là một thiếu niên chưa đầy đôi mươi: mặt mũi sáng sủa, đôi lông mày thẳng rậm, trong mắt ánh lên vẻ nóng nảy khó giấu. Thanh gỗ cầm trong tay chỉ là kiếm tập bình thường, vậy mà cách năm ngón đặt lên chuôi kiếm lại tự nhiên thuần thục lạ thường. Lục Tiểu Lục tuy chẳng biết chút võ công nào, song chỉ nhìn thế đứng kia cũng thừa hiểu mình tuyệt đối không nên liều.
 
-“Đạo trưởng,” Lục Tiểu Lục lên tiếng, “ta không có túi.”
+“Đạo trưởng ơi,” hắn đành lên tiếng khàn khàn, “ta làm gì có cái túi nào.”
 
-Triệu Thanh nhìn bụi cây.
+Triệu Thanh dán mắt xuống bụi cây. “Vậy ngươi đang ôm khư khư cái gì trước ngực?”
 
-“Ngươi đang ôm cái gì?”
+“Ôm bụng.”
 
-“Cái bụng.”
+“Đưa ra đây.”
 
-“Đưa đây.”
+“Ta đau bụng thật mà.”
 
-“Ta bị đau bụng.”
+Triệu Thanh không đôi co nữa, sải bước tiến lại gần. Lục Tiểu Lục chẳng nghĩ ngợi nhiều, lăn ngang một vòng, vốc liền nắm đất ướt ném thẳng vào mặt đối phương rồi bật dậy vắt chân lên cổ chạy. Hắn thừa biết nắm đất chẳng hại nổi người học võ — hắn chỉ cần mượn đúng một nhịp chớp mắt mà thôi.
 
-Triệu Thanh bước tới. Lục Tiểu Lục lăn sang bên, ném một nắm đất vào mặt đối phương rồi bật dậy chạy. Hắn không nghĩ đất có thể làm gì người biết võ. Hắn chỉ cần một nhịp.
+Triệu Thanh nghiêng đầu né vội, vẫn bị mấy hạt cát vương vào khóe mắt. Thiếu niên khẽ quát một tiếng, lập tức lao vút theo sau.
 
-Triệu Thanh nghiêng đầu tránh, nhưng đất vẫn bắn vào mắt. Hắn quát một tiếng, đuổi theo.
+Lục Tiểu Lục cố tình chạy thẳng về phía con đường đất dẫn tới xưởng xay bột ven trấn. Hắn nhớ rành rọt nơi đó có một cánh cửa sau thấp tè, ngay bên cạnh chất đống bao bột mì cũ. Hắn cúi đầu luồn qua cửa, thuận tay vác ngang một bao bột rách rồi giật phăng sợi dây buộc miệng. Cả bao bột đổ ụp xuống nền, bụi trắng bốc lên mù mịt khắp gian xưởng tối.
 
-Lục Tiểu Lục chạy về phía con đường đất dẫn đến xưởng xay bột. Hắn nhớ ở đó có một cửa sau thấp, bên cạnh là đống bao bột cũ. Hắn chui qua cửa, hất một bao bột lên vai rồi kéo dây buộc. Bao bột đổ tung, bụi trắng bốc lên mù mịt.
+Triệu Thanh lao ập vào, đế giày trượt mạnh trên lớp bột trơn. Hắn chống mũi kiếm gỗ xuống đất ghìm lại thế thăng bằng. Chớp ngay khoảnh khắc ấy, Lục Tiểu Lục lách sang sườn, đạp đổ phăng chiếc bàn kê cối xay. Cối đá lăn lộc cộc xuống nền, va ầm vào chân tường.
 
-Triệu Thanh xông vào, chân trượt trên lớp bột. Hắn chống kiếm gỗ xuống nền, giữ thăng bằng. Lục Tiểu Lục đã lách qua bên kia, đạp đổ chiếc bàn kê cối xay. Bàn gỗ nghiêng, chiếc cối đá nhỏ lăn khỏi bệ, va vào chân tường.
+“Đứng lại cho ta!”
 
-“Ngươi đứng lại!”
+“Ta cũng muốn đứng lắm, ngặt nỗi đôi chân nó không chịu nghe lời!”
 
-“Ta cũng muốn, nhưng chân không nghe lời!”
+Hắn chui lọt khe hở giữa hai bao tải lớn, lao thẳng ra sân sau. Ở đó đậu một cỗ xe bò cũ kỹ. Hắn trượt người luồn dưới gầm xe trổ sang phía bên kia, tiện tay tháo một chiếc giày vải ném đánh bộp sang hướng ngược lại.
 
-Lục Tiểu Lục chui qua khe giữa hai bao tải, lao ra sân sau. Ở đó có một chiếc xe bò cũ. Hắn luồn xuống gầm xe, bò qua phía bên kia, rồi ném một chiếc giày về hướng ngược lại.
+Triệu Thanh lao theo tiếng động, giẫm đúng lên chiếc giày rỗng. Khoảnh khắc khựng lại nhận ra bị lừa, ngoảnh đầu tìm kiếm thì bóng Lục Tiểu Lục đã mất hút sau bờ tường gạch đổ.
 
-Triệu Thanh chạy theo tiếng động, đạp phải chiếc giày. Hắn dừng lại trong khoảnh khắc, nhận ra mình bị lừa. Khi hắn quay đầu, Lục Tiểu Lục đã biến mất sau bức tường.
-
-Lục Tiểu Lục không dừng ở đó. Hắn chạy qua một vườn rau, nhảy qua rãnh nước, rồi trốn vào căn lều đựng dụng cụ của người làm vườn. Hắn nằm im dưới đống rơm, nghe tiếng Triệu Thanh đi qua.
+Hắn vẫn chưa dám dừng nghỉ. Xuyên qua vườn rau, nhảy vọt qua rãnh nước cạn, cuối cùng hắn chui tọt vào cái lều chất cuốc xẻng của nhà vườn, vùi người dưới lớp rơm khô nghe ngóng.
 
 “Ra đây!”
 
-Tiếng gọi vang xa dần.
+Tiếng quát của Triệu Thanh vang vọng một hồi rồi cứ xa dần về phía đường cái.
 
-Lục Tiểu Lục đợi thêm một lúc. Khi chắc chắn không còn ai, hắn mới bò ra. Hai bàn tay đầy bột, đầu gối đầy bùn. Hắn nhìn chiếc áo rách, rồi nhìn túi vải. Hắn chợt thấy một điều không ổn.
+Lục Tiểu Lục kiên nhẫn nằm im thêm hồi lâu. Chắc mẩm quanh đây vắng lặng, hắn mới lồm cồm bò ra khỏi đống rơm. Hai bàn tay phủ trắng bột mì, đầu gối bết bùn đen nhẻm. Cúi nhìn chiếc áo rách toạc, đoạn lại kéo chiếc túi vải trước ngực ra kiểm tra — chợt bàn tay hắn khựng lại.
 
-Túi nhẹ hơn.
+Túi nhẹ bẫng đi.
 
-Hắn mở ra.
+Hắn cuống quýt banh miệng túi nhìn vào trong. Trong thoáng chốc, hắn tưởng mắt mình hoa lên vì mệt. Lật ngược lật xuôi, luồn ngón tay sờ dọc gáy sổ, tìm từng trang giấy. Không còn nữa! Tấm bìa vải vẫn nằm nguyên trong túi, song khi lật mở ra mới tá hỏa nhận ra thứ hắn sờ thấy ban đêm chỉ là cái vỏ rỗng. Toàn bộ phần ruột sổ ghi chép đã bị cắt phăng khỏi gáy, mép chỉ đứt gọn ghẽ, chỉ sót lại lơ thơ vài tờ trắng đầu cuối. Kẻ ra tay chẳng thèm mang cả túi, chỉ lấy đúng thứ y cần.
 
-Trong khoảnh khắc, hắn tưởng mình nhìn nhầm. Hắn lật lại, sờ vào gáy, rồi đưa mắt tìm những trang bị kẹt trong đường may. Không có. Cuốn sổ bìa vải vẫn còn, nhưng khi mở ra, hắn mới hiểu thứ mình sờ thấy trong đêm chỉ là cái bìa. Phần ruột ghi chép đã bị rút khỏi gáy; chỉ còn vài tờ đầu cuối dính lại, mép chỉ bị cắt gọn. Kẻ lấy nó không cần mang cả túi, chỉ cần rút đúng thứ mình muốn.
+Hắn run tay lục tung. Các trang ghi chép tiền quyên góp, chi tiêu và tên người nhận đều biến mất sạch trơn. Sờ sâu xuống đáy, phong thư cùng xấp giấy buộc chỉ vẫn nằm yên đấy, nhưng cuốn sổ cái đã mất xác.
 
-Hắn lật nhanh hơn. Những trang ghi tiền quyên góp, chi tiêu, tên người nhận đã biến mất. Hắn sờ xuống đáy túi. Phong thư còn. Mấy tờ giấy buộc chỉ còn. Nhưng cuốn sổ không còn nguyên.
+Lục Tiểu Lục chợt nhớ đến đường rạch mảnh nằm sát bên hông túi từ hồi tối.
 
-Hắn nhớ vết rạch ở mép túi.
+Có kẻ đã ra tay trước khi hắn hay biết.
 
-Có người đã lấy nó.
+Chắc chắn không phải Triệu Thanh. Thiếu niên đạo sĩ kia vừa mới rượt hắn hồi đêm, mà vết rạch đã hằn sẵn trên vải từ lúc nào. Đã có một bàn tay cao siêu hơn chạm tới chiếc túi giữa lúc hắn chen chúc ngoài chợ hoặc lẩn trốn. Kẻ ấy chỉ lấy phần ruột sổ dễ bán.
 
-Không phải Triệu Thanh. Hắn vừa mới đuổi Lục Tiểu Lục, mà vết rạch đã có từ trước. Có kẻ đã chạm vào túi khi hắn chạy qua đám đông hoặc lúc lẩn trốn trong xưởng bột. Kẻ ấy không lấy cả túi, chỉ lấy phần có thể bán.
+Lục Tiểu Lục ngồi bệt xuống đất, hai bàn tay run lên vì tức tối.
 
-Lục Tiểu Lục ngồi xuống, hai tay run lên vì giận.
+“Của ta mà cũng có kẻ dám thò tay móc!”
 
-“Đồ của ta mà cũng dám trộm.”
+Thốt ra rồi mới sực nhớ câu ấy buồn cười đến nhường nào. Chiếc túi vốn dĩ đâu phải của hắn. Thế nhưng hễ đồ đã lọt vào tay rồi, mất đi vẫn thấy bực bội như bị kẻ khác lột mất miếng cơm.
 
-Hắn nói xong mới nhận ra câu ấy vô lý. Túi vốn không phải đồ của hắn. Nhưng một khi đã nằm trong tay, người ta khó tránh khỏi cảm giác bị xâm phạm khi có kẻ khác lấy mất.
+Hắn lật đi lật lại đường may. Vết rạch chạy dọc mép ngoài, còn lớp vải lót bên trong vẫn còn nguyên vẹn. Lần tay kỹ hơn xuống đáy, hắn thấy một gờ mỏng nằm im ỉm — thì ra phong thư và xấp giấy buộc chỉ được khâu giấu kín trong lớp lót đáy. Kẻ trộm sổ hẳn chỉ thò tay vào ngăn chính, không hề biết còn một tầng vải giấu đồ bên dưới.
 
-Hắn kiểm tra đường may. Vết rạch chạy dọc mép ngoài, nhưng lớp lót bên trong vẫn nguyên. Hắn sờ thấy một gờ nhỏ ở đáy. Phong thư và giấy buộc chỉ được khâu giấu vào đó. Kẻ lấy sổ có lẽ chỉ thò tay vào phần chính, không biết còn một lớp lót.
+Lục Tiểu Lục thở chậm lại dần. Dẫu sao trong tay hắn cũng chưa mất trắng.
 
-Lục Tiểu Lục thở chậm lại.
+Tuy chưa biết rõ lai lịch những thứ còn lại, song chỉ cần nhìn vết rạch gọn gàng kia là hiểu người ta đã phải tốn công đến mức nào để cướp cuốn sổ. Dần dà hắn cũng lờ mờ hiểu vì sao gã áo nâu dám chồng mười lượng bạc, và vì sao đệ tử Toàn Chân ráo riết bám riết không buông.
 
-Ít nhất hắn vẫn còn thứ gì đó.
+Hắn rút phong thư ra ngắm nghía lại hai chữ “Kính trình” ngoài bì. Nếu kẻ lấy ruột sổ đã biết bên trong còn thư, cớ sao lại chừa lại? Biết đâu gã chẳng phát hiện ra lớp lót kép. Biết đâu gã chỉ cần cuốn sổ. Hay tệ hơn nữa… biết đâu gã cố tình để lại thứ này cho kẻ khác lần theo mà tìm?
 
-Hắn không biết đó là thứ gì, nhưng người ta đã bỏ công rạch túi, nghĩa là nó có thể quan trọng. Hắn bắt đầu hiểu vì sao người áo nâu trả mười lượng. Hắn cũng bắt đầu hiểu vì sao người Toàn Chân đuổi theo.
+Lục Tiểu Lục ghét cay ghét đắng cái giả thuyết cuối cùng. Nó khiến hắn có cảm giác mình đang bị một bàn tay vô hình dắt đi như con cá cắn câu. Hắn rờ lại từng đường chỉ may cũ dọc đáy túi — tuyệt nhiên không có dấu vết từng bị tháo khâu — đoạn mới gấp gọn phong thư trả về chỗ cũ.
 
-Hắn lấy phong thư ra, nhìn hai chữ “Kính trình” trên mặt giấy. Nếu kẻ lấy phần ruột sổ đã biết trong túi còn thư, vì sao không lấy nốt? Có lẽ hắn không biết lớp lót có ngăn kín. Có lẽ hắn chỉ cần cuốn sổ. Hoặc có lẽ hắn muốn để lại thứ gì đó cho người khác tìm thấy.
+Hắn cố lục lại trí nhớ quãng đường từ chợ sang xưởng xay bột. Những lúc chen lấn, lúc vướng đinh, lúc trượt dưới gầm xe bò… Nếu kẻ nào đó rạch được túi của hắn êm ái tới thế, tất phải tiến sát bên sườn hắn không xa. Hình ảnh gã gánh hàng có vết sẹo tròn nơi tai trái sáng nay lập tức vụt qua đầu. Ngặt nỗi chỉ dựa vào một ánh mắt dò xét vẫn chưa thể kết tội ai. Hắn còn nhớ lời Mạc tiên sinh từng bảo: muốn biết kẻ nào lấy đồ, trước tiên phải xét xem ai có cơ hội chạm vào nó.
 
-Lục Tiểu Lục không thích giả thuyết cuối cùng. Nó khiến hắn có cảm giác mình đang bị dắt đi như con cá mắc câu. Hắn kiểm tra đường may một lần nữa, dùng móng tay lần theo mép vải. Lớp lót còn nguyên, đường chỉ cũ không có dấu bị tháo. Hắn gấp thư lại, đặt đúng chỗ.
+Nhìn hai bàn tay bê bết bột lẫn vết trầy xước của mình, Lục Tiểu Lục thấy gai người hơn cả khi bị Triệu Thanh rượt đuổi. Hắn không hề hay biết có người chạm vào túi mình lúc nào.
 
-Hắn thử nhớ lại đoạn đường từ chợ đến xưởng bột. Có lúc hắn chen qua đám người, có lúc bị áo mắc vào đinh, có lúc trượt dưới gầm xe. Nếu ai đó rạch túi trong lúc hắn chạy, người ấy phải đến rất gần. Gã gánh hàng có sẹo tai trái từng đứng nhìn hắn từ buổi sáng. Nhưng chỉ nhìn thôi chưa đủ kết tội. Hắn nhớ lời Mạc tiên sinh từng nói: muốn biết ai lấy đồ, phải xem ai có cơ hội chạm vào nó.
+Đúng lúc đó, ngoài lều vẳng vào tiếng người hỏi chuyện lão làm vườn:
 
-Hắn nhìn hai bàn tay mình. Một bàn tay dính bột, một bàn tay còn vết xước. Hắn không nhớ có ai chạm vào túi. Điều ấy càng làm hắn khó chịu.
+“Này, có thấy một gã áo xanh chạy ngang qua đây không?”
 
-Một tiếng động vang lên ngoài lều.
+“Ở trấn này khối người mặc áo xanh.”
 
-Có người đang nói chuyện với người làm vườn.
+“Gã gầy nhom, mặt dài, tóc tai rối bù.”
 
-“Có thấy một gã áo xanh chạy qua không?”
+“Thế thì cả nửa cái chợ đều thế.”
 
-“Ở đây nhiều người áo xanh.”
+Lục Tiểu Lục thụt cổ sát xuống rơm. Chất giọng trầm khàn pha chút cười cợt kia chẳng giống Triệu Thanh chút nào.
 
-“Gã gầy, mặt dài, tóc rối.”
+“Ta không thấy ai cả,” lão làm vườn đáp cộc lốc.
 
-“Vậy thì nửa cái chợ.”
+“Ừ, vậy thôi.”
 
-Lục Tiểu Lục cúi đầu. Giọng người hỏi không phải Triệu Thanh. Giọng ấy trầm và khàn, có chút cười trong đó.
+Tiếng bước chân lẹp xẹp rời xa dần.
 
-Người làm vườn đáp: “Tôi không thấy.”
+Lục Tiểu Lục đợi thêm một lúc lâu nữa mới dám lẻn ra khỏi lều. Hắn không đi thẳng về chợ mà vòng qua khu vườn hoang. Trước khi tìm người đọc hộ phong thư, hắn muốn dò xem kẻ nào đã cuỗm mất ruột cuốn sổ.
 
-“Vậy thôi.”
+Ý nghĩ lại quay về gã gánh hàng có vết sẹo tai trái. Gã đứng ngắm ngực áo hắn ngay đầu ngõ, lại buông câu “đường trơn không cần mưa” đầy ẩn ý. Có thể chỉ là câu đùa vu vơ của kẻ ngoài đường; nhưng theo kinh nghiệm bao năm lăn lộn dưới đáy chợ của Lục Tiểu Lục, kẻ mở miệng nói chuyện bâng quơ thường sở hữu đôi tay chẳng hề bâng quơ chút nào.
 
-Tiếng bước chân rời đi.
+Hắn dạo một vòng qua chợ phụ tìm bóng gã gánh hàng nhưng chẳng thấy đâu. Hắn ghé hỏi mụ bán bánh, gã gánh nước, hỏi cả bà chủ tiệm nhuộm xem sáng nay có thấy người đàn ông mang sẹo tròn nơi tai trái không. Mỗi người tả một kiểu: kẻ bảo gã cao lênh khênh, người lại bảo lùn tịt; người nhớ mang máng chiếc khăn lau xám vắt vai, người lại cam đoan gã bước đi khập khiễng. Lục Tiểu Lục ngán ngẩm nhận ra trí nhớ của đám đông ngoài chợ giống hệt một chiếc rổ thủng đáy — sót lại lặt vặt thì nhiều, chứ đúng thứ mình cần tìm thì rơi sạch.
 
-Lục Tiểu Lục đợi thêm một lúc rồi mới lẻn ra. Hắn đi vòng qua vườn, không về trấn ngay. Hắn cần tìm nơi có thể đọc thư. Nhưng trước hết phải biết ai đang giữ phần sổ bị lấy.
+Chẳng dám hỏi han quá lâu sợ thiên hạ nhớ mặt, hắn mua tạm một cái bánh khô, ngồi bệt lên bậc đá cửa tiệm nhuộm vờ nhai ngấu nghiến, mắt dõi chừng lối thông sang chợ phụ và con đường cái trổ xuống phía nam. Ngồi chờ đến khi nắng lên cao quá đỉnh đầu, bóng gã sẹo tai vẫn bặt tăm.
 
-Hắn nhớ đến người gánh hàng có vết sẹo ở tai trái. Gã đã nhìn túi hắn từ buổi sáng. Gã cũng nói những thứ trơn không cần mưa. Có thể chỉ là lời bâng quơ. Nhưng trong nghề của Lục Tiểu Lục, những kẻ nói lời bâng quơ thường có bàn tay không bâng quơ.
+Một gã kéo xe thồ lăn bánh sát ngang qua, bánh xe đè trúng phiến đá kênh làm nước bùn văng tung tóe lên ống quần hắn. Lục Tiểu Lục lầm bầm chửi thầm, đứng dậy phủi bùn. Đúng lúc cúi mắt xuống chân, hắn chợt thấy mắc vào đầu đinh bên bậc cửa một sợi chỉ gai màu nâu sẫm — giống hệt loại chỉ buộc miệng túi của Tống Viễn. Hắn không nhặt lên. Có thể chỉ là sợi chỉ vương vãi tình cờ, nhưng hắn vẫn ghi tạc vị trí ấy vào óc.
 
-Hắn đi qua chợ phụ, tìm gã gánh hàng. Không thấy. Hắn hỏi người bán bánh, hỏi người gánh nước, hỏi cả bà chủ tiệm nhuộm xem có ai thấy một gã tai trái có sẹo tròn. Mỗi người nhớ một dáng vẻ khác nhau. Người nói gã cao, người nói gã thấp; có người nhớ chiếc khăn xám, có người chỉ nhớ gã đi khập khiễng. Lục Tiểu Lục hiểu rằng trí nhớ của người qua đường giống một chiếc rổ thủng: giữ được vài thứ, nhưng không giữ được thứ người ta cần.
+Chợt nảy ra một ý nghĩ, Lục Tiểu Lục tự thấy buồn cười cho mình: một kẻ trộm lại đi lần dấu vết truy tìm một kẻ trộm khác, chỉ vì món đồ vừa bị cuỗm vốn chẳng thuộc về mình. Nghĩ vậy nhưng hắn chẳng buồn cười thành tiếng.
 
-Hắn không hỏi quá lâu. Hỏi nhiều sẽ khiến người ta nhớ mặt hắn. Hắn mua một cái bánh khô, ngồi ở bậc cửa tiệm nhuộm, giả vờ ăn. Từ đó có thể nhìn thấy lối ra chợ phụ và con đường dẫn về phía nam. Hắn đợi đến khi mặt trời lên cao, nhưng gã sẹo tai không xuất hiện.
+Lại nghe ở đầu phố một thằng bé bán bánh nướng bô bô kể rằng lúc nãy có gã đàn ông tai trái mang vết sẹo tròn thuê xe kéo một gói giấy nặng về mạn nam. Hắn ghé hỏi thêm thì thằng bé chỉ nhớ gã mua hai cái bánh nướng, đưa thừa một đồng tiền rồi quay đi chẳng thèm nhận lại.
 
-Một người kéo xe đi qua, bánh xe nghiến lên viên đá lỏng làm nước bùn bắn vào ống quần hắn. Lục Tiểu Lục chửi thầm, đứng dậy phủi bùn. Khi cúi xuống, hắn thấy dưới chân bậc cửa có một sợi chỉ gai màu nâu mắc vào đinh. Sợi chỉ giống loại buộc miệng túi của Tống Viễn. Hắn không nhặt lên. Nó có thể chẳng liên quan gì, nhưng hắn ghi nhớ vị trí ấy.
+Trong đầu Lục Tiểu Lục lập tức hiện ra gương mặt trắng trẻo dài ngoằng của Hứa Bất Nhị.
 
-Hắn chợt nhận ra mình đang làm việc của người điều tra. Một kẻ trộm đi tìm kẻ trộm khác, chỉ vì món đồ bị lấy vốn không thuộc về mình. Nghĩ đến đó, hắn thấy buồn cười, nhưng không cười thành tiếng.
+Rất có thể Hứa Bất Nhị đã sai người móc sạch ruột sổ, còn việc gã áo nâu ra giá mười lượng chỉ là cái cớ dụ hắn tự vác túi nộp tận tiệm. Cũng có khả năng hai kẻ ấy chẳng cùng một giuộc mà chỉ vô tình nhắm chung một miếng mồi. Chốn giang hồ vốn thế, người ta đâu cần cùng chung một phe mới tranh nhau một món lợi.
 
-Ở đầu phố, một đứa trẻ đang bán bánh nướng bảo có người thuê xe chở một gói giấy đến phía nam. Người ấy có vết sẹo ở tai. Lục Tiểu Lục hỏi thêm, đứa trẻ chỉ nhớ người ấy mua hai cái bánh, trả thừa một đồng rồi không lấy lại.
+Lục Tiểu Lục hạ quyết tâm không ghé lại tiệm đồ cũ. Hắn cần tìm một người khác — kẻ đọc thông chữ nghĩa nhưng không ham bán đứng thứ này, kẻ hiểu rõ chuyện trong đạo quán nhưng không phải người của Toàn Chân.
 
-Hắn nghĩ đến Hứa Bất Nhị.
+Lập tức hắn nhớ tới Mạc tiên sinh, lão đồ nho ẩn cư trong nếp nhà nhỏ cuối con đường trồng hàng hòe. Trước kia lão từng mở lớp dạy chữ cho trẻ trong trấn, về sau đóng cửa chẳng dạy nữa, than rằng lũ học trò thời nay chỉ chăm chăm học viết để lập giấy vay nợ. Lục Tiểu Lục hồi trước từng biếu lão một đấu gạo đổi lấy ba buổi học chữ. Chữ nghĩa rụng gần hết, giờ hắn chỉ nhớ lõm bõm tên mình và hai chữ “bạc tiền”, song hắn vẫn coi đó là chút vốn liếng chẳng uổng chút nào.
 
-Có thể Hứa Bất Nhị sai người lấy sổ. Có thể người áo nâu đã ra giá để hắn mang túi đến tiệm, còn kẻ khác thì theo dõi. Cũng có thể hai người ấy làm việc riêng. Trong giang hồ, người ta thường không cần cùng một phe mới có thể cùng muốn một món đồ.
+Hắn giấu kỹ chiếc túi vào trong áo, rảo bước men theo hàng hòe.
 
-Lục Tiểu Lục quyết định không đến tiệm đồ cũ. Hắn cần người khác. Người có thể đọc thư, nhưng không muốn bán thư. Người sống gần chân núi, hiểu chuyện đạo quán, mà không thuộc Toàn Chân.
+Vừa tới trước cánh cổng tre đóng hờ, trong sân đã vang lên một tràng ho khan khàn đục:
 
-Hắn nhớ đến Mạc tiên sinh, lão già ở căn nhà nhỏ cuối con đường trồng hòe. Mạc tiên sinh từng dạy trẻ con đọc chữ, sau đó thôi dạy vì nói học trò ngày nay chỉ muốn biết chữ để viết giấy nợ. Lục Tiểu Lục từng mang cho ông một túi gạo, đổi lấy ba buổi học. Hắn chỉ nhớ được tên mình và hai chữ “bạc tiền”, nhưng vẫn coi đó là một khoản đầu tư.
+“Lục Tiểu Lục đấy à? Nếu đến mượn tiền thì nhà này không có đâu.”
 
-Hắn nhét túi vào trong áo, đi về phía nhà Mạc tiên sinh.
+Lục Tiểu Lục dừng chân ngoài ngõ, cười cầu tài: “Con đến hỏi chữ.”
 
-Đến gần cổng, hắn nghe tiếng ho khan bên trong.
+“Ngươi biết được mấy chữ mà hỏi?”
 
-“Lục Tiểu Lục,” giọng già nua vang lên, “nếu ngươi đến để mượn tiền, ta không có.”
+“Chữ nào đổi ra được tiền.”
 
-Lục Tiểu Lục đứng ngoài cổng.
+“Thế thì ngươi đi nhầm nhà rồi.”
 
-“Con đến để hỏi chữ.”
+Lục Tiểu Lục liếc mắt quan sát hai đầu ngõ, chắc mẩm chẳng ai bám đuôi mới khẽ đẩy cổng bước vào.
 
-“Ngươi biết chữ nào?”
-
-“Chữ có thể đổi ra tiền.”
-
-“Vậy ngươi đến nhầm nhà.”
-
-Lục Tiểu Lục nhìn quanh, chắc chắn không ai theo dõi, rồi mới bước vào.
-
-Hắn không biết rằng ở cuối con đường, dưới bóng cây hòe, có một người đang đứng nhìn theo. Tai trái người ấy có vết sẹo tròn như hạt đậu.
+Hắn nào hay ở cuối hàng hòe xa xa phía sau, có một bóng người lặng lẽ đứng dựa thân cây dõi theo tấm lưng hắn. Trên vành tai trái người ấy, vết sẹo tròn cỡ hạt đậu sẫm lại trong bóng râm trưa nắng.
