@@ -174,13 +174,11 @@ Hắn nhìn đứa trẻ. “Người ấy còn nói gì?”
 
 “Vậy ngươi giỏi hơn ta.”
 
-Đứa trẻ chìa tay. Lục Tiểu Lục nhìn túi áo, chỉ còn một đồng tiền. Hắn đưa cho nó.
+Đứa trẻ chìa tay. Lục Tiểu Lục nhìn túi áo, chỉ còn một đồng tiền. Hắn không đưa.
 
-“Cầm lấy.”
+“Người kia đã trả rồi,” đứa trẻ nói.
 
-“Người kia đã trả rồi.”
-
-“Vậy coi như tiền ta mua tin.”
+“Vậy ngươi cứ nhận phần công ấy. Đừng đem lời nhắn của người lạ giao cho kẻ thứ ba.”
 
 Đứa trẻ chạy đi. Lục Tiểu Lục nhìn mảnh giấy. Hứa Bất Nhị biết Tống Viễn ở đâu, hoặc ít nhất biết điều gì đó về hắn. Hắn có thể không đến. Nhưng nếu không đến, hắn sẽ bỏ lỡ cơ hội tìm người đang giữ chiếc túi ban đầu.
 
