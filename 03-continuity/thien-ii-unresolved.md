@@ -1,6 +1,6 @@
 # Unresolved Details — Thiên II
 
-## Quyển 6 — Lang Trung Giang Hồ (sau chương 4)
+## Quyển 6 — Lang Trung Giang Hồ (sau chương 5)
 1. **Tranh chấp Đỗ gia – Lương gia:** Nhà họ Đỗ cho rằng Lương Đại Phúc/đội vận chuyển làm đổ xe và gây thất thoát thóc; người nhà họ Lương nói dây buộc bị cắt và thóc đã bị chuyển trước khi xe lật. Chưa xác định sự thật. Không để một lời khai đơn lẻ giải quyết toàn bộ tranh chấp.
 2. **Lương Đại Phúc:** Đang nằm tại gian phía đông trạm Thanh Khê. Có vết rách cẳng tay đã khâu, bầm vùng mặt, đau ngực và hơi thở nông; đã sốt từ chương 2. Sang chương 3 vẫn sốt, thở nặng, chỉ tỉnh ngắn và uống được ít nước/cháo. Cần theo dõi khó thở, nôn, mê man; không hồi phục nhanh hoặc tự đi lại.
 3. **Câu nói đứt quãng:** Đại Phúc nói “Đừng… trả…” ở chương 1 và lặp lại khi tỉnh ngắn ở chương 3. Chưa rõ đang nói với ai, trả thứ gì; không tự diễn giải thành lời thú tội hoặc xác nhận khoản nợ.
@@ -33,3 +33,14 @@
 27. **Lưu Cẩn:** Lương Bình không tìm thấy ở bến cạn; hai tin trái nhau về việc hắn đi về phía đông cùng đoàn buôn hoặc về quê. Chưa có nhân chứng trực tiếp và địa chỉ hiện tại.
 28. **Người lạ và việc giữ người:** Chưa rõ mục đích của ba người đàn ông; có thể liên quan tranh chấp nhân công/hàng hóa nhưng chưa có chứng cứ. Chưa rõ lão Tôn định nói “đừng để họ” là ai.
 29. **Tình trạng Hoài An:** Bị bầm nhẹ cánh tay do va vào cửa khi tránh gậy; không có hạn chế chức năng đáng kể. Theo dõi nếu xuất hiện đau/sưng.
+
+
+## Phát sinh sau Chương 5
+30. **Chiếc xe thấp sau khúc đá:** Đại Phúc nói đứt quãng “một xe”, “xe thấp”, “sau khúc đá”; nói có người nhưng không nhận ra. Chưa rõ xe đi qua trước hay sau lúc xe thồ lật, chở gì, có chuyển hàng hay không, ai điều khiển và thuộc về ai. Không tự coi đây là bằng chứng thóc bị lấy.
+31. **Lời khai và bản ghi:** Hứa tuần kiểm hỏi Đại Phúc; người bệnh chỉ trả lời ngắn rồi mệt. Hoài An đã sửa bản dự thảo của thư lại vì câu “hàng hóa đã được chuyển sang một xe khác” vượt quá lời thực tế. Bản ghi chính xác nêu rõ giới hạn, đã được thư lại mang về trình; chưa biết kết quả sử dụng.
+32. **Hứa tuần kiểm:** Viên chức địa phương đã trực tiếp đến trạm, hỏi về vụ hàng hóa và thương tích. Chưa rõ ông sẽ điều tra đến đâu, có tìm người/xe ở lối rẽ sau khúc đá hay không. Không mặc định ông đứng về một nhà.
+33. **Lối rẽ và bãi cạn:** Đỗ quản sự nói lối rẽ sau khúc đá dẫn xuống bãi cạn và xe thấp có thể chở củi. Đây là lời giải thích của ông ta, chưa được kiểm chứng; chưa có khảo sát hoặc nhân chứng độc lập.
+34. **Vệt sơn đỏ:** Sau lời khai về xe thấp, Hoài An chỉ nêu khả năng vệt sơn dưới móng tay Đại Phúc có thể dính từ xe ấy hoặc vật dụng khác. Đại Phúc chưa nói đã chạm vào đâu; nguồn sơn vẫn chưa xác định.
+35. **Tình trạng Tạ Nhị:** Vết rạch cẳng tay trái còn đau, vùng quanh hơi nóng nhưng chưa thấy mủ; đã được Hoài An rửa và băng lại. Hắn được dặn không dùng tay trái kéo xe. Chưa có dấu hiệu nhiễm trùng xác định; tiếp tục theo dõi.
+36. **Câu “Đừng… trả…” và “Đừng… giữ…”:** Đại Phúc lặp lại hai cụm từ nhưng không giải thích được đối tượng hoặc ý nghĩa. Không đồng nhất chúng với món nợ Đỗ gia, tiền công Lương gia hay chiếc xe thấp.
+37. **Tiền/vật phẩm:** Chương 5 không phát sinh thu chi mới. Tạ Nhị đã nhận hai đồng tiền công ở chương 4; túi thuốc cầm máu Lương Bình mang đến chưa dùng; bà Mộc cho ít lá khô dùng ngoài, không thu tiền; trâm đồng A Tảo vẫn chưa bán.
