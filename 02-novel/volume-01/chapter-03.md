@@ -74,7 +74,7 @@ Túi nhẹ hơn.
 
 Hắn mở ra.
 
-Cuốn sổ bìa vải vẫn còn, nhưng khi mở ra, hắn mới hiểu thứ mình sờ thấy trong đêm chỉ là cái bìa. Phần ruột ghi chép đã bị rút khỏi gáy; chỉ còn vài tờ đầu cuối dính lại, mép chỉ bị cắt gọn. Kẻ lấy nó không cần mang cả túi, chỉ cần rút đúng thứ mình muốn.
+Trong khoảnh khắc, hắn tưởng mình nhìn nhầm. Hắn lật lại, sờ vào gáy, rồi đưa mắt tìm những trang bị kẹt trong đường may. Không có. Cuốn sổ bìa vải vẫn còn, nhưng khi mở ra, hắn mới hiểu thứ mình sờ thấy trong đêm chỉ là cái bìa. Phần ruột ghi chép đã bị rút khỏi gáy; chỉ còn vài tờ đầu cuối dính lại, mép chỉ bị cắt gọn. Kẻ lấy nó không cần mang cả túi, chỉ cần rút đúng thứ mình muốn.
 
 Hắn lật nhanh hơn. Những trang ghi tiền quyên góp, chi tiêu, tên người nhận đã biến mất. Hắn sờ xuống đáy túi. Phong thư còn. Mấy tờ giấy buộc chỉ còn. Nhưng cuốn sổ không còn nguyên.
 
@@ -97,6 +97,14 @@ Lục Tiểu Lục thở chậm lại.
 Ít nhất hắn vẫn còn thứ gì đó.
 
 Hắn không biết đó là thứ gì, nhưng người ta đã bỏ công rạch túi, nghĩa là nó có thể quan trọng. Hắn bắt đầu hiểu vì sao người áo nâu trả mười lượng. Hắn cũng bắt đầu hiểu vì sao người Toàn Chân đuổi theo.
+
+Hắn lấy phong thư ra, nhìn hai chữ “Kính trình” trên mặt giấy. Nếu kẻ lấy phần ruột sổ đã biết trong túi còn thư, vì sao không lấy nốt? Có lẽ hắn không biết lớp lót có ngăn kín. Có lẽ hắn chỉ cần cuốn sổ. Hoặc có lẽ hắn muốn để lại thứ gì đó cho người khác tìm thấy.
+
+Lục Tiểu Lục không thích giả thuyết cuối cùng. Nó khiến hắn có cảm giác mình đang bị dắt đi như con cá mắc câu. Hắn kiểm tra đường may một lần nữa, dùng móng tay lần theo mép vải. Lớp lót còn nguyên, đường chỉ cũ không có dấu bị tháo. Hắn gấp thư lại, đặt đúng chỗ.
+
+Hắn thử nhớ lại đoạn đường từ chợ đến xưởng bột. Có lúc hắn chen qua đám người, có lúc bị áo mắc vào đinh, có lúc trượt dưới gầm xe. Nếu ai đó rạch túi trong lúc hắn chạy, người ấy phải đến rất gần. Gã gánh hàng có sẹo tai trái từng đứng nhìn hắn từ buổi sáng. Nhưng chỉ nhìn thôi chưa đủ kết tội. Hắn nhớ lời Mạc tiên sinh từng nói: muốn biết ai lấy đồ, phải xem ai có cơ hội chạm vào nó.
+
+Hắn nhìn hai bàn tay mình. Một bàn tay dính bột, một bàn tay còn vết xước. Hắn không nhớ có ai chạm vào túi. Điều ấy càng làm hắn khó chịu.
 
 Một tiếng động vang lên ngoài lều.
 
@@ -122,7 +130,13 @@ Lục Tiểu Lục đợi thêm một lúc rồi mới lẻn ra. Hắn đi vòng
 
 Hắn nhớ đến người gánh hàng có vết sẹo ở tai trái. Gã đã nhìn túi hắn từ buổi sáng. Gã cũng nói những thứ trơn không cần mưa. Có thể chỉ là lời bâng quơ. Nhưng trong nghề của Lục Tiểu Lục, những kẻ nói lời bâng quơ thường có bàn tay không bâng quơ.
 
-Hắn đi qua chợ phụ, tìm gã gánh hàng. Không thấy.
+Hắn đi qua chợ phụ, tìm gã gánh hàng. Không thấy. Hắn hỏi người bán bánh, hỏi người gánh nước, hỏi cả bà chủ tiệm nhuộm xem có ai thấy một gã tai trái có sẹo tròn. Mỗi người nhớ một dáng vẻ khác nhau. Người nói gã cao, người nói gã thấp; có người nhớ chiếc khăn xám, có người chỉ nhớ gã đi khập khiễng. Lục Tiểu Lục hiểu rằng trí nhớ của người qua đường giống một chiếc rổ thủng: giữ được vài thứ, nhưng không giữ được thứ người ta cần.
+
+Hắn không hỏi quá lâu. Hỏi nhiều sẽ khiến người ta nhớ mặt hắn. Hắn mua một cái bánh khô, ngồi ở bậc cửa tiệm nhuộm, giả vờ ăn. Từ đó có thể nhìn thấy lối ra chợ phụ và con đường dẫn về phía nam. Hắn đợi đến khi mặt trời lên cao, nhưng gã sẹo tai không xuất hiện.
+
+Một người kéo xe đi qua, bánh xe nghiến lên viên đá lỏng làm nước bùn bắn vào ống quần hắn. Lục Tiểu Lục chửi thầm, đứng dậy phủi bùn. Khi cúi xuống, hắn thấy dưới chân bậc cửa có một sợi chỉ gai màu nâu mắc vào đinh. Sợi chỉ giống loại buộc miệng túi của Tống Viễn. Hắn không nhặt lên. Nó có thể chẳng liên quan gì, nhưng hắn ghi nhớ vị trí ấy.
+
+Hắn chợt nhận ra mình đang làm việc của người điều tra. Một kẻ trộm đi tìm kẻ trộm khác, chỉ vì món đồ bị lấy vốn không thuộc về mình. Nghĩ đến đó, hắn thấy buồn cười, nhưng không cười thành tiếng.
 
 Ở đầu phố, một đứa trẻ đang bán bánh nướng bảo có người thuê xe chở một gói giấy đến phía nam. Người ấy có vết sẹo ở tai. Lục Tiểu Lục hỏi thêm, đứa trẻ chỉ nhớ người ấy mua hai cái bánh, trả thừa một đồng rồi không lấy lại.
 
