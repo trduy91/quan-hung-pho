@@ -2,11 +2,12 @@
 
 - Slug: binh-khi-pho
 - Đề cương: 01-outlines/binh-khi-pho-outline.md
-- Quy mô dự kiến: 12 chương.
+- Quy mô dự kiến: 12 chương (3 hồi, trải dài 1711–1714).
 - Tên tệp chương: chapter-01.md đến chapter-12.md.
 - Continuity: 03-continuity/prequels/binh-khi-pho-continuity.md.
 - Unresolved: 03-continuity/prequels/binh-khi-pho-unresolved.md.
-- Trạng thái khởi tạo hiện tại: **1/12 chương có bản thảo**.
+- Tiến độ hiện tại: **1 chương hoàn thành, 0 bản thảo / 12 chương**.
+- Chương đã hoàn thành: `chapter-01.md` (5.757 tiếng Việt).
 
 **Nguyên tắc độc lập tuyệt đối:** Ngoại truyện *Kim Dung: Binh Khí Phổ* (năm Khang Hy thứ 50 – 1711) không giao cắt nhân vật (OC) hay sự kiện với *Quần Hùng Phổ* và các tuyển tập ngoại truyện khác. Chỉ đồng bộ cấu trúc thư mục và quy cách lưu trữ Markdown.
 
