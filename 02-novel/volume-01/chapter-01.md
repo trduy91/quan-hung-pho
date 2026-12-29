@@ -2,7 +2,7 @@
 
 Buổi sáng dưới chân núi Chung Nam thường bắt đầu bằng tiếng chuông.
 
-Tiếng chuông từ đạo quán trên núi vọng xuống, đi qua rặng tùng, trượt trên mái ngói ẩm sương rồi rơi vào khu chợ nhỏ như một đồng tiền đồng bị ném xuống giếng. Người trong trấn nghe tiếng chuông thì biết giờ mở hàng. Người bán đậu phụ bắt đầu nhóm bếp. Người gánh nước thôi ngáp. Đám trẻ con chạy chân đất qua con đường đất nện, miệng còn ngậm nửa cái bánh.
+Tiếng chuông từ đạo quán trên núi vọng qua rặng tùng, lướt trên những mái ngói ẩm sương rồi tan vào khu chợ nhỏ. Người trong trấn nghe tiếng chuông thì biết giờ mở hàng. Người bán đậu phụ bắt đầu nhóm bếp. Người gánh nước thôi ngáp. Đám trẻ con chạy chân đất qua con đường đất nện, miệng còn ngậm nửa cái bánh.
 
 Lục Tiểu Lục nghe tiếng chuông, mở mắt, rồi lập tức nhắm lại.
 
