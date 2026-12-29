@@ -9,9 +9,10 @@
 
 | Vấn đề | Nguồn | Ghi chú |
 |---|---|---|
-| Nguồn gốc thực sự của chiếc búa hắc thiết mà A Thiết mang theo | chapter-01.md | Đã gợi ý truyền từ phường rèn Tương Dương đời Nam Tống; chưa xác minh mối liên hệ với Huyền Thiết và Kiếm Trủng (dự kiến Chương 10). |
-| Nhân dạng và lý tưởng thực sự của Nạp Lan Kiệt | chapter-01.md | Mới được nhắc tên qua lời Tống sư thúc; chưa xuất hiện trực diện. |
-| Số phận của mảnh liễu diệp đao gãy và lão tiêu sư tại quán trà Hoa Sơn | chapter-01.md | Rơi lại hiện trường khi hai người rút qua hẻm đá; có thể giữ làm dấu vết nhỏ nếu cần. |
+| Nguồn gốc thực sự của chiếc búa hắc thiết 30 cân không gỉ của A Thiết | chapter-01.md | Tống sư thúc nhìn dừng lại trên thân búa trước khi mất nhưng chưa kịp nói; cần giải đáp tại Kiếm Trủng (Chương 10). |
+| Nhân dạng và lý tưởng của Nạp Lan Kiệt | chapter-01.md | Mới xuất hiện gián tiếp qua việc phái người lên Hoa Sơn thu 4 xe bò kiếm cũ; dự kiến lộ diện rõ từ Chương 2 và đối thoại trực diện ở Chương 6. |
+| Số phận tiếp theo của Chu Đức Sơn và bách hộ Mã Trường An | chapter-01.md | Chu Đức Sơn thoát về bờ sông Vị Thủy (mất nửa đao); Mã Trường An có thể truy đuổi hoặc báo cáo lên Thu Binh Ty. |
+| Phản ứng của chưởng môn Hoa Sơn sau khi giao nộp vũ khí cũ | chapter-01.md | Được Tống sư thúc nhắc vắn tắt; chưa cần mở rộng nếu không quay lại Hoa Sơn. |
 
 ## Lịch sử xử lý
 
