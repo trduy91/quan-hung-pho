@@ -14,29 +14,30 @@ Bộ tiểu thuyết võ hiệp lấy bối cảnh rộng của Thần Điêu Ta
 - `01-outlines/thien-i-volume-01-05-outline.md`: đề cương phát triển chi tiết Thiên I, Quyển 1–5.
 - `01-outlines/thien-i-seven-freaks-prequels-outline.md`: đề cương ngoại truyện Giang Nam thất quái.
 - `01-outlines/thien-ii-volume-06-10-outline.md`: đề cương Thiên II, Quyển 6–10.
+- `01-outlines/tuong-duong-seven-lives-outline.md`: đề cương tuyển tập ngoại truyện Bảy Đời Người Dưới Thành Tương Dương.
 - `03-continuity/continuity-log.md`: chỉ mục continuity theo từng phạm vi.
 - `03-continuity/unresolved-details.md`: chỉ mục unresolved details theo từng phạm vi.
 
 ## Cấu trúc
 
 - `00-world-bible/`: bối cảnh, lịch sử, võ học, thế lực, quy tắc.
-- `01-outlines/`: đề cương toàn bộ bộ truyện và từng quyển/Thiên.
-- `02-novel/volume-XX/`: bản thảo từng chương, định dạng Markdown.
+- `01-outlines/`: đề cương toàn bộ bộ truyện, từng quyển/Thiên và ngoại truyện.
+- `02-novel/volume-XX/`: bản thảo từng chương của các quyển chính, định dạng Markdown.
 - `03-continuity/`: continuity và unresolved details được tách theo từng phạm vi sáng tác.
 
 ## Phân công và phạm vi viết
 
 Repository có thể được nhiều AI/tác giả sử dụng song song. Phạm vi của từng AI được xác định bởi chỉ thị hoặc nhiệm vụ riêng được giao; không lấy lịch của một AI làm lệnh cấm đối với AI khác.
 
-- **Task GPT hiện tại:** chỉ phụ trách **Thiên II – Quần Hùng, gồm Quyển 6–10**. Không viết, sửa, biên tập hoặc cập nhật continuity/unresolved của Thiên I, Thiên III, Thiên IV hay tác phẩm/phạm vi của tác giả khác.
-- Task GPT làm việc trực tiếp trên nhánh `main`, theo thứ tự chương trong từng quyển; hoàn thành Quyển 6 rồi mới chuyển sang Quyển 7, tiếp tục đến hết Quyển 10.
-- Mọi nhiệm vụ khác trong repository vẫn giữ phạm vi riêng được giao cho AI/tác giả tương ứng. Việc Task GPT chỉ làm Thiên II không cấm tác giả khác làm phạm vi của họ.
-- Không AI nào tự chuyển sang Thiên/Quyển khác khi chưa được giao.
+- **Phạm vi thường trực của Task GPT hiện tại:** Thiên II – Quần Hùng, gồm Quyển 6–10. Không tự động mở rộng sang Thiên/Quyển hoặc ngoại truyện khác.
+- Task GPT làm việc trực tiếp trên nhánh `main`, theo thứ tự chương trong từng quyển; hoàn thành Quyển 6 rồi mới chuyển Quyển 7, tiếp tục đến hết Quyển 10.
+- **Phạm vi ngoại truyện được giao riêng:** tuyển tập `Bảy Đời Người Dưới Thành Tương Dương`, độc lập với bốn Thiên và chuỗi 20 quyển chính. Việc giao phạm vi này không làm thay đổi phân công của các AI phụ trách Thiên I–IV.
+- Mọi nhiệm vụ khác trong repository vẫn giữ phạm vi riêng được giao cho AI/tác giả tương ứng. Không AI nào tự chuyển sang Thiên/Quyển/tuyển tập khác khi chưa được giao.
 
 ## Quy trình viết
 
-Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhánh `main` của README, AGENTS, toàn bộ World Bible và writing rules, series outline, đề cương Thiên II, continuity/unresolved của Thiên II và các chương đã tồn tại trong quyển đang viết. Không dựa riêng vào trí nhớ hội thoại. Chỉ viết chương chưa có, đúng thứ tự; sau mỗi chương/lô phải kiểm tra logic và cập nhật đúng tệp continuity/unresolved của Thiên II. Không ghi đè chương đã có nếu chưa có yêu cầu sửa cụ thể. Commit các thay đổi thuộc Thiên II trực tiếp lên `main` và xác minh sau commit.
+Trước mỗi phiên viết, phải đọc phiên bản mới nhất trên nhánh `main` của README, AGENTS, toàn bộ World Bible và writing rules, đề cương đúng phạm vi, continuity/unresolved liên quan và các chương đã tồn tại trong phạm vi đang viết. Không dựa riêng vào trí nhớ hội thoại. Chỉ viết chương chưa có, đúng thứ tự; cập nhật continuity/unresolved của đúng phạm vi. Không ghi đè chương đã có nếu chưa có yêu cầu sửa cụ thể. Commit các thay đổi thuộc phạm vi được giao trực tiếp lên `main` và xác minh sau commit.
 
 ## Quy mô dự kiến
 
-Mỗi quyển khoảng 10 chương, mỗi chương khoảng 3.000–4.500 chữ. Quyển độc lập, có thể đọc theo thứ tự bất kỳ, nhưng các chi tiết lịch sử và hệ quả giữa các quyển phải nhất quán.
+Mỗi quyển chính khoảng 10 chương, mỗi chương khoảng 3.000–4.500 chữ. Ngoại truyện có thể có quy mô riêng theo đề cương được duyệt. Các câu chuyện độc lập, nhưng chi tiết lịch sử và canon nguyên tác phải nhất quán.
