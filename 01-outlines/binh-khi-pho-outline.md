@@ -74,8 +74,8 @@
 | Chương | Tiêu đề | Binh khí / Tâm phổ | Địa điểm | Chủ đề | Trạng thái |
 |---|---|---|---|---|---|
 | 01 | Khai Bút – Tàn Tích Giang Hồ | Vô Tự Phổ | Chân núi Hoa Sơn, Thiểm Tây | Bi kịch thời đại | Hoàn thành |
-| 02 | Đả Cẩu Bổng | Đả Cẩu Bổng | Khai Phong, Hà Nam | Chữ Nghĩa Cái Bang | Đề cương |
-| 03 | Chân Vũ Kiếm | Chân Vũ Kiếm | Núi Võ Đang, Hồ Bắc | Dĩ nhu khắc cương | Đề cương |
+| 02 | Đả Cẩu Bổng | Đả Cẩu Bổng | Khai Phong, Hà Nam | Chữ Nghĩa Cái Bang | Hoàn thành |
+| 03 | Chân Vũ Kiếm | Chân Vũ Kiếm | Núi Võ Đang, Hồ Bắc | Dĩ nhu khắc cương | Hoàn thành |
 | 04 | Quân Tử & Thục Nữ Kiếm | Quân Tử & Thục Nữ Kiếm | Hẻm sâu Tuyệt Tình Cốc | Bi kịch ái tình | Đề cương |
 | 05 | Kim Xà Kiếm | Kim Xà Kiếm | Cảng Tuyền Châu, Phúc Kiến | Xóa bỏ oán thù | Đề cương |
 | 06 | Thánh Hỏa Lệnh | Thánh Hỏa Lệnh | Gia Dụ Quan, Cam Túc | Kiên trinh giữa bão cát | Đề cương |
@@ -117,19 +117,19 @@
 - **Địa điểm:** Khai Phong, Hà Nam
 - **Binh khí / Tâm phổ:** Đả Cẩu Bổng
 - **Chủ đề cốt lõi:** Chữ Nghĩa Cái Bang
-- **Trạng thái:** Đề cương
-- **Tóm tắt:** Tại thành Khai Phong tuyết phủ, Cái Bang chỉ còn là những xóm ăn mày nghèo khổ sống lay lắt bên bến sông. Lục Tri Hành và A Thiết phát hiện cây trúc xanh huyền thoại thực chất không hề quý ở chất gỗ, mà ở thứ tình nghĩa đùm bọc nhau giữa cơn đói rét khi quan quân Thu Binh Ty truy lùng.
+- **Trạng thái:** Hoàn thành (`chapter-02.md`)
+- **Tóm tắt:** Giữa mùa đông tuyết phủ bến Hoàng Hà ngoài cửa Đông Khai Phong, Cái Bang chỉ còn là một xóm nghèo trú trong miếu Thành Hoàng rách. Trần lão tứ – ông lão chột mắt giữ khúc trúc xanh quấn đồng đỏ – bảo vệ cậu bé Tiểu Thạch và đám trẻ mồ côi. Nạp Lan Kiệt lần đầu lộ diện bên cỗ xe bọc sắt, bỏ qua gậy trúc và búa thợ rèn để giữ tiến độ thu thép.
 - **Xung đột trọng tâm:** Xóm ăn mày nghèo bên bến Hoàng Hà bị lính tuần Thu Binh Ty ép giải tán; lão ăn mày mù giữ cây trúc xanh bảo vệ đám trẻ mồ côi.
 - **Điểm nối sang chương sau:** Lục Tri Hành nhìn thấy cỗ xe ngựa bọc sắt của Nạp Lan Kiệt từ xa; ngược sông Hán Thủy lên Võ Đang.
 - **Cơ sở lịch sử:** Khai Phong từng là kinh đô Bắc Tống, đến đầu thế kỷ XVIII nhiều lần chịu lũ lụt sông Hoàng Hà. Dân lưu tán tập trung đông, các bang hội ăn mày hoạt động như mạng lưới tương trợ dân nghèo.
 - **Ghi chú luyện kim / vật lý:** Trúc xanh tự nhiên không phải kim loại nên thoát khỏi lò đúc pháo.
 
 #### Mạch cảnh chính
-1. Xóm ăn mày bên miếu hoang ngoại thành Khai Phong trong trận tuyết đầu mùa.
-2. Gặp lão ăn mày cụt chân đang dùng cây gậy trúc xanh xua chó dữ bảo vệ đàn trẻ mồ côi.
-3. Lục Tri Hành nhận ra những vết hằn bóng mịn trăm năm trên thân trúc – không phải vết chém giết, mà là dấu tay người già trao lại cho người trẻ.
-4. Đội tuần tra Thu Binh Ty đến giải tán đám dân nghèo, Nạp Lan Kiệt lần đầu xuất hiện xa xa trên cỗ xe ngựa bọc sắt.
-5. Ghi chép đầu tiên lên trang giấy trắng của Vô Tự Phổ: Chữ Nghĩa.
+1. Sau hơn hai tháng từ Hoa Sơn, hai người tới miếu Thành Hoàng rách ngoài cửa Đông Khai Phong trong tuyết đầu mùa.
+2. Ba gã vô lại lùa chó dữ và định cướp nồi cháo của Tiểu Thạch; Trần lão tứ dùng thế gạt sát tuyết của cây trúc xanh làm cả bọn mất trọng tâm.
+3. A Thiết lặng lẽ dùng búa hắc thiết đập mặt băng Hoàng Hà lấy nước sạch giúp xóm nghèo nấu cháo.
+4. Đoàn xe bọc sắt của Thu Binh Ty ghé qua; Nạp Lan Kiệt lần đầu lộ diện, lạnh lùng bỏ qua gậy trúc và búa thợ rèn vì không có giá trị đúc pháo.
+5. Lục Tri Hành ghi dòng chữ thứ hai vào Vô Tự Phổ rồi cùng A Thiết rời Khai Phong hướng Nam lên núi Võ Đang.
 
 ### Chương 03: Chân Vũ Kiếm
 - **Hồi:** Hồi I – Tàn Tích Giang Hồ
@@ -137,19 +137,19 @@
 - **Địa điểm:** Núi Võ Đang, Hồ Bắc
 - **Binh khí / Tâm phổ:** Chân Vũ Kiếm
 - **Chủ đề cốt lõi:** Dĩ nhu khắc cương
-- **Trạng thái:** Đề cương
-- **Tóm tắt:** Trên đỉnh Võ Đang mây phủ, triều đình gửi sắc phong trọng hậu nhưng âm thầm đòi thâu tóm thanh Chân Vũ Kiếm đồng cổ. Vị chưởng môn tuổi xế chiều lựa chọn thái độ "dĩ nhu khắc cương": không tuốt kiếm máu đổ, mà dùng sự bình thản để tước đi sát khí của kẻ đến thu binh.
+- **Trạng thái:** Hoàn thành (`chapter-03.md`)
+- **Tóm tắt:** Đầu xuân năm 1712, Lục Tri Hành và A Thiết ngược dòng Hán Thủy lên Tử Tiêu Cung núi Võ Đang đúng lúc phái viên Thu Binh Ty Chu Bỉnh Nghĩa mang sắc kiểm kê pháp khí lên điện. Giữa lúc đạo sĩ trẻ Minh Viễn muốn liều máu giữ kiếm, chưởng môn Thanh Hư dùng sự bình tĩnh và thực tế vật liệu đồng cổ để hóa giải cuộc thu hồi mà không đổ một giọt máu.
 - **Xung đột trọng tâm:** Sứ giả Thu Binh Ty lên Võ Đang kiểm kê pháp khí; đệ tử trẻ muốn đổ máu giữ kiếm, chưởng môn lựa chọn dĩ nhu khắc cương.
 - **Điểm nối sang chương sau:** Tìm thấy thư tịch rời nhắc tới hẻm núi cũ giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc.
 - **Cơ sở lịch sử:** Triều Thanh đặc biệt kính trọng và đồng thời kiểm soát chặt núi Võ Đang – thánh địa Đạo giáo từng gắn với nhà Minh – bằng chế độ ban sắc phong và kiểm kê pháp khí.
 - **Ghi chú luyện kim / vật lý:** Đồng cổ pha thiếc tỷ lệ cao, phủ gỉ xanh hơn hai trăm năm không nhuốm máu.
 
 #### Mạch cảnh chính
-1. Đường đá Võ Đang đầu xuân giữa làn mây ẩm ướt.
-2. Tranh luận giữa đạo sĩ trẻ nóng nảy muốn giữ kiếm bằng máu và chưởng môn điềm đạm.
-3. Lục Tri Hành được phép chạm mắt vào Chân Vũ Kiếm: nhận ra lưỡi đồng xỉn màu đã sớm được cất kỹ để không bị dùng cho chiến tranh.
-4. Màn đấu trí không vũ khí giữa chưởng môn Võ Đang và sứ giả Thu Binh Ty.
-5. Ghi chép thứ hai vào Vô Tự Phổ: Dĩ nhu khắc cương.
+1. Leo bậc đá mù sương lên Tử Tiêu Cung, đọc bia sắc phong kiểm kê mới sơn son bên cổng Thiên Trụ Phong.
+2. Thanh Hư đạo trưởng tiếp khách bên ấm trà lá thông và cho Lục Tri Hành xem nửa lưỡi Chân Vũ Kiếm đồng cổ phủ gỉ xanh.
+3. Sáng hôm sau, phái viên văn thư Chu Bỉnh Nghĩa dẫn mười lính Thu Binh Ty lên điện đòi tạm giữ thanh kiếm về phủ Vũ Xương.
+4. Thanh Hư nhẹ nhàng hóa giải cơn nóng của đệ tử Minh Viễn và chỉ rõ thanh đồng giòn không đúc được pháo, khiến Chu Bỉnh Nghĩa niêm phong tại chỗ rồi rút quân.
+5. Đạo trưởng trao mảnh giấy dó cũ nhắc về Tuyệt Tình Cốc và cặp kiếm Quân Tử – Thục Nữ; Lục Tri Hành ghi dòng thứ ba vào Vô Tự Phổ.
 
 ### Chương 04: Quân Tử & Thục Nữ Kiếm
 - **Hồi:** Hồi I – Tàn Tích Giang Hồ
