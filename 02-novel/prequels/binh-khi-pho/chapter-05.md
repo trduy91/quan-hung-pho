@@ -30,9 +30,9 @@ Từ bên trên mái ngói miếu Thiên Hậu, Lục Tri Hành thoáng thấy b
 
 "Khoan đã!" Lục Tri Hành định cất tiếng ngăn, nhưng Hứa Thanh Phong đã lao tới trước như con thiêu thân.
 
-Chiêu kiếm của thanh niên họ Hứa nhanh và hiểm độc, hoàn toàn đi theo đường đánh lén ở góc hẹp: mũi kiếm vàng lượn ngoằn ngoèo né qua cán thương của Trịnh Hạc, chém xéo thẳng xuống bả vai trái đối thủ. Trịnh Hạc gầm lên một tiếng, lùi vội nửa bước rồi vung hai tên gia nhân hai bên cầm côn sắt đập chéo xuống.
+Chiêu kiếm của thanh niên họ Hứa nhanh và hiểm độc, hoàn toàn đi theo đường đánh lén ở góc hẹp: mũi kiếm vàng lượn ngoằn ngoèo né qua cán thương của Trịnh Hạc, chém xéo thẳng xuống bả vai trái đối thủ. Trịnh Hạc gầm lên một tiếng, lùi vội nửa bước rồi ra hiệu cho hai tên gia nhân hai bên vung côn sắt đập chéo xuống.
 
-Hứa Thanh Phong lộn người tránh đòn, vung ngang lưỡi **Kim Xà Kiếm** chém trả – thế nhưng đúng khoảnh khắc ấy, vì quá nôn nóng kết liễu đối thủ, phần **mũi kiếm chẻ đôi hình rắn** của chàng lại trượt thẳng vào khe thanh sắt ngang chốt cánh cửa hông miếu Thiên Hậu!
+Hứa Thanh Phong lộn người tránh đòn, vung ngang lưỡi **Kim Xà Kiếm** chém trả — thế nhưng đúng khoảnh khắc ấy, vì quá nôn nóng kết liễu đối thủ, phần **mũi kiếm chẻ đôi hình rắn** của anh ta lại trượt thẳng vào khe thanh sắt ngang chốt cánh cửa hông miếu Thiên Hậu!
 
 *Keng!*
 
@@ -56,9 +56,9 @@ Thấy ba tên mật thám nữa từ ngoài ngõ ùa vào cùng dây lửa đ�
 
 ---
 
-Nửa canh giờ sau, gió biển thổi mạnh hơn, sóng đen vỗ ì oạp dưới chân những cọc gỗ mục ngoài cửa cảng Tuyền Châu. Một chiếc thương thuyền buôn lớn đang thu neo chờ nước triều lên lúc rạng sáng; bốn người tạm nấp trên boong gỗ sau đống kiện hàng vải gai.
+Nửa canh giờ sau, gió biển thổi mạnh hơn, sóng đen vỗ ì oạp dưới chân những cọc gỗ mục ngoài cửa cảng Tuyền Châu. Một chiếc thương thuyền buôn lớn đang thu neo chờ nước triều lên lúc rạng sáng; ba người tạm nấp trên boong gỗ sau đống kiện hàng vải gai.
 
-Lục Tri Hành lấy mảnh giẻ lau khô vết máu nhỏ trên tay áo Hứa Thanh Phong rồi cầm thanh **Kim Xà Kiếm** đưa ra trước ánh trăng mờ soi kỹ.
+Lục Tri Hành lấy mảnh vải sạch buộc tạm vết xước rỉ máu trên mu bàn tay Hứa Thanh Phong rồi cầm thanh **Kim Xà Kiếm** đưa ra trước ánh trăng mờ soi kỹ.
 
 "Thanh kiếm này rèn từ thép pha đồng vàng cổ," chàng chậm rãi cất tiếng, giọng trầm lắng giữa tiếng sóng vỗ. "Mũi chẻ đôi tuy hiểm ở cự ly gần, nhưng khi va vào sắt dày hoặc giáp cứng lại cực kỳ dễ mắc kẹt – chính như lúc nãy nếu không có A Thiết đỡ giúp thì cả cậu lẫn đứa nhỏ kia đều đã mất mạng rồi."
 
@@ -66,19 +66,19 @@ Hứa Thanh Phong cúi đầu, bàn tay run run siết chặt vạt áo ướt �
 
 "Cậu nhìn lại thân kiếm đi," Lục Tri Hành xoay nghiêng lưỡi đồng vàng về phía ánh sáng bến tàu. "Độ dày sống kiếm đã bị mài vẹt mất gần một phần ba rồi. Ba đời người giữ nó – mỗi lần chém một người xong lại vội vàng mài sạch vết máu và vết mẻ. Cậu nghĩ rốt cuộc cậu đang trả thù cho người đã khuất, hay đang tự tay chôn tiếp người còn sống của nhà mình?"
 
-Hứa Thanh Phong ngẩn người nhìn xuống lưỡi kiếm mòn vẹt lạnh ngắt trong tay. Bao năm sống trong đêm tối, ánh mắt chàng lúc này mới thoáng hiện lên nỗi mệt mỏi rã rời của một người trẻ tuổi chưa từng được ngủ yên một đêm.
+Hứa Thanh Phong ngẩn người nhìn xuống lưỡi kiếm mòn vẹt lạnh ngắt trong tay. Bao năm sống trong đêm tối, ánh mắt anh ta lúc này mới thoáng hiện lên nỗi mệt mỏi rã rời của một người trẻ tuổi chưa từng được ngủ yên một đêm.
 
 Từ phía đầu đường đá ven cảng bỗng vọng lại ánh đuốc chập chờn và tiếng giày đinh sắt dồn dập. Đám mật thám Thu Binh Ty đã đánh hơi thấy dấu vết chạy ra cầu tàu.
 
 "Chúng sắp tới nơi rồi," Lục Tri Hành khẽ nói. "Một là cậu ôm thanh kiếm này bỏ chạy khắp thiên hạ rồi sớm muộn cũng chết dưới điểu thương của chúng hoặc mũi thương của họ Trịnh. Hai là cậu tự tay kết thúc mối hận ba đời ngay lúc này."
 
-Gió biển thổi tung mái tóc ướt trên trán Hứa Thanh Phong. Đứng im trước mạn tàu đối diện mặt biển đen thăm thẳm, chàng thanh niên nhắm mắt lại hồi lâu. Cuối cùng, một giọt nước mắt mặn đắng lăn xuống má hòa lẫn cùng bụi nước biển. Chàng không hề do dự nữa, lấy hết sức bình sinh vung cánh tay ném thẳng thanh **Kim Xà Kiếm** ra ngoài khoảng nước sâu nhất ngoài cửa cảng.
+Gió biển thổi tung mái tóc ướt trên trán Hứa Thanh Phong. Đứng im trước mạn tàu đối diện mặt biển đen thăm thẳm, anh thanh niên nhắm mắt lại hồi lâu. Cuối cùng, một giọt nước mắt mặn đắng lăn xuống má hòa lẫn cùng bụi nước biển. Anh ta không hề do dự nữa, lấy hết sức bình sinh vung cánh tay ném thẳng thanh **Kim Xà Kiếm** ra ngoài khoảng nước sâu nhất ngoài cửa cảng.
 
 *Tõm!*
 
 Một quầng bọt trắng nhỏ bùng lên trên mặt sóng đen rồi lập tức bị bóng đêm nuốt chửng hoàn toàn.
 
-Khoảng vài phút sau, toán mật thám Thu Binh Ty cầm đuốc ùa lên cầu tàu kiểm soát từng thuyền. Nhìn đi nhìn lại chỉ thấy một chàng buôn trà tay không đứng cạnh người thợ rèn và gã thư sinh vác tay nải rách – chẳng có lấy một tấc sắt vàng nào trên người – viên đầu mục bực tức chửi thề hai câu rồi buộc phải dẫn người quay về.
+Chưa đầy nửa khắc sau, toán mật thám Thu Binh Ty cầm đuốc ùa lên cầu tàu kiểm soát từng thuyền. Nhìn đi nhìn lại chỉ thấy một chàng buôn trà tay không đứng cạnh người thợ rèn và gã thư sinh vác tay nải rách — chẳng có lấy một tấc sắt vàng nào trên người — viên đầu mục bực tức chửi thề hai câu rồi buộc phải dẫn người quay về.
 
 Mối hận ba đời ở bến Tuyền Châu chìm sâu dưới đáy biển Đông, không còn ai có thể vớt lên để giết nhau được nữa.
 
