@@ -6,7 +6,7 @@ Mỗi quyển là một câu chuyện độc lập khoảng 10 chương, xoay qu
 Thời Thần Điêu/Nam Tống; các câu chuyện ở vùng chân núi, thị trấn, đường vận lương và những nơi chịu ảnh hưởng của các môn phái lớn.
 
 1. **Kẻ Trộm Dưới Chân Chung Nam** — Lục Tiểu Lục, tên trộm vặt chỉ muốn kiếm đủ tiền mở quán ăn, vô tình giữ vật chứng về tiền cứu tế bị biển thủ.
-2. **Tiêu Sư Không Danh** — một tiêu sư hạng thấp phải chọn giữa món tiền công và sinh mạng người được áp tiêu.
+2. **Tiêu Sư Vô Danh** — một tiêu sư hạng thấp phải chọn giữa món tiền công và sinh mạng người được áp tiêu.
 3. **Một Đao Giữ Thành** — người lính già không nổi danh giữ một cửa thành trong biến động.
 4. **Bà Chủ Quán Trọ** — góa phụ điều hành quán trọ, biết quá nhiều bí mật của khách qua đường.
 5. **Kẻ Bị Trục Xuất** — đệ tử bị đuổi khỏi môn phái tìm cách sống ngoài danh phận cũ.
