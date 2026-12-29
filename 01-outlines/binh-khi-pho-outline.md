@@ -36,8 +36,8 @@
 - **Chương 1 (Hoa Sơn):** Lão Lưu (chủ quán trà), Chu Đức Sơn (cựu tiêu sư Trấn Viễn tiêu cục), Mã Trường An (bách hộ Thu Binh Ty), Tống Huyền Chân (người giữ kho khí cụ cuối cùng của Hoa Sơn).
 - **Chương 2 (Khai Phong):** Trần lão tứ (lão ăn mày chột mắt giữ Đả Cẩu Bổng), Tiểu Thạch (chú bé canh bếp giữ lửa).
 - **Chương 3 (Võ Đang):** Thanh Hư đạo trưởng (chưởng môn tuổi ngoài 70), Minh Viễn (đệ tử trẻ nóng nảy), Chu Bỉnh Nghĩa (phái viên văn thư Thu Binh Ty).
-- **Chương 4 (Tuyệt Tình Cốc):** Cặp hậu nhân già bị ngăn cách bởi mối hiểu lầm truyền đời.
-- **Chương 5 (Tuyền Châu):** Hai nhánh gia tộc cựu thù quanh miếu Thiên Hậu.
+- **Chương 4 (Tuyệt Tình Cốc):** Bà Lâm (bờ Tây, mắt mờ dệt sợi gai) và ông Tạ (bờ Đông, đau chân trái).
+- **Chương 5 (Tuyền Châu):** Hứa Thanh Phong (thiếu gia họ Hứa giữ Kim Xà Kiếm), Trịnh Hạc (họ Trịnh giữ bãi gỗ), Alim (thương nhân Tây Vực).
 - **Chương 7 (Trường Bạch):** Người thợ săn lặng lẽ giữ thanh Lãnh Nguyệt Bảo Đao của Hồ gia.
 - **Chương 9 (Nga Mi):** Lão ni sư trụ trì đỉnh Kim Đỉnh giữ hai mảnh gãy Ỷ Thiên Kiếm.
 - **Chương 12 (Đông Hải):** Thiếu niên mang lòng báo thù tìm học kiếm pháp.
@@ -76,8 +76,8 @@
 | 01 | Khai Bút – Tàn Tích Giang Hồ | Vô Tự Phổ | Chân núi Hoa Sơn, Thiểm Tây | Bi kịch thời đại | Hoàn thành |
 | 02 | Đả Cẩu Bổng | Đả Cẩu Bổng | Khai Phong, Hà Nam | Chữ Nghĩa Cái Bang | Hoàn thành |
 | 03 | Chân Vũ Kiếm | Chân Vũ Kiếm | Núi Võ Đang, Hồ Bắc | Dĩ nhu khắc cương | Hoàn thành |
-| 04 | Quân Tử & Thục Nữ Kiếm | Quân Tử & Thục Nữ Kiếm | Hẻm sâu Tuyệt Tình Cốc | Bi kịch ái tình | Đề cương |
-| 05 | Kim Xà Kiếm | Kim Xà Kiếm | Cảng Tuyền Châu, Phúc Kiến | Xóa bỏ oán thù | Đề cương |
+| 04 | Quân Tử & Thục Nữ Kiếm | Quân Tử & Thục Nữ Kiếm | Hẻm sâu Tuyệt Tình Cốc | Bi kịch ái tình | Hoàn thành |
+| 05 | Kim Xà Kiếm | Kim Xà Kiếm | Cảng Tuyền Châu, Phúc Kiến | Xóa bỏ oán thù | Hoàn thành |
 | 06 | Thánh Hỏa Lệnh | Thánh Hỏa Lệnh | Gia Dụ Quan, Cam Túc | Kiên trinh giữa bão cát | Đề cương |
 | 07 | Lãnh Nguyệt Bảo Đao | Lãnh Nguyệt Bảo Đao | Núi Trường Bạch, Quan Ngoại | Ký ức dòng họ | Đề cương |
 | 08 | Đồ Long Đao | Đồ Long Đao | Phủ thành Sơn Đông | Thần binh thất thủ | Đề cương |
@@ -153,43 +153,43 @@
 
 ### Chương 04: Quân Tử & Thục Nữ Kiếm
 - **Hồi:** Hồi I – Tàn Tích Giang Hồ
-- **Thời gian:** Cuối xuân năm 1712
+- **Thời gian:** Cuối xuân năm Khang Hy thứ 51 (1712)
 - **Địa điểm:** Hẻm sâu Tuyệt Tình Cốc
 - **Binh khí / Tâm phổ:** Quân Tử & Thục Nữ Kiếm
 - **Chủ đề cốt lõi:** Bi kịch ái tình
-- **Trạng thái:** Đề cương
-- **Tóm tắt:** Ẩn sâu sau những vách đá um tùm dây hoa tình độc đã tàn lụi từ nhiều thế kỷ, đôi kiếm Quân Tử – Thục Nữ nay nằm phủ bụi trong tay hậu nhân của một mối duyên dang dở. Chẳng cần lính triều đình tới cướp, bi kịch ái tình tự nó đã khiến cặp kiếm song hành phải chia lìa.
+- **Trạng thái:** Hoàn thành (`chapter-04.md`)
+- **Tóm tắt:** Lần theo mảnh giấy dó của Thanh Hư đạo trưởng vào hẻm núi sương mù Tuyệt Tình Cốc, Lục Tri Hành và A Thiết gặp đôi vợ chồng già (bà Lâm và ông Tạ) sống tách biệt qua cây cầu tre chặt đứt suốt 50 năm. Chàng phát hiện cặp kiếm Quân Tử – Thục Nữ vốn được mài tù để không làm tổn thương nhau; hiểu lầm tan biến, đôi kiếm được chôn chung dưới gốc cổ thụ.
 - **Xung đột trọng tâm:** Hai hậu nhân mang hiểu lầm sâu sắc quanh đôi kiếm Quân Tử – Thục Nữ; chẳng cần triều đình đến cướp, oán hận tự chia lìa cặp kiếm.
 - **Điểm nối sang chương sau:** Chôn chung hai thanh kiếm dưới rễ cây cổ thụ; xuôi Nam hướng cảng Tuyền Châu.
 - **Cơ sở lịch sử:** Vùng sơn cốc hiểm trở giáp ranh Thiểm Tây – Tứ Xuyên – Hồ Bắc từng là nơi nhiều gia tộc lánh nạn từ cuối thời Minh ẩn cư qua hai thế hệ.
 - **Ghi chú luyện kim / vật lý:** Đôi kiếm thép tôi nhẹ được mài tù mũi để không gây thương tích chí mạng.
 
 #### Mạch cảnh chính
-1. Lạc vào thung lũng đầy hoa tình khô cạn không còn độc tính như xưa.
-2. Phát hiện căn nhà gỗ nhỏ và hai chiếc hộp đựng kiếm phủ đầy mạng nhện.
-3. Câu chuyện éo le của cặp vợ chồng già từng chia đôi thanh kiếm vì hiểu lầm năm xưa.
-4. Lục Tri Hành nhìn ra hai thanh kiếm không có mũi sắc – vốn được mài tù để không làm tổn thương đối phương.
-5. Cặp kiếm được chôn chung dưới gốc cây cổ thụ để hoàn trả cho chữ Tình.
+1. Men suối cạn qua kẽ đá vôi vào Tuyệt Tình Cốc hoang phế; giàn dây hoa tình đã cạn nhựa theo năm tháng.
+2. Gặp bà Lâm (bờ Tây) và ông Tạ (bờ Đông) sống cách nhau qua cây cầu tre bị chặt đứt từ năm mươi năm trước.
+3. Lục Tri Hành giám định hai thanh kiếm: phát hiện cả mũi lẫn cạnh đều mài tù và có rãnh khớp gài sát nhau.
+4. Hóa giải hiểu lầm vụ sứt góc hộp năm xưa (ông Tạ mang kiếm đi cầm cố đổi thuốc cứu con đầu lòng); A Thiết dựng cầu gỗ thông bắc qua khe suối.
+5. Chôn chung đôi kiếm dưới gốc cây cổ thụ; ông Tạ tiết lộ tin tức Kim Xà Kiếm tại cảng Tuyền Châu; Vô Tự Phổ ghi dòng thứ tư.
 
 ### Chương 05: Kim Xà Kiếm
 - **Hồi:** Hồi II – Bão Cát & Oán Thù
-- **Thời gian:** Mùa hè năm 1712
+- **Thời gian:** Mùa hè năm Khang Hy thứ 51 (1712)
 - **Địa điểm:** Cảng Tuyền Châu, Phúc Kiến
 - **Binh khí / Tâm phổ:** Kim Xà Kiếm
 - **Chủ đề cốt lõi:** Xóa bỏ oán thù
-- **Trạng thái:** Đề cương
-- **Tóm tắt:** Tại hải cảng Tuyền Châu tấp nập thuyền buôn, thanh kiếm vàng hình rắn uốn lượn vẫn khiến hai gia tộc võ lâm đời đời chém giết nhau vì lời nguyền xưa. Đứng trước mũi tàu đối mặt với làn sóng biển Đông, Lục Tri Hành thuyết phục kẻ nắm giữ ném thanh kiếm xuống biển sâu để chặt đứt vòng xoáy oán thù.
+- **Trạng thái:** Hoàn thành (`chapter-05.md`)
+- **Tóm tắt:** Tại thương cảng Tuyền Châu sau lệnh mở Hải Cấm, hai gia tộc Trịnh – Hứa vẫn truy sát nhau ba đời vì thanh Kim Xà Kiếm. Đêm hỗn chiến bên miếu Thiên Hậu dưới họng điểu thương mật thám Thu Binh Ty, mũi kiếm chẻ đôi mắc kẹt vào thanh sắt cửa; Lục Tri Hành thức tỉnh Hứa Thanh Phong ném thanh kiếm mòn vẹt xuống biển Đông để xóa dứt oán thù.
 - **Xung đột trọng tâm:** Hai nhánh gia tộc cựu thù truy sát nhau quanh miếu Thiên Hậu để giành thanh Kim Xà Kiếm, đồng thời có mật thám Thu Binh Ty theo dõi.
 - **Điểm nối sang chương sau:** Ném Kim Xà Kiếm xuống vực biển tối ngoài cửa cảng; nhận manh mối thương nhân Tây Vực về Gia Dụ Quan.
-- **Cơ sở lịch sử:** Tuyền Châu là hải cảng cổ trứ danh từ thời Tống – Nguyên. Sau lệnh bỏ Hải Cấm dưới thời Khang Hy (1684), thương thuyền qua lại đông đúc, mang theo nhiều vũ khí đồng ngoại quốc.
+- **Cơ sở lịch sử:** Tuyền Châu là hải cảng cổ trứ danh từ thời Tống – Nguyên. Sau lệnh bỏ Hải Cấm dưới thời Khang Hy (1684), thương thuyền qua lại đông đúc, quy tụ nhiều thương khách Tây Vực.
 - **Ghi chú luyện kim / vật lý:** Thép rèn pha đồng vàng, đầu lưỡi chẻ đôi dễ kẹt giáp nhưng nguy hiểm khi đánh lén.
 
 #### Mạch cảnh chính
-1. Cảng Tuyền Châu mặn gió biển, tàu buôn Tây Dương neo đậu bên bến cũ.
-2. Cuộc truy đuổi âm thầm của hai dòng họ cựu thù quanh miếu Thiên Hậu.
-3. A Thiết đỡ nhát chém hiểm bằng chiếc búa sắt, cứu một thiếu niên vô tội.
-4. Lục Tri Hành chỉ ra những vết mài đi mài lại đầy mỏi mệt trên lưỡi Kim Xà Kiếm.
-5. Ném Kim Xà Kiếm xuống vực biển tối ngoài cửa cảng để kết thúc mối hận trăm năm.
+1. Không khí náo nhiệt cảng Tuyền Châu và bóng dáng mật thám Thu Binh Ty cải trang rình quanh miếu Thiên Hậu.
+2. Hứa Thanh Phong và Trịnh Hạc quyết đấu đêm bên miếu; mũi kiếm chẻ đôi mắc cứng vào khe sắt cánh cửa miếu.
+3. A Thiết vung búa hắc thiết đỡ mũi thương gãy để cứu cậu bé tiểu đồng châm hương; súng mật thám nổ trên mái ngói.
+4. Trên boong thuyền buôn ngoài cảng, Hứa Thanh Phong nghe lời thức tỉnh của Lục Tri Hành, ném Kim Xà Kiếm xuống vực biển sâu.
+5. Thương nhân Tây Vực Alim tiết lộ Thu Binh Ty đang lùng tìm Thánh Hỏa Lệnh tại Gia Dụ Quan; Vô Tự Phổ ghi dòng thứ năm.
 
 ### Chương 06: Thánh Hỏa Lệnh
 - **Hồi:** Hồi II – Bão Cát & Oán Thù
