@@ -47,7 +47,7 @@
 
 ---
 
-## 4. Lộ trình hành trình 3 năm (1711–1714)
+## 4. Lộ trình hành trình gần 3 năm (1711–1714)
 
 `Hoa Sơn (1711)` → `Khai Phong (đông 1711)` → `Võ Đang (đầu xuân 1712)` → `Tuyệt Tình Cốc (cuối xuân 1712)` → `Tuyền Châu (hè 1712)` → `Gia Dụ Quan (thu 1712)` → `Trường Bạch (đông 1712)` → `Sơn Đông (xuân 1713)` → `Nga Mi (cuối xuân 1713)` → `Kiếm Trủng (hè 1713)` → `Lò luyện Thu Binh Ty (thu 1713)` → `Bờ biển Đông Hải (xuân 1714)`.
 
@@ -100,7 +100,7 @@
 - **Binh khí / Tâm phổ:** Vô Tự Phổ
 - **Chủ đề cốt lõi:** Bi kịch thời đại
 - **Trạng thái:** Hoàn thành (`chapter-01.md`)
-- **Tóm tắt:** Dưới cơn mưa thu dầm dề bên chân núi Hoa Sơn, Lục Tri Hành gặp lão tiêu sư Chu Đức Sơn và chạm trán toán lính Thu Binh Ty do bách hộ Mã Trường An chỉ huy. A Thiết xuất hiện giữa tiếng điểu thương, bị đạn chì sượt vai để mở đường thoát. Đêm ấy tại lò rèn bỏ hoang sườn Bắc, Tống Huyền Chân trao lại Vô Tự Phổ trước khi qua đời, mở ra hành trình ba năm về phía Đông.
+- **Tóm tắt:** Dưới cơn mưa thu dầm dề bên chân núi Hoa Sơn, Lục Tri Hành gặp lão tiêu sư Chu Đức Sơn và chạm trán toán lính Thu Binh Ty do bách hộ Mã Trường An chỉ huy. A Thiết xuất hiện giữa tiếng điểu thương, bị đạn chì sượt vai để mở đường thoát. Đêm ấy tại lò rèn bỏ hoang sườn Bắc, Tống Huyền Chân trao lại Vô Tự Phổ trước khi qua đời, mở ra hành trình gần ba năm về phía Đông.
 - **Xung đột trọng tâm:** Lục Tri Hành và A Thiết chạm trán bách hộ Mã Trường An tại quán trà Hoa Sơn; Tống Huyền Chân trao lại Vô Tự Phổ trước khi mất.
 - **Điểm nối sang chương sau:** Hai người lên đường về phía Đông – Khai Phong, tìm dấu vết Đả Cẩu Bổng.
 - **Cơ sở lịch sử:** Năm Khang Hy thứ 50 (1711), triều Thanh đã yên định Tam Phiên và Đài Loan gần ba thập kỷ. Các đội Hỏa Khí Doanh (thành lập năm 1691) trang bị điểu thương và pháo Hồng Di do thợ kinh sư đúc, khiến võ lâm trung nguyên bước vào thời kỳ suy vi rõ rệt.
@@ -221,7 +221,7 @@
 - **Binh khí / Tâm phổ:** Lãnh Nguyệt Bảo Đao
 - **Chủ đề cốt lõi:** Ký ức dòng họ
 - **Trạng thái:** Hoàn thành (`chapter-07.md`)
-- **Tóm tắt:** Mang A Thiết sốt cao vì mảnh gang găm bên sườn phải lánh lên vùng tuyết âm hai mươi độ núi Trường Bạch, Lục Tri Hành được thợ săn Hồ Tĩnh Sơn và cháu trai Tiểu Hổ cưu mang. Đêm trăng tròn, chàng phát hiện thanh Lãnh Nguyệt Bảo Đao treo sau xà nhà cùng mối hàn vá vụng về của người cha đầy hối hận; Hồ Tĩnh Sơn buông bỏ ý định quyết tử, còn hai người nhận tin Nạp Lan Kiệt vây Đồ Long Đao ở Sơn Đông.
+- **Tóm tắt:** Mang A Thiết sốt cao vì mảnh gang găm bên sườn phải lánh lên vùng tuyết âm hai mươi độ núi Trường Bạch, Lục Tri Hành được thợ săn Hồ Tĩnh Sơn và con trai Tiểu Hổ cưu mang. Đêm trăng tròn, chàng phát hiện thanh Lãnh Nguyệt Bảo Đao treo sau xà nhà cùng mối hàn vá vụng về của người cha đầy hối hận; Hồ Tĩnh Sơn buông bỏ ý định quyết tử, còn hai người nhận tin Nạp Lan Kiệt vây Đồ Long Đao ở Sơn Đông.
 - **Xung đột trọng tâm:** Dưỡng thương mùa đông tuyết âm hai mươi độ tại núi Trường Bạch; hậu nhân Hồ gia đối diện lựa chọn buông bỏ hay giữ mối thù dòng họ.
 - **Điểm nối sang chương sau:** Nghe tin đoàn Thu Binh Ty đang giăng lưới truy tìm Đồ Long Đao ở Sơn Đông.
 - **Cơ sở lịch sử:** Vùng núi Trường Bạch (Đông Bắc) thời Khang Hy được triều Thanh phong tỏa nghiêm ngặt làm "long mạch phát tích", chỉ có người hái sâm và thợ săn lẩn khuất sinh sống.
@@ -322,9 +322,9 @@
 - **Chủ đề cốt lõi:** Tâm Hiệp là sắc nhất
 - **Trạng thái:** Hoàn thành (`chapter-12.md`)
 - **Tóm tắt:** Hơn nửa năm sau đêm lửa dữ tại xưởng đúc, Lục Tri Hành (35 tuổi, tóc điểm sợi bạc sớm) ngồi bên bờ biển Đông Hải thanh bình. Trước một thiếu niên mang hận tìm học tuyệt học kiếm pháp báo thù, chàng nhặt một cành trúc khô vạch đường cát rồi thả trôi ra biển – giảng giải cảnh giới Mộc Kiếm và Vô Kiếm. Khép lại trang cuối Vô Tự Phổ không có tên thần binh nào cả, chỉ còn dòng chữ tưởng niệm người thợ rèn câm điếc A Thiết.
-- **Xung đột trọng tâm:** Một năm sau, bên bờ Đông Hải, Lục Tri Hành gặp một thiếu niên mang lòng báo thù tìm học kiếm pháp thượng thừa.
+- **Xung đột trọng tâm:** Hơn nửa năm sau, bên bờ Đông Hải, Lục Tri Hành gặp một thiếu niên mang lòng báo thù tìm học kiếm pháp thượng thừa.
 - **Điểm nối sang chương sau:** Bẻ cành trúc khô thả xuống sóng biển, ghi tên A Thiết vào trang cuối Vô Tự Phổ rồi bước vào nắng sớm.
-- **Cơ sở lịch sử:** Khép lại hành trình ba năm qua tám tỉnh Trung Nguyên và biên ải (1711–1714), thời đại kiếm hiệp nhường chỗ cho lịch sử cận đại, nhưng tinh thần trượng nghĩa vẫn sống trong dân gian.
+- **Cơ sở lịch sử:** Khép lại hành trình gần ba năm qua tám tỉnh Trung Nguyên và biên ải (1711–1714), thời đại kiếm hiệp nhường chỗ cho lịch sử cận đại, nhưng tinh thần trượng nghĩa vẫn sống trong dân gian.
 - **Ghi chú luyện kim / vật lý:** Thảo mộc trúc thạch đều là binh khí; Tâm Hiệp không cần rèn đúc.
 
 #### Mạch cảnh chính
