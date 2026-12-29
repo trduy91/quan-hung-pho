@@ -18,45 +18,11 @@ A Tảo bưng chậu nước vào. Nàng đặt xuống cạnh bàn, ngáp đế
 
 “Người trẻ thức ba đêm cũng ngã như thường.”
 
-A Tảo không đáp. Nàng vắt khăn, lau mặt cho Đại Phúc. Người bệnh nhăn mặt nhưng không tỉnh. Khi nàng định nhấc cánh tay bị thương, Hoài An ngăn lại.
 
-“Đừng kéo phía ấy. Chỉ lau quanh vết băng.”
-
-“Vết khâu không chảy máu nữa.”
-
-“Không chảy máu không có nghĩa bên trong đã lành.”
-
-Nàng làm theo. Từ ngoài sân, người coi trạm gọi vọng vào, bảo có người tìm thầy thuốc. Hoài An bước ra, tưởng là Đỗ quản sự hoặc Lương Bình, nhưng người đứng dưới mái hiên lại là Tạ Nhị.
 
 Người đánh xe mặc áo ngắn màu chàm, gấu quần dính bùn khô. Trên vai anh ta vắt một sợi dây thừng, tay cầm chiếc roi ngắn. Thấy Hoài An, hắn nhếch miệng.
 
-“Thầy thuốc còn ở đây à? Ta tưởng ông đã đi trước.”
-
-“Ngươi quay lại từ khi nào?”
-
-“Đêm qua. Xe của nhà buôn gạo bị gãy chốt ở chân dốc, ta giúp họ kéo vào sân nhà trọ. Nghe người coi trạm nói ông vẫn ở đây.”
-
-“Có việc gì?”
-
-Tạ Nhị nhìn vào gian phía đông. “Người nằm kia còn sống?”
-
-“Còn.”
-
-“Vậy cũng tốt.”
-
-“Ngươi đến thăm ông ấy?”
-
-“Ta đến hỏi tiền công còn thiếu của chuyến trước. Người đánh xe cũng phải ăn.”
-
-Hoài An lấy trong túi ra một đồng tiền, đặt lên bàn. “Ta đã trả sáu đồng như đã hẹn. Đây là phần ngươi ứng thêm khi chờ xe đổ hôm ấy?”
-
-Tạ Nhị không cầm ngay. “Ta không đòi thêm. Ta nghe nói ông còn ở đây, muốn hỏi có chuyến nào đi xuống chợ không. Xe ta đang gửi ở nhà trọ.”
-
-“Ta chưa biết bao giờ rời trạm.”
-
-“Thế thì ta hỏi nhầm người.”
-
-Hắn quay đi, nhưng vừa bước xuống bậc đã dừng lại. “Đại Phúc thế nào?”
+ “Đại Phúc thế nào?”
 
 “Chưa qua nguy hiểm.”
 
@@ -404,23 +370,7 @@ Hoài An nhìn vết bùn trên áo hắn. “Ngươi đánh nhau khá hơn ta n
 
 “Ta đánh nhau để kiếm sống, không phải để thành đại hiệp.”
 
-“Ngươi có thể tránh được cú đầu tiên.”
 
-“Cú đầu tiên ta tránh được. Cú thứ hai có người đánh lén.”
-
-“Vậy lần sau đừng đứng giữa ba người.”
-
-Tạ Nhị cười khan. “Lần sau ông tự đưa người bệnh đi.”
-
-“Ta sẽ cố.”
-
-“Đừng cố. Hãy thuê người biết đánh nhau.”
-
-“Ta không có tiền thuê.”
-
-“Thế thì đừng mong người ta chịu đòn thay ông.”
-
-Hoài An im lặng. Lời ấy không sai. Tạ Nhị đã giúp vì có tiền công, vì thấy người bệnh đáng thương, hay vì không muốn bị xem là kẻ bỏ chạy — chính hắn có lẽ cũng không phân biệt được. Nhưng vết thương trên tay hắn là thật, còn tiền công thì ít.
 
 ***
 
@@ -622,17 +572,7 @@ Hoài An rửa chiếc bát, đặt lên giá. “Ngươi nên nghỉ. Sáng mai
 
 “Đêm nay ở lại đây. Đường xuống dốc tối.”
 
-Tạ Nhị nhìn ông. “Ở lại có tính tiền không?”
 
-“Người coi trạm có thể cho ngươi nằm ngoài hiên.”
-
-“Ta không ngủ cạnh người bệnh.”
-
-“Vậy ra sân.”
-
-“Ta sẽ ngủ ở nhà trọ.”
-
-Hoài An không giữ. Ông đưa hắn một ngọn đèn nhỏ và dặn đi theo lối chính, tránh bờ mương. Tạ Nhị nhận đèn, bước ra sân. Trước khi đi, hắn quay đầu.
 
 “Thầy thuốc, lần sau nếu có người chặn đường, đừng đứng chắn trước cửa. Ông không biết đánh, đừng làm như mình biết.”
 
