@@ -5,16 +5,17 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 ## Tài liệu theo phạm vi
 
 ### Quyển 1 — Kẻ Trộm Dưới Chân Chung Nam
-- Continuity: `03-continuity/volume-01-continuity.md`
-- Unresolved details: `03-continuity/volume-01-unresolved.md`
-- Bản thảo: `02-novel/volume-01/`
-- Trạng thái bản thảo: chương 1–7 đã có; chương tiếp theo là chương 8. Phạm vi task hiện tại kết thúc ở chương 10.
+- Continuity: 03-continuity/volume-01-continuity.md
+- Unresolved details: 03-continuity/volume-01-unresolved.md
+- Bản thảo: 02-novel/volume-01/
+- **Trạng thái: HOÀN TẤT — đủ chương 1–10; chương 10 là kết thúc Quyển 1.**
+- Các unresolved còn lại là phần chứng cứ/số phận nhân vật chưa thể kết luận trong chính câu chuyện, không phải nhiệm vụ viết tiếp tự động.
 
 ### Thiên II — Quyển 6–10
-- Continuity: `03-continuity/thien-ii-continuity.md`
-- Unresolved details: `03-continuity/thien-ii-unresolved.md`
-- Đề cương: `01-outlines/thien-ii-volume-06-10-outline.md`
-- Bản thảo: các thư mục `02-novel/volume-06/` đến `02-novel/volume-10/`
+- Continuity: 03-continuity/thien-ii-continuity.md
+- Unresolved details: 03-continuity/thien-ii-unresolved.md
+- Đề cương: 01-outlines/thien-ii-volume-06-10-outline.md
+- Bản thảo: các thư mục 02-novel/volume-06/ đến 02-novel/volume-10/
 
 ## Quy tắc cập nhật
 - Chỉ cập nhật tệp continuity của phạm vi đang được giao.
