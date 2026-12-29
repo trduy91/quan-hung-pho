@@ -308,11 +308,11 @@ Tạ Nhị lườm ông, nhưng cuối cùng ngồi lại. Hoài An cùng hai ng
 
 “Ông đừng nói. Giữ sức.”
 
-Người bệnh nhắm mắt. Hoài An không hỏi họ là ai. Ông cũng không biết câu nói ấy có liên quan đến ba người vừa đến hay chỉ là nỗi sợ của một người làm thuê.
+Người bệnh nhắm mắt. Hoài An không hỏi họ là ai.
 
 ***
 
-Đưa được lão Tôn ra đường lớn đã gần giữa trưa. Một chiếc xe bò của nhà họ Trịnh được gọi đến. Bánh xe to, có thể đi qua đoạn đất lầy nếu người kéo phụ. Chủ xe ban đầu không muốn nhận vì sợ bị liên lụy, nhưng sau khi nghe người trong thôn kể chuyện, ông ta đồng ý với điều kiện gia đình lão Tôn trả tiền củi và công xe sau.
+Đưa được lão Tôn ra đường lớn đã gần giữa trưa. Một chiếc xe bò của nhà họ Trịnh được gọi đến. Chủ xe đồng ý chở với điều kiện gia đình lão Tôn trả công sau.
 
 Hoài An kê người bệnh nằm nghiêng vừa phải, kê thêm cuộn áo dưới lưng. Ông dặn người nhà không để đầu gập xuống, theo dõi hơi thở, nếu người bệnh tỉnh thì cho từng ngụm nước nhỏ. Ông không đi cùng lên huyện. Đại Phúc vẫn ở trạm, và Tạ Nhị cần được chăm sóc. Ông chỉ có thể gửi theo một tờ ghi triệu chứng và những việc đã làm.
 
