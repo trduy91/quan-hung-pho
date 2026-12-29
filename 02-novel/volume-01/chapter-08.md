@@ -232,7 +232,7 @@ Hắn không chạy theo lối trống. Hắn chui qua cửa khoang nung đã s�
 
 Gã xăm cá chép đuổi sát. Hắn không cần chạy nhanh hơn Lục Tiểu Lục; chỉ cần chặn được lối ra. Hứa Bất Nhị không chạy, chỉ đi vòng về phía rặng cây. Người thấp đậm tách sang hướng khác.
 
-Lục Tiểu Lục biết mình bị dồn. Hắn nhìn thấy bên cạnh lò có một đống rơm khô và mấy cành cây người ta bỏ lại. Gần đó có một hố tro nông, chắc là chỗ người nhặt gạch từng nhóm lửa sưởi. Lớp tro trên mặt đã nguội, nhưng khi hắn gạt xuống, một đốm than nhỏ vẫn còn âm ỉ bên dưới.
+Lục Tiểu Lục biết mình bị dồn. Hắn nhìn thấy bên cạnh lò có một đống rơm khô và mấy cành cây người ta bỏ lại. Gần đó có một hố tro nông, chắc là chỗ người nhặt gạch từng nhóm lửa sưởi. Tro trên mặt đã nguội, nhưng mùi khói còn mới; cạnh hố có mấy dấu dép in trên đất ẩm. Khi hắn gạt lớp tro xuống, một đốm than nhỏ vẫn còn âm ỉ bên dưới.
 
 Hắn nhớ lời Trần đại nương: lửa không phân biệt ai là kẻ xấu.
 
