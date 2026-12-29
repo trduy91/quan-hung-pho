@@ -4,7 +4,7 @@
 
 Tháng Ba năm Khang Hy thứ năm mươi hai, gió xuân từ vịnh Bột Hải thổi vào đất **Sơn Đông** vẫn còn mang hơi lạnh ẩm ướt. Từ chân núi Trường Bạch xuôi Nam suốt gần hai tháng, hai người vượt qua cửa ải Sơn Hải Quan giữa những đoàn quân tuần tra dày đặc gấp đôi năm trước. Càng gần vào phủ thành Tế Nam, tiếng đe búa trong các phường rèn dân gian càng vắng lặng — trên tường đất mỗi huyện lỵ đều dán kín tờ cáo thị đóng dấu son của **Thu Binh Ty**, cấm tàng trữ mọi thanh đao kiếm dài quá một thước tám.
 
-Mưa phùn lất phất rơi xuống ngôi miếu Thành Hoàng bỏ hoang nằm khuất sau gò đất ngoài phủ thành phía Tây Sơn Đông. Khi Lục Tri Hành và A Thiết len qua bức tường gạch nát bước vào sân sau, ánh nến leo lét sau khung cửa gỗ mục hắt ra bóng bảy tám người đàn ông đang đứng quanh một chiếc bàn đá lớn.
+Mưa phùn lất phất rơi xuống ngôi miếu Thành Hoàng bỏ hoang nằm khuất sau gò đất phía Tây phủ thành Tế Nam, đất Sơn Đông. Khi Lục Tri Hành và A Thiết len qua bức tường gạch nát bước vào sân sau, ánh nến leo lét sau khung cửa gỗ mục hắt ra bóng bảy tám người đàn ông đang đứng quanh một chiếc bàn đá lớn.
 
 Không gian trong miếu nặng trĩu mùi dầu lau thép, mùi mồ hôi lạnh và mùi trầm hương cháy dở. Chính giữa bàn đá, đặt trên hai mảnh vải đỏ sẫm đã bạc màu, là một thanh **đại đao thép đen dày bản** dài gần bốn thước, nặng trĩu đến mức hai chân gỗ dưới bệ bàn phải kê thêm đá tảng mới khỏi võng xuống.
 
@@ -28,7 +28,7 @@ Thấy ý chí Đặng Chấn Hải đã quyết không lay chuyển, chàng ch�
 
 Dưới ánh nến rung rinh, thanh đại đao sẫm đen trông hoàn toàn khác xa những lời miêu tả hào nhoáng ngoài chợ. Trên lưỡi thép dày bản không hề có ánh hào quang rực rỡ nào — chỉ có lớp màu xám đen trầm mặc, nặng nề tới bốn năm chục cân, chi chít **hàng chục vết mẻ nhỏ** tích tụ qua hơn bốn trăm năm binh lửa kể từ cuối thời Nam Tống.
 
-Ngón tay lành còn lại của Lục Tri Hành khẽ lướt sát **một vết mẻ sâu gần sống đao**. Đột nhiên, cả người chàng khựng lại như bị điện giật.
+Ba ngón tay còn lành lặn của bàn tay phải Lục Tri Hành khẽ lướt sát **một vết mẻ sâu gần sống đao**. Đột nhiên, cả người chàng khựng lại như bị điện giật.
 
 *Hạt thép bên trong vết mẻ này mịn bất thường!* Không phải thớ thép gấp xếp lớp kiểu Hoa Sơn hay Lãnh Nguyệt Bảo Đao, cũng chẳng có gỉ vàng đỏ dù đã trải qua bốn trăm năm ẩm mốc. Màu xám đen đục mà rắn chắc ấy tạo cho chàng một cảm giác nặng nề, quen thuộc đến kỳ lạ — nhưng chưa kịp nghĩ sâu hơn thì ngoài bờ rào gạch đổ bỗng vang lên ba tiếng **cồng đồng** ngắn gọn, lạnh lẽo xé tan màn mưa phùn lúc rạng sáng!
 
@@ -60,7 +60,7 @@ Một loạt gần ba mươi họng **điểu thương** đồng loạt khạc l
 
 "Hàng một lùi nạp đạn! Hàng hai tiến lên! Bắn!"
 
-Tiếng hô lạnh như máy móc vang lên đều đặn. Không một khoảnh khắc sơ hở! Hàng súng thứ nhất ngồi thụp xuống rút que thông nòng, hàng thứ hai bước ngay lên trên dẫm qua vũng bùn giương họng súng đỏ rực. Làn khói xám nuốt chửng khoảng sân gạch — chiến thuật hỏa khí hiện đại nghiền nát không thương tiếc mọi tuyệt kỹ giáp lá cà truyền thừa hàng trăm năm!
+Tiếng hô lạnh như máy móc vang lên đều đặn. Không một khoảnh khắc sơ hở! Hàng súng thứ nhất ngồi thụp xuống rút que thông nòng, hàng thứ hai bước ngay lên trên dẫm qua vũng bùn giương họng súng đỏ rực. Làn khói xám nuốt chửng khoảng sân gạch — trận pháp hỏa khí quy củ nghiền nát không thương tiếc mọi tuyệt kỹ giáp lá cà truyền thừa hàng trăm năm!
 
 "Rút vào sau tường đổ!" Lục Tri Hành hét lớn, định lao ra cứu người nhưng ngay lúc ấy *Ầm!* — viên bách hộ Mã Trường An đã châm lửa khẩu pháo đồng ngắn bên cánh phải! Một phát đạn sắt xé toang cả nửa bức tường gạch phía Tây ngôi miếu, đất đá văng rào rào hất ngã cả một tráng sĩ trẻ tuổi đang lăn lộn dưới bùn.
 
@@ -72,7 +72,7 @@ Giữa khói súng đặc quánh, **Đặng Chấn Hải** mình đầy vết đ
 
 Lão hào kiệt họ Đặng khuỵu hai gối xuống bùn lầy, đôi mắt già mở trừng trừng nhìn thẳng lên màn trời mưa xám xịt. Hai bàn tay ông vẫn bấu chặt lấy chuôi **Đồ Long Đao** đến tận hơi thở cuối cùng. Không còn ai xung quanh ông đứng dậy được nữa.
 
-Trận chiến vốn mang danh truyền thuyết *"tranh đoạt chí tôn bảo đao"* kết thúc trong chưa đầy một phần tư canh giờ. Không hề có tiếng binh khí chạm nhau ngân vang nửa ngày trời — chỉ có khói thuốc súng khét lẹt, tiếng rên rỉ lịm dần trên vũng máu và kỷ luật lạnh lùng đến rợn người của hàng súng xếp lớp.
+Trận chiến vốn mang danh truyền thuyết *"tranh đoạt chí tôn bảo đao"* kết thúc trong chưa đầy một khắc. Không hề có tiếng binh khí chạm nhau ngân vang nửa ngày trời — chỉ có khói thuốc súng khét lẹt, tiếng rên rỉ lịm dần trên vũng máu và kỷ luật lạnh lùng đến rợn người của hàng súng xếp lớp.
 
 ---
 
@@ -98,7 +98,7 @@ Lục Tri Hành siết chặt quyển **Vô Tự Phổ** ướt mưa trước ng
 
 Nếu ngay cả Đồ Long Đao cũng đã bị xích sắt trói đưa về lò nấu pháo... thì thanh kiếm sánh ngang nó trên đỉnh **Nga Mi** liệu còn giữ được đường sống nào cho giang hồ chăng?
 
-Ghi nét mực run rẩy dòng chữ thứ tám vào quyển phổ trắng:
+Lục Tri Hành kẹp mẩu than còn ẩm hơi mưa giữa ba ngón tay phải run rẩy, ghi dòng chữ thứ tám vào quyển phổ trắng:
 
 *Mùa xuân năm Khang Hy thứ năm mươi hai, miếu hoang ngoài thành Sơn Đông. Ba hàng điểu thương bắn luân phiên dập tắt bốn trăm năm hào quang của Đồ Long Đao trong chưa đầy một khắc. Người đời từng bảo ai nắm Đồ Long thì hiệu lệnh thiên hạ; hôm nay kẻ nắm được nó lại chính là kẻ quyết tâm nung chảy nó thành nòng pháo. Lục Tri Hành ghi.*
 
