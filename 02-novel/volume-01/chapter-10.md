@@ -50,7 +50,7 @@ Trần đại nương ngồi xuống chiếc ghế thấp. Bà nhìn nồi hấp
 
 “Ngươi có định rời trấn không?”
 
-Lục Tiểu Lục không đáp ngay. Ba lượng bạc Trịnh sư thúc đưa vẫn nằm trong túi. Hắn đã trả tiền phòng, mua thuốc rửa vết thương và một đôi giày cũ còn dùng được. Số bạc còn lại không nhiều, nhưng đủ cho vài ngày đường nếu hắn không ăn quá tay.
+Lục Tiểu Lục không đáp ngay. Số bạc Trịnh sư thúc đưa đã vơi đi sau khi hắn trả tiền phòng, mua thuốc rửa vết thương và một đôi giày cũ còn dùng được. Phần còn lại không nhiều, nhưng đủ cho vài ngày đường nếu hắn không ăn quá tay.
 
 “Con định đi,” hắn nói.
 
@@ -390,7 +390,7 @@ Chiều hôm ấy, hắn trở lại quầy bánh. Trần đại nương đã nh
 
 “Vậy được.”
 
-Hắn đặt gừng lên bàn. Rồi hắn lấy ba lượng bạc còn lại ra, đếm một lần, cất vào túi. Trần đại nương nhìn thấy.
+Hắn đặt gừng lên bàn. Rồi hắn lấy số bạc còn lại ra, đếm một lần, cất vào túi. Trần đại nương nhìn thấy.
 
 “Ngươi định mang hết đi?”
 
@@ -462,7 +462,7 @@ Lục Tiểu Lục cúi đầu. “Vâng.”
 
 Sáng hôm sau, hắn rời trấn.
 
-Hắn không đi qua chợ chính. Hắn chọn con đường men theo bờ mương, nơi có những bụi lau và mấy cây duối già. Túi vải cũ đeo bên hông, trong đó có một ít bánh khô, chiếc áo dự phòng, con dao nhỏ và mảnh giấy xác nhận của Tống Viễn. Ba lượng bạc được chia làm hai phần: một phần giấu trong thắt lưng, một phần để trong túi áo. Hắn đã học được rằng không nên để tất cả tiền ở một chỗ.
+Hắn không đi qua chợ chính. Hắn chọn con đường men theo bờ mương, nơi có những bụi lau và mấy cây duối già. Túi vải cũ đeo bên hông, trong đó có một ít bánh khô, chiếc áo dự phòng, con dao nhỏ và mảnh giấy xác nhận của Tống Viễn. Số bạc còn lại được chia làm hai phần: một phần giấu trong thắt lưng, một phần để trong túi áo. Hắn đã học được rằng không nên để tất cả tiền ở một chỗ.
 
 Trời sáng nhưng sương chưa tan. Từ phía đạo quán, tiếng chuông vọng xuống. Lục Tiểu Lục dừng chân, quay đầu nhìn núi Chung Nam.
 
