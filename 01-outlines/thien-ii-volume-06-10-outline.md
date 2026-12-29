@@ -1,6 +1,6 @@
 # Thiên II – Quần Hùng: Đề cương tổng thể và đề cương tập 06–10
 
-> Trạng thái: Đề cương sáng tác của tác giả phụ trách Thiên II. Đây là khung nội dung để triển khai bản thảo; mọi mốc lịch sử và chi tiết liên quan nguyên tác phải được kiểm tra lại trước khi viết chương. Không thay đổi sự kiện lịch sử lớn hoặc sự kiện cốt lõi của nguyên tác.
+> Trạng thái: **Đã qua rà soát canon & nhịp biên tập (từ commit `e93b163`)**. Quyển 6 chương 1–4 đã hoàn tất và giữ nguyên continuity; các chỉ dẫn nâng cấp chỉ áp dụng cho **Quyển 6 chương 5–10** và **Quyển 7–10**. Mọi mốc lịch sử và chi tiết liên quan nguyên tác tiếp tục kiểm tra lại trước khi viết từng chương.
 
 ## 1. Phạm vi và nguyên tắc
 
@@ -94,9 +94,12 @@ Một chuyến thuốc cần đưa đến thôn xa bị đình lại vì hai nh�
 ### Chương 10 – Một người còn sống
 Vài tháng sau, Hoài An trở lại thị trấn. Tranh chấp Đỗ gia – Lương gia chỉ được giải quyết một phần: một khoản tiền được hoàn lại, một người bị đuổi việc, còn món nợ cũ vẫn chưa phân định hết. Đại Phúc sống nhưng không thể cưỡi ngựa như trước. Hoài An tiếp tục lên đường với quyển sổ thuốc có ghi cả những lần chữa thất bại. Một toa thuốc do A Tảo gửi sẽ tạo dư âm nhẹ sang tập 07.
 
-## 7. Kết thúc và kiểm tra
-
-Xung đột trung tâm là ân oán và món nợ giữa hai nhà, không phải một mạng lưới tham nhũng rộng lớn. Không có một bên hoàn toàn vô tội hay một bên hoàn toàn ác; người làm thuê của hai nhà phải chịu hậu quả từ quyết định của người có quyền. Chứng cứ phải có giới hạn, lời khai của Đại Phúc không thể tự giải quyết tranh chấp. Hoài An không được tôn làm thần y và không trở thành quan xử án. Hậu quả y tế, món nợ và quan hệ giữa các nhân vật phải được giữ nếu họ xuất hiện lại.
+## 7. Kết thúc, lưu ý continuity Ch. 1–4 và kiểm tra
+- **KHÔNG sửa các sự kiện đã xác lập ở Chương 1–4** trong `thien-ii-continuity.md` (khe Bạch Thạch, trạm Thanh Khê, đầu thu 1269, **vết rạch cẳng tay trái Tạ Nhị**, **trâm đồng mẹ A Tảo chưa bán**, mảnh giấy nặc danh, **Lưu Cẩn**, **lão Tôn** được đưa lên huyện bằng xe bò nhà họ Trịnh).
+- **Bắt buộc giải đáp hợp lý, vật lý các chi tiết đã gieo ở Ch. 5–8:** nguồn gốc thật của **vệt sơn đỏ dưới móng tay phải Đại Phúc** và ý nghĩa cụ thể của câu đứt quãng *“Đừng… trả…”* / *“Đừng… giữ…”* (giải đáp cục bộ, đời thường — không biến thành âm mưu lớn, nhưng tuyệt đối không bỏ lửng vô duyên).
+- **Tăng chấn động cảm xúc ở Ch. 6–7:** Cái chết của đứa trẻ ở Ch. 6 phải làm lung lay thật sự sự điềm tĩnh của Hoài An; chi tiết *trâm đồng của mẹ A Tảo* nên trở thành điểm bùng nổ tình nghĩa thầy trò ở Ch. 7.
+- **Nhịp liên tập sang Quyển 7:** Q6 diễn ra năm **1269** (Tứ Xuyên), Q7 diễn ra **1272–1273** (ven Trường Giang) — **cách nhau ~3 năm**. Khi toa thuốc của A Tảo xuất hiện ở Q7, phải viết như kỷ vật/toa cũ truyền qua nhiều chặng đường chứ không như chuyện mới tuần trước.
+- Xung đột trung tâm vẫn là ân oán và món nợ giữa hai nhà; Hoài An không được tôn làm thần y và không trở thành quan xử án.
 
 ---
 
@@ -106,16 +109,20 @@ Xung đột trung tâm là ân oán và món nợ giữa hai nhà, không phải
 
 **Thời gian dự kiến:** 1272–1273.  
 **Không gian:** Một đô thị ven sông thuộc lưu vực Trường Giang, nơi thuyền hàng, người chạy loạn và tin tức từ chiến tuyến cùng đi qua.  
-**Lưu ý danh xưng:** “Tam đại đệ tử” được hiểu là lớp môn đồ đời thứ ba trong một nhánh truyền thừa địa phương, không phải chức vị cao cấp toàn bang. Nhân vật không mặc nhiên biết Đả Cẩu Bổng Pháp hay bí truyền của bang chủ.
+**Lưu ý canon danh xưng (KHÓA TRƯỚC KHI VIẾT):** Trong canon Cái Bang của Kim Dung, cấp bậc bang chúng dùng **túi vải (`đại` = 袋, từ 1 túi đến 9 túi — trưởng lão 9 túi)**. Chữ tiếng Việt *“Tam Đại”* rất dễ gây nhầm giữa **三袋 (Ba Túi — chuẩn Cái Bang)** và **三代 (Đời thứ ba — truyền thừa môn phái thông thường)**. **Khuyến nghị chốt dứt khoát `三袋` (Ba Túi — cấp thấp dưới 4 túi, tương ứng Vương Thập Tam = nhị đại/hai túi)** và biến chính chiếc túi vải vá chằng chịt được giữ hay bị lột thành biểu tượng cảm xúc của truyện. Nếu vẫn muốn giữ nghĩa *đời thứ ba (`三代`)*, bắt buộc ghi rõ chữ Hán và giải thích ngay Chương 1–2.
 
 ## 9. Nhân vật chính và phụ
 
-- **Phùng Tiểu Thất**, 19 tuổi: đệ tử cấp thấp của Cái Bang, thuộc lớp truyền thừa thứ ba trong nhánh địa phương. Nhanh chân, nhớ mặt người, biết vài chiêu tự vệ đơn giản; không giỏi đánh trận.
-- **Lão Kha**, người phụ trách một nhóm ăn xin: già đời, thực dụng, giữ trật tự để có chỗ trú và chút cơm.
-- **A Mãn**, cô bé nhặt than: không thuộc bang, hiểu đường ngõ và cách người nghèo trao đổi tin tức.
+- **Phùng Tiểu Thất**, 19 tuổi: đệ tử cấp thấp của Cái Bang (**khóa rõ `三袋` hay `三代` từ Ch. 1**). Nhanh chân, nhớ mặt người, biết vài chiêu tự vệ đơn giản; không giỏi đánh trận.
+- **Lão Kha**, người phụ trách một nhóm ăn xin: già đời, thực dụng, thô ráp nhưng còn giữ **khí phách hào sảng kiểu Cái Bang** (bát rượu sứt, lời nói cộc lốc mà thương đàn em).
+- **Tiểu Hạt** *(đổi từ `A Mãn` để tránh trùng với Quyển 4 — quán trọ Vương Tố Nương)*, cô bé nhặt than: không thuộc bang, hiểu đường ngõ và cách người nghèo trao đổi tin tức.
 - **Tôn Đại Bàn**, đệ tử lớn hơn: hay khoe công, muốn giành quyền phân phát đồ cứu tế.
 - **Trịnh bà**, chủ quán cháo: cho ăn thiếu nợ nhưng không muốn bang hội biến quán thành nơi tụ tập.
 - **Một trưởng lão đi qua**, chỉ xuất hiện trong một cảnh ngắn và không giải quyết xung đột; lời nói của ông có thể bị người dưới diễn giải sai.
+
+## Nâng cấp khí vị Cái Bang & mốc đại bi 1273
+- **Đưa màu sắc Cái Bang thật vào nền:** dấu vôi ăn xin vẽ trên tường ngõ, câu *Liên Hoa Lạc*, tục đập bát rượu, cách ngồi chia bậc theo số túi vải bên đống lửa miếu hoang — để khác hẳn màu sổ sách ở Quyển 6.
+- **Cao trào lịch sử Tương Dương thất thủ (tháng Giêng 1273):** Đừng chỉ để tin thành mất thành cuộc cãi cọ vặt ngoài chợ. Hãy dành **một khoảng lặng rợn người trên bến sông** khi tin Phàn Thành–Tương Dương sụp đổ (và lời đồn bi tráng về Quách đại hiệp) lan tới — đủ sức nhấn chìm cả những toan tính tranh giành bát cháo thường ngày.
 
 ## 10. Đề cương 10 chương
 
@@ -129,13 +136,13 @@ Qua cuộc cãi vã trong miếu hoang, độc giả thấy thứ bậc lỏng l
 Tin Tương Dương bị vây và chuyện chiến sự được truyền qua nhiều miệng, mỗi người thêm bớt một đoạn. Một người bán hàng nói thành đã mất; người lái đò bảo vẫn còn giữ được. Tiểu Thất được giao đưa tin cho một nhóm thuyền nhân nhưng không biết tin nào đúng. Tập đặt nền cho chủ đề thông tin bị bóp méo.
 
 ### Chương 4 – Người không có tên trong sổ
-Một người tị nạn chết ở bến, không giấy tờ, không ai nhận. Tiểu Thất muốn chôn cất tử tế nhưng nhóm bang chủ trương không can thiệp vì sợ liên lụy. A Mãn giúp cậu tìm người biết quê quán nạn nhân. Việc làm nhỏ gây ra tranh cãi lớn về trách nhiệm của bang.
+Một người tị nạn chết ở bến, không giấy tờ, không ai nhận. Tiểu Thất muốn chôn cất tử tế nhưng nhóm bang chủ trương không can thiệp vì sợ liên lụy. Tiểu Hạt giúp cậu tìm người biết quê quán nạn nhân. Việc làm nhỏ gây ra tranh cãi lớn về trách nhiệm của bang.
 
 ### Chương 5 – Một chuyến hàng gạo
 Tôn Đại Bàn thuê Tiểu Thất đi theo một chuyến gạo cứu tế. Trên đường, họ bị một nhóm người giả danh quan binh chặn lại. Tiểu Thất chạy thoát nhưng bỏ lại bao gạo. Cậu bị quy tội làm mất hàng; Tôn Đại Bàn dùng vụ việc để củng cố vị trí.
 
 ### Chương 6 – Cái giá của một lời thề
-Lão Kha yêu cầu Tiểu Thất nhận lỗi để bảo vệ cả nhóm khỏi bị đuổi khỏi địa bàn. Tiểu Thất từ chối nói dối, khiến những đệ tử khác mất chỗ trú. A Mãn chỉ ra rằng cậu có thể đúng nhưng người đói không thể sống bằng sự đúng đắn. Mâu thuẫn đạo đức chuyển thành lựa chọn thực tế.
+Lão Kha yêu cầu Tiểu Thất nhận lỗi để bảo vệ cả nhóm khỏi bị đuổi khỏi địa bàn. Tiểu Thất từ chối nói dối, khiến những đệ tử khác mất chỗ trú. Tiểu Hạt chỉ ra rằng cậu có thể đúng nhưng người đói không thể sống bằng sự đúng đắn. Mâu thuẫn đạo đức chuyển thành lựa chọn thực tế.
 
 ### Chương 7 – Đêm đổi chỗ ngủ
 Nhóm trẻ bị đuổi khỏi miếu và phải ngủ trong kho thuyền. Một vụ cháy nhỏ bùng lên; mọi người cứu nhau, nhưng một người bị bỏng nặng. Tiểu Thất dùng vài chiêu côn pháp vụng về để ngăn kẻ trộm lợi dụng hỗn loạn, bị thương ở vai. Chấn thương kéo dài đến hết tập.
@@ -144,14 +151,14 @@ Nhóm trẻ bị đuổi khỏi miếu và phải ngủ trong kho thuyền. Mộ
 Một trưởng lão Cái Bang đến thị trấn giải quyết tranh chấp địa bàn. Ông nghe cả hai phía nhưng chỉ đưa ra quyết định hạn chế: trả lại một phần gạo, phạt người làm giả lệnh, không phục chức cho ai. Tiểu Thất nhận ra cấp trên cũng chỉ có thông tin không đầy đủ. Không có bí kíp hay nghi thức thăng cấp.
 
 ### Chương 9 – Chia nồi
-Khi đoàn người chạy loạn tăng lên, bang phải quyết định có mở kho cháo cho người ngoài hay không. Lão Kha và Tiểu Thất cùng tổ chức chia khẩu phần, nhưng Tôn Đại Bàn lấy cắp phần dự trữ. Cuộc đối đầu không phải trận đấu võ; nó kết thúc bằng việc các thành viên bỏ phiếu bằng hành động: ai ở lại nấu cháo, ai rời đi.
+Khi đoàn người chạy loạn tăng lên cùng tin dữ **Tương Dương thất thủ (đầu năm 1273)** dội về trong im lặng nặng nề, bang phải quyết định có mở kho cháo cho người ngoài hay không. Lão Kha và Tiểu Thất cùng tổ chức chia khẩu phần, nhưng Tôn Đại Bàn lấy cắp phần dự trữ. Cuộc đối đầu không phải trận đấu võ; nó kết thúc bằng việc các thành viên bỏ phiếu bằng hành động: ai ở lại nấu cháo, ai rời đi.
 
-### Chương 10 – Đệ tử đời thứ ba
-Tiểu Thất được giữ lại trong bang nhưng không được thăng chức. Cậu rời thị trấn cùng một nhóm người đưa tin và người chạy nạn. Vai chưa lành hẳn, cậu không thể đánh như trước. A Mãn giữ lại một mẩu giấy ghi tin chưa kiểm chứng, tạo liên hệ mỏng với nghề của nhân vật tập 09.
+### Chương 10 – Đệ tử dưới mái miếu
+Tiểu Thất được giữ lại trong bang nhưng không được thăng chức. Cậu rời thị trấn cùng một nhóm người đưa tin và người chạy nạn. Vai chưa lành hẳn, cậu không thể đánh như trước. Tiểu Hạt giữ lại một mẩu giấy ghi tin chưa kiểm chứng, tạo liên hệ mỏng với nghề của nhân vật tập 09.
 
 ## 11. Kết thúc và kiểm tra
 
-Không biến Cái Bang thành tổ chức thống nhất tuyệt đối; không dùng danh xưng “tam đại” như cấp bậc võ công. Tiểu Thất có tiến bộ về trách nhiệm chứ không tăng sức mạnh bất thường. Mọi tin tức về Tương Dương phải được trình bày như tin truyền miệng trừ khi nhân vật có nguồn đáng tin.
+Không biến Cái Bang thành tổ chức thống nhất tuyệt đối; khóa rõ Hán tự `三袋` (Ba Túi) hoặc `三代` (Đời ba). Tiểu Thất có tiến bộ về trách nhiệm chứ không tăng sức mạnh bất thường. Mọi tin tức về Tương Dương phải có độ trễ tự nhiên của đường sông Trường Giang năm 1273.
 
 ---
 
@@ -160,27 +167,28 @@ Không biến Cái Bang thành tổ chức thống nhất tuyệt đối; không
 ## 12. Định vị tập
 
 **Thời gian dự kiến:** 1274–1276.  
-**Không gian:** Một cụm thôn, chợ và đường núi dưới chân Nga Mi. Không mặc định Nga Mi đã có đầy đủ cơ cấu, quy củ và hệ thống truyền thừa như thời đại Ỷ Thiên. Cần đối chiếu kỹ niên đại nhân vật và lịch sử hình thành môn phái trước khi nhắc đến người sáng lập hoặc tổ chức chính thức.
+**Không gian & KHÓA CANON BẮT BUỘC:** Một cụm thôn, chợ và đường núi dưới chân núi Nga Mi. Theo canon *Ỷ Thiên Đồ Long Ký*, **Quách Tương sinh 1243**; Tương Dương mất năm 1273 (nàng ~30 tuổi) và phải tới **năm 40 tuổi (~1283)** nàng mới đại ngộ, xuất gia lập ra **phái Nga Mi**. Vì vậy năm **1274–1276 PHÁI NGA MI CHƯA TỒN TẠI** — trên núi chỉ có am ni Phật giáo/cư sĩ bình thường và những kiếm khách cô độc. **Tuyệt đối không dùng hệ thống pháp danh đời chữ `Tĩnh` (của thời Diệt Tuyệt ~100 năm sau).**  
+**Gợi ý cảnh Kim Dung đắt giá (tùy chọn):** Có thể điểm một thoáng lướt qua **không xưng danh** — một nữ tử áo xanh ngoài ba mươi, phong trần, cưỡi con lừa xám đeo thanh kiếm cổ ghé xin bát nước mưa hay mua hai tờ giấy dó rồi lặng lẽ đi vào mây núi (không cứu làng, không nói tên Dương Quá hay Tương Dương).  
 **Câu hỏi trung tâm:** Người dân dưới chân núi có thể giữ cuộc sống của mình khi những người có võ và người có quyền đều muốn sử dụng con đường, lương thực và lòng trung thành của họ hay không?
 
 ## 13. Nhân vật chính và phụ
 
 - **Thẩm Nguyệt**, 26 tuổi: con gái một nhà làm giấy, góa chồng, biết tính sổ và quản lý hàng hóa. Không biết võ.
 - **Cố Tam**, 35 tuổi: người gánh hàng kiêm thợ sửa mái, có sức khỏe và biết vài miếng đánh lộn. Không phải đệ tử môn phái.
-- **Tĩnh Nghi**, nữ hành cước nhân trẻ tuổi có liên hệ với một nhóm nữ tu/kiếm khách trên núi; thân phận và quan hệ truyền thừa cần giữ ở mức chưa khẳng định nếu niên đại chưa được xác minh. Có võ công căn bản, kinh nghiệm ít.
+- **Từ Hà** *(đổi từ `Tĩnh Nghi` để tránh phạm canon chữ `Tĩnh` đời sau và tránh trùng `Lâm Thanh Nghi` trong `Lục Phái Ký`)*: nữ kiếm khách trẻ tuổi/hành cước nhân cô độc trú trên núi Nga Mi (chưa thuộc phái Nga Mi vì phái chưa thành lập). Có võ công căn bản, kinh nghiệm ít.
 - **Lý trưởng**, người phải cân bằng việc nộp thuế, bảo vệ thôn và giữ quan hệ với các nhóm đi qua.
 - **Chủ quán Đinh**, người buôn bán dưới chân núi, chuyên cho thuê kho và ngựa; thực tế, hay nói đùa cay nghiệt.
 
 ## 14. Đề cương 10 chương
 
 ### Chương 1 – Khói bếp dưới chân núi
-Thẩm Nguyệt phát hiện đường vận chuyển giấy bị đổi tuyến do một nhóm người có võ chiếm lối qua chợ. Dân làng không biết họ thuộc môn phái nào, chỉ biết phải tránh đường. Tĩnh Nghi xuất hiện sau khi bị thương nhẹ và xin trú một đêm. Chương mở bằng sinh hoạt đời thường, không phải cảnh giới thiệu môn phái.
+Thẩm Nguyệt phát hiện đường vận chuyển giấy bị đổi tuyến do một nhóm người có võ chiếm lối qua chợ. Dân làng không biết họ thuộc môn phái nào, chỉ biết phải tránh đường. Từ Hà xuất hiện sau khi bị thương nhẹ và xin trú một đêm. Chương mở bằng sinh hoạt đời thường, không phải cảnh giới thiệu môn phái.
 
 ### Chương 2 – Người mượn đường
-Một đoàn người tự xưng là khách hành hương xin đi qua làng, nhưng mang theo hàng hóa và vũ khí. Lý trưởng muốn thu phí, Cố Tam muốn đuổi họ đi. Thẩm Nguyệt phát hiện họ đã mua chuộc người giữ kho. Tĩnh Nghi nhận ra trong đoàn có người biết võ nhưng không thể khẳng định họ là ai.
+Một đoàn người tự xưng là khách hành hương xin đi qua làng, nhưng mang theo hàng hóa và vũ khí. Lý trưởng muốn thu phí, Cố Tam muốn đuổi họ đi. Thẩm Nguyệt phát hiện họ đã mua chuộc người giữ kho. Từ Hà nhận ra trong đoàn có người biết võ nhưng không thể khẳng định họ là ai.
 
 ### Chương 3 – Mái nhà dột
-Mưa lớn làm hỏng xưởng giấy. Người trong làng phải chọn sửa nhà hay góp công dựng rào bảo vệ đường. Cố Tam và Thẩm Nguyệt cãi nhau về khoản tiền chung. Tĩnh Nghi giúp dân làng nhưng sự hiện diện của cô khiến một nhóm kiếm khách khác chú ý.
+Mưa lớn làm hỏng xưởng giấy. Người trong làng phải chọn sửa nhà hay góp công dựng rào bảo vệ đường. Cố Tam và Thẩm Nguyệt cãi nhau về khoản tiền chung. Từ Hà giúp dân làng nhưng sự hiện diện của cô khiến một nhóm kiếm khách khác chú ý.
 
 ### Chương 4 – Danh môn và người bán củi
 Một nhóm nữ kiếm khách dừng chân, tranh cãi với người trong đoàn khách hành hương. Dân làng bị yêu cầu làm chứng cho một vụ mất kiếm. Thẩm Nguyệt biết một người bán củi đã nhặt được vỏ kiếm nhưng không muốn nói vì sợ bị đánh. Tập thể hiện khoảng cách giữa danh dự của người luyện võ và nỗi sợ của dân thường.
@@ -189,23 +197,23 @@ Một nhóm nữ kiếm khách dừng chân, tranh cãi với người trong đo
 Một vụ trộm lương thực khiến làng đóng cổng. Người chạy nạn bị giữ ngoài cổng vì sợ họ mang bệnh hoặc có gián điệp. Thẩm Nguyệt phản đối, nhưng không thể ép mọi người mở cửa. Một đứa trẻ được đưa vào qua lỗ thoát nước; hành động này tạo ra hậu quả khi nhà của người giúp đỡ bị khám xét.
 
 ### Chương 6 – Kiếm không chém được đói
-Tĩnh Nghi tham gia bảo vệ đoàn xe chở gạo nhưng bị thương khi đối thủ dùng địa hình và số đông. Cô nhận ra võ công không thay thế được lương thực và sự phối hợp. Thẩm Nguyệt buộc phải bán một phần nguyên liệu xưởng để mua gạo, khiến gia đình mất kế sinh nhai.
+Từ Hà tham gia bảo vệ đoàn xe chở gạo nhưng bị thương khi đối thủ dùng địa hình và số đông. Cô nhận ra võ công không thay thế được lương thực và sự phối hợp. Thẩm Nguyệt buộc phải bán một phần nguyên liệu xưởng để mua gạo, khiến gia đình mất kế sinh nhai.
 
 ### Chương 7 – Lời hứa trên bậc đá
-Một người có địa vị trong nhóm kiếm khách hứa sẽ bảo vệ làng nếu dân làng cung cấp tin tức. Lý trưởng đồng ý, Thẩm Nguyệt nghi ngờ. Cố Tam bị bắt làm phu vận chuyển. Tĩnh Nghi không thể chống lệnh người trên mà không khiến dân làng chịu trả thù; cô phải chọn cách âm thầm giúp người.
+Một người có địa vị trong nhóm kiếm khách hứa sẽ bảo vệ làng nếu dân làng cung cấp tin tức. Lý trưởng đồng ý, Thẩm Nguyệt nghi ngờ. Cố Tam bị bắt làm phu vận chuyển. Từ Hà không thể chống lệnh người trên mà không khiến dân làng chịu trả thù; cô phải chọn cách âm thầm giúp người.
 
 ### Chương 8 – Con đường của người chạy nạn
-Tin Lâm An thất thủ năm 1276 đến vùng núi qua thương nhân và người chạy nạn, không phải qua một bản tin chính thức. Chợ đông hơn, giá gạo tăng, người địa phương tranh nhau mua muối. Một đoàn người đi về phía nam xin trú; làng không đủ chỗ cho tất cả. Những tin đồn về triều đình được để ở dạng mâu thuẫn.
+Tin **Lâm An thất thủ (tháng Giêng 1276)** truyền ngược Trường Giang lên tận vùng núi Tứ Xuyên — phải thể hiện **độ trễ hàng tháng trời** qua thương nhân và người chạy nạn, không phải tin nóng rõ ràng. Chợ đông hơn, giá gạo tăng, người địa phương tranh nhau mua muối. Một đoàn người đi về phía nam xin trú; làng không đủ chỗ cho tất cả. Những tin đồn về triều đình được để ở dạng mâu thuẫn.
 
 ### Chương 9 – Trận đánh không có người thắng
-Hai nhóm người có võ tranh chấp tại bến gỗ. Dân làng bị kẹt giữa, kho giấy cháy và Cố Tam bị thương nặng. Tĩnh Nghi can thiệp nhưng không đánh bại đối thủ; cô chỉ tạo cơ hội để người dân đưa trẻ nhỏ và người già thoát đi. Không có cảnh đại hiệp xuất hiện cứu làng.
+Hai nhóm người có võ tranh chấp tại bến gỗ. Dân làng bị kẹt giữa, kho giấy cháy và Cố Tam bị thương nặng. Từ Hà can thiệp nhưng không đánh bại đối thủ; cô chỉ tạo cơ hội để người dân đưa trẻ nhỏ và người già thoát đi. Không có cảnh đại hiệp xuất hiện cứu làng.
 
 ### Chương 10 – Dưới chân núi
-Sau biến cố, một số hộ rời làng, một số ở lại dựng lại xưởng. Tĩnh Nghi rời đi, không xác nhận rõ thân phận môn phái. Thẩm Nguyệt giữ sổ nợ và bắt đầu làm giấy từ nguyên liệu rẻ hơn. Cô không thắng lớn; cô chỉ giữ được một phần cuộc sống. Một tờ giấy mang dấu hiệu hàng hóa sẽ được người bán tin ở tập 09 mua lại.
+Sau biến cố, một số hộ rời làng, một số ở lại dựng lại xưởng. Từ Hà rời đi (có thể lướt qua một khoảnh khắc bóng người áo xanh trên con lừa xám đi vào sương núi mà không xưng danh). Thẩm Nguyệt giữ sổ nợ và bắt đầu làm giấy từ nguyên liệu rẻ hơn. Cô không thắng lớn; cô chỉ giữ được một phần cuộc sống. Một tờ giấy mang dấu hiệu hàng hóa sẽ được người bán tin ở tập 09 mua lại.
 
 ## 15. Kết thúc và kiểm tra
 
-Không khẳng định lịch sử Nga Mi vượt quá điều có thể xác minh. Tên Nga Mi có thể là địa danh và không đồng nghĩa mọi kiếm khách đều thuộc một tổ chức duy nhất. Dân làng có quyền lợi và tiếng nói riêng, không chỉ là phông nền cho tranh đấu giang hồ.
+Khóa chặt canon **1274–1276 phái Nga Mi chưa thành lập**; Nga Mi chỉ là địa danh núi Phật giáo. Không dùng hàng chữ `Tĩnh` đời sau. Dân làng có quyền lợi và tiếng nói riêng, không chỉ là phông nền cho tranh đấu giang hồ.
 
 ---
 
@@ -221,9 +229,12 @@ Không khẳng định lịch sử Nga Mi vượt quá điều có thể xác mi
 
 - **Mạnh Tử Khiêm**, 29 tuổi: người thu thập và bán tin, xuất thân từ nhà buôn nhỏ; không phải gián điệp chuyên nghiệp, không giỏi võ. Có trí nhớ tốt về người và giá cả, nhưng dễ nhầm khi tin nguồn duy nhất.
 - **Hạ Nương**, chủ quán trọ: thực dụng, hiểu khách hơn hiểu tin; giữ sổ nợ cẩn thận.
-- **Lương Tứ**, người đưa thư thuê: có khả năng đi đường, không biết đọc nhiều, thường bị người khác xem thường.
+- **Đinh Tứ** *(đổi từ `Lương Tứ` để tránh lặp họ `Lương` với Quyển 6)*, người đưa thư thuê: có khả năng đi đường, không biết đọc nhiều, thường bị người khác xem thường.
 - **Quan thư lại Từ**, người ghi chép cho chính quyền mới ở một huyện: muốn có tin hữu dụng nhưng sợ bị liên lụy bởi tin sai.
 - **Bạch tiên sinh**, người mua tin giàu có: không phải chủ mưu, chỉ là một khách hàng biết dùng tin để kiếm lợi và bảo vệ gia sản.
+
+## Lưu ý không khí (tránh giọng “đạo đức nghề báo hiện đại”)
+- Thời **1276–1278** là giai đoạn Nam Tống sụp đổ, người Tống cũ trốn xuống phương Nam, kẻ đổi chủ săn danh sách cựu thần lập công. **Mỗi mẩu tin phải có hơi thở sinh tử** (một lưỡi dao trong hẻm tối, bát rượu lạnh nguội, sự im lặng của chủ quán) — tránh để Ch. 10 nghe như bản nội quy báo chí (*“ghi rõ nguồn, mức độ chắc chắn”*); hãy chuyển hóa nó thành thói quen rụt rè, khắc nghiệt và day dứt rất người của Tử Khiêm.
 
 ## 18. Đề cương 10 chương
 
@@ -231,7 +242,7 @@ Không khẳng định lịch sử Nga Mi vượt quá điều có thể xác mi
 Tử Khiêm bán tin về giá muối, tình trạng cầu đường và một đoàn người mới đến cho ba khách hàng khác nhau. Mỗi người trả tiền cho một phần khác nhau. Anh tự cho rằng mình chỉ bán sự thật; Hạ Nương nhắc rằng tin bị cắt khỏi bối cảnh cũng có thể thành lời nói dối.
 
 ### Chương 2 – Người đưa thư không biết chữ
-Lương Tứ mang một bọc thư niêm kín qua quán. Tử Khiêm được thuê xác minh người gửi nhưng phát hiện dấu niêm không khớp. Lương Tứ không biết nội dung, chỉ biết mình đã nhận tiền. Hai người hợp tác vì mỗi người thiếu thứ người kia có.
+Đinh Tứ mang một bọc thư niêm kín qua quán. Tử Khiêm được thuê xác minh người gửi nhưng phát hiện dấu niêm không khớp. Đinh Tứ không biết nội dung, chỉ biết mình đã nhận tiền. Hai người hợp tác vì mỗi người thiếu thứ người kia có.
 
 ### Chương 3 – Ba phiên bản của một trận thua
 Ba khách đưa ba tin trái ngược về chiến sự và sự thay đổi quyền lực. Tử Khiêm bán một bản tổng hợp nhưng ghi rõ mức độ tin cậy. Một người mua bỏ qua cảnh báo và ra quyết định sai, khiến một đoàn hàng mất trắng. Tử Khiêm bắt đầu hiểu rằng ghi chú nhỏ không miễn trách nhiệm.
@@ -240,7 +251,7 @@ Ba khách đưa ba tin trái ngược về chiến sự và sự thay đổi quy
 Bạch tiên sinh trả giá cao để biết danh tính một gia đình đang tìm đường vượt sông. Tử Khiêm nhận tiền nhưng chỉ sau đó mới biết gia đình ấy đang bị truy tìm vì một món nợ chính trị. Anh không biết họ có tội hay không. Hạ Nương khuyên anh đừng nhầm lòng hiếu kỳ với lương tâm.
 
 ### Chương 5 – Một cái tên bị viết sai
-Tử Khiêm phát hiện một tên người trong sổ trạm dịch bị chép sai, khiến hai người khác nhau bị nhập làm một. Anh cố sửa thông tin, nhưng quan thư lại Từ không muốn mở lại hồ sơ. Lương Tứ tìm ra nhân chứng nhưng phải trả giá bằng việc mất tuyến giao thư quen thuộc.
+Tử Khiêm phát hiện một tên người trong sổ trạm dịch bị chép sai, khiến hai người khác nhau bị nhập làm một. Anh cố sửa thông tin, nhưng quan thư lại Từ không muốn mở lại hồ sơ. Đinh Tứ tìm ra nhân chứng nhưng phải trả giá bằng việc mất tuyến giao thư quen thuộc.
 
 ### Chương 6 – Tin giả có người trả tiền
 Một tin đồn về kho lương bị cướp lan ra khiến dân chợ tháo chạy. Tử Khiêm tìm được người khởi đầu tin đồn: một tay buôn muốn ép giá. Nhưng tin đã lan vượt khỏi khả năng kiểm soát. Một người già bị thương trong đám đông; Tử Khiêm phải công khai đính chính và chịu mất khách.
@@ -252,10 +263,10 @@ Hạ Nương bị đòi một khoản nợ cũ do người chồng quá cố đ�
 Một người từng bị Tử Khiêm đưa tin sai tìm đến. Người đó mất nhà và phải đi làm thuê. Tử Khiêm muốn bồi thường nhưng không đủ tiền. Anh nhận ra sự thật không thể chỉ được đo bằng độ chính xác của câu chữ; thời điểm và hậu quả cũng quan trọng.
 
 ### Chương 9 – Đường thư bị cắt
-Một tuyến đường bị kiểm soát bởi nhóm lính địa phương, thư từ và hàng hóa bị giữ lại. Tử Khiêm cùng Lương Tứ đi đường vòng, mang theo một bọc thư không biết nội dung. Họ bị cướp; Lương Tứ bị thương. Tử Khiêm phải chọn cứu người hay giữ bọc thư, cuối cùng bỏ thư để đưa bạn đi chữa trị.
+Một tuyến đường bị kiểm soát bởi nhóm lính địa phương, thư từ và hàng hóa bị giữ lại. Tử Khiêm cùng Đinh Tứ đi đường vòng, mang theo một bọc thư không biết nội dung. Họ bị cướp; Đinh Tứ bị thương. Tử Khiêm phải chọn cứu người hay giữ bọc thư, cuối cùng bỏ thư để đưa bạn đi chữa trị.
 
 ### Chương 10 – Người bán tin nghỉ một ngày
-Tử Khiêm quay lại quán trọ, trả một phần tiền cho người từng chịu thiệt vì tin sai. Anh không bỏ nghề nhưng đặt quy tắc mới: ghi rõ nguồn, mức độ chắc chắn và thời điểm; từ chối bán danh tính người yếu thế khi không có lý do chính đáng. Anh nhận ra quy tắc không bảo đảm mình vô tội. Một món đồ cũ từ tuyến đường dưới chân Nga Mi đến tay anh, dẫn sang tập 10.
+Tử Khiêm quay lại quán trọ, trả một phần tiền cho người từng chịu thiệt vì tin sai. Anh không bỏ nghề nhưng tự đặt ra giới hạn cay đắng bằng chính vết sẹo trên lương tâm: từ nay không bán tên người yếu thế đang chạy nạn, không nhận tiền từ kẻ hỏi đường truy sát — dù biết mình cũng không bao giờ rửa sạch hoàn toàn. Một món đồ cũ từ tuyến đường dưới chân Nga Mi đến tay anh, dẫn sang tập 10.
 
 ## 19. Kết thúc và kiểm tra
 
@@ -303,13 +314,13 @@ Chủ hiệu Lưu giữ lại số than đã giao và đòi Thiết Sinh trả t
 Một người mua sưu tầm đề nghị trả giá cao nếu Thiết Sinh xác nhận thanh kiếm thuộc về một nhân vật nổi tiếng. Ông từ chối vì không biết. Hàn Cửu nổi giận, rút kiếm đe dọa; thanh kiếm gãy thêm ở chuôi. Thiết Sinh bị thương ở tay khi ngăn lưỡi kiếm rơi xuống. Không có trận đấu võ; chỉ có hậu quả của cơn giận và vật liệu đã mục.
 
 ### Chương 8 – Nhai Sơn ở cuối lời kể
-Tin thất bại cuối cùng của Nam Tống tại Nhai Sơn đến thị trấn. Tin tức không làm mọi người đồng loạt đổi thái độ; có người thở dài, có người tiếp tục mặc cả giá than, có người lặng lẽ rời đi. Hàn Cửu quyết định thôi tìm cách chứng minh thanh kiếm thuộc về ai. Thiết Sinh đề nghị dùng phần thép còn tốt để làm lưỡi dao nông cụ.
+Tin thất bại cuối cùng của Nam Tống tại **Nhai Sơn (19/3/1279)** đến thị trấn. Tin tức không làm mọi người đồng loạt đổi thái độ; có người thở dài, có người tiếp tục mặc cả giá than — **chỉ có một ông lão khách qua đường lặng lẽ úp ngược chén rượu xuống đất bùn rồi trả tiền bước đi** *(một nét bút ít chữ đau thấu xương kiểu Kim Dung)*. Hàn Cửu quyết định thôi tìm cách chứng minh thanh kiếm thuộc về ai. Thiết Sinh đề nghị dùng phần thép còn tốt để làm lưỡi dao nông cụ.
 
 ### Chương 9 – Lưỡi cày
-Tiểu Đào tự tay rèn một lưỡi cày dưới sự hướng dẫn của cha. Hàn Cửu giúp kéo bễ và kể lại sự thật ít đẹp đẽ hơn về lần rút lui. Thanh kiếm được tháo rời; phần kim loại tốt được tái sử dụng, phần còn lại bán làm sắt vụn. Không ai biết chủ cũ thực sự là ai.
+Tiểu Đào tự tay rèn một lưỡi cày dưới sự hướng dẫn của cha. **Chính Hàn Cửu tự tay cầm búa nện nhát đầu tiên đập vỡ huyền thoại giả của mình** thay vì chỉ kéo bễ thụ động, rồi kể lại sự thật ít đẹp đẽ hơn về lần rút lui. Thanh kiếm được tháo rời; phần kim loại tốt được tái sử dụng, phần còn lại bán làm sắt vụn. Không ai biết chủ cũ thực sự là ai.
 
 ### Chương 10 – Tàn kiếm
-Thiết Sinh giao lưỡi cày cho một gia đình nông dân và nhận tiền công vừa đủ mua than. Tiểu Đào quyết định ở lại học nghề. Mạnh Tử Khiêm ghé qua, hỏi về thanh kiếm; Thiết Sinh chỉ nói nó đã thành một món nông cụ. Tập kết bằng tiếng bễ lò và công việc ngày mai, không bằng một huyền thoại được giải mã.
+Thiết Sinh giao lưỡi cày cho một gia đình nông dân và nhận tiền công vừa đủ mua than. Tiểu Đào quyết định ở lại học nghề. Mạnh Tử Khiêm ghé qua, hỏi về thanh kiếm; Thiết Sinh chỉ nói nó đã thành một món nông cụ. Tập kết bằng tiếng bễ lò và công việc ngày mai, không bằng một huyền thoại được giải mã. *(Đánh giá biên tập: đây là cái kết giàu dư vị nhất của cả Thiên I–II.)*
 
 ## 23. Kết thúc Thiên II
 

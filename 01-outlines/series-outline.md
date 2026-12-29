@@ -5,22 +5,22 @@ Mỗi quyển là một câu chuyện độc lập khoảng 10 chương, xoay qu
 ## Thiên I — Phong khởi
 Thời Thần Điêu/Nam Tống; các câu chuyện ở vùng chân núi, thị trấn, đường vận lương và những nơi chịu ảnh hưởng của các môn phái lớn.
 
-1. **Kẻ Trộm Dưới Chân Chung Nam** — Lục Tiểu Lục, tên trộm vặt chỉ muốn kiếm đủ tiền mở quán ăn, vô tình giữ vật chứng về tiền cứu tế bị biển thủ.
-2. **Tiêu Sư Vô Danh** — một tiêu sư hạng thấp phải chọn giữa món tiền công và sinh mạng người được áp tiêu.
-3. **Một Đao Giữ Thành** — người lính già không nổi danh giữ một cửa thành trong biến động.
-4. **Bà Chủ Quán Trọ** — góa phụ điều hành quán trọ, biết quá nhiều bí mật của khách qua đường.
-5. **Kẻ Bị Trục Xuất** — đệ tử bị đuổi khỏi môn phái tìm cách sống ngoài danh phận cũ.
+1. **Kẻ Trộm Dưới Chân Chung Nam** — Lục Tiểu Lục, tên trộm vặt chỉ muốn kiếm đủ tiền mở quán ăn, vô tình giữ vật chứng về tiền cứu tế bị biển thủ. *(Đã hoàn tất 10/10 chương)*
+2. **Tiêu Sư Vô Danh** — một tiêu sư hạng thấp phải chọn giữa giữ chuyến tiêu theo quy củ hay cứu một con người mang ân oán địa phương bị truy bắt.
+3. **Một Đao Giữ Thành** — người lính già không nổi danh giữ cửa tây một huyện thành trong một đêm biến động giữa dân chạy loạn và giặc cướp trà trộn.
+4. **Bà Chủ Quán Trọ** — góa phụ sắc sảo điều hành quán trọ bến đò, đối diện những vị khách mang dao và những lời khai không thật trong một đêm mưa.
+5. **Kẻ Bị Trục Xuất** — đệ tử ngoại môn có lỗi thật bị đuổi khỏi sư môn, học cách nhận đúng phần trách nhiệm của mình và sống ngoài danh phận cũ.
 
 Đề cương phát triển chi tiết năm quyển: `01-outlines/thien-i-volume-01-05-outline.md`. Ngoại truyện Giang Nam thất quái: `01-outlines/thien-i-seven-freaks-prequels-outline.md`. Ngoại truyện có thể được đặt xen theo thứ tự đọc; thời gian câu chuyện vẫn phải tuân thủ mốc riêng ghi trong tài liệu.
 
 ## Thiên II — Quần hùng
 Cuối Nam Tống và thời chuyển giao sang Nguyên; quyền lực thay đổi, những người bình thường chịu hậu quả.
 
-6. **Lang Trung Giang Hồ** — thầy thuốc lưu động bị cuốn vào ân oán của hai nhà.
-7. **Cái Bang Tam Đại Đệ Tử** — ba đệ tử cấp thấp tranh nhau một chỗ đứng và một bữa cơm.
-8. **Nga Mi Sơn Hạ** — người dân dưới chân núi bị kéo vào tranh chấp giữa khách giang hồ.
-9. **Kẻ Bán Tin** — người đưa tin không biết võ bán cùng một bí mật cho nhiều phe.
-10. **Tàn Kiếm** — thợ sửa binh khí nhận ra thanh kiếm gãy có liên quan đến một vụ án cũ.
+6. **Lang Trung Giang Hồ** — thầy thuốc lưu động bị cuốn vào ân oán, món nợ và những người làm thuê bị kẹt giữa hai nhà. *(Đã viết chương 1–4)*
+7. **Cái Bang Tam Đại Đệ Tử** — Phùng Tiểu Thất, đệ tử cấp thấp thuộc lớp ba túi (`三袋`) hoặc đời thứ ba (đã khóa rõ Hán tự trong đề cương chi tiết), giành giữ bát cháo và lương tri giữa bến sông loạn lạc trước ngày Tương Dương thất thủ (1273).
+8. **Nga Mi Sơn Hạ** — dân làm giấy dưới chân núi Nga Mi (thời **phái Nga Mi chưa thành lập**, 1274–1276) bị kẹt giữa các nhóm võ nhân tranh đường và tin Lâm An thất thủ.
+9. **Kẻ Bán Tin** — người bán tin cắt xén thông tin theo từng khách hàng trong thời Nam Tống suy tàn (1276–1278), dần hiểu giá của một mẩu tin giữa loạn lạc.
+10. **Tàn Kiếm** — người thợ rèn từ chối xác nhận lai lịch huyền thoại của một thanh kiếm gãy vô danh sau Nhai Sơn (1279), cuối cùng rèn phần thép tốt thành lưỡi cày.
 
 ## Thiên III — Thiên hạ biến
 Cuối Nguyên/đầu Minh, trong không gian lịch sử dẫn tới thời Ỷ Thiên; không thay đổi các mốc cốt lõi của nguyên tác.

@@ -1,9 +1,9 @@
 # Thiên I — Phong Khởi
 ## Đề cương phát triển chi tiết Quyển 1–5
 
-> **Trạng thái:** Đã qua duyệt biên tập ở cấp đề cương. Quyển 1 là tác phẩm đã hoàn tất; Quyển 2–5 là kế hoạch sáng tác được duyệt, chưa phải sự kiện canon cho đến khi được viết thành bản thảo.
+> **Trạng thái:** Đã qua duyệt biên tập ở cấp đề cương (**bản rà soát canon & phá nhịp lặp** từ commit `e93b163`). Quyển 1 là tác phẩm đã hoàn tất (**giữ nguyên văn**); Quyển 2–5 là kế hoạch sáng tác đã tinh chỉnh để bước vào viết bản thảo, chưa phải sự kiện canon cho đến khi có bản thảo đã commit.
 >
-> **Phạm vi:** Thiên I gồm năm quyển chính. Không tự động mở rộng sang Thiên II, III hoặc IV. Các ngoại truyện Giang Nam thất quái được lập thành tài liệu riêng và có thể đặt xen trong Thiên I theo thứ tự đọc, không theo niên đại.
+> **Phạm vi:** Thiên I gồm năm quyển chính. Không tự động mở rộng sang Thiên II, III hoặc IV. Các ngoại truyện Giang Nam thất quái nằm ở tài liệu riêng (`01-outlines/thien-i-seven-freaks-prequels-outline.md`) theo chuẩn **Tam Liên Bản**.
 
 ## 1. Định hướng toàn Thiên
 
@@ -71,22 +71,27 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 
 ## Nhân vật
 - **Tạ Bình:** tiêu sư cấp thấp, thực tế, không phải anh hùng bẩm sinh.
-- **Lâm Tố:** người phụ nữ mang theo sổ sách của một hiệu thuốc; biết một phần sự thật nhưng không phải nhân chứng toàn tri.
-- **Đỗ Quảng:** chủ tiêu cục, coi trọng uy tín và khả năng sống còn của cơ nghiệp.
-- **Lão Phúc:** phu xe già, hiểu đường và người địa phương, không giỏi võ.
-- **Tôn Kính:** người đứng ra thuê chuyến tiêu; lời khai và mục đích thay đổi tùy tình thế.
+- **Lâm Tố:** người phụ nữ mang theo **một tín vật cũ và tờ khế ước cầm cố gốc** (thay cho *cuốn sổ sách* để tránh lặp ngay sau Quyển 1); biết một phần sự thật nhưng không phải nhân chứng toàn tri.
+- **Đỗ Quảng:** chủ tiêu cục, coi trọng uy tín và miếng cơm của hàng chục phu tiêu *(lưu ý: không liên hệ với Đỗ gia ở Quyển 6)*.
+- **Lão Căn** *(đổi từ `Lão Phúc` để tránh trùng với `Lương Đại Phúc` / `Đỗ Phúc` ở Quyển 6)*: phu xe già, hiểu đường núi, luật giang hồ và món nợ ân oán với bọn cướp rừng cũ.
+- **Tôn Thành** *(đổi từ `Tôn Kính` để tránh trùng với đệ tử Không Động trong `Lục Phái Ký`)*: người đứng ra thuê chuyến tiêu; lời khai và mục đích thay đổi tùy tình thế.
+
+## Nâng cấp khí vị võ hiệp (tránh lặp Quyển 1)
+- **Đậm chất nghề tiêu cục:** Đưa vào quy củ *“hô tiêu”* qua hẻm núi, lá cờ tiêu rách gió, lệ *“chào cờ qua trạm”*, và món nợ cũ giữa Lão Căn với toán lục lâm chắn đường.
+- **Đỡ lạnh lùng hóa Đỗ Quảng:** Ở Ch. 7–8, cho Đỗ Quảng một khoảnh khắc *đau thật, nuốt nghẹn* trước khi buộc phải ra lệnh bỏ người giữ hàng — ông không phải chủ nợ vô tâm mà là kẻ bị miếng cơm đè nặng.
+- **Giảm motip “sổ sách + thiếu chứng cứ”:** Tín vật/khế ước của Lâm Tố chỉ là mồi lửa; **trọng tâm cảm xúc nằm ở lựa chọn giữa quy củ tiêu cục và một sinh mạng đang đi cạnh xe**.
 
 ## Đề cương 10 chương
-1. **Chuyến tiêu cuối tháng** — Tạ Bình nhận chuyến hàng cuối tháng, tiền công không cao nhưng đủ trả món nợ cũ. Đỗ Quảng dặn chỉ bảo vệ hàng, không xen chuyện riêng.
+1. **Chuyến tiêu cuối tháng** — Tạ Bình nhận chuyến hàng cuối tháng, tiền công không cao nhưng đủ trả món nợ cũ. Đỗ Quảng dặn chỉ bảo vệ hàng, đọc kỹ khẩu hiệu hô tiêu, không xen chuyện riêng.
 2. **Người khách không có hành lý** — Lâm Tố xuất hiện như người đi nhờ đoàn, không mang hành lý tương xứng với quãng đường. Tạ Bình nhận ra giấy tờ của nàng có điểm không khớp nhưng không hỏi sâu.
-3. **Đường núi có người chờ** — Đoàn gặp một nhóm người chặn đường, miệng nói tìm kẻ trộm hàng. Tạ Bình nhận ra họ không thực sự quan tâm đến kiện hàng.
-4. **Một cái giá khác** — Tôn Kính đề nghị trả thêm tiền nếu đoàn giao Lâm Tố lại. Tạ Bình từ chối ngay trước mặt mọi người nhưng trong lòng vẫn tính khoản tiền bị mất.
-5. **Đêm ở trạm dịch** — Lâm Tố hé lộ sổ sách hiệu thuốc có thể khiến một số người mất lợi ích. Nàng không nói hết; Tạ Bình cũng không chắc nên tin đến đâu.
-6. **Người được áp tiêu** — Một cuộc truy đuổi khiến đoàn phải tách khỏi đường chính. Lão Phúc bị thương nhẹ; Tạ Bình hiểu người khách mới là mục tiêu, còn hàng chỉ là cái cớ.
-7. **Bỏ một người, giữ một xe** — Đỗ Quảng truyền lệnh ưu tiên bảo toàn xe hàng. Tạ Bình đứng trước lựa chọn giữa mệnh lệnh và việc để Lâm Tố rơi vào tay nhóm truy đuổi.
-8. **Tiêu cục không nhận trách nhiệm** — Tạ Bình phá đội hình để đưa Lâm Tố thoát. Đoàn hàng bị mất một phần; Đỗ Quảng tuyên bố hành động ấy không thuộc trách nhiệm của tiêu cục.
-9. **Đường về không có cờ tiêu** — Tạ Bình và Lâm Tố trở về bằng đường vòng. Một phần sổ sách được giao đúng người, nhưng không đủ để lập tức xử lý kẻ có tội.
-10. **Tiêu Sư Vô Danh** — Tạ Bình nhận hậu quả: tiền công bị giữ, danh tiếng bị tổn hại, không ai dựng bia ghi công. Anh không hối hận vì đã không bỏ mặc người được áp tiêu.
+3. **Đường núi có người chờ** — Đoàn gặp một nhóm người chặn đường, miệng nói tìm kẻ trộm hàng. Lão Căn dùng luật đường tiêu thăm dò nhưng Tạ Bình nhận ra họ không thực sự quan tâm đến kiện hàng.
+4. **Một cái giá khác** — Tôn Thành đề nghị trả thêm tiền nếu đoàn giao Lâm Tố lại. Tạ Bình từ chối ngay trước mặt mọi người nhưng trong lòng vẫn tính khoản tiền bị mất.
+5. **Đêm ở trạm dịch** — Lâm Tố hé lộ lý do bị truy bắt liên quan món tín vật và món nợ ân oán địa phương. Nàng không nói hết; Tạ Bình cũng không chắc nên tin đến đâu.
+6. **Người được áp tiêu** — Một cuộc truy đuổi trong mưa khiến đoàn phải tách khỏi đường chính. Lão Căn bị thương nhẹ; Tạ Bình hiểu người khách mới là mục tiêu, còn hàng chỉ là cái cớ.
+7. **Bỏ một người, giữ một xe** — Đỗ Quảng truyền lệnh ưu tiên bảo toàn xe hàng, mặt tái xám khi cắt đứt lời thề giữ người. Tạ Bình đứng trước lựa chọn giữa mệnh lệnh và việc để Lâm Tố rơi vào tay nhóm truy đuổi.
+8. **Tiêu cục không nhận trách nhiệm** — Tạ Bình phá đội hình, kéo lá cờ tiêu nhỏ xuống để đưa Lâm Tố thoát bằng đường hẻm. Đoàn hàng bị mất một phần; Đỗ Quảng tuyên bố hành động ấy không thuộc trách nhiệm của tiêu cục.
+9. **Đường về không có cờ tiêu** — Tạ Bình và Lâm Tố trở về bằng đường vòng giữa gió núi. Tín vật được trao tận tay người cần nhận, nhưng món ân oán không thể giải quyết sạch sẽ ngay lập tức.
+10. **Tiêu Sư Vô Danh** — Tạ Bình nhận hậu quả: tiền công bị giữ, chỗ đứng trong tiêu cục mất sạch, không ai dựng bia ghi công. Trước lúc rời cửa, Lão Căn lặng lẽ dúi vào tay anh gói bánh khô còn nóng.
 
 ## Nhịp phát triển nhân vật
 - Đầu truyện, Tạ Bình tin rằng làm đúng quy củ là đủ để giữ mình sạch sẽ.
@@ -126,8 +131,8 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 6. **Đêm có tiếng khóc** — Tiếng kêu ngoài thành làm lính trẻ dao động. Hàn Đức kể lại một lần mở cổng sai lệnh trong quá khứ và cái giá phải trả.
 7. **Kẻ cầm đao bên ngoài** — Một nhóm cướp lợi dụng đám đông, ép người tị nạn làm bình phong. Hàn Đức nhận ra phải ngăn nhóm cướp mà không biến dân chạy loạn thành mục tiêu.
 8. **Một cửa, hai phía** — Mã Tứ bất tuân lệnh, suýt khiến cổng bị phá. Hàn Đức phải chọn cứu người lính trẻ hay giữ chốt.
-9. **Đêm giữ cửa** — Hàn Đức bố trí người, dùng địa hình và vật dụng quanh cổng để cầm cự. Anh bị thương, nhưng cửa không bị chiếm; một số người bên ngoài vẫn không qua được.
-10. **Sau tiếng trống** — Tình hình lắng xuống khi lực lượng cứu viện hoặc lệnh mới đến, không phải nhờ Hàn Đức đánh bại quân địch. Anh sống nhưng mất khả năng tiếp tục nhiệm vụ; người trong thành nhớ cửa được giữ, người ngoài thành nhớ những người không được mở cửa.
+9. **Đêm giữ cửa** — Hàn Đức bố trí người, dùng địa hình và vật dụng quanh cổng để cầm cự. Đỉnh cao võ hiệp bi tráng: bằng **một nhát đao cũ định mệnh**, lão lính già chém gãy binh khí/đánh gục tên đầu sỏ nhóm cướp trà trộn, đổi lại bằng thương tật vĩnh viễn ở vai và cánh tay; cửa không bị chiếm, dù một số người bên ngoài vẫn không qua được.
+10. **Sau tiếng trống** — Tình hình lắng xuống khi lực lượng cứu viện hoặc lệnh mới đến lúc tảng sáng, không phải nhờ Hàn Đức đánh bại một đạo quân. Anh sống nhưng mất khả năng tiếp tục nhiệm vụ; người trong thành nhớ cửa được giữ, người ngoài thành nhớ những người không được mở cửa — một dư chấn sâu và lạnh hơn cả chiến thắng.
 
 ## Nhịp phát triển nhân vật
 - Hàn Đức không tìm lại tuổi trẻ hay khát vọng lập công; anh chỉ muốn làm xong ca trực.
@@ -138,7 +143,8 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 - Không mô tả trận đánh quy mô lớn hoặc để Hàn Đức quyết định kết quả chiến tranh.
 - Huyện thành và biến cố phải là sự kiện địa phương, không làm lệch lịch sử Nam Tống.
 - Hàn Đức không thể một mình giữ cửa trước một đạo quân; chiến thắng chỉ là cầm cự trước một nhóm cướp và hỗn loạn trong thời gian hữu hạn.
-- Cần khóa bối cảnh chiến sự, địa danh hư cấu và thời lượng vây ép trước khi viết.
+- Cần khóa bối cảnh chiến sự (gợi ý: một đợt quấy phá hậu phương thời **Khai Khánh 1259** hoặc biến động biên huyện hư cấu tách hẳn khỏi chiến dịch Tương Dương 1273), địa danh hư cấu và thời lượng vây ép trước khi viết.
+- **Đánh giá biên tập:** Đây là quyển có sức nặng kịch tính tốt nhất Thiên I — nên ưu tiên triển khai sớm nếu viết song song cùng Thiên II.
 
 ---
 
@@ -151,11 +157,14 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 - **Kết cục:** Tố Nương không giao khách cho nhóm võ nhân chỉ vì họ có vẻ mạnh, nhưng cũng không giúp người ấy trốn khỏi trách nhiệm. Nàng tiếp tục mở quán.
 
 ## Nhân vật
-- **Vương Tố Nương:** bà chủ quán, cứng cỏi, thực tế; không có năng lực võ học bí mật.
-- **A Mãn:** người làm công trẻ, nhanh nhẹn nhưng dễ sợ hãi.
+- **Vương Tố Nương:** bà chủ quán, cứng cỏi, sắc sảo, có duyên ngầm đanh đá kiểu chủ điếm giang hồ *(tránh viết trầm buồn thụ động như nhân viên sổ sách)*; không có năng lực võ học bí mật.
+- **A Mãn:** người làm công trẻ, nhanh nhẹn nhưng dễ sợ hãi *(khóa giữ tên ở Quyển 4; Quyển 7 đổi sang `Tiểu Hạt`)*.
 - **Lục lão bản:** chủ bến đò, biết chuyện người qua lại và lợi ích vận chuyển.
 - **Khách áo xám:** người bị thương, đổi tên và lời khai tùy người hỏi.
 - **Mạnh đại nương:** người buôn hàng khô, khách quen, có khả năng phân biệt tin thật giả trong giới buôn bán.
+
+## Nâng cấp không khí
+- Đẩy mạnh **căng thẳng ngầm dưới bàn rượu kiểu khách điếm võ hiệp** (giọt máu thấm trần gỗ, tiếng đặt đũa, mùi thuốc mê pha nhạt, những câu nói mát đầy ẩn ý giữa ba nhóm khách) để Quyển 4 mang nhịp hồi hộp khép kín khác hẳn Quyển 2–3.
 
 ## Đề cương 10 chương
 1. **Quán trọ bên bến đò** — Giới thiệu nhịp sống của quán: khách trả tiền, người làm công, hàng hóa, nước nóng và những món nợ nhỏ.
@@ -192,10 +201,10 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 
 ## Nhân vật
 - **Từ Mặc:** đệ tử bị trục xuất, có lỗi thật, không phải người bị vu oan hoàn toàn.
-- **Lương sư phụ:** người từng dạy Từ Mặc, muốn giữ kỷ cương nhưng cũng ngại làm lộ sai phạm của môn phái.
-- **Đỗ Thành:** đệ tử được trọng vọng, có quan hệ tốt với trưởng môn; biết tận dụng danh phận.
+- **Trình sư phụ** *(đổi từ `Lương sư phụ` để tránh lặp họ `Lương` với Quyển 6–9)*: người từng dạy Từ Mặc, muốn giữ kỷ cương nhưng cũng ngại làm lộ sai phạm của môn phái.
+- **Chu Thành** *(đổi từ `Đỗ Thành` để tránh nhầm với `Đỗ Quảng` Q2 và `Đỗ gia` Q6)*: đệ tử được trọng vọng, có quan hệ tốt với trưởng môn; biết tận dụng danh phận.
 - **A Thất:** người làm ở xưởng mộc dưới núi, cho Từ Mặc chỗ làm nhưng không dễ tin người.
-- **Trưởng môn Tạ:** người đứng đầu môn phái nhỏ, ưu tiên sự tồn tại của môn phái.
+- **Trưởng môn Tạ:** người đứng đầu môn phái nhỏ hư cấu *(cần đặt tên môn phái mang phong vị sông núi trước khi viết)*, ưu tiên sự tồn tại của môn phái.
 
 ## Đề cương 10 chương
 1. **Người bị đuổi khỏi núi** — Từ Mặc bị tuyên bố trục xuất, chỉ được mang theo quần áo và ít tiền. Anh không cãi vì biết mình thực sự đã lấy thuốc.
@@ -203,11 +212,11 @@ Lục sống sót, nhận ba lượng bạc thưởng, từ chối làm người
 3. **Người không còn sư huynh** — Một người quen cũ gặp anh nhưng giả vờ không nhận ra. Từ Mặc hiểu sự trục xuất đã xóa cả quan hệ lẫn chỗ đứng.
 4. **Một việc làm thuê** — A Thất nhận Từ Mặc vào xưởng mộc. Anh dùng kỹ năng sửa chữa và ghi chép để kiếm tiền, không dùng võ công gây ấn tượng.
 5. **Thuốc trong túi áo** — Một chi tiết về số thuốc bị lấy được hé lộ: Từ Mặc đã bán một phần, phần còn lại dùng cứu một đứa trẻ. Việc cứu người không xóa được hành vi lấy cắp.
-6. **Người cũ tìm đến** — Lương sư phụ hoặc một người trong môn phái tìm Từ Mặc, muốn anh im lặng về chuyện Đỗ Thành. Từ Mặc biết nói ra sẽ mất cơ hội trở về.
+6. **Người cũ tìm đến** — Trình sư phụ hoặc một người trong môn phái tìm Từ Mặc, muốn anh im lặng về chuyện Chu Thành. Từ Mặc biết nói ra sẽ mất cơ hội trở về.
 7. **Trở lại chân núi** — Từ Mặc trở về đối chất, không phải để xin nhập môn mà để làm rõ phần trách nhiệm của mình và người khác.
-8. **Một trận đánh không đáng đánh** — Đỗ Thành khiêu khích, muốn biến chuyện thành xung đột võ lực. Từ Mặc không thắng trận; anh từ chối đánh để khỏi bị kéo vào một tội danh khác.
-9. **Lời khai của người bị đuổi** — Từ Mặc nói đúng phần mình biết, thừa nhận phần mình làm và không bịa thêm để trả thù. Môn phái xử lý nội bộ có giới hạn, không công khai toàn bộ sự thật.
-10. **Đường không có sư môn** — Từ Mặc trở lại xưởng mộc, nhận việc sửa chữa hoặc trông hàng. Anh không được phục hồi danh phận nhưng có thể tự nuôi sống mình.
+8. **Ba chiêu trả nghĩa** *(nâng cấp cảm xúc võ hiệp)* — Chu Thành khiêu khích, muốn biến chuyện thành xung đột võ lực để dìm Từ Mặc lần nữa. Từ Mặc không phản đòn để tranh danh phận, nhưng **đứng thẳng chịu trọn ba chiêu môn quy của Chu Thành** để trả dứt công ơn dạy dỗ của Trình sư phụ. Không thắng trận, không đột phá bí kíp — nhưng khiến cả sân núi lặng ngắt vì khí phách.
+9. **Lời khai của người bị đuổi** — Từ Mặc lau máu mép, nói đúng phần mình biết, thừa nhận phần mình làm và không bịa thêm để trả thù. Môn phái xử lý nội bộ có giới hạn, không công khai toàn bộ sự thật.
+10. **Đường không có sư môn** — Từ Mặc trở lại xưởng mộc, nhận việc sửa chữa hoặc trông hàng. Anh không được phục hồi danh phận nhưng có thể tự nuôi sống mình và ngẩng đầu đi qua phố.
 
 ## Nhịp phát triển nhân vật
 - Từ Mặc không đi từ oan khuất đến minh oan hoàn toàn; anh đi từ xấu hổ và tự biện hộ đến khả năng nhận đúng phần lỗi của mình.
