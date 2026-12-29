@@ -20,13 +20,13 @@ Lục Tri Hành lập tức ngồi xổm xuống nhặt một mẩu sắt đen l
 
 Trọng lượng mẩu sắt ấy **nặng gấp gần hai lần** sắt rèn thông thường, mặt ngoài lạnh buốt và tuy nằm dưới nền đất ẩm ướt hàng trăm năm vẫn **không hề bám lấy một hạt gỉ vàng đỏ nào**. Màu xám đen đục mịn ấy giống hệt đến từng chi tiết với vết mẻ sâu trên sống thanh **Đồ Long Đao** ở Sơn Đông và mặt cắt gãy của hai mảnh **Ỷ Thiên Kiếm** trên đỉnh Kim Đỉnh!
 
-"Huyền Thiết!" Lục Tri Hành thì thầm, giọng run nhẹ. "Đây là sắt thiên thạch giàu niken tự nhiên... loại sắt hiếm mà cả trăm năm mới có một khối rơi xuống trần gian!"
+"Huyền Thiết!" Lục Tri Hành thì thầm, giọng run nhẹ. "Đây là sắt thiên thạch pha sẵn thứ quặng trắng dẻo tự nhiên... loại sắt hiếm mà cả trăm năm mới có một khối rơi xuống trần gian!"
 
 Bỗng nhiên, linh cảm chấn động từng lóe lên ngoài hàng hiên sương núi Nga Mi lại dội về dữ dội trong tâm trí chàng.
 
 Lục Tri Hành chậm rãi ngẩng đầu lên, ánh mắt không rời khỏi **chiếc búa hắc thiết nặng ba mươi cân** quấn vải bố thô rách đang đặt yên trên vai trái A Thiết.
 
-Suốt gần hai năm trời đồng hành qua sáu tỉnh Trung Nguyên — từ đêm mưa tầm tã chân núi Hoa Sơn, băng giá âm hai mươi độ ở Trường Bạch, gió cát sa mạc Gia Dụ Quan đến muối mặn bến Tuyền Châu — chiếc búa thợ rèn thô kệch kia hứng chịu biết bao va đập dữ dội, thậm chí chặn đứng mảnh gang nóng rực của khẩu tử mẫu pháo, vậy mà **chưa từng mẻ một góc, chưa từng hoen một vết gỉ nào!**
+Suốt gần hai năm trời đồng hành qua tám tỉnh và vùng biên ải — từ đêm mưa tầm tã chân núi Hoa Sơn, băng giá âm hai mươi độ ở Trường Bạch, gió cát sa mạc Gia Dụ Quan đến muối mặn bến Tuyền Châu — chiếc búa thợ rèn thô kệch kia hứng chịu biết bao va đập dữ dội, thậm chí chặn đứng mảnh gang nóng rực của khẩu tử mẫu pháo, vậy mà **chưa từng mẻ một góc, chưa từng hoen một vết gỉ nào!**
 
 "A Thiết," Lục Tri Hành đặt tay nhẹ lên cánh tay gã bạn, ra hiệu bảo y đặt chiếc búa xuống phiến đá bằng phẳng giữa cửa hang.
 
@@ -54,7 +54,7 @@ Lục Tri Hành sững sờ nhìn xuống khối sắt thô kệch trên phiến
 
 Người đời tranh nhau kiếm báu khắp thiên hạ, đổ biết bao máu tươi vì hai chữ *chí tôn*, chẳng ai ngờ khối sắt quý giá và thuần khiết nhất lại nằm yên trên vai một gã thợ rèn câm điếc suốt hai mươi tám năm trời!
 
-A Thiết thấy đôi mắt đỏ hoe của Lục Tri Hành bèn khẽ nghiêng đầu, ánh mắt trong sáng đầy thắc mắc. Chàng vội vàng gạt nước mắt, nhặt một mẩu than trắng từ đống lửa rồi chậm rãi vẽ lại trên phiến đá phẳng ba hình vẽ đơn giản: hình thanh **Đồ Long Đao**, hình hai mảnh gãy **Ỷ Thiên Kiếm**, và hình **chiếc búa có dấu triện Tương Dương** — nối cả ba bằng một đường gạch dẫn thẳng về hai chữ **Huyền Thiết** và chữ **Tương Dương**!
+A Thiết thấy đôi mắt đỏ hoe của Lục Tri Hành bèn khẽ nghiêng đầu, ánh mắt trong sáng đầy thắc mắc. Chàng vội vàng gạt nước mắt, nhặt một mẩu đá phấn trắng bên khe suối rồi chậm rãi vẽ lại trên phiến đá đen phẳng ba hình vẽ đơn giản: hình thanh **Đồ Long Đao**, hình hai mảnh gãy **Ỷ Thiên Kiếm**, và hình **chiếc búa có dấu triện Tương Dương** — nối cả ba bằng một đường gạch dẫn thẳng về hai chữ **Huyền Thiết** và chữ **Tương Dương**!
 
 Gã thợ rèn câm điếc cúi sát xuống phiến đá đọc từng nét vẽ giản dị dưới ánh lửa.
 
@@ -64,7 +64,7 @@ Bờ vai rộng vững chãi của gã thợ rèn bỗng khẽ run lên một nh
 
 Y lặng lẽ nhìn đôi bàn tay lao động thô ráp của mình rồi ngẩng lên nhìn Lục Tri Hành, không hề có vẻ kiêu ngạo hay tham vọng tranh bá giang hồ nào. Y chỉ cúi xuống nắm chặt lấy cán gỗ chiếc búa **Huyền Thiết**, từ từ đứng thẳng dậy như một ngọn tháp sắt đen hiên ngang giữa thung lũng đá.
 
-Nhặt mẩu than trên tay bạn, A Thiết viết xuống nền đá phẳng ba chữ lớn, nét chữ vẫn nguệch ngoạc nhưng ấn sâu đến mức gãy cả đầu than:
+Nhặt mẩu than nguội trên phiến đá, A Thiết viết xuống nền đá xám ba chữ lớn, nét chữ vẫn nguệch ngoạc nhưng ấn sâu đến mức gãy cả đầu than:
 
 *"Đi tới lò."*
 
