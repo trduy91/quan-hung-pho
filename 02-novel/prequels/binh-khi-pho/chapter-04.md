@@ -40,7 +40,7 @@ Lát sau, bà Lâm thở dài thật khẽ, quay vào trong nhà lục dưới �
 
 Gần như cùng một lúc, ông Tạ bên kia khe cũng lặng lẽ bước vào nhà lá thông, một hồi lâu mới khệ nệ ôm ra một chiếc hộp gỗ trầm thứ hai tương tự, đặt xuống tảng đá cạnh chân mình. Ông không nhìn sang bờ Tây, chỉ cộc lốc nói:
 
-"Muốn xem thì xem phía này trước. Cẩn thận kẻo rỉ sét dính vào tay."
+"Muốn xem thì xem phía này trước. Cẩn thận kẻo gỉ sét dính vào tay."
 
 Lục Tri Hành bước nhẹ qua mấy hòn đá cuội nhô lên giữa lòng suối để sang bờ Đông trước. Khi ông lão Tạ gạt chiếc móc đồng cũ kỹ mở nắp hộp, bên trong lộ ra một thanh trường kiếm mảnh mai nằm yên trên lớp lụa xám đã ải mục. Chuôi kiếm bằng gỗ mun tối màu, không khảm ngọc hay vàng, tỏa ra vẻ thanh nhã trầm mặc khác hẳn những thanh đao chiến trận nặng nề.
 
@@ -58,7 +58,7 @@ Sự im lặng đặc quánh bỗng bao trùm cả thung lũng nhỏ. Chỉ còn
 
 Bà Lâm lặng lẽ lần tay sờ dọc mũi kiếm tù nhẵn trong chiếc hộp trước mặt, khóe mắt đục mờ bỗng ứa ra hai giọt nước mắt nóng hổi.
 
-"Vậy... mà năm mươi năm trước," giọng bà nghẹn đắng, "khi con bé đầu lòng của chúng tôi sốt cao giữa mùa đông tuyết đổ... tôi mở hộp thấy lưỡi kiếm bên kia trống không, chiếc vỏ hộp lại sứt mất một góc. Tôi cứ nghĩ... ông ấy chán cảnh núi rừng nghèo khổ, đã lén mang thanh kiếm định đi bán lấy bạc cho quan quân nên mới giận dữ chặt đứt cầu tre..."
+"Vậy... mà năm mươi năm trước," giọng bà nghẹn đắng, "khi con bé đầu lòng của chúng tôi sốt cao giữa mùa đông tuyết đổ... tôi mở hộp thấy chỗ đặt thanh kiếm bên kia trống không, chiếc vỏ hộp lại sứt mất một góc. Tôi cứ nghĩ... ông ấy chán cảnh núi rừng nghèo khổ, đã lén mang thanh kiếm định đi bán lấy bạc cho quan quân nên mới giận dữ chặt đứt cầu tre..."
 
 Bên kia bờ Đông, thân người ông lão Tạ run lên bần bật. Chiếc gậy gỗ tuột khỏi tay ông rơi xuống bãi cỏ ướt.
 
@@ -68,7 +68,7 @@ Nước mắt lăn dài trên hai khuôn mặt già nua hằn sâu nếp nhăn n
 
 Hóa ra thứ giết chết một mối tình suốt nửa thế kỷ chẳng phải lưỡi thép sắc hay thuốc độc hoa tình, mà chỉ là hai trái tim cố chấp không chịu mở lời.
 
-Không đợi ai nhờ vả, **A Thiết** lặng lẽ quay người bước về bìa rừng thông sát vách núi. Gã thợ rèn câm điếc vung chiếc búa hắc thiết nặng ba mươi cân, chặt gọn một khúc thân cây thông khô đã đổ mục từ mùa bão trước rồi kéo ra mép suối, đặt ngang qua đúng hai mố cầu tre cũ. Y loay hoay lấy đá chèn thật chắc hai đầu gỗ, thử dậm mạnh chân hai lần thấy vững vàng mới đứng lùi sang bên, đưa tay trái chỉ khẽ sang bờ bên kia.
+Không đợi ai nhờ vả, **A Thiết** lặng lẽ quay người bước về bìa rừng thông sát vách núi. Gã thợ rèn câm điếc vung chiếc búa hắc thiết nặng ba mươi cân, đẵn gọn một thân cây thông khô chắc chắn bị gió bão quật ngã rồi kéo ra mép suối, đặt ngang qua đúng hai mố cầu tre cũ. Y loay hoay lấy đá chèn thật chắc hai đầu gỗ, thử dậm mạnh chân hai lần thấy vững vàng mới đứng lùi sang bên, đưa tay trái chỉ khẽ sang bờ bên kia.
 
 Ông lão Tạ nhìn khúc cầu gỗ thông thô ráp mới bắc, hít sâu một hơi, rồi từng bước tập tễnh nhưng kiên quyết đi qua dòng suối nhỏ lần đầu tiên sau năm mươi năm.
 
