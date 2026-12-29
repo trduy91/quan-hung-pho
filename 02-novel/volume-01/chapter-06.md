@@ -402,7 +402,7 @@ Trần đại nương được sắp một chỗ nằm ở gian trong. Bà khôn
 
 Hắn gật đầu.
 
-Khi ra khỏi nhà, trời đã tối sâu. Tiếng chuông trên núi không còn vang rõ, chỉ còn một tiếng ngân xa như tiếng kim loại chạm vào đá. Lục Tiểu Lục đứng dưới mái hiên, sờ túi vải trong ngực. Thư và danh sách vẫn còn. Mẩu giấy vẫn còn. Bản sổ cái vẫn mất.
+Khi ra khỏi nhà, trời đã tối sâu. Ở đầu ngõ có người bán nước vẫn chưa dọn hàng. Lục Tiểu Lục mua một bát nước, uống cạn rồi trả một đồng. Tiền trong túi áo chỉ còn hai đồng. Tiếng chuông trên núi không còn vang rõ, chỉ còn một tiếng ngân xa như tiếng kim loại chạm vào đá. Hắn đứng dưới mái hiên, sờ túi vải trong ngực. Thư và danh sách vẫn còn. Mẩu giấy vẫn còn. Bản sổ cái vẫn mất.
 
 Hắn từng nghĩ trong túi có thể là bí kíp võ công, hoặc một thứ gì đó khiến người ta thành cao thủ. Hóa ra chỉ là sổ sách, tên người, những con số và lời tố cáo. Không có chiêu thức nào giúp hắn đánh bại Triệu Thanh. Không có nội công nào khiến hắn chạy nhanh hơn Hứa Bất Nhị.
 
