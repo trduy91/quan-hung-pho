@@ -4,7 +4,7 @@
 - Đề cương: 01-outlines/binh-khi-pho-outline.md
 - Bản thảo: 02-novel/prequels/binh-khi-pho/
 - Quy mô đề cương: 12 chương.
-- Trạng thái hiện tại: **5 chương hoàn thành, 0 bản thảo / 12 chương**.
+- Trạng thái hiện tại: **9 chương hoàn thành, 0 bản thảo / 12 chương**.
 
 ## Phạm vi độc lập
 
@@ -52,6 +52,33 @@ Tuyến truyện độc lập hoàn toàn với *Quần Hùng Phổ* và các tu
 - **Alim (thương nhân Tây Vực):** Cảm kích việc cứu chú tiểu đồng, tiết lộ quân **Thu Binh Ty** và thống lĩnh đang tập trung ngoài ải **Gia Dụ Quan (Cam Túc)** để lùng tìm **Thánh Hỏa Lệnh** (bạch kim pha sắt đen thiên thạch khắc chữ Ba Tư cổ).
 - **Vô Tự Phổ (dòng 5):** *"Mùa hè năm Khang Hy thứ năm mươi mốt, cảng Tuyền Châu. Lưỡi kiếm Kim Xà đã mài mòn mất một phần ba sau ba đời oán thù, nay chìm xuống đáy biển Đông. Thuyền có thể vượt ngàn dặm sóng gió, duy chỉ có lòng hận thù nếu giữ lại trên boong thì sớm muộn cũng nhấn chìm chính mình. Lục Tri Hành ghi."*
 
+### Từ `chapter-06.md` (Mùa thu tháng 9 năm Khang Hy thứ 51 – 1712, ngoài ải Gia Dụ Quan, Cam Túc)
+- **Farhad (>60t):** Lão thương buôn Ba Tư (cháu nhánh đường bộ của Alim) giữ nửa mảnh **Thánh Hỏa Lệnh** (bạch kim pha sắt thiên thạch khắc chữ Ba Tư cổ). Khi bão cát đen **Hắc Phong** ập tới, lão ném mảnh lệnh vào lò lửa đất; kim loại không chảy, sau đó bị vùi dưới tro gạch và cát đỏ khi mái quán sập.
+- **Mã Trường An (tái xuất):** Dẫn quân vây quán nghỉ ngoài ải Gia Dụ Quan, điều khiển khẩu tử mẫu pháo nhỏ bắn mò xuyên màn cát.
+- **Nạp Lan Kiệt (40t) — ĐỐI THOẠI TRỰC DIỆN LẦN ĐẦU:** Xác nhận đã đọc bản tấu niêm phong **Chân Vũ Kiếm** ở Võ Đang; tranh luận thẳng thắn lý tưởng *"nung chảy đao kiếm thành đại bác để giữ trật tự trăm năm"* trước khi ra lệnh khai hỏa tử mẫu pháo.
+- **Thương tích mới của A Thiết:** Chặn chùm mảnh gang tử mẫu pháo cứu Lục Tri Hành và Farhad; bị **hai mảnh gang vụn cắm vào bên sườn phải và gần bả vai phải**, mất nhiều máu.
+- **Vô Tự Phổ (dòng 6):** *"Mùa thu năm Khang Hy thứ năm mươi mốt, ngoài ải Gia Dụ Quan. Bão cát có thể vùi lấp cả tòa thành gạch, tiếng pháo có thể làm điếc tai người sống. Mảnh Thánh Hỏa Lệnh vùi lại dưới tro lửa cát đỏ, không chảy trước lò than cũng chẳng khuất phục trước Nạp Lan Kiệt. Nhưng bàn tay A Thiết đặt lên vai ta đêm ấy còn nặng và vững hơn cả khối sắt thiên thạch. Lục Tri Hành ghi."*
+
+### Từ `chapter-07.md` (Mùa đông tháng Chạp năm Khang Hy thứ 51 – 1712, chân núi Trường Bạch, Quan Ngoại)
+- **Tình trạng A Thiết:** Sốt cao mê sảng do nhiễm lạnh; được **Hồ Tĩnh Sơn** dùng dao hơ lửa gắp **mảnh gang hình tam giác** ra khỏi vết thương sườn phải và đắp bột nhân sâm rừng. Sau bảy ngày hạ sốt, cuối chương vết thương khép miệng thành sẹo dài, có thể vác lại búa hắc thiết (viết chữ than *"Đi thôi"*).
+- **Hồ Tĩnh Sơn (>50t) & Tiểu Hổ (~15t):** Hậu nhân họ Hồ sống ẩn dật ngoài vùng cấm Liễu Điều Biên bằng nghề săn thú, hái sâm. Sau khi nghe Lục Tri Hành phân tích vết hàn cũ trên sống đao, ông quyết định buông bỏ ý niệm quyết tử, cất kín **Lãnh Nguyệt Bảo Đao** lại lên xà nhà gỗ thông.
+- **Lãnh Nguyệt Bảo Đao:** Thép gấp tôi lạnh trong tuyết tan và dầu hạt cải tỏa ánh xanh nhạt; cách chuôi bốn thốn có **mối hàn sửa cũ đầy hối hận** của cha Hồ Tĩnh Sơn.
+- **Manh mối mới:** Lái buôn sâm Liêu Đông báo tin **Nạp Lan Kiệt** kéo ba trăm tay súng Hỏa Khí Doanh vây bắt **Đồ Long Đao** tại **Sơn Đông**.
+- **Vô Tự Phổ (dòng 7):** *"Mùa đông năm Khang Hy thứ năm mươi mốt, chân núi Trường Bạch. Thanh Lãnh Nguyệt Bảo Đao lặng lẽ nằm lại trên xà gỗ nhà người thợ săn. Đao sắc mấy cũng không chẻ nổi cái lạnh của lòng người khi cứ mang mãi di sản báo thù; còn mạng người sống giữa gió tuyết mới là thứ quý nhất. Lục Tri Hành ghi."*
+
+### Từ `chapter-08.md` (Mùa xuân tháng 3 năm Khang Hy thứ 52 – 1713, phủ thành Sơn Đông)
+- **Đặng Chấn Hải (>60t) & sáu tráng sĩ hộ đao — ĐÃ TỬ TRẬN:** Bất chấp lời cảnh báo của Lục Tri Hành, họ giữ **Đồ Long Đao** trong miếu Thành Hoàng cũ ngoài thành Sơn Đông. Toàn bộ bị tiêu diệt bởi đội hình **ba hàng điểu thương bắn luân phiên**, lưới sắt xích và hai khẩu pháo đồng ngắn (do **Mã Trường An** chỉ huy).
+- **A Thiết:** Vung búa hắc thiết quét bay lưới sắt cứu Lục Tri Hành; vết sẹo cũ sườn phải căng đau rỉ máu nhẹ.
+- **Kết cục Đồ Long Đao (giai đoạn 1):** **Nạp Lan Kiệt** đích thân nhặt thanh đại đao thép đen (nặng 40–50 cân, chi chít vết mẻ), trói ba vòng xích sắt đặt lên xe tù bọc sắt chở về **xưởng đúc trung tâm Thu Binh Ty**. Lục Tri Hành kịp nhìn thấy **hạt thép đen mịn bất thường không gỉ** bên trong vết mẻ sâu gần sống đao.
+- **Nạp Lan Kiệt:** Nhận ra Lục Tri Hành sau bức tường đổ nhưng cho phép rút lui để giữ lời nhắc cay đắng về ảo tưởng *"hiệu lệnh thiên hạ"*.
+- **Vô Tự Phổ (dòng 8):** *"Mùa xuân năm Khang Hy thứ năm mươi hai, miếu hoang ngoài thành Sơn Đông. Ba hàng điểu thương bắn luân phiên dập tắt bốn trăm năm hào quang của Đồ Long Đao trong chưa đầy một khắc. Người đời từng bảo ai nắm Đồ Long thì hiệu lệnh thiên hạ; hôm nay kẻ nắm được nó lại chính là kẻ quyết tâm nung chảy nó thành nòng pháo. Lục Tri Hành ghi."*
+
+### Từ `chapter-09.md` (Cuối xuân tháng 4 năm Khang Hy thứ 52 – 1713, đỉnh Kim Đỉnh, núi Nga Mi)
+- **Tĩnh Hằng sư thái (>75t) & Huệ Minh (~20t):** Ni sư trụ trì đỉnh Kim Đỉnh, mở chiếc hộp gỗ trầm đóng bụi trên án kinh cho Lục Tri Hành xem sự thật về **Ỷ Thiên Kiếm**.
+- **Ỷ Thiên Kiếm:** Không còn nguyên vẹn — chỉ còn **hai mảnh thép gãy sẫm màu** từ biến cố cuối thời Nguyên gần 400 năm trước; vẫn nằm yên trong kinh viện Nga Mi.
+- **Phát hiện luyện kim then chốt:** Mặt cắt gãy của hai mảnh Ỷ Thiên **hoàn toàn không gỉ sét**, cấu trúc hạt kim loại mịn giống hệt vết mẻ trên **Đồ Long Đao**; bên trong mảnh chuôi có ba ký tự triện cổ **"Tương Dương..."** cùng ký hiệu thanh kiếm cắm xuống đá. Lục Tri Hành nghe truyền miệng về thung lũng đá **Kiếm Trủng** và bừng lên linh cảm chấn động khi nhìn thấy chiếc **búa hắc thiết không gỉ** trên vai A Thiết.
+- **Vô Tự Phổ (dòng 9):** *"Cuối xuân năm Khang Hy thứ năm mươi hai, đỉnh Kim Đỉnh núi Nga Mi. Trong hộp gỗ trầm chỉ còn hai mảnh Ỷ Thiên gãy lặng lẽ phủ bụi suốt bốn trăm năm. Chẳng có thanh kiếm nào toàn vẹn vĩnh viễn; khi ảo tưởng về thần binh chống đại bác sụp đổ, ta mới thấy một mối liên hệ đồng nguyên ẩn dưới mặt cắt gãy dẫn thẳng về Kiếm Trủng. Lục Tri Hành ghi."*
+
 ## Nhật ký theo chương
 
 | Chương | Nhân vật / sự kiện | Thời gian, địa điểm | Hệ quả continuity |
@@ -61,3 +88,7 @@ Tuyến truyện độc lập hoàn toàn với *Quần Hùng Phổ* và các tu
 | chapter-03.md | Lục Tri Hành, A Thiết, Thanh Hư, Minh Viễn, Chu Bỉnh Nghĩa | Đầu xuân tháng 2/1712, Tử Tiêu Cung – Võ Đang | Chân Vũ Kiếm được niêm phong giữ nguyên tại điện thờ không đổ máu; nhận manh mối Tuyệt Tình Cốc; Vô Tự Phổ ghi dòng thứ 3 |
 | chapter-04.md | Lục Tri Hành, A Thiết, bà Lâm, ông Tạ | Cuối xuân tháng 4/1712, Tuyệt Tình Cốc | Hóa giải hiểu lầm 50 năm; chôn chung Quân Tử & Thục Nữ Kiếm; nhận manh mối Kim Xà Kiếm ở Tuyền Châu; Vô Tự Phổ ghi dòng thứ 4 |
 | chapter-05.md | Lục Tri Hành, A Thiết, Hứa Thanh Phong, Trịnh Hạc, Alim, mật thám Thu Binh Ty | Mùa hè tháng 6/1712, Tuyền Châu | Kim Xà Kiếm chìm xuống biển Đông; nhận tin Thu Binh Ty lùng Thánh Hỏa Lệnh ở Gia Dụ Quan; Vô Tự Phổ ghi dòng thứ 5 |
+| chapter-06.md | Lục Tri Hành, A Thiết, Farhad, Nạp Lan Kiệt, Mã Trường An | Mùa thu tháng 9/1712, Gia Dụ Quan | Đối thoại trực diện với Nạp Lan Kiệt; Thánh Hỏa Lệnh vùi trong tro cát; A Thiết trọng thương sườn phải; chạy lên Đông Bắc |
+| chapter-07.md | Lục Tri Hành, A Thiết, Hồ Tĩnh Sơn, Tiểu Hổ | Mùa đông tháng Chạp 1712, Trường Bạch | Gắp mảnh gang khỏi sườn phải A Thiết; Lãnh Nguyệt Bảo Đao an toàn trên xà gỗ; nhận tin Đồ Long Đao ở Sơn Đông; Vô Tự Phổ ghi dòng thứ 7 |
+| chapter-08.md | Lục Tri Hành, A Thiết, Đặng Chấn Hải, Nạp Lan Kiệt, Mã Trường An | Mùa xuân tháng 3/1713, Sơn Đông | Đồ Long Đao bị Thu Binh Ty đoạt đưa về lò luyện; Đặng Chấn Hải và 6 tráng sĩ tử trận; Vô Tự Phổ ghi dòng thứ 8; hướng lên Nga Mi |
+| chapter-09.md | Lục Tri Hành, A Thiết, Tĩnh Hằng sư thái, Huệ Minh | Cuối xuân tháng 4/1713, đỉnh Kim Đỉnh – Nga Mi | Xác nhận Ỷ Thiên chỉ còn hai mảnh gãy đồng nguyên với Đồ Long Đao; có dấu triện Tương Dương dẫn về Kiếm Trủng; Vô Tự Phổ ghi dòng thứ 9 |
