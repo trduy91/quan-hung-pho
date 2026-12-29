@@ -6,8 +6,8 @@
 - Tên tệp chương: chapter-01.md đến chapter-12.md.
 - Continuity: 03-continuity/prequels/binh-khi-pho-continuity.md.
 - Unresolved: 03-continuity/prequels/binh-khi-pho-unresolved.md.
-- Tiến độ hiện tại: **1 chương hoàn thành, 0 bản thảo / 12 chương**.
-- Chương đã hoàn thành: `chapter-01.md` (5.757 tiếng).
+- Tiến độ hiện tại: **3 chương hoàn thành, 0 bản thảo / 12 chương**.
+- Chương đã hoàn thành: `chapter-01.md` (5.757 tiếng), `chapter-02.md` (3.184 tiếng), `chapter-03.md` (3.105 tiếng).
 
 **Nguyên tắc độc lập tuyệt đối:** Ngoại truyện *Kim Dung: Binh Khí Phổ* (năm Khang Hy thứ 50 – 1711) không giao cắt nhân vật (OC) hay sự kiện với *Quần Hùng Phổ* và các tuyển tập ngoại truyện khác. Chỉ đồng bộ cấu trúc thư mục và quy cách lưu trữ Markdown.
 
