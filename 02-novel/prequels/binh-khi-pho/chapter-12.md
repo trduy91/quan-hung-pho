@@ -66,15 +66,15 @@ Trong tiếng sóng biển vỗ đều đều, hình ảnh **A Thiết** lại h
 
 Khóe mắt chàng ướt nhẹ, nhưng trên môi chàng lúc này lại thoáng nở một nụ cười thanh thản và ấm áp.
 
-Chàng nhấc cây bút lông chấm đầy mực đen, dùng ba ngón tay vững vàng của bàn tay phải viết nắn nót những dòng chữ cuối cùng khép lại hành trình ba năm của **Binh Khí Phổ** — trang cuối cùng không hề nhắc tên bất kỳ thanh tuyệt thế thần binh nào:
+Chàng nhấc cây bút lông chấm đầy mực đen, dùng ba ngón tay vững vàng của bàn tay phải viết nắn nót những dòng chữ cuối cùng khép lại hành trình gần ba năm của **Binh Khí Phổ** — trang cuối cùng không hề nhắc tên bất kỳ thanh tuyệt thế thần binh nào:
 
-*Mùa xuân năm Khang Hy thứ năm mươi ba, bờ biển Đông Hải. Tròn ba năm kể từ đêm mưa thu dưới chân núi Hoa Sơn, mọi đao kiếm lừng lẫy một thời đều đã tan biến hoặc lặng lẽ ngủ yên dưới đất cát. Trang cuối cùng này chẳng ghi tên thần binh nào cả — chỉ xin ghi lại tên một người thợ rèn câm điếc hậu duệ thành Tương Dương: **A Thiết**.*
+*Mùa xuân năm Khang Hy thứ năm mươi ba, bờ biển Đông Hải. Gần ba năm kể từ đêm mưa thu dưới chân núi Hoa Sơn, mọi đao kiếm lừng lẫy một thời đều đã tan biến hoặc lặng lẽ ngủ yên dưới đất cát. Trang cuối cùng này chẳng ghi tên thần binh nào cả — chỉ xin ghi lại tên một người thợ rèn câm điếc hậu duệ thành Tương Dương: **A Thiết**.*
 
 *Thảo mộc trúc thạch đều là binh khí. Đao kiếm rồi sẽ mục, súng pháo rồi sẽ câm. Chỉ có Tâm Hiệp giữa người với người, mới là lưỡi kiếm chẳng bao giờ cùn.*
 
 *Lục Tri Hành tuyệt bút.*
 
-Đợi cho nét mực cuối cùng khô hẳn dưới ánh nắng ấm mùa xuân, chàng cẩn thận gập quyển **Vô Tự Phổ** lại, bọc gọn trong tấm vải dầu mới tinh rồi đặt ngay ngắn trên tảng đá khô sát lối đi xuống xóm chài — nơi một ngày kia biết đâu sẽ có một kẻ hậu thế đọc được và giữ gìn lại câu chuyện về những con người bình dị giữa buổi giao thời bi tráng.
+Đợi cho nét mực cuối cùng khô hẳn dưới ánh nắng ấm mùa xuân, chàng cẩn thận gập quyển **Vô Tự Phổ** lại, bọc gọn trong tấm vải dầu mới tinh rồi đặt ngay ngắn trên tảng đá khô sát lối đi xuống xóm chài — nơi một ngày kia biết đâu sẽ có người đời sau đọc được và giữ gìn lại câu chuyện về những con người bình dị giữa buổi giao thời bi tráng.
 
 Khẽ phủi bụi cát trên gấu áo vải chàm cũ kỹ, Lục Tri Hành thong dong đứng dậy, quay lưng rời khỏi gốc thông già, lặng lẽ bước về phía ánh bình minh rực rỡ đang trải dài trên mặt biển Đông Hải mênh mông.
 
