@@ -10,6 +10,8 @@ Mỗi tuyển tập có một cặp tệp continuity/unresolved độc lập. Kh
 
 **Tổng quy mô đề cương: 53 chương.** Namespace được lập trước; không mặc định rằng đã có chương bản thảo hoàn thành.
 
+**Khóa văn bản riêng:** `that-quai-tien-truyen` sử dụng duy nhất Tam Liên Bản (三联版, ấn hành 05/1994, ISBN 9787108006714) của *Anh Hùng Xạ Điêu*. Quy tắc chi tiết nằm trong đề cương và README của tuyển tập; không áp dụng mặc định cho hai tuyển tập còn lại.
+
 ## Quy tắc ghi continuity
 1. Ghi sự kiện đã xảy ra trong chương bản thảo đã commit; không sao chép diễn biến dự kiến từ outline thành canon bản thảo.
 2. Ghi rõ chương nguồn (chapter-YY.md) cho mỗi sự kiện quan trọng.

@@ -1,12 +1,15 @@
 # Thất Quái Tiền Truyện — Bảy Con Đường Giang Hồ
 ## Đề cương ngoại truyện Giang Nam thất quái *(bản rà soát & chau chuốt)*
 
-> **Trạng thái:** Đã qua rà soát canon Kim Dung và nâng cấp cấu trúc nhân vật. Chưa phải canon bản thảo.
+> **Trạng thái:** Đã khóa chuẩn văn bản và nguyên tắc continuity; đề cương chưa phải canon bản thảo.
 >
-> **Khóa ấn bản (bắt buộc trước khi viết):** Cần thống nhất **một ấn bản duy nhất** của *Anh Hùng Xạ Điêu* làm chuẩn cho toàn bộ dự án (khuyến nghị **Tam Liên Bản / Bản Tu Đính** — nơi giữ nguyên tuyến Kha Trấn Ác bị Mai Siêu Phong đánh mù khi vây đánh Hắc Phong Song Sát cùng huynh trưởng Kha Tịch Tà, sắc nét và giàu bi kịch hơn Tân Tu Bản).
+> **Ấn bản chuẩn duy nhất — KHÓA:** *Anh Hùng Xạ Điêu*, **Tam Liên Bản (三联版)**, thuộc bộ *Kim Dung Tác phẩm tập* do **生活·读书·新知三联书店** xuất bản; mốc nhận diện ấn bản: lần xuất bản tháng 5/1994, ISBN **9787108006714**. Các lần tái bản được dùng khi xác nhận đúng văn bản Tam Liên 1994, không phải bản Tân Tu.
 >
-> **Vị trí thời gian & đọc:** Đây là **Biệt tập Tiền Truyện** diễn ra **trước *Anh Hùng Xạ Điêu* khoảng 40–50 năm so với thời *Thần Điêu* (Thiên I)**. Không nên đánh số hay trộn lẫn niên đại như thể xảy ra song song với Quyển 1–5; nếu in/xếp đọc xen vào Thiên I, bắt buộc gắn nhãn *“Hồi ức Giang Nam — Trước biến cố Chung Nam gần nửa thế kỷ”*.
-
+> **Quy tắc văn bản:** Toàn bộ dữ kiện canon, quan hệ, niên đại, lời kể và đối chiếu nhân vật của tuyển tập này phải căn cứ Tam Liên Bản. **Không trộn** bản liên tái bản/đăng báo, bản Tân Tu (新修版), bản dịch, phim truyền hình/điện ảnh hoặc diễn giải thứ cấp để lấp chỗ trống. Khi Tam Liên Bản không nói rõ một chi tiết, giữ nguyên trạng thái chưa xác định; không tự suy diễn thành sự thật.
+>
+> **Phạm vi khóa:** Quy tắc ấn bản này áp dụng riêng cho *Thất Quái Tiền Truyện* và mọi continuity/unresolved của tuyển tập; không tự động thay đổi chuẩn văn bản của các Thiên hoặc tuyển tập khác.
+>
+> **Vị trí thời gian & đọc:** Đây là **Biệt tập Tiền Truyện** diễn ra trước thời điểm *Anh Hùng Xạ Điêu*. Mọi mốc cụ thể phải được suy ra từ Tam Liên Bản; không dùng một con số khoảng cách 40–50 năm như dữ kiện tuyệt đối nếu văn bản không xác lập. Không nên đánh số hay trộn lẫn niên đại như thể xảy ra song song với Quyển 1–5; nếu in/xếp đọc xen vào Thiên I, bắt buộc gắn nhãn *“Hồi ức Giang Nam — Tiền truyện Giang Nam Thất Quái”*.
 ## 1. Định hướng chung
 
 - **Tên tuyển tập:** Thất Quái Tiền Truyện — Bảy Con Đường Giang Hồ.
@@ -25,7 +28,7 @@
 **Trục chủ đề:** Mất mát, bất lực và sự hình thành mối thù xương máu.
 
 - **Khóa canon quan hệ:** **Kha Tịch Tà** (*Phi Thiên Thần Long*) là **huynh trưởng (anh ruột)** của Kha Trấn Ác, không phải em. Hai anh em cùng hành hiệp thuở đầu.
-- **Khóa canon biến cố:** Cả hai đụng độ **Hắc Phong Song Sát** (*Đồng Thi* Trần Huyền Phong và *Thiết Thi* Mai Siêu Phong). Giữ đúng chênh lệch võ công tuyệt đối: hai anh em thua thảm, **Kha Tịch Tà tử nạn**, **Kha Trấn Ác bị đánh mù hai mắt** (theo Tam Liên Bản: bị Mai Siêu Phong đánh mù; nếu dự án chọn Tân Tu Bản phải điều chỉnh lại đúng bản văn). Chú ý: **độc lăng** là ám khí Kha Trấn Ác về sau dùng để trả đũa Mai Siêu Phong ở đại mạc — chưa cần tung ra như tuyệt chiêu vô địch tại đây, chỉ nên gieo hạt giống tinh thần báo thù.
+- **Khóa canon biến cố:** Theo Tam Liên Bản, hai anh em đụng độ **Hắc Phong Song Sát** (*Đồng Thi* Trần Huyền Phong và *Thiết Thi* Mai Siêu Phong) khi chúng đang luyện tà công và sát hại người vô tội. Giữ đúng chênh lệch võ công tuyệt đối: hai anh em thua thảm, **Kha Tịch Tà tử nạn**, **Kha Trấn Ác sống sót nhưng bị mù hai mắt**. Văn bản Tam Liên Bản quy nguyên nhân vào tay vợ chồng Hắc Phong Song Sát, không đủ căn cứ để chỉ định riêng Mai Siêu Phong là người trực tiếp đánh mù; bản thảo không được tự chọn một thủ phạm cụ thể. Chú ý: **độc lăng** là ám khí Kha Trấn Ác về sau dùng để trả đũa Mai Siêu Phong ở đại mạc — chưa cần tung ra như tuyệt chiêu vô địch tại đây, chỉ nên gieo hạt giống tinh thần báo thù.
 - **Chương 1 — Người anh đi trước:** Dựng đời thường hai anh em: Kha Tịch Tà trầm ổn bao bọc, Kha Trấn Ác bồng bột háo thắng, luôn cho rằng mình chẳng kém cạnh ai. Một chuyến đi truy tìm tin tức/việc nhỏ làm lộ sự kiêu hãnh và chỗ dựa vô thức vào đại ca. Kết chương gieo bóng dáng đáng sợ của Hắc Phong Song Sát qua dấu vết sọ người hoặc lời đồn *Cửu Âm Bạch Cốt Trảo*.
 - **Chương 2 — Đôi mắt không còn thấy:** Trận đụng độ tuyệt vọng. Không kéo dài thành màn giao đấu ngang cơ — sức mạnh chênh lệch đến lạnh người. Kha Tịch Tà ngã xuống, Kha Trấn Ác chìm vào bóng tối vĩnh viễn. Kết thúc bằng *cái nghe, cái ngửi, cái chạm* đầu tiên của một người vừa mất ánh sáng và lời thề báo thù lạnh lẽo. Không kéo sang cuộc gặp Khưu Xử Cơ.
 
@@ -107,8 +110,8 @@
 
 ## 4. Checklist canon bắt buộc trước khi viết
 
-- [ ] **Chốt ấn bản *Anh Hùng Xạ Điêu*:** Tam Liên Bản (mặc định khuyến nghị) hay Tân Tu Bản — đặc biệt cho nguyên nhân mất mắt của Kha Trấn Ác.
-- [ ] Kiểm tra đúng thứ bậc tuổi tác, ngoại hiệu chữ Hán và binh khí của cả bảy người (**Kha Tịch Tà là anh ruột Kha Trấn Ác**).
+- [x] **Ấn bản chuẩn duy nhất:** Tam Liên Bản (三联版), mốc xuất bản 05/1994, ISBN 9787108006714. Không dùng Tân Tu Bản hoặc dị bản khác để sửa/ghép canon.
+- [ ] Đối chiếu thứ bậc tuổi tác, ngoại hiệu chữ Hán và binh khí của cả bảy người trực tiếp trên Tam Liên Bản (**Kha Tịch Tà là anh ruột Kha Trấn Ác**); không dùng nguồn thứ cấp làm chứng cứ thay thế.
 - [ ] Giữ sắc thái *“Quái”* (khuyết điểm tính cách + nghĩa khí) cho từng nhân vật, không biến họ thành người tốt hoàn hảo.
 - [ ] Không truyện nào kể lại hoặc thay đổi cuộc gặp Khưu Xử Cơ tại Gia Hưng.
 - [ ] Không gom bảy người cùng xuất hiện chỉ để tạo cảm giác nhóm đã thành hình.
