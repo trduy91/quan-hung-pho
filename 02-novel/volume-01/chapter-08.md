@@ -174,7 +174,7 @@ Hứa Bất Nhị đứng cách đó hơn mười bước. Bên cạnh hắn là
 
 “Người già nào?”
 
-“Trần đại nương. Bà ấy bảo ngươi đừng đốt lò, phải không?”
+“Ngươi vừa từ nhà họ Từ đến đây. Bà già ấy hẳn đã dặn ngươi cẩn thận.”
 
 Lục Tiểu Lục lạnh sống lưng. Hứa Bất Nhị đã biết hắn đến nhà họ Từ. Có thể người đàn bà mở cửa đã bị theo dõi, cũng có thể hắn đã cho người canh ngõ từ trước.
 
@@ -232,13 +232,13 @@ Hắn không chạy theo lối trống. Hắn chui qua cửa khoang nung đã s�
 
 Gã xăm cá chép đuổi sát. Hắn không cần chạy nhanh hơn Lục Tiểu Lục; chỉ cần chặn được lối ra. Hứa Bất Nhị không chạy, chỉ đi vòng về phía rặng cây. Người thấp đậm tách sang hướng khác.
 
-Lục Tiểu Lục biết mình bị dồn. Hắn nhìn thấy bên cạnh lò có một đống rơm khô và mấy cành cây người ta bỏ lại. Cạnh đó là một chiếc đèn dầu cũ, có lẽ thợ gác lò từng dùng. Đèn đã cạn dầu, nhưng trong cái bát nhỏ vẫn còn một ít cặn đen và bấc cháy dở.
+Lục Tiểu Lục biết mình bị dồn. Hắn nhìn thấy bên cạnh lò có một đống rơm khô và mấy cành cây người ta bỏ lại. Gần đó có một hố tro nông, chắc là chỗ người nhặt gạch từng nhóm lửa sưởi. Lớp tro trên mặt đã nguội, nhưng khi hắn gạt xuống, một đốm than nhỏ vẫn còn âm ỉ bên dưới.
 
 Hắn nhớ lời Trần đại nương: lửa không phân biệt ai là kẻ xấu.
 
-Hắn không định đốt lò. Hắn chỉ cần khói.
+Hắn không định đốt lò. Hắn chỉ cần một làn khói đủ làm người ta chớp mắt.
 
-Hắn kéo một bó rơm nhỏ vào miệng khoang nung, không chất vào đống lớn. Hắn dùng mảnh vải vụn châm từ đốm than còn sót trong chiếc bát đèn, thổi nhẹ cho bấc bén lửa. Lửa nhỏ liếm qua rơm, khói lập tức bốc lên. Hắn không đổ thêm rơm, chỉ dùng một thanh gỗ đẩy bó rơm vào sâu hơn để khói tràn ra cửa hẹp.
+Hắn kéo một bó rơm nhỏ vào miệng khoang nung, không chất vào đống lớn. Dùng mảnh vải vụn khều đốm than, hắn thổi nhẹ cho than bén lại rồi áp vào rơm. Lửa chỉ liếm qua một nhúm nhỏ; khói lập tức bốc lên. Hắn không đổ thêm rơm, chỉ dùng thanh gỗ đẩy bó rơm vào sâu hơn để khói tràn ra cửa hẹp. Lửa nhỏ liếm qua rơm, khói lập tức bốc lên. Hắn không đổ thêm rơm, chỉ dùng một thanh gỗ đẩy bó rơm vào sâu hơn để khói tràn ra cửa hẹp.
 
 Gã xăm cá chép khựng lại, ho sặc. Người thấp đậm chửi, lấy tay che mặt.
 
@@ -264,7 +264,7 @@ Hứa Bất Nhị đáp từ xa: “Tìm về phía đường lớn. Hắn khôn
 
 Tiếng chân rời đi.
 
-Lục Tiểu Lục nằm thêm một lúc. Khi chắc chắn không ai còn ở gần, hắn mới mở gói. Bên trong là cuốn sổ bìa vải đã bị rút khỏi túi, bọc bằng một lớp dầu và vải thô. Mép sổ có vết ẩm, vài trang bị cong, nhưng phần lớn còn nguyên. Hắn lật qua, thấy những hàng chữ nhỏ, ngày tháng, số lượng gạo, thuốc và tiền. Có những dòng ghi đã phát, có những dòng bị sửa bằng mực khác.
+Lục Tiểu Lục nằm thêm một lúc. Khi chắc chắn không ai còn ở gần, hắn mới mở gói. Bên trong là phần ruột sổ đã bị rút khỏi bìa, bọc bằng một lớp dầu và vải thô. Mép giấy có vết ẩm, vài trang bị cong, nhưng những trang ghi chép chính vẫn còn nguyên. Hắn lật qua, thấy những hàng chữ nhỏ, ngày tháng, số lượng gạo, thuốc và tiền. Có những dòng ghi đã phát, có những dòng bị sửa bằng mực khác.
 
 Hắn không hiểu hết, nhưng nhận ra một điều: sổ đã được giấu ở đây từ trước, không phải do ai vừa đem đến. Vết bụi trên lớp dầu dày, còn nút buộc đã cứng. Kẻ trung gian hẳn đã lấy sổ khỏi túi rồi giấu lại, định quay lại lấy sau. Hắn chưa kịp quay lại thì bị giết.
 
@@ -342,7 +342,7 @@ Lục Tiểu Lục thở dài. “Ta bắt đầu hiểu vì sao người ta gh�
 
 Họ không đi thẳng theo đường bến. Trịnh sư thúc chia người thành hai nhóm. Một người gác được cử đi báo cho đạo quán, một người ở lại giữ sổ. Nhóm còn lại men theo con mương đến phía sau kho. Trên đường, Trịnh sư thúc hỏi Lục Tiểu Lục về số người, vị trí cửa và cách hắn thoát khỏi lò gạch. Hắn kể đúng những gì thấy, không thêm điều mình không biết.
 
-Khi họ đến gần kho, trời đã xế. Hai người canh vẫn ở đó, nhưng gã xăm cá chép không còn. Người quấn khăn đen đang ngồi trên thùng gỗ, tay cầm bầu rượu. Thấy đoàn người, hắn đứng bật dậy.
+Khi họ đến gần kho, trời đã xế. Người canh còn lại vẫn ở đó: gã quấn khăn đen đang ngồi trên thùng gỗ, tay cầm bầu rượu. Thấy đoàn người, hắn đứng bật dậy.
 
 “Các ngươi là ai?”
 
@@ -424,6 +424,6 @@ Nhưng ít nhất, lần này hắn đã không chạy một mình.
 
 Khi bóng núi đổ dài xuống đường, tiếng chuông từ đạo quán vang lên. Lục Tiểu Lục nghe tiếng chuông, bỗng nhớ đến căn phòng trọ dột mái và ba đồng tiền dưới gối. Hắn vẫn muốn mở quán ăn. Chuyện ấy chưa biến mất. Chỉ là con đường đến đó đã dài hơn một chút.
 
-Hắn cúi đầu nhìn bàn tay dính bùn, tự nhủ ngày mai phải tìm cách mua thuốc sát trùng. Rồi hắn sửa lại: ở thời này không có thứ thuốc ấy. Hắn sẽ xin ít nước sạch, rửa vết thương, buộc vải. Người không biết võ phải biết giữ lấy hai bàn tay của mình.
+Hắn cúi đầu nhìn bàn tay dính bùn, tự nhủ ngày mai phải tìm nước sạch và một dải vải mới. Vết rách không sâu, nhưng nếu để bẩn rồi mưng mủ, hắn sẽ chẳng còn bàn tay lành lặn để kiếm cơm. Người không biết võ càng phải biết giữ lấy đôi tay của mình.
 
 Bởi ngoài việc chạy, hắn còn phải kiếm sống.
