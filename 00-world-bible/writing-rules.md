@@ -63,7 +63,8 @@
 
 ## Quy cách bản thảo và lưu trữ
 - Mỗi chương quyển chính là một tệp Markdown riêng theo cấu trúc `02-novel/volume-XX/chapter-YY.md`.
-- Ngoại truyện độc lập có thể lưu trong thư mục riêng, không đặt nhầm vào thư mục bản thảo của một quyển chính.
+- Mỗi tuyển tập ngoại truyện phải có namespace riêng theo slug: bản thảo tại `02-novel/prequels/<slug>/chapter-YY.md`; continuity tại `03-continuity/prequels/<slug>-continuity.md`; unresolved tại `03-continuity/prequels/<slug>-unresolved.md`. Danh sách slug được khóa nằm trong `03-continuity/prequels/README.md`.
+- Không lưu chương ngoại truyện trong `volume-XX/`, không dùng chung continuity/unresolved chi tiết giữa các tuyển tập và không ghi sự kiện từ outline vào continuity trước khi sự kiện xuất hiện trong bản thảo đã commit.
 - Không ghi đè chương hoặc tài liệu đã có nếu không được yêu cầu sửa.
 - Sau mỗi chương/lô viết, cập nhật nhân vật, thời gian, địa điểm, vật chứng, thương tích, tiền bạc, món nợ, thông tin đã biết và hệ quả vào continuity của đúng phạm vi; cập nhật unresolved khi phát sinh hoặc giải quyết đầu mối.
 - Commit nội dung trực tiếp lên `main` khi được yêu cầu và xác minh commit SHA cùng nội dung sau commit.
