@@ -96,7 +96,7 @@ Chu Bỉnh Nghĩa thoáng ngạc nhiên trước sự bình thản lạ thườn
 
 Chu Bỉnh Nghĩa hơi nhướng mày nhìn chàng, đoạn thử dùng đốt ngón tay trỏ gõ nhẹ lên thân kiếm. Một tiếng *coong* trầm đục, hơi ngắn và thiếu hẳn độ ngân trong của thép tinh luyện vang lên trong điện tĩnh mịch.
 
-"Đây là đồng cổ pha thiếc tỷ lệ cao," Thanh Hư đạo trưởng tiếp lời nhẹ nhàng. "Thứ đồng ấy nếu đem vào hỏa lò đúc đại bác thì giòn và dễ nứt vỡ ngay loạt bắn đầu tiên, chẳng khác nào phế phẩm. Còn nếu dùng để chém giết trên chiến trường thì càng vô dụng trước thép Tây Dương. Lại thêm điều này nữa – thanh kiếm này nằm dưới tấm biển sắc phong do chính tiên triều và hoàng thượng đương kim ngự bút ban tặng giữ yên long mạch núi Nam Nhạc."
+"Đây là đồng cổ pha thiếc tỷ lệ cao," Thanh Hư đạo trưởng tiếp lời nhẹ nhàng. "Thứ đồng ấy nếu đem vào hỏa lò đúc đại bác thì giòn và dễ nứt vỡ ngay loạt bắn đầu tiên, chẳng khác nào phế phẩm. Còn nếu dùng để chém giết trên chiến trường thì càng vô dụng trước thép Tây Dương. Lại thêm điều này nữa — thanh kiếm này nằm dưới tấm biển sắc phong do chính tiên triều và hoàng thượng đương kim ngự bút ban tặng giữ yên long mạch núi **Thái Nhạc**."
 
 Ông lão ngừng lại một nhịp, rót đầy hai chén trà nóng đẩy nhẹ một chén sang trước mặt Chu Bỉnh Nghĩa.
 
