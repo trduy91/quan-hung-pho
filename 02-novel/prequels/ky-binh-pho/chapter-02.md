@@ -8,7 +8,7 @@ Ngồi ở chiếc bàn đá lạnh nhất nơi góc hiên vắng khách là m�
 
 Trước mặt chàng lúc này, một cục bạc vụn chừng năm lạng nằm sáng loáng ngay bên cạnh mép bàn cờ đá mười chín đường kẻ dọc ngang.
 
-Người ngồi đối diện đặt nén bạc ấy xuống chẳng phải hạng hào phú Lạc Dương hay công tử ăn chơi. Đó là một người đàn ông trạc bốn mươi tuổi, khoác áo trường bào gấm tím kiểu thương nhân Tây Vực, tóc mai điểm bạc nhưng đôi bàn tay đặt trên đầu gối lại thô dày khác hẳn người buôn ngọc Điền. Lão tự xưng họ **Hách Liên**, tên một chữ **Khải**, nói giọng Quan Trung hơi cứng, ánh mắt lúc nào cũng dán chặt xuống từng giao điểm trên bàn cờ đá như chim ưng rình thỏ.
+Người ngồi đối diện đặt nén bạc ấy xuống chẳng phải hạng hào phú Lạc Dương hay công tử ăn chơi. Đó là một người đàn ông trạc bốn mươi tuổi, khoác áo trường bào gấm tím kiểu thương nhân Tây Vực, tóc mai điểm bạc nhưng đôi bàn tay đặt trên đầu gối lại thô dày khác hẳn người buôn ngọc Hòa Điền. Lão tự xưng họ **Hách Liên**, tên một chữ **Khải**, nói giọng Quan Trung hơi cứng, ánh mắt lúc nào cũng dán chặt xuống từng giao điểm trên bàn cờ đá như chim ưng rình thỏ.
 
 “Mặc Khanh tiên sinh,” Hách Liên Khải chậm rãi nhấc một **quân cờ đúc bằng đồng đen** trong hộp gỗ, miết nhẹ đầu ngón tay cái lên mặt đồng lạnh ngắt. “Ván này đã đi quá một trăm hai mươi nước. Quân trắng của tiên sinh mất hết góc Đông Bắc rồi. Nếu tiên sinh chịu trao bức họa *Lạc Thành Thủy Đạo Đồ* do người bạn cũ gửi giữ hộ sáng hôm qua… không những năm lạng bạc trên bàn thuộc về tiên sinh, mà tại hạ còn tặng thêm ba tấm lụa Tứ Xuyên để tiên sinh trả nợ tiền nhà cuối tháng.”
 
@@ -18,7 +18,7 @@ Tiếng đồng chạm đá vang lên trong trẻo lạ thường. Bộ cờ nà
 
 “Hách Liên đại gia thật biết đùa,” Thẩm Mặc Khanh cười nhạt, rót thêm chén trà hoa cúc đã nguội ngắt đặt qua phía đối diện. “Tại hạ chỉ là kẻ đọc sách rớt bảng, quanh năm vẽ cảnh hoa tàn nước đục bán dạo ngoài chợ. Bức *Lạc Thành Thủy Đạo Đồ* kia chẳng qua là tranh cũ người bạn quá cố vẽ mấy khúc quanh sông Lạc để câu cá, đáng giá gì mà đại gia phải cất công lặn lội từ mạn Tây sang tận đây hỏi mua bằng cả thỏi bạc lớn?”
 
-“Nó không đáng bạc trắng với người câu cá,” mắt Hách Liên Khải hơi híp lại thành một đường chỉ sắc lạnh. “Nhưng nếu trong bức họa ấy vô tình vẽ nhầm ba cửa cống ngầm thông qua hào thành Lạc Dương từ thời Ngũ Đại để lại… thì với người cần qua sông ban đêm, nó đáng giá bằng cả một tòa thành.”
+“Nó không đáng bạc trắng với người câu cá,” mắt Hách Liên Khải hơi híp lại thành một đường chỉ sắc lạnh. “Nhưng nếu trong bức họa ấy vô tình vẽ nhầm ba cửa cống ngầm cùng một nhánh lạch cạn thông qua hào thành Lạc Dương từ thời Ngũ Đại để lại… thì với người cần qua sông ban đêm, nó đáng giá bằng cả một tòa thành.”
 
 Bàn tay cầm chén trà của Thẩm Mặc Khanh khựng lại đúng nửa nhịp.
 
@@ -46,7 +46,7 @@ Nhưng bàn tay lão vừa đập xuống mép bàn đá xanh thì một **làn 
 
 Thì ra ngay lúc đặt quân cờ cuối cùng kia, ngón giữa tay trái của Thẩm Mặc Khanh đã lặng lẽ búng mạnh vào đáy chiếc nghiên mực đá kê chênh vênh sát mép bàn!
 
-“Á! Mắt tao!” Hách Liên Khải gầm lên một tiếng kinh hãi, vội nhắm nghiền mắt lại, tay trái giơ lên che mặt theo phản xạ trong khi tay phải lùi phắt xuống vạt áo gấm tím rút ra một **thanh đoản kích sắt ngắn** vung quét ngang ngực hòng chặn đường tấn công!
+“Á! Mắt tao!” Hách Liên Khải gầm lên một tiếng kinh hãi, vội nhắm nghiền mắt lại, tay trái giơ lên che mặt theo phản xạ trong khi tay phải lùi phắt xuống vạt áo gấm tím rút ra một **thanh đoản kích sắt ngắn** vung quét ngang ngực hòng chặn thế công!
 
 Nếu là võ sĩ dùng đao kiếm, lúc đối phương che mắt loạng choạng thế kia ắt đã chém một nhát lấy mạng ngay tại chỗ.
 
