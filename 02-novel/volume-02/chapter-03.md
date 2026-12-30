@@ -16,7 +16,7 @@ Gã đưa nó cho Đỗ Quảng xem ngay lúc đoàn xe rục rịch rời quán
 
 Tạ Bình gật đầu. “Ta chỉ báo có đoạn dây bị cắt.”
 
-Đỗ Quảng trả lại sợi gai. “Ghi vào sổ đi. Từ giờ người tiêu cục thay phiên canh xe; Trần Lộc muốn xem hàng phải có người đi kèm, tuyệt đối không ai tự ý mở niêm.”
+Đỗ Quảng trả lại sợi gai. “Từ giờ người tiêu cục thay phiên canh xe; Trần Lộc muốn xem hàng phải có người đi kèm, tuyệt đối không ai tự ý mở niêm.”
 
 “Vâng.”
 
