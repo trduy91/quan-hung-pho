@@ -6,7 +6,7 @@ Trên độ cao hơn vạn thước của **đèo Nhật Nguyệt**, gió tuyế
 
 Đứng chặn ngay đầu **cây cầu đá một nhịp** bắc qua khe vực sâu không thấy đáy là một nhà sư già người nhỏ thó, khoác tấm áo cà sa len cừu dày sụ đã bạc màu nắng gió.
 
-Ông lão ấy là **Cách Tang**, năm nay sáu mươi tư tuổi, suốt ba mươi năm qua chỉ làm một việc tầm thường nhất nơi cửa ải tuyết lạnh: gác tháp chuông cứu nạn trên đỉnh đèo Nhật Nguyệt. Tay trái ông cầm một cây gậy trúc bọc sừng bò, còn tay phải nắm hờ sợi dây da buộc **quả chuông đồng nhỏ xíu bằng nắm tay** gọi là **Tam Bảo Linh** — thứ chuông cổ mà hễ khách bộ hành nghe thấy ba tiếng rung trong bão tuyết là biết có người dẫn đường xuống trạm trú trước khi cóng chết.
+Ông lão ấy là **Cách Tang**, năm nay sáu mươi tư tuổi, suốt ba mươi năm qua chỉ làm một việc tầm thường nhất nơi cửa ải tuyết lạnh: gác tháp chuông cứu nạn trên đỉnh đèo Nhật Nguyệt. Tay trái ông cầm một cây gậy gỗ bách bọc sừng bò, còn tay phải nắm hờ sợi dây da buộc **quả chuông đồng nhỏ xíu bằng nắm tay** gọi là **Tam Bảo Linh** — thứ chuông cổ mà hễ khách bộ hành nghe thấy ba tiếng rung trong bão tuyết là biết có người dẫn đường xuống trạm trú trước khi cóng chết.
 
 Nhưng lúc này, kẻ đang đứng cách lão tăng ba trượng bên đầu cầu phía Bắc không phải khách buôn lạc đường.
 
@@ -14,7 +14,7 @@ Gã đàn ông cao lớn trạc ngoài ba mươi tuổi ấy cạo trọc đầu
 
 Và trên cánh tay phải vạm vỡ đầy gân guốc của Tang Kiệt lúc này đang kẹp chặt **một chiếc Đồng Luân to bằng chiếc mâm gỗ nhỏ** — thứ pháp khí cầu kinh vốn treo trang nghiêm trước điện thờ, nay đã bị gã tháo khỏi trục thờ, mài vát năm mũi răng cưa tù quanh vành bánh xe nặng trịch để biến thành thứ binh khí nghiền xương xẻ thịt!
 
-“Sư huynh,” Tang Kiệt cất giọng khàn đục, hơi thở trắng xóa phả ra hòa vào màn tuyết bụi mù mịt. “Đệ không muốn động tay với người già từng chia cho đệ nửa cái bánh lúa mạch hồi nhỏ. Giao lại **bộ kinh lá bối chữ vàng** mà lão sư phụ trước khi viên tịch giấu trên tháp chuông đi. Đem bán cho mấy vị vương công Tây Hạ ngoài ải, đủ cho nửa đời sau không phải ăn tuyết uống nước đá ở cái đèo khỉ ho cò gáy này nữa.”
+“Sư huynh,” Tang Kiệt cất giọng khàn đục, hơi thở trắng xóa phả ra hòa vào màn tuyết bụi mù mịt. “Đệ không muốn động tay với người sư huynh từng chia cho đệ nửa cái bánh lúa mạch thuở mới vào chùa. Giao lại **bộ kinh lá bối chữ vàng** mà lão sư phụ trước khi viên tịch giấu trên tháp chuông đi. Đem bán cho mấy vị vương công Tây Hạ ngoài ải, đủ cho nửa đời sau không phải ăn tuyết uống nước đá ở cái đèo khỉ ho cò gáy này nữa.”
 
 Lão tăng Cách Tang khẽ rụt hai bàn tay nhăn nheo vào ống tay áo len dày, đôi mắt già nua đục mờ vẫn nhìn thẳng vào bánh xe đồng sáng loáng ánh lạnh trên tay sư đệ.
 
@@ -40,11 +40,11 @@ Thấy Tang Kiệt gầm lên một tiếng rồi bước phăng lên đầu c�
 
 “Già rồi còn học thói dọa ma!” Tang Kiệt chẳng thèm ngẩng đầu. Gã dồn toàn bộ sức nặng thân hình vạm vỡ về phía trước, vung thẳng cánh tay phải ném chiếc Đồng Luân đang xoay tít bay sà ngang mặt cầu đá nhằm đập gãy ngang đầu gối lão tăng!
 
-Đòn đánh ấy không hề có phép thuật bay lượn tự nhiên — sợi dây xích sắt nối từ trục bánh xe đồng buộc chặt vào vòng da quấn quanh cổ tay Tang Kiệt để thu hồi sau khi đánh trúng mục tiêu. Ở khoảng đất trống bằng phẳng, cú văng ly tâm ấy có sức công phá chẳng khác nào một tảng đá cối bay!
+Đòn đánh ấy không hề có phép thuật bay lượn tự nhiên — sợi dây xích sắt nối từ trục bánh xe đồng buộc chặt vào vòng da quấn quanh cổ tay Tang Kiệt để thu hồi sau khi đánh trúng mục tiêu. Trên bãi đất trống bằng phẳng, cú văng xoay tròn lấy đà ấy có sức công phá chẳng khác nào một tảng đá cối bay!
 
 Thế nhưng đây lại là **cây cầu đá đóng băng trên độ cao vạn thước**!
 
-Ngay khoảnh khắc khối đồng tròn xoe rít gió lao tới trước ngực mình chưa đầy ba tấc, lão tăng Cách Tang **không lùi về phía sau** — lão bất thình lình **thu mình ngồi thụp hẳn xuống sát mặt băng**, dùng đầu gậy trúc bọc sừng bò chọc mạnh vào mép dưới vành bánh xe đồng đang xoay dữ dội, chỉ để **làm lệch hướng nó nửa phân sang bên phải**, đồng thời tay phải rung mạnh quả chuông **Tam Bảo Linh** đúng ba hồi ngắn vang vọng khắp hẻm núi:
+Ngay khoảnh khắc khối đồng tròn xoe rít gió lao tới trước ngực mình chưa đầy ba tấc, lão tăng Cách Tang **không lùi về phía sau** — lão bất thình lình **thu mình ngồi thụp hẳn xuống sát mặt băng**, dùng đầu gậy gỗ bách bọc sừng bò chọc mạnh vào mép dưới vành bánh xe đồng đang xoay dữ dội, chỉ để **làm lệch hướng nó nửa phân sang bên phải**, đồng thời tay phải rung mạnh quả chuông **Tam Bảo Linh** đúng ba hồi ngắn vang vọng khắp hẻm núi:
 
 *LENG! KENG! LENG!*
 
@@ -72,7 +72,7 @@ Lão tăng Cách Tang vẫn ngồi quỳ yên bên mép vách đá phía Đông,
 
 Bàn tay nhăn nheo của lão từ từ buông nhẹ sợi dây da buộc quả chuông **Tam Bảo Linh**. Tiếng chuông nhỏ lặng im, chỉ còn đung đưa nhè nhẹ trước làn gió buốt cắt da của vùng cao nguyên Thổ Phồn.
 
-Lão chống cây gậy trúc bọc sừng bò đứng dậy, lững thững bước tới sát mép cầu đá nhìn xuống vực thẳm trắng mù không thấy đáy — nơi chiếc bánh xe đồng nặng trĩu kia cuối cùng đã kéo theo chủ nhân của nó chìm sâu xuống tầng băng vĩnh cửu.
+Lão chống cây gậy gỗ bách bọc sừng bò đứng dậy, lững thững bước tới sát mép cầu đá nhìn xuống vực thẳm trắng mù không thấy đáy — nơi chiếc bánh xe đồng nặng trĩu kia cuối cùng đã kéo theo chủ nhân của nó chìm sâu xuống tầng băng vĩnh cửu.
 
 “Mô Phật…”
 
