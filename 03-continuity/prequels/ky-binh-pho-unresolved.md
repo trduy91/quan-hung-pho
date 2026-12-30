@@ -9,11 +9,11 @@
 
 | Vấn đề | Nguồn | Ghi chú |
 |---|---|---|
-| Cuộc chạm trán sau cùng giữa Vệ Hành Chu và giáo úy Triệu Kính Chi tại Nhạn Môn | chapter-01.md | Chương 1 cố ý khép lại bằng bước chân Vệ Hành Chu rời dịch quán Tuyết Lĩnh hướng về Nhạn Môn như dư âm mở đúng tinh thần truyện ngắn độc lập; không kéo thành tuyến trường kỳ lấn sang các kỳ binh khác. |
-| 11 chương độc lập còn lại (Chương 2 – Chương 12, từ 1093 tới 1711) | 01-outlines/ky-binh-pho-outline.md | Chưa viết bản thảo; tiếp theo là Chương 2 (1093, Lạc Dương): *Phán Quan Bút & Quân Cờ Đồng — Bốn Nét Mực Chưa Khô* theo phong cách đấu trí văn nhân. |
+| Cuộc chạm trán sau cùng giữa Vệ Hành Chu và giáo úy Triệu Kính Chi tại Nhạn Môn | chapter-01.md | Giữ làm dư âm mở đúng tinh thần truyện ngắn độc lập, không kéo thành tuyến trường kỳ lấn sang các kỳ binh khác. |
+| 8 chương độc lập còn lại (Chương 5 – Chương 12, từ 1221 tới 1711) | 01-outlines/ky-binh-pho-outline.md | Chưa viết bản thảo; tiếp theo là Chương 5 (1221, thành Biện Kinh): *Ngọc Tiêu — Khúc Nhạc Đổi Lấy Một Mạng Người*. |
 
 ## Lịch sử xử lý
 
 | Vấn đề | Trạng thái | Chương xử lý | Ghi chú |
 |---|---|---|---|
-| Tách hẳn phong cách khỏi mô-típ *Binh Khí Phổ* | Đã áp dụng | outline & chapter-01.md | Bỏ cấu trúc người chép sổ tay và cứu thợ rèn; chuyển sang nhịp tâm lý chiến, cạm bẫy địa hình và bi kịch phản trắc kiểu *Thiên Long*. |
+| Tách hẳn phong cách khỏi mô-típ *Binh Khí Phổ* & khử từ hiện đại/lặp từ | Đã áp dụng & rà soát | chapter-01..04.md | Bỏ cấu trúc sổ tay; giữ đa dạng giọng điệu (tâm lý chiến, đấu trí nho sĩ, bi kịch Mật Tông, phong trần Thái Hồ); giảm lặp chi tiết cân nặng/bạc. |
