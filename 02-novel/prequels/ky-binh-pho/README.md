@@ -6,8 +6,8 @@
 - Tên tệp chương: chapter-01.md đến chapter-12.md.
 - Continuity: 03-continuity/prequels/ky-binh-pho-continuity.md.
 - Unresolved: 03-continuity/prequels/ky-binh-pho-unresolved.md.
-- Tiến độ hiện tại: **4 chương hoàn thành, 0 bản thảo / 12 chương** (tổng **10.892 tiếng**).
-- Chương đã hoàn thành: `chapter-01.md` (3.922), `chapter-02.md` (2.601), `chapter-03.md` (2.040), `chapter-04.md` (2.329).
+- Tiến độ hiện tại: **8 chương hoàn thành, 0 bản thảo / 12 chương** (tổng **22.615 tiếng**).
+- Chương đã hoàn thành: `chapter-01.md` (3.904), `chapter-02.md` (2.595), `chapter-03.md` (2.032), `chapter-04.md` (2.320), `chapter-05.md` (3.513), `chapter-06.md` (2.699), `chapter-07.md` (2.707), `chapter-08.md` (2.845).
 
 **Bản sắc & Nguyên tắc độc lập:**
 - Tuyển tập *Kim Dung: Kỳ Binh Phổ* đi từ thời **Thiên Long Bát Bộ** (Bắc Tống, 1091) xuyên qua **Xạ Điêu Tam Bộ Khúc** tới năm **Khang Hy thứ 50 (1711)** — trùng một phần bối cảnh thời đại với *Binh Khí Phổ*, nhưng hoàn toàn **độc lập tuyệt đối** về nhân vật (OC) và sự kiện với cả *Quần Hùng Phổ* lẫn *Binh Khí Phổ*.
