@@ -8,13 +8,13 @@ Trên các cầu tàu gỗ mục nát của bến muối Ninh Ba, cờ hiệu tu
 
 Giữa cảnh nhốn nháo mạnh ai nấy vơ vét ấy, trước cửa **kho muối Hưng Thịnh** bỗng vang lên tiếng chửi rủa ầm ĩ cùng tiếng xích sắt loảng xoảng.
 
-Sáu tên thủy thủ áo vải nâu sờn đang bị nhốt chật cứng trong một chiếc **cũi sắt lớn** đặt ngay sát mép cầu tàu gỗ. Canh giữ hai bên cũi là hai viên đầu mục áo giáp rách rưới: bên trái là viên bách hộ tuần hải triều Minh tên **Trình Bưu** tay lăm lăm thanh trường đao mẻ lưỡi; bên phải là tên đội trưởng lính đánh thuê mới quy thuận cánh quân phương Bắc tên **Hồ Cẩu** lưng đeo cặp đoản phủ nặng trịch. Hai tên này vốn chẳng ưa gì nhau, nhưng sáng nay bắt được chiếc thuyền buôn chở muối lậu của thương hội Hưng Thịnh, cả hai bèn tạm bắt tay nhau nhốt sạch thủy thủ đòi chủ hàng nộp **hai trăm lạng bạc chuộc người**, chia đôi mỗi bên một nửa!
+Sáu tên thủy thủ áo vải nâu sờn đang bị nhốt chật cứng trong một chiếc **cũi sắt lớn** đặt ngay sát mép cầu tàu gỗ. Canh giữ hai bên cũi là hai viên đầu mục áo giáp rách rưới: bên trái là viên bách hộ tuần hải triều Minh tên **Trình Bưu** tay lăm lăm thanh trường đao mẻ lưỡi; bên phải là tên đội trưởng lính đánh thuê mới quy thuận cánh quân phương Bắc tên **Hồ Cẩu** lưng đeo cặp đoản phủ lưỡi rộng. Hai tên này vốn chẳng ưa gì nhau, nhưng sáng nay bắt được chiếc thuyền buôn chở muối lậu của thương hội Hưng Thịnh, cả hai bèn tạm bắt tay nhau nhốt sạch thủy thủ đòi chủ hàng nộp **hai trăm lạng bạc chuộc người**, chia đôi mỗi bên một nửa!
 
 Ông chủ kho muối bị ốm nằm liệt giường từ đầu tháng, đám người làm trong kho trốn sạch gần hết. Đứng đối diện với hai tên võ biền hung hãn lúc này chỉ có duy nhất gã thư ký sổ sách của kho muối — một gã đàn ông ngoài ba mươi tuổi gầy như cây sậy, mặc chiếc áo dài vải xanh cũ kỹ vá hai miếng ở khuỷu tay, trên sống mũi gãy gọng kính đồng không tròng, tay trái ôm khư khư **một chiếc bàn tính gỗ trắc viền đồng nặng trịch**.
 
 Người cả bến tàu Ninh Ba đều gọi gã là **Viên Nhất Mục** — không phải vì gã chột mắt, mà bởi trong sổ sách của gã chỉ có một mục duy nhất là *tính tiền không sai nửa đồng kẽm*. Ngày thường gã keo kiệt tới mức mua mớ rau muống cũng trả giá ba lượt, gặp lính tráng thì khúm núm cúi đầu cười nịnh chẳng khác gì con chuột nhắt chui hang.
 
-“Ôi dào ôi, hai vị quan gia bớt giận! Bớt giận đi mà!” Viên Nhất Mục chạy lúp xúp tới trước cũi sắt, cười híp cả mắt như gặp người thân lâu ngày, vừa nói tay phải vừa gẩy lách cách mấy **hạt bàn tính bằng đồng ròng nặng bóng** nghe vui tai lạ thường. “Hai trăm lạng bạc thì lấy đâu ra giữa buổi loạn lạc này? Kho muối nhà tiểu nhân bán cả ván sàn gỗ đi cũng chẳng gom nổi nửa số ấy! Hay hai vị thương tình tính lại chút đỉnh… mỗi người hai mươi lạng bạc nén, cộng thêm hai hũ rượu ngon mang lên thuyền uống đường xa nhé?”
+“Ôi dào ôi, hai vị quan gia bớt giận! Bớt giận đi mà!” Viên Nhất Mục chạy lúp xúp tới trước cũi sắt, cười híp cả mắt như gặp người thân lâu ngày, vừa nói tay phải vừa gẩy lách cách mấy **hạt bàn tính bằng đồng ròng nặng bóng** nghe vui tai lạ thường. “Số bạc lớn ngần ấy thì lấy đâu ra giữa buổi loạn lạc này? Kho muối nhà tiểu nhân bán cả ván sàn gỗ đi cũng chẳng gom nổi nửa phần! Hay hai vị thương tình tính lại chút đỉnh… mỗi người hai mươi lạng bạc nén, cộng thêm hai hũ rượu ngon mang lên thuyền uống đường xa nhé?”
 
 Trình Bưu nhổ toẹt bãi nước bọt xuống khe ván cầu tàu, vung mũi trường đao gõ đánh *cạch* lên thanh sắt cũi giam làm sáu người thủy thủ bên trong giật mình co rúm lại:
 
@@ -28,7 +28,7 @@ Viên Nhất Mục đứng nép bên cạnh thấy hai tên đầu mục bắt �
 
 Gã không can ngăn, trái lại còn nhiệt tình vỗ tay tán thưởng rồi giơ chiếc **bàn tính gỗ trắc** lên ngang ngực, miệng lẩm bẩm gẩy hạt đồng *cạch cạch cạch* nhanh như mưa rơi trên lá chuối:
 
-“Ấy chết! Hai vị quan gia đừng nóng! Để tiểu nhân bấm bàn tính chia cho công bằng khỏi mất hòa khí! Tổng cộng hai trăm lạng: nếu tính theo công chặn mũi thuyền ngoài cửa biển thì phe Hồ đại ca hưởng sáu phần là một trăm hai mươi lạng; nhưng nếu trừ tiền phí đậu cầu tàu ba ngày qua và hao hụt muối ướt nước biển, thì bên Trình bách hộ lại phải nhận thêm hai mươi tư lạng tiền hoa hồng… Vị chi tính đi tính lại… à, thế này là vẹn cả đôi đường nhất!”
+“Ấy chết! Hai vị quan gia đừng nóng! Để tiểu nhân bấm bàn tính chia cho công bằng khỏi mất hòa khí! Tổng cộng hai trăm lạng: nếu tính theo công chặn mũi thuyền ngoài cửa biển thì phe Hồ đại ca hưởng sáu phần là một trăm hai mươi lạng; nhưng nếu trừ tiền phí đậu cầu tàu ba ngày qua và hao hụt muối ướt nước biển, thì bên Trình bách hộ lại phải nhận thêm hai mươi tư lạng tiền bến bãi… Vị chi tính đi tính lại… à, thế này là vẹn cả đôi đường nhất!”
 
 Hai tên đầu mục đang hăng máu cãi nhau bị tiếng gẩy bàn tính *lách cách* liên hồi cùng những con số lắt léo của gã thư ký quấy cho rối tung cả óc, bất giác cùng bước xích lại gần sát bên Viên Nhất Mục cúi đầu nhìn xuống hàng hạt đồng sáng choang xem gã chia chác kiểu gì!
 
@@ -52,7 +52,7 @@ Viên thứ nhất gõ đánh *BỐP!* trúng thẳng giữa sống mũi tên H�
 
 Trình Bưu mặt mũi nhòe máu mũi nhưng trở tay cực nhanh, gầm lên một tiếng vung thanh trường đao mẻ lưỡi chém thẳng ngang hông Viên Nhất Mục!
 
-Gã thư ký gầy nhẳng chẳng hề học qua chiêu thức võ lâm danh môn nào — cả đời gã chỉ giỏi giữ chặt sổ bạc khi chạy trốn nợ và tránh đòn roi của bọn lưu manh bến tàu! Thấy lưỡi đao vung tới, Viên Nhất Mục không đỡ bằng tay không mà vung cả **chiếc bàn tính gỗ trắc viền đồng nặng trịch** làm tấm khiên kẹp chặt lấy sống đao đang lao tới!
+Gã thư ký gầy nhẳng chẳng hề học qua chiêu thức võ lâm danh môn nào — cả đời gã chỉ giỏi giữ chặt sổ bạc khi chạy trốn nợ và tránh đòn roi của bọn lưu manh bến tàu! Thấy lưỡi đao vung tới, Viên Nhất Mục không đỡ bằng tay không mà vung cả **khung bàn tính gỗ trắc cứng rắn** làm tấm khiên kẹp chặt lấy sống đao đang lao tới!
 
 *KENG! RẮC!*
 
