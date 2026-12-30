@@ -38,7 +38,7 @@ Nhưng Hách Liên Bá đã tính nhầm một điều sống còn nơi rừng g
 
 *KENG!!*
 
-Độ lệch chỉ rộng chưa đầy ba tấc ấy đủ làm đường bay của quả cầu sắt lệch hẳn đường bay! Thay vì quất vào hông người thợ săn, quả cầu sắt khía múi bay sượt qua khe cây rồi **đập đánh *BỤP* vào sau thân thông cổ thụ bên phải — kéo theo toàn bộ đà quay còn dư quấn chặt phăng ba vòng tròn quanh lớp vỏ cây đóng băng cứng ngắc!**
+Độ lệch chỉ rộng chưa đầy ba tấc ấy đủ làm quả cầu sắt lệch hẳn đường bay! Thay vì quất vào hông người thợ săn, quả cầu sắt khía múi bay sượt qua khe cây rồi **đập đánh *BỤP* vào sau thân thông cổ thụ bên phải — kéo theo toàn bộ đà quay còn dư quấn chặt phăng ba vòng tròn quanh lớp vỏ cây đóng băng cứng ngắc!**
 
 “Cái gì thế này?!”
 
@@ -50,7 +50,7 @@ Nhưng sợi xích thép mắt nhỏ lại cắn ngập vào những khe vỏ th
 
 Hách Liên Bá mặt đỏ tía tai, vội buông thõng quả cầu sắt thứ hai trong tay trái xuống lớp tuyết xốp, định dùng tay trái gỡ vội vòng xích đang siết lấy cổ tay phải để thoát thân!
 
-Nhưng một thợ săn sâm từng đối đầu với hổ dữ và gấu xám giữa tuyết trắng Trường Bạch đâu dễ bỏ qua sơ hở chết người ấy!
+Nhưng một thợ săn sâm từng đối đầu với hổ dữ và gấu đen giữa tuyết trắng Trường Bạch đâu dễ bỏ qua sơ hở chết người ấy!
 
 Ngay khoảnh khắc Hách Liên Bá vừa cúi đầu nhìn xuống cổ tay phải bị kẹt xích, từ phía sau gốc thông thứ ba cách đó chưa tới một trượng, Lâm Tùng đã rút phăng từ thắt lưng ra một nắm **nhựa thông khô trộn bột lá ngải tẩm dầu**, đánh đá lửa châm bùng một cái rồi ném thẳng vào đống cành thông khô chất sẵn dưới chân gã sát thủ — đồng thời **lao vút tới cầm song tay đâm thẳng mũi đoản mâu về phía ngực trái đối thủ!**
 
