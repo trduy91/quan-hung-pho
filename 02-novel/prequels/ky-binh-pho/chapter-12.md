@@ -8,7 +8,7 @@ Dương Châu lúc bấy giờ đã trải qua gần nửa thế kỷ thái bìn
 
 Trên lan can tầng hai của **Thủy Hương Lâu** — tòa hoa lâu gỗ lim nhìn thẳng xuống bến thuyền tấp nập ánh đèn hoa đăng — một lão khách tóc bạc phơ mặc áo trường bào lụa xám thanh nhã đang ngồi một mình bên bàn trà nhỏ.
 
-Lão tự xưng là **Tạ Thanh Phong**, sáu mươi hai tuổi, là một tay buôn mực cổ từ đất Huy Châu xuôi thuyền về Dương Châu ngắm trăng thu. Trước mặt lão chỉ bày một bầu rượu hoa cúc hâm ấm, một chiếc chén sứ men ngọc và **một cây quạt xếp bọc lụa đen** đặt hờ bên mép bàn.
+Lão tự xưng là **Tạ Thanh Phong**, sáu mươi hai tuổi, là một người buôn mực tùng từ đất Huy Châu xuôi thuyền về Dương Châu ngắm trăng thu. Trước mặt lão chỉ bày một bầu rượu hoa cúc hâm ấm, một chiếc chén sứ men ngọc và **một cây quạt xếp bọc lụa đen** đặt hờ bên mép bàn.
 
 Nhìn thoáng qua, cây quạt ấy giống hệt thứ quạt giấy tao nhã của các bậc danh sĩ Giang Nam thường cầm trên tay ngâm thơ vịnh nguyệt; mặt lụa đen vẽ nhạt vài nét thủy mặc cành mai mùa đông thanh khiết. Chỉ có người từng cầm qua mới giật mình phát hiện bên dưới lớp lụa mỏng kia không phải nan tre phơi khô, mà là **mười tám nan quạt rèn từ thép tinh luyện mỏng như lá trúc**, trục quạt dưới đáy khảm một chốt đồng trắng nặng trịch — khép lại cứng tựa một đoạn đoản thiết xích, mà xòe ra thì biến thành một tấm khiên thép nhẹ bỗng che kín nửa lồng ngực!
 
