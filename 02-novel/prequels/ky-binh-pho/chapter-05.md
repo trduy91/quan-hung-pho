@@ -10,9 +10,9 @@ Trên lầu hai **Phàn Lâu**, ngay sát khung cửa sổ nhìn xuống cầu H
 
 Người ấy họ **Trình**, tên **Nhạc Sơn**, quê gốc vùng Hàng Châu Giang Nam. Đã gần năm mươi tuổi, tóc mai điểm bạc buộc túm sau gáy bằng sợi dây gai thô, gò má cao hóp, đôi mắt dài lúc nào cũng nheo lại như kẻ đang ngủ gật giữa ban ngày, chỉ có mười đầu ngón tay dài xương xẩu là trắng trẻo lạ thường, trên đốt ngón cái và ngón trỏ nổi chai dày như sừng.
 
-Chẳng ai ở Biện Kinh biết trước kia Trình Nhạc Sơn từng có vợ con và một tiệm đàn nho nhỏ bên bờ Tây Hồ, càng chẳng ai biết vì sao lão lưu lạc lên tận đất Bắc dưới gót sắt nhà Kim. Họ chỉ thấy gã nhạc công già ấy tính khí quái gở: khách quý mời đánh đàn hay thổi sáo trả mười lạng bạc mà mặt vênh váo nói chuyện tục tĩu, lão thu ống tiêu đứng dậy bỏ đi thẳng; ngược lại có khi ngồi bên góc cầu cả buổi chiều thổi không công cho đám trẻ ăn mày nghe cho tới lúc tắt nắng.
+Chẳng ai ở Biện Kinh biết trước kia Trình Nhạc Sơn từng theo một ông lang nắn xương ngoài chợ Hàng Châu học dăm ba đường nhận huyệt đả thông kinh lạc trước khi bỏ nghề theo hẳn nghiệp cầm ca, càng chẳng ai biết vì sao lão lưu lạc lên tận đất Bắc dưới gót sắt nhà Kim. Họ chỉ thấy gã nhạc công già ấy đầu óc lanh lợi mà tính khí quái gở: khách quý mời đánh đàn hay thổi sáo trả mười lạng bạc mà mặt vênh váo nói chuyện tục tĩu, lão thu ống tiêu đứng dậy bỏ đi thẳng; ngược lại có khi ngồi bên góc cầu cả buổi chiều thổi không công cho đám trẻ ăn mày nghe cho tới lúc tắt nắng.
 
-Bấy giờ, ở dãy bàn chính giữa lầu hai, năm sáu gã võ biền mặc áo bông chần da dê đang đập bàn cười hô hố. Kẻ ngồi đầu bàn mặt vuông râu quai nón cứng như rễ tre, ngang thắt lưng đeo một cặp **thiết giản bốn cạnh** nặng trịch, hai bên vai còn thêu nửa đường chỉ vàng đã sờn hình con chim cắt — dấu hiệu cũ của đám hộ vệ **phủ Triệu vương Hoàn Nhan Hồng Liệt** dời từ Trung Đô xuống sau năm Ất Hợi.
+Bấy giờ, ở dãy bàn chính giữa lầu hai, năm sáu gã võ biền mặc áo bông chần da dê đang đập bàn cười hô hố. Kẻ ngồi đầu bàn mặt vuông râu quai nón cứng như rễ tre, ngang thắt lưng đeo một cặp **thiết giản bốn cạnh** thô nặng, hai bên vai còn thêu nửa đường chỉ vàng đã sờn hình con chim cắt — dấu hiệu cũ của đám hộ vệ **phủ Triệu vương Hoàn Nhan Hồng Liệt** dời từ Trung Đô xuống sau năm Ất Hợi.
 
 Hoàn Nhan Hồng Liệt mấy năm nay đã theo đại quân sang mạn Tây Vực đánh Hoa Thích Tử Mô, vương phủ ở Biện Kinh chẳng còn quyền thế như thuở trước; nhưng đám bộ hạ cũ giữ chức đội trưởng như tên **Đoàn Thiết Hổ** này vẫn quen thói hống hách, hễ rượu vào là lớn tiếng khoe mẽ chuyện năm xưa từng theo vương gia chiêu mộ dị nhân võ lâm khắp Trung Nguyên.
 
@@ -64,7 +64,7 @@ Trình Nhạc Sơn chậm rãi đứng dậy, lưng thẳng tắp như cây tùn
 
 Lão không đặt ống tiêu ngang miệng ngay, mà khẽ cúi nhìn thân ngọc trong tay một thoáng. Đó không phải thứ ngọc tiêu rỗng ruột mỏng manh dùng để trang sức nơi khuê các. Hai mươi năm trước, một đêm trăng sáng bên ngoài **Quy Vân Trang** trên mặt Thái Hồ, Trình Nhạc Sơn khi ấy còn trẻ tình cờ chèo thuyền ngang qua bãi lau, từ xa thoáng thấy một người mặc thanh bào đứng trên mũi thuyền thổi một khúc tiêu kỳ dị — tiếng sáo lúc dồn dập tựa thủy triều dâng, lúc lắng sâu như sóng ngầm vỗ đá. Cả đời lão không quên nổi dáng đứng ngạo nghễ giữa trời nước và cách bàn tay người ấy giữ ống ngọc — vừa như nâng niu nhạc khí tuyệt thế, vừa như cầm một thanh thần binh có thể đoạt mạng kẻ địch trong gang tấc.
 
-Từ đó về sau, Trình Nhạc Sơn chẳng hề hay biết vị cao nhân áo xanh kia tên họ là gì, thuộc môn phái nào, càng không có cơ duyên học nổi nửa chiêu võ công của người ấy; nhưng vì nỗi si mê điên cuồng với dáng cầm tiêu ấy, lão bỏ ra ba năm trời lặn lội kiếm một khối bạch ngọc đặc từ núi Côn Lôn đem về tự tay khoan rỗng lòng. Lão cố ý chừa vách ngọc dày gần gấp ba ống tiêu thường, khoét đúng bảy lỗ âm thanh chuẩn xác, đầu dưới bịt một vòng bạc ròng nạm chìm vào thớ đá để giữ thế cân bằng nơi chuôi tiêu. Cầm lên tay, nó nặng đầm chẳng khác gì một đoạn đoản côn bằng đá ngọc, nhưng bên gần lỗ thổi thứ ba từng có một vết rạn ngầm nhỏ như sợi tóc do lần lão trượt tay làm rơi thuở mới gọt xong.
+Từ đó về sau, Trình Nhạc Sơn chẳng hề hay biết vị cao nhân áo xanh kia tên họ là gì, thuộc môn phái nào, càng không có cơ duyên học nổi nửa chiêu võ công chân truyền nào; nhưng nhờ sẵn chút vốn hiểu biết nhận huyệt của nghề thầy lang thuở trẻ lại thêm nỗi si mê dáng cầm tiêu ấy, lão bỏ ra ba năm trời lặn lội kiếm một khối bạch ngọc đặc từ núi Côn Lôn đem về tự tay khoan rỗng lòng. Lão cố ý chừa vách ngọc dày gần gấp ba ống tiêu thường, khoét đúng bảy lỗ âm thanh chuẩn xác, đầu dưới bịt một vòng bạc ròng nạm chìm vào thớ đá để giữ thế cân bằng nơi chuôi tiêu. Suốt hai mươi năm, sớm chiều luyện ngón trên ống ngọc nặng đầm chẳng khác gì đoản côn đá ấy khiến cổ tay lão dẻo dai và chuẩn xác lạ thường — chỉ tiếc gần lỗ thổi thứ ba từng có một vết rạn ngầm nhỏ như sợi tóc do lần lão trượt tay làm rơi thuở mới gọt xong.
 
 *“Thôi, ngươi theo ta hai mươi năm, hôm nay có vỡ cũng đáng.”*
 
@@ -108,15 +108,15 @@ Trình Nhạc Sơn biết rõ nếu dùng thân ngọc đang nứt để đỡ t
 
 Lão không lùi, cũng không đỡ trực diện!
 
-Thân hình gầy gò của Trình Nhạc Sơn bất chợt khụy thấp xuống nửa tấc, vai trái lách gọn qua bên hông thanh thiết giản đang lao xuống sát mang tai làm mấy sợi tóc bạc bị luồng gió thép cắt đứt lìa bay lả tả! Trong cái khe hở sinh tử chỉ rộng bằng ba ngón tay ấy, bàn tay phải cầm **ngọc tiêu** của lão thuận thế **đảo ngược từ thế cầm sáo thành thế điểm huyệt cổ điển** mà hai mươi năm trước lão từng nhìn thấy bóng dáng mờ ảo trên mặt Thái Hồ!
+Thân hình gầy gò của Trình Nhạc Sơn bất chợt khụy thấp lách vội sang trái nửa bước, để thanh thiết giản sắt rèn do kẻ say rượu vung quá đà sượt qua sát mang tai làm mấy sợi tóc bạc bị luồng gió thép cắt đứt lìa bay lả tả! Chính ngay khoảnh khắc Đoàn Thiết Hổ vừa chém hụt chúi người về phía trước không kịp thu tay, bàn tay phải cầm **ngọc tiêu** của lão thuận thế **đảo ngược từ thế cầm sáo thành thế điểm huyệt** mà hai mươi năm trước lão từng nhìn thấy bóng dáng mờ ảo trên mặt Thái Hồ!
 
-Khe nứt sắc cạnh ở đầu dưới ống bạch ngọc như một mũi trùy lạnh buốt, đâm sượt qua mép cổ tay đang nắm chuôi giản của Đoàn Thiết Hổ, điểm thẳng liên tiếp ba cái vào **huyệt Thần Môn, huyệt Khúc Trì** rồi trượt dọc lên **huyệt Kiên Tỉnh** trên bả vai gã!
+Khe nứt sắc cạnh ở đầu dưới ống bạch ngọc như một mũi trùy lạnh buốt, nương đúng đà lao tới của địch thủ mà **chọc mạnh một cái chí mạng vào chỗ lõm huyệt Khúc Trì** nơi khuỷu tay phải đang gồng cứng của Đoàn Thiết Hổ, rồi trượt dọc xuống gõ đánh *tách* lên mắt cá cổ tay cầm giản!
 
-*Bốp! Bốp! Tách!*
+*Bốp! Tách!*
 
-Ba tiếng điểm huyệt vang lên gọn lỏn như tiếng gõ cửa gỗ lim trong đêm khuya!
+Hai tiếng gõ huyệt vang lên gọn lỏn như tiếng gõ cửa gỗ lim trong đêm khuya!
 
-Cánh tay phải đang vung thanh thiết giản của Đoàn Thiết Hổ bỗng dưng **tê rần như bị sét đánh trúng gân chính**, năm ngón tay tự động mở toang ra! Thanh thiết giản bốn cạnh nặng trịch rời tay rơi *RẦM* một tiếng thủng cả hai tấm ván sàn gỗ Phàn Lâu!
+Đang dồn toàn lực chém xuống lại bị đánh trúng đúng khớp khuỷu tay đang căng thẳng, cả cánh tay phải của Đoàn Thiết Hổ bỗng dưng **tê rần như bị búa gỗ nện trúng gân chính**, năm ngón tay tự động mở toang ra! Thanh thiết giản bốn cạnh nặng trịch rời tay rơi *RẦM* một tiếng thủng cả hai tấm ván sàn gỗ Phàn Lâu!
 
 “Á…! Tay… tay tao…” Đoàn Thiết Hổ lùi lại liền ba bước, chân vấp vào chân ghế ngã ngồi bệt xuống sàn, tay trái ôm chặt lấy cánh tay phải mềm nhũn không nhấc nổi nửa phân, mặt cắt không còn một giọt máu.
 
@@ -128,7 +128,7 @@ Cả dãy lầu hai Phàn Lâu thoáng chốc xôn xao bàn tán khe khẽ khi n
 
 Trình Nhạc Sơn nghe bốn chữ ấy, ánh mắt sau hàng mi bạc bỗng khẽ lay động một thoáng cay đắng pha lẫn tự giễu.
 
-Lão nhìn xuống ống bạch ngọc trong tay phải: dọc theo thân ngọc trắng ngà nay đã hằn một đường nứt dài gần nửa thân ống, dầu tay thợ giữ gìn hai mươi năm rốt cuộc cũng không chịu nổi một đòn va chạm với binh khí rèn thực thụ. Thì ra dáng đứng áo xanh bên mặt Thái Hồ năm xưa lại gắn với ba chữ *Đào Hoa Đảo* lừng danh thiên hạ mà đám người trong phủ vương gia còn phải khiếp sợ! Kẻ học mót bóng người giữa đêm trăng như lão, cầm một ống ngọc rạn đem ra dọa người đất Bắc, nào có tư cách gì nhận ba chữ môn hạ cao quý ấy!
+Lão nhìn xuống ống bạch ngọc trong tay phải: dọc theo thân ngọc trắng ngà nay đã hằn một đường nứt dài gần nửa thân ống, dầu tay thợ giữ gìn hai mươi năm rốt cuộc cũng không chịu nổi một đòn va chạm với binh khí rèn thực thụ. Thì ra dáng đứng áo xanh bên mặt Thái Hồ năm xưa lại gắn với ba chữ *Đào Hoa Đảo* lừng danh thiên hạ mà đám người trong phủ vương gia còn phải khiếp sợ! Lão thừa biết bản thân chẳng có công phu cao siêu gì — đêm nay chẳng qua nhờ gã đội trưởng say rượu nóng nảy tự lộ sơ hở, cộng thêm chút mánh lới nhìn huyệt của ông lang vườn và tiếng tiêu làm rối tai địch mới ăn may một ván; kẻ học mót bóng người giữa đêm trăng như lão nào dám nhận bừa ba chữ môn hạ cao quý ấy!
 
 “Cút.” Trình Nhạc Sơn thu ống tiêu về, giọng khàn đặc nhưng điềm tĩnh lạ thường. “Không phải Đào Hoa Đảo nào hết. Đem theo thanh thiết giản nặng nề kia mà cút cho khuất mắt ta — nhưng nhớ để lại một lạng bạc mua đàn mới cho thằng bé.”
 
