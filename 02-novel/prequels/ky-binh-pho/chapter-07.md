@@ -46,7 +46,7 @@ Lão chủ quán Thôi câm lặng từ nãy giờ vẫn chậm rãi lau khô ch
 
 Đặng Tứ nhíu mày: “Điều gì?”
 
-Gã đạo sĩ đứng dậy, chậm rãi bước tới sát vách đất nơi treo cây **Thiết Tỳ Bà**, giơ hai ngón tay gầy guộc chạm nhẹ vào đầu sợi dây thép thứ tư đã đứt xoăn tít:
+Gã đạo sĩ đứng dậy, thong thả bước tới sát vách đất nơi treo cây **Thiết Tỳ Bà**, giơ hai ngón tay gầy guộc chạm nhẹ vào đầu sợi dây thép thứ tư đã đứt xoăn tít:
 
 “Sáng sớm hôm mười ba, khi dân chài khiêng xác Chử Cầm đặt tạm dưới mái miếu Thổ Địa chờ quan phủ tới khám nghiệm, chính ta là kẻ đi ngang qua hái thuốc và xin vào xem vết thương giúp họ. Người đàn bà ấy quả thật trên vai có vết thương tím đen do kình lực âm độc của côn sắt gây ra — điểm này anh Đặng nói không sai.”
 
@@ -68,11 +68,11 @@ Dưới ánh nến lập lòe trên mặt bàn gỗ, giữa mảnh lá chuối k
 
 Không một ai trong quán nhúc nhích trong suốt ba nhịp thở dài đằng đẵng.
 
-Mưa ngoài trời vẫn gõ ào ào xuống mái tranh. Bỗng nhiên gã lái ngựa Bạch Lục nuốt khan một tiếng, chậm rãi rút con dao găm ngắn giắt ở cạp quần ra đặt nhẹ xuống mép bàn phòng thân; còn anh chàng lính cụt Đặng Tứ thì đứng bật dậy khỏi ghế gỗ, hai mắt long sòng sọc nhìn thẳng vào **bàn tay trái quấn lụa sạch sẽ của gã buôn tơ trẻ tuổi**!
+Mưa ngoài trời vẫn gõ ào ào xuống mái tranh. Bỗng nhiên gã lái ngựa Bạch Lục nuốt khan một tiếng, lặng lẽ rút con dao găm ngắn giắt ở cạp quần ra đặt nhẹ xuống mép bàn phòng thân; còn anh chàng lính cụt Đặng Tứ thì đứng bật dậy khỏi ghế gỗ, hai mắt long sòng sọc nhìn thẳng vào **bàn tay trái quấn lụa sạch sẽ của gã buôn tơ trẻ tuổi**!
 
 “Khoan đã!” Anh chàng buôn tơ mặt cắt không còn giọt máu, vội vàng đứng lùi sát vào góc tường đất, tay phải ôm chặt lấy bàn tay trái quấn vải trắng run rẩy phân trần: “Các vị đừng hiểu lầm! Tay trái ta là bị than lò trên thuyền làm bỏng thật! Sao có thể…”
 
-“Bỏng lửa than mà không có một giọt mùi thuốc cao dán, lại dùng lụa trắng tinh sạch sẽ như mới xé từ sấp hàng tối qua?” Đặng Tứ cười gằn một tiếng lạnh lẽo, bước sải hai bước tới trước bàn gỗ. “Mà trên bàn tay phải của ngươi lúc nãy run rẩy lau rượu, ta thấy ngón cái vẫn còn hằn vết chai đeo nhẫn ngọc lâu năm — nhưng cái nhẫn đâu mất rồi? Hay là nó đã vỡ đôi nằm kia rồi hả **bạn đồng hành** của Chử Cầm?!”
+“Bỏng lửa than mà không có một giọt mùi thuốc cao dán, lại dùng lụa trắng tinh sạch sẽ như mới xé từ sấp hàng tối qua?” Đặng Tứ cười gằn một tiếng lạnh lẽo, bước sải hai bước tới trước bàn gỗ. “Hôm ở bến trên, chính miệng gã lái đò kể với ta rằng gã bạn đồng hành da trắng của Chử Cầm luôn đeo một chiếc nhẫn ngọc bích nơi ngón áp út tay trái — sao nay tay trái ngươi lại quấn kín mít mà nghe nhắc tới mảnh nhẫn vỡ liền giật mình làm đổ rượu?!”
 
 “Mẹ kiếp! Chết tiệt lũ chó lắm mồm!”
 
