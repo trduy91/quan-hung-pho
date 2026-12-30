@@ -24,7 +24,7 @@ Vệ Hành Chu chậm rãi đưa tay phải nhấc chiếc bầu da cừu lên, 
 
 *Ba người.*
 
-Y không cần nhìn qua khe cửa sổ vỡ để biết ngoài kia có mấy kẻ. Từ lúc nghe tiếng tuyết lún lạo xạo dưới mái hiên phía Tây cách đây nửa khắc, tai người từng làm trinh sát quân Hà Đông bảy năm trời đã đọc ra sạch sẽ trọng lượng từng bước chân: hai kẻ đi giày da bò đế mềm của lính kỵ Liêu cải trang, bước ngắn mà nặng gót; kẻ thứ ba bước nhẹ tênh, dẫm lên lớp tuyết đóng vảy mà không làm vỡ mặt băng — ít nhất là một tay cao thủ khinh công cỡ nhị lưu vùng Hà Sóc.
+Y không cần nhìn qua khe cửa sổ vỡ để biết ngoài kia có mấy kẻ. Từ lúc nghe tiếng tuyết lún lạo xạo dưới mái hiên phía Tây cách đây nửa khắc, đôi tai người từng làm trinh sát quân Hà Đông bảy năm trời đã nghe ra rành rọt bước chân từng người: hai kẻ đi giày da bò đế mềm của lính kỵ Liêu cải trang, bước ngắn mà nặng gót; kẻ thứ ba bước nhẹ tênh, dẫm lên lớp tuyết đóng vảy mà không làm vỡ mặt băng — ít nhất cũng là một tay khinh công cỡ nhị lưu vùng Hà Sóc.
 
 Chúng đứng chờ ngoài gió tuyết suốt gần một khắc liền, chỉ vì ngờ vực tiếng gõ *cộc… cộc…* quá bình thản từ bên trong truyền ra.
 
@@ -46,11 +46,11 @@ Từ trong làn bụi tuyết trắng xóa, hai bóng người khoác áo choàn
 
 Lục Tiểu Tam — cựu binh trinh sát năm xưa dưới trướng **Triệu Kính Chi**!
 
-Tim Vệ Hành Chu chợt trầm xuống nửa nhịp, nhưng sắc mặt y vẫn lạnh băng như tảng đá giữa dòng suối đông. Y thong thả nghiêng vai, buông tay trái cho **cây Thiết Trượng nặng mười tám cân** đổ *rầm* xuống nền ván gỗ cách đầu gối phải hai thước, rồi giơ hai bàn tay không lên ngang vai.
+Tim Vệ Hành Chu chợt trầm xuống nửa nhịp, nhưng sắc mặt y vẫn lạnh băng như tảng đá giữa dòng suối đông. Y thong thả nghiêng vai, buông tay trái cho **cây Thiết Trượng** đổ *rầm* xuống nền ván gỗ cách đầu gối phải hai thước, rồi giơ hai bàn tay không lên ngang vai.
 
 “Mắt mũi còn tinh lắm, Lục Tiểu Tam,” Vệ Hành Chu cười khẩy, tựa lưng ra sau sát chiếc cột cái to bằng một vòng tay người ôm. “Ba năm trước ở trận **Bạch Câu**, khi ta bị tên Khiết Đan chặt nát ống chân trái, chẳng phải chính mày cũng có mặt trong đội bọc hậu hay sao? Hôm nay lại đeo khăn che mặt dẫn hai thằng chó săn Liêu tới hỏi thăm huynh đệ cũ à?”
 
-Đôi mắt tam giác của tên cầm nỏ khẽ giật lên một cái đầy hung hãn: “Ít lời thôi! Ba năm trước là chuyện ba năm trước. Bây giờ mạng mày chỉ đáng giá năm mươi lạng bạc trắng với tờ danh sách lương thảo mày mang từ phủ Thái Nguyên về! Hai đứa bay — qua lấy cái bọc trên bàn thờ Táo quân, rồi chém phăng đầu nó mang về nộp lệnh!”
+Đôi mắt tam giác của tên cầm nỏ khẽ giật lên một cái đầy hung hãn: “Ít lời thôi! Ba năm trước là chuyện ba năm trước. Bây giờ mạng mày chỉ đáng giá năm mươi lạng bạc trắng với tờ sổ lương thảo mày mang từ phủ Thái Nguyên về! Hai đứa bay — qua lấy cái bọc trên bàn thờ Táo quân, rồi chém phăng đầu nó mang về nộp lệnh!”
 
 Một tên áo lông sói cười gằn, cắm mũi đoản đao xuống thắt lưng bước vội về phía bàn thờ cũ đầy mạng nhện; tên còn lại vung đao đi thẳng tới chỗ Vệ Hành Chu đang ngồi tựa cột, vẻ mặt khinh miệt chẳng khác nào đang đi làm thịt một con dê bị trói chân:
 
@@ -58,7 +58,7 @@ Một tên áo lông sói cười gằn, cắm mũi đoản đao xuống thắt 
 
 Gã bước tới đúng **tấm ván gỗ rộng thứ tư tính từ cột cái**.
 
-Và ngay khoảnh khắc gót giày da bò nặng trịch của gã vừa dồn cả trọng lượng thân người dẫm xuống mép tấm ván ấy — Vệ Hành Chu **chống mũi chân phải duy nhất đạp thẳng xuống một thanh gỗ chốt gãy lấp dưới lớp tro bếp**!
+Và ngay lúc gót giày da bò nặng trịch của gã vừa dồn cả sức nặng thân người dẫm xuống mép tấm ván ấy — Vệ Hành Chu **chống mũi chân phải duy nhất đạp thẳng xuống một thanh gỗ chốt gãy lấp dưới lớp tro bếp**!
 
 *RẮC!!*
 
@@ -74,13 +74,13 @@ Nhưng ngay trước lúc tiếng dây nỏ *phựt* lên nửa cái chớp mắ
 
 Mũi tên thép ngập sâu nửa tấc vào thân gỗ cột cái đúng chỗ ngực trái y vừa tựa lúc nãy!
 
-Cùng lúc đó, bàn tay phải gân guốc của Vệ Hành Chu tóm gọn lấy thân **Thiết Trượng** lạnh ngắt. Y không thèm giương nạng kẹp nách như người tàn tật tập đi — hai tay y nắm chặt phần thân trên thanh sắt mười tám cân, mượn đúng thế cột gỗ làm điểm tỳ, quỳ một gối phải xuống mặt đất đá lạnh mà **vung ngược toàn thân cây trượng quét ngang sát mặt sàn**!
+Cùng lúc đó, bàn tay phải gân guốc của Vệ Hành Chu tóm gọn lấy thân **Thiết Trượng** lạnh ngắt. Y không thèm giương nạng kẹp nách như người tàn tật tập đi — hai tay y nắm chặt phần thân trên thanh sắt đặc, mượn đúng thế cột gỗ làm điểm tỳ, quỳ một gối phải xuống mặt đất đá lạnh mà **vung ngược toàn thân cây trượng quét ngang sát mặt sàn**!
 
 Tên áo lông sói vừa thò nửa đầu bò lên khỏi miệng hầm sụt chỉ kịp nhìn thấy một bóng thép đen đặc lao sầm vào ngay trước thái dương mình!
 
 *BỐP!!*
 
-Thứ âm thanh nặng nề rợn người của thép đặc mười tám cân đập trúng xương gò má vang lên khô khốc. Không cần lưỡi bén để cắt cổ — sức nặng dồn toàn lực ở đầu khâu đồng đủ làm gã sát thủ văng ngược trở lại xuống đáy hố sâu, đầu đập thẳng vào phiến đá kê cột, tắt lịm ngay không kịp rên thêm một hơi!
+Thứ âm thanh nặng nề rợn người của đầu đồng nện trúng xương gò má vang lên khô khốc. Không cần lưỡi bén để cắt cổ — sức nặng dồn toàn lực ở mũi trượng đủ làm gã sát thủ văng ngược trở lại xuống đáy hố sâu, đầu đập thẳng vào phiến đá kê cột, tắt lịm ngay không kịp rên thêm một hơi!
 
 “Đồ súc sinh!” Tên áo lông sói thứ hai đứng bên bàn thờ Táo quân hoảng hồn thấy bọc giấy trên bàn rỗng không (chỉ toàn đá sỏi bọc giẻ!), biết mình bị lừa vào tròng liền vứt phăng bọc giả, rú lên như sói điên vung cả hai tay cầm đoản đao lao thẳng qua khoảng sàn còn lành tới chém xối xả xuống đỉnh đầu Vệ Hành Chu!
 
@@ -94,7 +94,7 @@ Nhưng Vệ Hành Chu **không né sang hai bên**. Y kéo lùi thanh Thiết Tr
 
 Lưỡi đoản đao Liêu chém thẳng vào thanh thép đặc ruột rèn từ sắt già Hà Đông!
 
-Tia lửa xanh lè tóe sáng rực trong gian sảnh tối mù! Lưỡi đao cong kiểu Liêu bị lực dội ngược làm bật văng cao quá vai tên sát thủ, cổ tay gã tê rần nứt toác da thịt suýt rơi đao! Và **ngay trong khoảnh khắc kẻ địch vừa bị hở toàn bộ mạn sườn do đòn đánh quá đà**, Vệ Hành Chu rút phắt đầu đồng lên khỏi khe đá, trượt tay phải ra nắm lấy đoạn đuôi, dùng **cánh tay trái kẹp chặt chạc chữ T vào bả vai làm đòn bẩy** đâm thẳng đầu khâu đồng thau phẳng to bằng đáy chén vào đúng giữa mỏ ác tên sát thủ!
+Tia lửa xanh lè tóe sáng rực trong gian sảnh tối mù! Lưỡi đao cong kiểu Liêu bị lực dội ngược làm bật văng cao quá vai tên sát thủ, cổ tay gã tê rần nứt toác da thịt suýt rơi đao! Và **ngay trong khoảnh khắc kẻ địch vừa bị hở toàn bộ mạn sườn do đòn đánh quá đà**, Vệ Hành Chu rút phắt mũi trượng lên khỏi khe đá, trượt tay phải ra nắm lấy đoạn đuôi, dùng **cánh tay trái kẹp chặt chạc chữ T vào bả vai làm đòn bẩy** đâm thẳng đầu khâu đồng thau phẳng to bằng đáy chén vào đúng giữa mỏ ác tên sát thủ!
 
 *HỤC!*
 
@@ -102,7 +102,7 @@ Cả lồng ngực tên áo lông sói lõm xuống một khoảng bằng bàn t
 
 Toàn bộ cuộc giao thủ từ lúc cánh cửa sập xuống đến lúc hai tên áo lông sói nằm bất động diễn ra **chưa đầy một hơi cạn chén trà**!
 
-Lục Tiểu Tam đứng bên cửa sổ Đông mặt cắt không còn một giọt máu! Gã đã chứng kiến Vệ Hành Chu đánh giết trên chiến trường ba năm trước, nhưng chẳng ngờ một gã cụt chân mất nửa người rồi mà vẫn dám **chủ động gõ trượng dụ địch, phá sàn sập, rồi dùng thân sắt mười tám cân đánh cận chiến ở cự ly nửa thước tàn nhẫn đến thế**!
+Lục Tiểu Tam đứng bên cửa sổ Đông mặt cắt không còn một giọt máu! Gã từng thấy Vệ Hành Chu chém giết ngoài sa trường ba năm trước, nhưng chẳng ngờ một kẻ cụt chân mất nửa người rồi mà vẫn dám **chủ động gõ trượng dụ địch, phá sàn sập, rồi dùng cây gậy sắt nặng trịch đánh cận chiến ngay trong gang tấc tàn nhẫn đến thế**!
 
 Bàn tay thiếu ngón cái của Lục Tiểu Tam run rẩy nâng chiếc nỏ ngắn lên, chuẩn bị bóp lẫy bắn liền hai mũi tên thép còn lại!
 
@@ -118,9 +118,9 @@ Lục Tiểu Tam kinh hãi quay phắt người bóp phăng lẫy nỏ!
 
 *PHỰT!*
 
-Ở cự ly chưa đầy nửa trượng, mũi tên thép lao xé gió vào thẳng vai trái Vệ Hành Chu — xé toạc lớp áo vải dày cắm ngập vào bả vai y một thốn sâu, máu nóng lập tức phun đỏ cả mảng vạt áo trước ngực!
+Ở khoảng cách chưa đầy nửa trượng, mũi tên thép lao xé gió vào thẳng vai trái Vệ Hành Chu — xé toạc lớp áo vải dày cắm ngập vào bả vai y một thốn sâu, máu nóng lập tức phun đỏ cả mảng vạt áo trước ngực!
 
-Nhưng người đàn ông cụt chân không hề nhíu mày lấy một cái! Y mặc kệ mũi tên còn cắm lút trên vai mình, tay phải vung cây Thiết Trượng nặng mười tám cân đập mạnh từ trên xuống như búa tạ giáng thẳng vào xương đòn và cổ tay cầm nỏ của Lục Tiểu Tam!
+Nhưng người đàn ông cụt chân không hề nhíu mày lấy một cái! Y mặc kệ mũi tên còn cắm lút trên vai mình, tay phải vung cây Thiết Trượng đen sì đập mạnh từ trên xuống như búa tạ giáng thẳng vào xương đòn và cổ tay cầm nỏ của Lục Tiểu Tam!
 
 *RẮC!!*
 
@@ -130,13 +130,13 @@ Gió bão ngoài đỉnh Tuyết Lĩnh vẫn gào rít không ngớt, thổi tun
 
 Vệ Hành Chu đứng thở dốc nặng nhọc bên bậu cửa sổ. Dựa hết sức nặng thân thể lên cây Thiết Trượng cắm thẳng xuống sàn gỗ, y mới từ từ dùng hai ngón tay phải túm lấy đuôi mũi tên thép trên vai trái, nghiến răng giật mạnh ra *phập* một tiếng rồi ấn vội nắm tro bếp khô lạnh lên vết thương cầm máu. Cả khuôn mặt sạm gió của y trắng bệch dưới ánh than tàn, mồ hôi lạnh hòa với tuyết tan chảy dài qua thái dương.
 
-Y cúi xuống nhìn Lục Tiểu Tam đang quằn quại dưới chân mình, đầu đồng cây Thiết Trượng lạnh buốt nhẹ nhàng đặt đè lên ngay giữa yết hầu gã.
+Y cúi xuống nhìn Lục Tiểu Tam đang quằn quại dưới chân mình, mũi đồng cây Thiết Trượng lạnh buốt nhẹ nhàng đặt đè lên ngay giữa yết hầu gã.
 
-“Nói đi,” Vệ Hành Chu thở ra một làn khói trắng đục, giọng khản đặc chẳng còn chút lửa giận nào, chỉ còn thứ lạnh lẽo đáng sợ của băng tuyết giữa đêm thâu. “Kẻ bảo mày lên đây tìm tờ danh sách lương thảo giả ấy… **không phải người Liêu**, phải không?”
+“Nói đi,” Vệ Hành Chu thở ra một làn khói trắng đục, giọng khản đặc chẳng còn chút lửa giận nào, chỉ còn thứ lạnh lẽo đáng sợ của băng tuyết giữa đêm thâu. “Kẻ bảo mày lên đây tìm tờ sổ lương thảo giả ấy… **không phải người Liêu**, phải không?”
 
 Lục Tiểu Tam trợn mắt nhìn cây sắt đen đẫm máu đang ghì sát cổ họng mình, rồi nhìn sang vết máu chảy ròng từ bả vai Vệ Hành Chu nhỏ từng giọt đỏ thẫm xuống mũi đồng thau. Bỗng nhiên, gã thích khách cười khằng khặc lên một tràng dài khô khốc, máu bọt sùi ra nơi khóe miệng:
 
-“Ha… ha ha… Vệ Hành Chu… mày đúng là con chó giữ xương khôn ngoan nhất đội trinh sát Hà Đông… Mày biết rõ trên người mày chẳng có cái danh sách lương thảo nào cả, thế mà vẫn cố tình rải tin đồn ở quán rượu chân núi rồi gõ trượng ngồi chờ ở cái trạm dịch ma quỷ này suốt hai ngày trời…”
+“Ha… ha ha… Vệ Hành Chu… mày đúng là con chó giữ xương khôn ngoan nhất đội trinh sát Hà Đông… Mày biết rõ trên người mày chẳng có tờ sổ sách nào cả, thế mà vẫn cố tình rải tin đồn ở quán rượu chân núi rồi gõ trượng ngồi chờ ở cái trạm dịch ma quỷ này suốt hai ngày trời…”
 
 “Là ai?” Mũi đồng Thiết Trượng ấn lún sâu thêm nửa phân vào da thịt cổ Lục Tiểu Tam.
 
@@ -144,7 +144,7 @@ Lục Tiểu Tam trợn mắt nhìn cây sắt đen đẫm máu đang ghì sát 
 
 Đồng tử của Vệ Hành Chu đột ngột co rút lại nhỏ bằng đầu kim!
 
-Cánh tay cầm Thiết Trượng nặng mười tám cân vốn cứng tựa cột đá bỗng khẽ **rung lên một nhịp** cực nhỏ!
+Cánh tay cầm gậy sắt vốn cứng tựa cột đá bỗng khẽ **rung lên một nhịp** cực nhỏ!
 
 “Triệu… Kính Chi?” Hai tiếng bật ra từ kẽ răng Vệ Hành Chu nhẹ như hơi thở nhưng nặng trĩu như tảng băng đổ xuống đáy hồ!
 
@@ -162,7 +162,7 @@ Lục Tiểu Tam thấy ánh mắt kẻ thù bỗng đờ đẫn đi một thoá
 
 Không có thêm một câu hỏi nào nữa.
 
-Thân sắt mười tám cân chỉ nhấc lên nửa thước rồi giáng thẳng xuống xương cổ tay trái của Lục Tiểu Tam, đồng thời xoay ngang mũi đồng quét dứt khoát một đường gọn lỏn ngang thái dương tên thích khách. Con dao găm rơi *keng* xuống sàn băng; thân người Lục Tiểu Tam giật nhẹ một cái rồi nằm im lìm giữa vũng máu loang đỏ mặt tuyết trắng xóa.
+Thân trượng lạnh ngắt chỉ nhấc lên nửa thước rồi giáng thẳng xuống xương cổ tay trái của Lục Tiểu Tam, đồng thời xoay ngang mũi đồng quét dứt khoát một đường gọn lỏn ngang thái dương tên thích khách. Con dao găm rơi *keng* xuống sàn băng; thân người Lục Tiểu Tam giật nhẹ một cái rồi nằm im lìm giữa vũng máu loang đỏ mặt tuyết trắng xóa.
 
 ---
 
@@ -170,7 +170,7 @@ Thân sắt mười tám cân chỉ nhấc lên nửa thước rồi giáng th�
 
 Trong gian tiền sảnh ngổn ngang ba cái xác lạnh và mảng sàn sập đen ngòm, cục than hồng cuối cùng trong bếp đã sắp tàn lịm thành lớp tro xám.
 
-Vệ Hành Chu chậm rãi ngồi xuống bậc cửa đá, xé vạt áo trong quấn lại thật chặt vết thương vai trái đã ngừng chảy máu. Xong xuôi, y thò tay vào lớp áo lót sát ngực, lôi ra **một mảnh giấy dầu cũ nhàu nát** — trên đó không hề có danh sách lương thảo bí mật nào cả, chỉ có đúng một **tờ giấy kết nghĩa huynh đệ viết vội bằng máu ngón tay trên chiến trường Bạch Câu ba năm trước**, nét mực đã phai vàng theo mồ hôi và gió bụi.
+Vệ Hành Chu chậm rãi ngồi xuống bậc cửa đá, xé vạt áo trong quấn lại thật chặt vết thương vai trái đã ngừng chảy máu. Xong xuôi, y thò tay vào lớp áo lót sát ngực, lôi ra **một mảnh giấy dầu cũ nhàu nát** — trên đó không hề có sổ sách lương thảo bí mật nào cả, chỉ có đúng một **tờ giấy kết nghĩa huynh đệ viết vội bằng máu ngón tay trên bãi chiến Bạch Câu ba năm trước**, nét mực đã phai vàng theo mồ hôi và gió bụi.
 
 Y nhìn hai cái tên viết cạnh nhau trên tờ giấy nhàu nát ấy hồi lâu không chớp mắt.
 
@@ -180,8 +180,8 @@ Người đàn ông cụt chân chỉ lặng lẽ đưa mép tờ giấy dầu l
 
 Vệ Hành Chu đứng dậy, dùng mảnh vải bố còn thừa lau sạch vệt máu khô dính trên **khâu đồng thau phẳng** của cây Thiết Trượng, rồi kẹp gọn phần chạc bọc da ngựa vào dưới nách trái.
 
-Khi y bước qua ngưỡng cửa gỗ nát rời khỏi dịch quán Tuyết Lĩnh để đi về hướng **Nhạn Môn**, tuyết mới rơi đã phủ kín hết dấu chân ngựa và những vết máu ngoài sân. Chỉ còn tiếng đầu đồng nện xuống nền đá đóng băng vang lên đều đều, lầm lì và cô độc giữa núi non mênh mông:
+Khi y bước qua ngưỡng cửa gỗ nát rời khỏi dịch quán Tuyết Lĩnh để đi về hướng **Nhạn Môn**, tuyết mới rơi đã phủ kín hết dấu chân ngựa và những vết máu ngoài sân. Chỉ còn tiếng mũi trượng nện xuống nền đá đóng băng vang lên đều đều, lầm lì và cô độc giữa núi non mênh mông:
 
 *Cộc… cộc… cộc…*
 
-Ngọn gió đêm thổi lướt qua thân sắt đen nặng mười tám cân lạnh như băng — thanh binh khí chẳng cần lưỡi bén của một kẻ đã mất cả đôi chân lành lẫn lòng tin cuối cùng vào hai chữ huynh đệ.
+Ngọn gió đêm thổi lướt qua thân sắt đen lạnh như băng — thanh binh khí chẳng cần lưỡi bén của một kẻ đã mất cả đôi chân lành lẫn lòng tin cuối cùng vào hai chữ huynh đệ.
