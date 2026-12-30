@@ -136,7 +136,7 @@ Tôn Thành chẳng hề nổi giận, quay sang Đỗ Quảng cười nói: “
 
 Chủ hàng bật cười thêm một tiếng, rồi đảo mắt dọc dãy xe. “Ta còn một việc muốn nhờ. Ngoài ba xe hàng, có một người sẽ đi nhờ theo đoàn. Không nhiều hành lý, chỉ cần một chỗ ngồi trên xe đầu. Tiền ăn ở ta trả riêng.”
 
-Đỗ Quảng ngẩng hẳn mặt lên. “Trong khế ước không ghi chuyện người đi kèm.”
+Đỗ Quảng ngẩng hẳn mặt lên. “Ta đã nói rõ từ đầu: chỉ áp hàng, không đưa người.”
 
 “Người ấy là thân thích của ta. Đường xa, không tiện đi lẻ một mình.”
 
@@ -186,41 +186,33 @@ Lão Căn nheo mắt nhìn cỗ xe. “Ngươi hoa mắt rồi.”
 
 Tạ Bình quay lại lấy chốt gỗ. Gã không muốn hỏi; chỉ lạ là vì cớ gì một kẻ vừa chạm tay lên vải bạt lại rụt về nhanh như bị bỏng.
 
-Tới chiều, mưa ngớt hạt. Tạ Bình cùng A Tứ thay chốt bánh xe, soát lại dây buộc và kiểm đếm số kiện theo danh mục: ba mươi sáu thùng gỗ, mười hai bao tải cùng bốn hòm nhỏ. Trên giấy ghi rõ từng loại hàng song không ghi cân nặng. Tạ Bình đề nghị chủ hàng ký nhận tình trạng niêm phong. Tôn Thành không có mặt; gia nhân giữ hòm con bước ra ký thay bằng nét chữ nhỏ và hơi nghiêng.
+Tới chiều, mưa ngớt hạt. Tạ Bình cùng A Tứ thay chốt bánh xe. Khi hai người vừa kê xe xuống, Trần Lộc đã lảng vảng bên thùng gỗ, giục họ buộc lại mui bạt cho kín. Tạ Bình đưa tay giữ một đầu dây, gã kia lại vội giằng lấy.
 
-“Ai ký đây?” Tạ Bình hỏi.
+“Để ta!”
 
-“Ta,” gã gia nhân đáp gọn.
+“Dây mắc vào đai sắt rồi. Giằng nữa rách bạt.”
 
-“Tên ngươi?”
+Trần Lộc buông tay. “Ngươi chỉ cần đưa hàng tới nơi.”
 
-“Trần Lộc.”
+“Ta cũng muốn thế. Nhưng cái bạt rách thì đêm nay ngươi ngủ trong mưa với ta.”
 
-“Có quyền ký thay chủ hàng không?”
+A Tứ phì cười. Trần Lộc chẳng cười, đợi Tạ Bình gỡ xong dây mới cúi xuống tự tay thắt lại. Gã thắt nút vụng về, phải làm đến lần thứ hai. Tạ Bình toan giúp, gã đã gạt phắt đi.
 
-“Ông Tôn dặn ta.”
+“Để nguyên đấy!”
 
-“Ta hỏi có giấy ủy quyền không.”
+“Được. Đến lúc gió giật tung lên, ngươi tự chạy theo mà nhặt.”
 
-Trần Lộc cau mày. “Ngươi không tin lời chủ hàng?”
+Trần Lộc ngẩng mặt, môi mím chặt. Một lát sau gã mới nói: “Tạ tiêu sư, người làm thuê hà tất phải gây khó cho nhau?”
 
-“Tin lời chủ hàng nên mới cần giấy.”
+“Ta có lấy mất của ngươi thứ gì đâu?”
 
-“Đỗ tổng tiêu đầu đã nhận hàng rồi.”
+“Chưa lấy thì tốt.”
 
-“Nhận hàng khác với nhận lời ký thay.”
+Gã gia nhân quay đi. A Tứ đợi gã khuất cửa kho mới ghé sát Tạ Bình, cười hì hì: “Hắn sợ ngươi thật đấy.”
 
-Trần Lộc nhìn Tạ Bình như nhìn con chó cứ sủa vào bánh xe. Giằng co một thoáng, gã mới móc từ tay áo ra tờ giấy gấp tư có đóng dấu son của Tôn Thành. Tạ Bình đọc qua, thấy giấy chỉ cho phép Trần Lộc thay mặt kiểm đếm và xác nhận số kiện, tuyệt nhiên không nhắc gì tới quyền ký nhận niêm phong.
+“Ta có gì đáng sợ?”
 
-“Chỉ xác nhận số kiện thôi,” Tạ Bình đặt tờ giấy lên thùng gỗ.
-
-“Ngươi cố tình làm khó ta?”
-
-“Ta muốn mai này nhỡ thiếu một thùng, còn biết ai đã đếm.”
-
-Đỗ Quảng từ trong kho bước ra, vừa vặn nghe lọt câu cuối. Ông cầm tờ giấy soi qua rồi trả lại. “Được rồi. Ghi thêm bên dưới: Trần Lộc xác nhận số kiện, không xác nhận bên trong.”
-
-Trần Lộc mím chặt môi song chẳng cãi nữa, đành ký lần thứ hai kèm rõ dòng ghi chú. Tạ Bình gấp gọn tờ giấy, nhét vào túi sổ sách của tiêu cục.
+“Ngươi mà biết thì còn gì đáng sợ nữa?”
 
 Đứng cách đó vài bước, Lão Căn lẩm bẩm: “Chuyến hàng chưa cất bánh đã hai lần cãi cọ. Đường này e chẳng lành.”
 
