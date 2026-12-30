@@ -60,11 +60,13 @@ Anh chàng buôn tơ trẻ tuổi ngồi góc bàn khẽ giật mình làm đổ
 
 “Sao… sao đạo trưởng lại đoán ra được vết đao từ sau lưng? Lẽ nào đêm đó còn có kẻ thứ ba đi cùng Chử Cầm?”
 
-“Không cần đoán,” gã đạo sĩ điềm nhiên nói, tay phải đặt lên quầy gỗ rút một mảnh vật nhỏ xíu gói trong lá chuối khô mà lão chủ quán Thôi đã cất giữ từ hôm nhặt cây đàn về quán: “Chính lão Thôi đây hôm gỡ dây đàn bị đứt đã phát hiện thứ này mắc chặt giữa khe ngựa đàn và đầu sợi dây thép thứ tư!”
+“Không cần đoán,” gã đạo sĩ điềm nhiên nói, đoạn rút từ trong hòm thuốc đeo bên lưng ra một chiếc nhíp đồng nhỏ xíu, quay lại phía cây **Thiết Tỳ Bà** trên vách đất khẽ khều mạnh vào khe ngựa đàn nơi đầu sợi dây thép thứ tư đang xoăn tít lại giữa vệt máu khô!
 
-Dưới ánh nến lập lòe trên mặt bàn gỗ, giữa mảnh lá chuối khô mở ra là **nửa chiếc nhẫn ngọc bích vỡ đôi dính máu khô — cùng một mẩu móng tay bị sợi dây thép bén như dao cứa đứt gọn sát phần thịt!**
+*Cạch!*
 
-“Khi bị đâm lén từ phía sau,” gã đạo sĩ cất giọng chậm rãi mà nặng tựa chì đè xuống từng nhịp tim người nghe, “Chử Cầm trong cơn hấp hối đã dồn hết chút sức tàn cuối cùng **bật ngược bàn tay búng thẳng sợi dây thép thứ tư trên đàn**, cuốn vòng qua cổ tay kẻ đánh lén từ phía sau lưng mình, giật phăng trước khi trút hơi thở cuối cùng! Dây thép đứt lìa, tiện đứt luôn một mảnh ngọc nhẫn và mẩu đầu ngón tay của hung thủ!”
+Một vật nhỏ xíu kẹt cứng bên dưới khe ngựa đàn rơi xuống tờ giấy gói thuốc khô ráo mà gã vừa trải lên mặt bàn gỗ: đó là **một mảnh nhẫn ngọc bích vỡ cạnh sắc lẹm dính máu thẫm — cùng một mẩu đầu ngón tay dính nguyên phần móng bị sợi dây thép bén như dao cứa đứt gọn!**
+
+“Khi bị đâm lén từ phía sau,” gã đạo sĩ cất giọng chậm rãi mà nặng tựa chì đè xuống từng nhịp tim người nghe, “Chử Cầm trong cơn hấp hối đã dồn hết chút sức tàn cuối cùng **bật ngược bàn tay búng thẳng sợi dây thép thứ tư trên đàn**, cuốn vòng qua bàn tay kẻ đánh lén từ phía sau lưng mình rồi giật phăng trước khi trút hơi thở cuối cùng! Dây thép đứt lìa, tiện đứt luôn một mảnh ngọc nhẫn và mẩu đầu ngón tay của hung thủ, theo đà bật ngược lại mà mắc kẹt sâu vào khe ngựa đàn giữa lớp máu đóng cục!”
 
 Không một ai trong quán nhúc nhích trong suốt ba nhịp thở dài đằng đẵng.
 
@@ -86,9 +88,9 @@ Trong khoảnh khắc thanh đoản đao chỉ còn cách cổ họng gã đạo
 
 Một tiếng vang trầm đục nhưng chói tai như tiếng chuông đồng vỡ dội khắp gian quán đất chật hẹp!
 
-Thanh đoản đao chém trúng phần bầu đàn bằng đồng đỏ dày đặc, tóe lên một chùm hoa lửa đỏ rực rồi bị lực đàn hồi từ bầu đàn rỗng hất nảy ngược trở lại làm cổ tay phải tên sát nhân tê chồn!
+Thanh đoản đao chém trúng phần bầu đàn bằng đồng đỏ dày đặc, tóe lên một chùm hoa lửa đỏ rực rồi bị sức dội từ bầu đàn rỗng hất nảy ngược trở lại làm cổ tay phải tên sát nhân tê chồn!
 
-Chẳng đợi gã kịp thu đao lấy lại thăng bằng, Đặng Tứ đã gạt văng chiếc bàn gỗ sang một bên, xông tới khóa chặt hai vai hung thủ vật sầm xuống nền đất ẩm! Đồng thời gã đạo sĩ thuận tay ấn mạnh đầu ngón trỏ vào sau gáy tên phản trắc làm gã mềm nhũn cả hai chân, dải vải lụa trắng quấn trên bàn tay trái bung toạc ra giữa đất — **để lộ rõ đầu ngón tay áp út cụt mất một đốt thịt vừa mới rịt tro cầm máu thô sơ!**
+Chẳng đợi gã kịp thu đao lấy lại thăng bằng, Đặng Tứ đã gạt văng chiếc bàn gỗ sang một bên, xông tới khóa chặt hai vai hung thủ vật sầm xuống nền đất ẩm! Đồng thời gã đạo sĩ thuận tay ấn mạnh đầu ngón trỏ vào sau gáy tên phản trắc làm gã mềm nhũn cả hai chân, dải vải lụa trắng quấn trên bàn tay trái bung toạc ra giữa đất — **để lộ rõ đầu ngón tay áp út bị cứa mất hẳn phần móng và mảng thịt đầu ngón vừa mới rịt tro cầm máu thô sơ!**
 
 “Quả nhiên là mày,” Đặng Tứ thở hồng hộc, giữ chặt đầu gã sát nhân ấn xuống vũng rượu đổ trên sàn. “Chử Cầm tin tưởng thuê mày dẫn đường từ Hồ Quảng xuống Giang Hoài, vậy mà thấy túi vàng bọc trên người tên tàn quân Tây Vực rơi ra, mày nỡ lòng xuống tay đâm sau lưng đồng bạn!”
 
