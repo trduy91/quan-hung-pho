@@ -28,7 +28,13 @@ Lão Căn nhún vai im lặng. Đứng cạnh cỗ xe thứ ba, Tạ Bình dõi 
 
 Tạ Bình cúi đầu. Đạo lý ấy gã hiểu, song lòng vẫn thấy vướng. Giấy có thể là manh mối, cũng có thể chẳng là gì cả — nhưng cứ để mặc ở đó không khiến mối nguy biến mất.
 
-Cuối cùng Đỗ Quảng gọi người gác cổng dùng hai thanh tre kẹp mảnh giấy lên, bỏ vào ống tre rỗng rồi niêm kín miệng bằng sáp đỏ của tiêu cục, tuyệt nhiên không mở. Trên thân ống ghi rõ ngày tháng, giờ khắc cùng tên hai người làm chứng; Đỗ Quảng còn viết thêm một dòng: *“Vật vô chủ nhặt trước cửa, chưa rõ người gửi.”* Cách làm ấy vừa cẩn trọng vừa lạnh lùng, như thể chỉ cần viết giấy thật rành mạch là nỗi bất an sẽ tự thu nhỏ lại để cất được vào kho.
+Đỗ Quảng ngoắc người gác cổng tới. “Cất mảnh giấy vào trong. Đợi ta về hãy mở.”
+
+“Nhỡ có lời cứu mạng?” Tạ Bình hỏi.
+
+“Thì người ta đã chọn nhầm cửa. Ta là tiêu sư, đâu phải Bồ Tát.”
+
+Miệng nói vậy, ông vẫn ngoái nhìn bậc thềm một lần nữa.
 
 “Lên đường,” Đỗ Quảng phất tay. “Trễ nữa, tới dốc Đá Trắng sẽ sập tối.”
 
@@ -64,11 +70,11 @@ Trần Lộc nhíu mày khó chịu: “Tạ tiêu sư, ngươi hỏi chẳng kh
 
 “Đường đá lởm chởm, dây xước có gì lạ?”
 
-“Không lạ. Ta chỉ ghi lại.”
+“Không lạ. Nhưng ngươi cứ tránh tay ta mãi, mới lạ.”
 
 Trần Lộc nhếch môi cười nhạt. “Ngươi định ghi cả chuyện gió thổi mưa rơi vào sổ chắc?”
 
-“Nếu mưa làm hỏng hàng, cũng nên ghi.”
+“Mưa mà biết nói, có khi còn thật thà hơn ngươi.”
 
 A Tứ đứng cạnh phì cười. Trần Lộc chẳng cười theo, xoay lưng bước đi — song khi lướt qua xe thứ ba, gã vẫn cố ý nghiêng vai tránh cho tay áo chạm vào tấm vải bạt. Tạ Bình thu cả động tác ấy vào mắt, nhưng lần này không hỏi thêm lời nào.
 
