@@ -42,7 +42,7 @@ Bước ra khỏi màn khói dầu là một gã đầu bếp mập mạp trạc
 
 Người quanh chợ cá đều gọi gã là **Lỗ Cửu**, lại hay trêu thêm biệt danh **Lỗ Bát Chảo** — nghe đồn hai mươi năm trước gã từng làm phụ bếp dọn cơm thừa cho một phân đà **Cái Bang** tận vùng Hoài Nam, một buổi sáng lỡ tay đánh rơi vỡ liền tám chiếc chảo đất nên bị sư phụ nhà bếp đá đít đuổi về Kim Lăng làm đầu bếp thuê cho ông Hứa Béo! Gã chẳng biết nửa chiêu Hàng Long hay Đả Cẩu Bổng cao siêu nào của bổn bang; cả đời chỉ giỏi đúng hai việc: **xóc cái chảo gang nặng trịch suốt bốn canh giờ không mỏi cổ tay, và gắp thịt nóng trong chảo dầu sôi bằng đôi đũa đồng đặc không trượt một miếng!**
 
-Tay trái Lỗ Cửu lúc này đang xách lủng lẳng **chiếc chảo gang đáy dày nặng hơn mười ba cân** vẫn còn bốc khói xèo xèo mùi mỡ hành vừa mới tráng bếp xong; còn tay phải gã cầm hờ **đôi đũa đồng đặc dài hơn một thước**, đầu đũa mài nhám cho khỏi trơn khi gắp cá lớn.
+Tay trái Lỗ Cửu lúc này đang xách lủng lẳng **chiếc chảo gang đáy dày nặng hơn mười ba cân** vẫn còn bốc khói xèo xèo mùi mỡ hành vừa mới phi thơm xong; còn tay phải gã cầm hờ **đôi đũa đồng đặc dài hơn một thước**, đầu đũa mài nhám cho khỏi trơn khi gắp cá lớn.
 
 “Thằng béo nấu bếp kia!” Mã Cẩu trừng mắt quát lớn. “Chỗ quan gia nói chuyện, đồ đầy tớ chui ra đây múa chảo làm cái quái gì? Cút vào bếp ngay kẻo tao chẻ đôi cái mũ rách của mày bây giờ!”
 
@@ -54,7 +54,7 @@ Lỗ Cửu vẫn tủm tỉm cười híp cả hai mắt lại, thong thả bư�
 
 Tên lính cầm đoản thương đứng gần nhất thẹn quá hóa giận, vung thẳng mũi thương đâm sượt vào bả vai Lỗ Cửu hòng dọa gã ngã nhào vào vách bếp!
 
-Lỗ Cửu chẳng thèm lùi nửa bước, chỉ khẽ xoay cái bụng tròn xoe sang bên trái ba tấc để mũi thương sượt qua mép tạp dề vải bố — rồi tay phải cầm **đôi đũa đồng nặng trịch** bất ngờ kẹp ngang một cái *CẮP!* gọn lỏn!
+Lỗ Cửu chẳng thèm lùi nửa bước, chỉ khẽ xoay cái bụng tròn xoe sang bên trái ba tấc để mũi thương sượt qua mép tạp dề vải bố — rồi tay phải cầm **đôi đũa đồng thô cứng** bất ngờ kẹp ngang một cái *CẮP!* gọn lỏn!
 
 Hai thanh đồng đặc cứng như sắt rèn kẹp chặt lấy cổ sắt ngay dưới lưỡi thương chẳng khác gì Lỗ Cửu đang gắp một khúc cổ vịt! Gã hơi nhấc cổ tay lắc nhẹ một vòng theo thói quen **hất cặn nước trong nồi**, khiến lực đẩy lan dọc theo cán gỗ truyền thẳng vào hai lòng bàn tay tên lính!
 
@@ -62,7 +62,7 @@ Hai thanh đồng đặc cứng như sắt rèn kẹp chặt lấy cổ sắt ng
 
 “Giỏi! Thằng béo này biết võ công!” Mã Cẩu giật mình rút phắt thanh **loan đao** ngang hông, gầm lên với năm tên còn lại: “Xông lên hết cho tao! Bắt sống thằng đầu bếp này nộp lên phủ Nhữ Dương Vương nhận thưởng tội đồng lõa với dư đảng Minh Giáo!”
 
-Năm tên lính đồng loạt rút đao búa vây tròn lấy Lỗ Cửu giữa gian sảnh chật hẹp! Hai tên từ bên trái vung loan đao chém xối xả vào hông gã; một tên từ phía sau nhặt phăng chiếc vò rượu sành nặng trịch ném thẳng vào gáy Lỗ Cửu!
+Năm tên lính đồng loạt rút đao búa vây tròn lấy Lỗ Cửu giữa gian sảnh chật hẹp! Hai tên từ bên trái vung loan đao chém xối xả vào hông gã; một tên từ phía sau nhặt phăng chiếc vò rượu sành to tướng ném thẳng vào gáy Lỗ Cửu!
 
 Không ai kịp nhìn rõ thân hình mập mạp kia xoay chuyển nhanh đến thế bằng cách nào!
 
@@ -82,7 +82,7 @@ Hai tên lính giật mình kêu oai oái, vội vàng nhắm tịt mắt giơ t
 
 “Đồ khốn kiếp!”
 
-Mã Cẩu mắt thấy năm thủ hạ chỉ trong nháy mắt đã bị một gã đầu bếp dùng cái chảo rán cá đánh cho tơi bời, bèn gầm lên một tiếng vung song tay chém thanh loan đao nặng trịch bổ thẳng từ trên đỉnh đầu Lỗ Cửu xuống — quyết chẻ đôi cả chiếc chảo gang lẫn đầu đối thủ!
+Mã Cẩu mắt thấy năm thủ hạ chỉ trong nháy mắt đã bị một gã đầu bếp dùng cái chảo rán cá đánh cho tơi bời, bèn gầm lên một tiếng vung song tay chém thanh loan đao sáng loáng bổ thẳng từ trên đỉnh đầu Lỗ Cửu xuống — quyết chẻ đôi cả chiếc chảo gang lẫn đầu đối thủ!
 
 Khoảnh khắc lưỡi loan đao lạnh buốt lao xuống chỉ còn cách đỉnh mũ vải trắng nửa thước, Lỗ Cửu không giơ chảo lên đỡ trực diện.
 
