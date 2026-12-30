@@ -10,7 +10,7 @@ Ngồi thu mình dưới mui cói rách giữa khoang đò là một gã đạo 
 
 “Lão Bàng này,” gã đạo sĩ trẻ khẽ nhăn mặt vì vết thương nhức buốt, giọng nhỏ nhẹ lo âu. “Phía trước sương dày thế kia, nghe đâu đêm nay đám thủy phỉ **Thanh Thủy Bang** đang giăng dây chặn khắp các cửa lạch tìm người. Hay lão cho đò ghé tạm vào bãi sậy bên trái đợi trời sáng hãy đi?”
 
-“Đợi trời sáng?” Lão Bàng Tam khà một tiếng nồng nặc mùi rượu trắng, bàn tay thô ráp đầy chai sần gãi sột soạt lên cái cổ gầy đen đúa. “Sáng ra thì mấy thằng nhãi ranh Thanh Thủy Bang mắt mũi sáng quắc, một mũi tên bắn xuyên qua mui cói là cả hai thầy trò mình làm mồi cho cá chép Thái Hồ ngay! Cứ ngồi yên đấy — cả cái vũng Độc Long này, trừ thằng Bàng Tam ta ra chẳng có thằng chó nào dám chèo thuyền ngược dòng lúc nước triều đang rút đâu!”
+“Đợi trời sáng?” Lão Bàng Tam khà một tiếng nồng nặc mùi rượu trắng, bàn tay thô ráp đầy chai sần gãi sột soạt lên cái cổ gầy đen đúa. “Sáng ra thì mấy thằng nhãi ranh Thanh Thủy Bang mắt mũi sáng quắc, một mũi tên bắn xuyên qua mui cói là cả hai chú cháu mình làm mồi cho cá chép Thái Hồ ngay! Cứ ngồi yên đấy — cả cái vũng Độc Long này, trừ thằng Bàng Tam ta ra chẳng có thằng chó nào dám chèo thuyền ngược dòng lúc nước triều đang rút đâu!”
 
 Nói xong, lão nhổ toẹt bã trầu xuống nước, vươn hai tay nhấc lấy **cây mái chèo gỗ lim dài hơn tám thước** đặt dọc mạn đò.
 
@@ -62,7 +62,7 @@ Lão Bàng Tam chẳng buồn né người. Lão rút phắt mái chèo từ m�
 
 *RẦM!!*
 
-Ván mũi chiếc thuyền thoi vốn đóng nhẹ để chạy nhanh trên hồ cạn lập tức **vỡ toác một lỗ rộng bằng cái nón lá**! Nước hồ lạnh ngắt tràn ồ ạt vào khoang thuyền như thác đổ!
+Ván mũi chiếc thuyền thoi vốn đóng nhẹ để chạy nhanh trên hồ cạn lập tức **vỡ toác một lỗ rộng bằng cái nón lá**! Nước hồ buốt giá tràn ồ ạt vào khoang thuyền như thác đổ!
 
 Chiếc thuyền thoi nghiêng hẳn đi gần nửa vòng chỉ trong ba nhịp thở! Chử Hải không còn chỗ đứng vững, vội vã bám lấy mạn chiếc thuyền thoi thứ hai hét gọi đồng bọn kéo lên trong cảnh hỗn loạn ầm ĩ:
 
@@ -82,11 +82,11 @@ Gần nửa canh giờ sau, tại một lạch nước kín khuất hẳn sau r�
 
 Gã đạo sĩ trẻ thở phào một hơi dài nhẹ nhõm, khom lưng lách ra khỏi khoang mui cói định bước lên bờ cảm tạ vị ân nhân vừa cứu mạng mình. Thế nhưng khi ngước nhìn lại phía sau lái, chàng bỗng đứng sững người một thoáng.
 
-Dưới ánh trăng mờ xuyên qua kẽ lá liễu rủ, **lão Bàng Tam** đang ngồi tựa lưng vào cột chèo, tay phải vẫn ôm khư khư vò rượu gạo nếp, còn bên đùi lão đặt ngang **cây mái chèo gỗ lim đã toác mất gần một nửa lớp vỏ gỗ ngoài**, để lộ nguyên vẹn **thanh lõi thép đen sì lấp lánh ánh sương đêm** chạy suốt dọc thân chèo. Trên cánh tay phải gân guốc của lão có một vệt xước rỉ máu do lưỡi câu liêm sượt qua lúc giao chiến nhưng lão chẳng buồn buộc vải.
+Dưới ánh trăng mờ xuyên qua kẽ lá liễu rủ, **lão Bàng Tam** đang ngồi tựa lưng vào cột chèo, tay phải vẫn ôm khư khư vò rượu gạo nếp, còn bên đùi lão đặt ngang **cây mái chèo gỗ lim đã toác mất gần một nửa lớp vỏ gỗ ngoài**, để lộ nguyên vẹn **thanh lõi thép đen sì lấp lánh ánh sương đêm** chạy suốt dọc thân chèo. Trên cánh tay phải gân guốc của lão có một vệt xước tứa máu do lưỡi câu liêm sượt qua lúc giao chiến nhưng lão chẳng buồn buộc vải.
 
 “Lão tiền bối…” Gã đạo sĩ trẻ vội chắp tay cúi đầu thật sâu. “Thủ pháp xoay chèo vừa rồi… tuy tại hạ kiến thức nông cạn, nhưng sức nặng cổ tay cùng lối mượn nước ngược ấy tuyệt đối không phải người chài thường! Xin hỏi tôn tính đại danh của tiền bối để tiểu đạo ghi tạc…”
 
-“Ghi với tạc cái nỗi gì!” Lão Bàng Tam phẩy tay cộc lốc, ngửa cổ nốc cạn ngụm rượu cuối cùng rồi ném luôn chiếc vò sành rỗng xuống góc sàn thuyền. “Ở trên cạn, người ta gọi một thanh thép dài hơn trượng là binh khí; chứ xuống tới cái hồ rộng này, nó chỉ là cái mái chèo dùng để đẩy thuyền qua dòng nước xoáy thôi! Mày ôm hộp thuốc lên bờ đi thẳng thêm ba dặm là tới đường cái về quán đạo. Sáng mai tao còn phải đi mua khúc gỗ keo bọc lại cái lõi sắt rách này, không thì mấy thằng lái cá đầu chợ nó lại hỏi thăm sao mái chèo của lão Bàng nặng thế!”
+“Ghi với tạc cái nỗi gì!” Lão Bàng Tam phẩy tay cộc lốc, ngửa cổ nốc cạn ngụm rượu cuối cùng rồi ném luôn chiếc vò sành rỗng xuống góc sàn thuyền. “Ở trên cạn, người ta gọi một thanh thép dài nặng là binh khí; chứ xuống tới cái hồ rộng này, nó chỉ là cái mái chèo dùng để đẩy thuyền qua dòng nước xoáy thôi! Mày ôm hộp thuốc lên bờ đi thẳng thêm ba dặm là tới đường cái về quán đạo. Sáng mai tao còn phải đi mua khúc gỗ keo bọc lại cái lõi sắt rách này, không thì mấy thằng lái cá đầu chợ nó lại hỏi thăm sao mái chèo của lão Bàng nặng thế!”
 
 Gã đạo sĩ trẻ mỉm cười cảm kích, đặt lại mấy đồng bạc vụn lên tấm ván gỗ ướt rồi rảo bước biến mất sau màn sương sớm ven đường đất Gia Hưng.
 
