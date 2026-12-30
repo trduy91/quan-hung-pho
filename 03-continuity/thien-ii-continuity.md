@@ -80,3 +80,20 @@
 - **Tiền/vật phẩm:** Không có khoản thu chi mới được xác lập. Trâm đồng của A Tảo vẫn còn trong túi áo, chưa bán/cầm cố. Vệt sơn đỏ dưới móng tay phải Đại Phúc vẫn còn; chưa xác định nguồn.
 - **Trạng thái cuối chương:** Đại Phúc vẫn ở trạm, chưa đủ sức khai báo đầy đủ. Lương Bình ở lại trạm sau cuộc hỏi; Đỗ quản sự đã rời đi. Hứa tuần kiểm có thể tiếp tục điều tra, nhưng chưa có kết luận về chiếc xe thấp hoặc khoản nợ.
 - **Nguyên tắc chứng cứ:** Không biến “xe thấp sau khúc đá” thành chứng cứ rằng thóc đã bị chuyển trộm; không gắn chiếc xe với Đỗ gia/Lương gia; không suy ra nguồn vệt sơn đỏ chỉ từ lời khai này.
+
+
+### Chương 6 — Đêm không đủ thuốc
+- **Thời gian:** Ngày tiếp theo sau chương 5, từ chiều đến đêm và sang sáng hôm sau; vẫn trong khoảng đầu thu năm 1269, ngày cụ thể chưa xác lập.
+- **Địa điểm:** Trạm Thanh Khê; kho phía nam nơi người làm thuê của cả Đỗ gia và Lương gia ngủ; đường giữa kho và trạm.
+- **Nhân vật:** Hoài An, A Tảo, Lương Đại Phúc, Lương Bình, Tạ Nhị, bà Mộc, Đỗ quản sự, người coi trạm; người giữ kho; A Mộc và mẹ; Tiểu Căn, bà lão chăm sóc; những người làm thuê khác.
+- **Tình hình kho:** Ít nhất bảy người có triệu chứng khác nhau: sốt/đau đầu, ho, đau bụng/tiêu chảy; có người nặng và trẻ nhỏ. Họ ngủ trong kho ẩm, ăn uống thiếu thốn; nước giếng có nắp hỏng, gần rãnh nước mưa. Hoài An chỉ ghi nhận nguy cơ và điều kiện quan sát được, không kết luận một bệnh chung hay nguyên nhân duy nhất.
+- **A Mộc:** Bé gái của một phụ nữ có chồng làm thuê ở kho, sốt cao, lơ mơ, môi khô, uống rất ít; được mẹ đưa đến trạm và nằm ở gian nhỏ cạnh bếp. Đến cuối chương vẫn còn sốt, chưa xác nhận khỏi.
+- **Tiểu Căn:** Bé trai được bà lão trông nom, sốt, lơ mơ, tay chân lạnh và không nuốt được khi được đưa đến trạm trong đêm. Hoài An không ép uống thuốc; theo dõi và giữ đường thở. Tiểu Căn ngừng thở trước sáng; Hoài An xác nhận đã chết. Gia đình nhận thi thể, chưa rõ nơi an táng.
+- **Bà Mộc và thuốc:** Bà Mộc mang lượng thuốc hạn chế: thuốc hạ sốt cho hai người, một ít thuốc dùng khi đi ngoài và một gói thuốc ho; chia theo mức độ và triệu chứng, không đủ cho cả kho. Bà đưa thêm ít lá khô dùng ngoài cho môi nứt, không thu tiền. Không ghi nhận thuốc nào khác được mua hoặc phát sinh chi phí.
+- **Điều kiện vệ sinh:** Hoài An thấy nắp giếng hỏng, có bùn/lá mục và rãnh nước gần đó; yêu cầu ngừng dùng nước giếng, lấy nước sạch và đun sôi, chuyển người bệnh khỏi chỗ ẩm. Chưa có xét nghiệm hay bằng chứng xác định nguồn bệnh.
+- **Đỗ gia/Lương gia:** Lương Bình cùng người làm thuê dọn gian phía bắc kho để chuyển người bệnh sang chỗ khô, yêu cầu ghi rõ số bao và vị trí để tránh bị buộc tội lấy hàng. Đỗ quản sự đến sau khi Tiểu Căn chết, hỏi nguyên nhân và yêu cầu ghi nhận; hai nhà chưa thống nhất trách nhiệm hay chi phí. Không ai ký xác nhận bệnh do kho gây ra.
+- **Hoài An:** Chia thuốc theo tình trạng, ghi triệu chứng và giờ dùng, không kết luận nguyên nhân cái chết hoặc quy trách nhiệm cho một nhà. Ông thừa nhận có thể việc đưa Tiểu Căn đi sớm hơn đã tăng cơ hội, nhưng không khẳng định chắc chắn.
+- **Tạ Nhị:** Cánh tay trái còn đau nhưng không đỏ lan, không thấy mủ; được thay băng, tiếp tục hạn chế kéo xe. Cuối chương đã về nhà trọ; roi và đoạn dây thừng vẫn để ở góc sân trạm, che bằng vải.
+- **Đại Phúc:** Vẫn nằm ở gian phía đông, thở nặng nhưng ổn định hơn; trong ngày tỉnh ngắn, lặp lại “Đừng…” mà không nói tiếp. Không có lời khai mới về chiếc xe thấp.
+- **Tiền/vật phẩm:** Không ghi nhận khoản thu chi mới. Thuốc bà Mộc mang đến là lượng có hạn, một phần dùng tại kho/trạm; không phát sinh khoản nợ hoặc tiền bồi thường. Trâm đồng A Tảo vẫn chưa bán/cầm cố.
+- **Trạng thái cuối chương:** Một trẻ nhỏ đã chết; A Mộc còn sốt; một số người làm thuê được chuyển sang gian khô hoặc đưa lên huyện bằng xe bò nhà họ Đỗ, chi phí tạm ghi nhưng chưa rõ bên chịu cuối cùng. Tranh chấp hai nhà tiếp tục chưa phân định.
