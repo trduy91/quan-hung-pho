@@ -18,7 +18,7 @@ Tạ Bình liếc nhìn lão. Lão Căn cười khà khà, dẫu bờ vai trái 
 
 “Nhỡ thiếu một món thì sao?”
 
-“Ta tự ghi sổ.”
+“Ta chịu.”
 
 “Ông gánh trách nhiệm à?”
 
