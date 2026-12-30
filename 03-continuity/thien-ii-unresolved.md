@@ -44,3 +44,15 @@
 35. **Tình trạng Tạ Nhị:** Vết rạch cẳng tay trái còn đau, vùng quanh hơi nóng nhưng chưa thấy mủ; đã được Hoài An rửa và băng lại. Hắn được dặn không dùng tay trái kéo xe. Chưa có dấu hiệu nhiễm trùng xác định; tiếp tục theo dõi.
 36. **Câu “Đừng… trả…” và “Đừng… giữ…”:** Đại Phúc lặp lại hai cụm từ nhưng không giải thích được đối tượng hoặc ý nghĩa. Không đồng nhất chúng với món nợ Đỗ gia, tiền công Lương gia hay chiếc xe thấp.
 37. **Tiền/vật phẩm:** Chương 5 không phát sinh thu chi mới. Tạ Nhị đã nhận hai đồng tiền công ở chương 4; túi thuốc cầm máu Lương Bình mang đến chưa dùng; bà Mộc cho ít lá khô dùng ngoài, không thu tiền; trâm đồng A Tảo vẫn chưa bán.
+
+
+## Phát sinh sau Chương 6
+38. **Người bệnh ở kho phía nam:** Ít nhất bảy người có triệu chứng khác nhau (sốt/đau đầu, ho, đau bụng/tiêu chảy). Họ ngủ trong kho ẩm, ăn uống thiếu thốn; nước giếng có nắp hỏng và gần rãnh nước. Chưa xác định họ mắc cùng bệnh hoặc nguồn bệnh.
+39. **A Mộc:** Bé gái sốt cao, lơ mơ, môi khô, uống rất ít; được đưa đến trạm và nằm ở gian nhỏ cạnh bếp. Cuối chương vẫn còn sốt, chưa rõ kết quả.
+40. **Tiểu Căn:** Bé trai được bà lão trông nom, đến trạm trong tình trạng sốt, lơ mơ, tay chân lạnh, không nuốt được; ngừng thở trước sáng. Hoài An không ép thuốc. Chưa rõ nơi an táng và kết quả xử lý của gia đình.
+41. **Thuốc và giới hạn nguồn cung:** Bà Mộc chỉ có lượng thuốc hạn chế (thuốc hạ sốt cho hai người, ít thuốc dùng khi đi ngoài, một gói thuốc ho và lá khô dùng ngoài). Không biến bà thành nguồn cung vô hạn; không tự thêm thuốc hoặc chi phí.
+42. **Nước giếng kho phía nam:** Nắp giếng hỏng, có bùn/lá mục và rãnh nước gần đó. Hoài An yêu cầu ngừng dùng, nhưng chưa có bằng chứng xác định nước là nguyên nhân gây bệnh.
+43. **Trách nhiệm Đỗ gia – Lương gia:** Lương Bình và người làm thuê dọn gian khô, Đỗ quản sự hỏi nguyên nhân cái chết; hai nhà chưa thống nhất trách nhiệm hoặc chi phí. Không kết luận kho gây bệnh hay một bên cố ý giữ người bệnh.
+44. **Chi phí chuyển người bệnh:** Một số người được đưa lên huyện bằng xe bò nhà họ Đỗ; chi phí mới chỉ được ghi tạm, chưa rõ bên chịu cuối cùng.
+45. **Đại Phúc:** Vẫn nằm tại trạm, thở nặng nhưng ổn định hơn; cụm “Đừng…” tiếp tục không hoàn chỉnh. Không thêm lời khai về xe thấp trong chương 6.
+46. **Tạ Nhị:** Vết rạch cẳng tay trái chưa có mủ, còn đau; đã thay băng và tiếp tục hạn chế kéo xe. Cuối chương về nhà trọ. Roi và đoạn dây thừng vẫn ở góc sân trạm.
