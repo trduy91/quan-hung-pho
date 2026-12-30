@@ -22,7 +22,7 @@ Lão tăng Cách Tang khẽ rụt hai bàn tay nhăn nheo vào ống tay áo len
 
 Tang Kiệt bật cười sằng sặc, ngón tay trỏ thò vào lỗ trục giữa chiếc bánh xe đồng khẽ xoay nhẹ một vòng — tiếng kim loại nặng nề rít lên *kít… kít…* rợn người giữa không gian tĩnh mịch của núi tuyết.
 
-“Bình an cái thây ma!” Gã gầm khẽ, đôi mắt đỏ vằn tia máu quét xuống khe vực đóng băng trắng xóa ngay bên dưới chân cầu đá. “Ta tụng kinh suốt mười lăm năm, kết quả chỉ nhận được một bát cháo loãng với hai câu quở trách vì trộm mấy đồng bạc lẻ mua thịt ăn cho qua mùa đông! Thứ đồ đồng nặng gần hai mươi cân này, đem đặt trên bàn thờ thì chỉ có lũ chuột nhắt leo qua; còn khi xoay hết đà trên tay ta, nó đủ sức đập nát giáp sắt của kỵ binh Thổ Phồn! Sư huynh đừng ép ta phải ném cả lão lẫn cái chuông rách kia xuống đáy vực!”
+“Bình an cái thây ma!” Gã gầm khẽ, đôi mắt đỏ vằn tia máu quét xuống khe vực đóng băng trắng xóa ngay bên dưới chân cầu đá. “Ta tụng kinh suốt mười lăm năm, kết quả chỉ nhận được một bát cháo loãng với hai câu quở trách vì trộm mấy đồng bạc lẻ mua thịt ăn cho qua mùa đông! Thứ đồ đồng nặng gần hai mươi cân này, đem đặt trên bàn thờ thì chỉ có lũ chuột nhắt leo qua; còn khi xoay hết đà trên tay ta, nó đủ sức đập nát giáp sắt của kỵ binh Tây Hạ! Sư huynh đừng ép ta phải ném cả lão lẫn cái chuông rách kia xuống đáy vực!”
 
 Nói rồi, chẳng đợi lão tăng đáp lời, cổ tay phải của Tang Kiệt đột ngột giật mạnh!
 
@@ -44,7 +44,7 @@ Thấy Tang Kiệt gầm lên một tiếng rồi bước phăng lên đầu c�
 
 Thế nhưng đây lại là **cây cầu đá đóng băng trên độ cao vạn thước**!
 
-Ngay khoảnh khắc khối đồng tròn xoe rít gió lao tới trước ngực mình chưa đầy ba tấc, lão tăng Cách Tang **không lùi về phía sau** — lão đột ngột **thu mình ngồi thụp hẳn xuống sát mặt băng**, dùng đầu gậy trúc bọc sừng bò chọc mạnh vào mép dưới vành bánh xe đồng đang xoay với tốc độ điên cuồng, chỉ để **làm lệch hướng nó nửa phân sang bên phải**, đồng thời tay phải rung mạnh quả chuông **Tam Bảo Linh** đúng ba hồi ngắn vang vọng khắp hẻm núi:
+Ngay khoảnh khắc khối đồng tròn xoe rít gió lao tới trước ngực mình chưa đầy ba tấc, lão tăng Cách Tang **không lùi về phía sau** — lão bất thình lình **thu mình ngồi thụp hẳn xuống sát mặt băng**, dùng đầu gậy trúc bọc sừng bò chọc mạnh vào mép dưới vành bánh xe đồng đang xoay dữ dội, chỉ để **làm lệch hướng nó nửa phân sang bên phải**, đồng thời tay phải rung mạnh quả chuông **Tam Bảo Linh** đúng ba hồi ngắn vang vọng khắp hẻm núi:
 
 *LENG! KENG! LENG!*
 
