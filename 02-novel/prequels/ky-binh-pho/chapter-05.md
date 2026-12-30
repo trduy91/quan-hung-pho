@@ -86,7 +86,7 @@ Trình Nhạc Sơn vừa thổi vừa thong thả bước ngang qua trái hai b�
 
 “Đừng giở trò ma quỷ nữa! Chết đi!”
 
-Đoàn Thiết Hổ không đủ kiên nhẫn chờ hết khúc, gầm lên một tiếng như sấm nổ! Gã chẳng thèm rút thanh thiết giản nữa — bởi tay trái gã giấu trong vạt áo bông từ nãy đã nắm chặt một con **phi đao ba cạnh** chuyên dùng để đánh lén kẻ mạnh! Cổ tay gã vung vút, lưỡi phi đao đen xì xé gió lao thẳng vào cổ họng Trình Nhạc Sơn trong tầm với chưa đầy năm bước! Đồng thời bản thân gã đạp sàn gỗ vang lên tiếng *rắc*, vung thanh thiết giản bốn cạnh từ bên hông quét ngang hông đối thủ nhằm chặt đôi đường lui!
+Đoàn Thiết Hổ không đủ kiên nhẫn chờ hết khúc, gầm lên một tiếng như sấm nổ! Gã chẳng thèm giữ lời giao ước đánh đường hoàng nữa — bởi tay trái giấu trong vạt áo bông từ nãy đã nắm chặt một con **phi đao ba cạnh** chuyên dùng để đánh lén! Cổ tay trái vung vút, lưỡi phi đao đen xì xé gió lao thẳng vào cổ họng Trình Nhạc Sơn trong tầm với chưa đầy năm bước; đồng thời chân gã đạp sàn gỗ vang lên tiếng *rắc*, tay phải rút phắt thanh **thiết giản bốn cạnh** từ bên hông quét ngang hông đối thủ nhằm chặt đôi đường lui!
 
 Khoảnh khắc phi đao rời tay kẻ địch, tiếng tiêu bỗng vút lên một nốt cao chót vót — rồi **tịt hẳn** như bị dao chém đứt!
 
