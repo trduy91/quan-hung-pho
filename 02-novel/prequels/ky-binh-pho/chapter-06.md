@@ -12,7 +12,7 @@ Cha nàng uất hận qua đời ngay mùa đông năm ấy. Còn Thẩm Oánh N
 
 Người trong xóm đều tưởng nàng hóa điên vì nhớ chồng nên dệt mãi một tấm **khăn voan cô dâu** chưa từng kịp đội ngày xuất giá. Không một ai biết thứ tơ trắng nàng ngồi dệt dưới ánh đèn dầu suốt mười năm ấy khác xa hoàn toàn lụa mặc thường ngày.
 
-Chính giữa lõi từng sợi chỉ trắng mịn ấy, nàng trộn vào những **sợi gai dầu se ba tao** ngâm qua nước muối phèn cho dai như gân thú; sợi dọc sợi ngang không dệt thưa mà đánh xoắn chặt chẽ thành một dải **Bạch Lăng dài đúng mười hai thước**, bề rộng chỉ bằng ba ngón tay khép lại. Riêng hai đầu dải lụa — mỗi đầu dài chừng hai thước — còn được nàng nhúng qua thứ **sáp ong vàng hòa nhựa thông đun sôi** rồi miết phẳng dưới đá nóng cho nguội cứng lại. Khi rủ xuống tay, dải lụa mềm mại uyển chuyển chẳng khác gì dải lụa đào của vũ nữ; nhưng một khi dùng lực cổ tay vung thẳng, hai đầu tẩm sáp lập tức cứng đanh và sắc lạnh như một ngọn roi da tẩm sắt, quật trúng da thịt đủ rách toác áo bông!
+Chính giữa lõi từng sợi chỉ trắng mịn ấy, nàng se lẫn vào những **sợi gai dầu ba tao** ngâm qua nước muối phèn cho dai như gân thú; sợi dọc sợi ngang không dệt thưa mà đánh xoắn chặt chẽ thành một dải **Bạch Lăng dài đúng mười hai thước**, bề rộng chỉ bằng ba ngón tay khép lại. Riêng hai đầu dải lụa — mỗi đầu dài chừng hai thước — còn được nàng nhúng qua thứ **sáp ong vàng hòa nhựa thông đun sôi** rồi miết phẳng dưới đá nóng cho nguội cứng lại. Khi rủ xuống tay, dải lụa mềm mại uyển chuyển chẳng khác gì dải lụa đào của vũ nữ; nhưng một khi dùng lực cổ tay vung thẳng, hai đầu tẩm sáp lập tức cứng đanh và sắc lạnh như một ngọn roi da tẩm sắt, quật trúng da thịt đủ rách toác áo bông!
 
 Cách đây năm năm, trong một đêm mưa giông lớn bên miếu Thổ Địa ngoài chân núi Chung Nam, Oánh Nương khi ấy đang đi tìm cây gai rừng về dệt vải từng nhìn thấy một nữ đạo sĩ mặc đạo bào vàng nhạt đứng trú mưa dưới mái hiên tối. Người đàn bà ấy mặt đẹp mà lạnh buốt như tượng băng, tay cầm một cây **phất trần lông ngựa trắng muốt**. Chẳng hiểu vì ghét giọt nước mưa nhỏ từ cành liễu rơi trúng vai áo hay sao, bà ta chỉ khẽ lắc cổ tay một cái nhẹ bẫng — chùm lông phất trần trắng xóa dài chưa tới ba thước vút qua giữa màn mưa, cắt phăng cả chùm cành liễu to bằng ngón chân cái rơi bịch xuống đất mà không một giọt nước mưa nào kịp bắn lên vạt áo vàng!
 
@@ -36,7 +36,7 @@ Nàng không đi về phía chính đường, mà men theo hàng hiên tối om 
 
 “Ai đó?!”
 
-Một tên gia đinh cao lớn cầm côn gỗ trực đêm từ sau khóm mẫu đơn vừa bước ra đã chạm mặt bóng người mặc đồ đen. Tên này vốn là tay bảo tiêu thuê từ vùng Lũng Tây về trông phủ, phản ứng khá nhanh, chẳng đợi đối phương trả lời đã vung thẳng khúc côn gỗ đánh ngang mặt!
+Một tên gia đinh cao lớn cầm côn gỗ trực đêm từ sau khóm mẫu đơn vừa bước ra đã chạm mặt bóng người mặc đồ đen. Tên này vốn là tay bảo tiêu thuê từ vùng Lũng Tây về trông phủ, ra đòn khá nhanh, chẳng đợi đối phương trả lời đã vung thẳng khúc côn gỗ đánh ngang mặt!
 
 Oánh Nương không tránh hẳn sang bên, chỉ hơi nghiêng đầu để luồng gió côn lướt qua gò má gầy. Cổ tay phải nàng hơi giật nhẹ — **đầu Bạch Lăng tẩm sáp ong** giấu trong ống tay áo đen phóng vút ra như một con rắn trắng lao thẳng trong bóng tối!
 
@@ -54,7 +54,7 @@ Tống Văn Bính — giờ đây bụng đã hơi phệ, râu mép tỉa tót g
 
 Lời kêu cứu chưa ra khỏi cổ họng đã đông cứng lại giữa không trung.
 
-Ánh nến hắt lên gương mặt trắng bệch không chút huyết sắc của người đàn bà đứng giữa ngưỡng cửa. Mười năm qua đi, dấu vết thiếu nữ dịu dàng năm nào bên khung cửi đã bị thời gian bào mòn sạch sẽ, chỉ còn lại đôi mắt sâu hoắm lạnh lẽo như đáy giếng mùa đông.
+Ánh nến hắt lên gương mặt trắng bệch không chút huyết sắc của người đàn bà đứng giữa ngưỡng cửa. Mười năm qua đi, dấu vết thiếu nữ dịu dàng năm nào bên khung cửi đã bị tháng năm bào mòn sạch sẽ, chỉ còn lại đôi mắt sâu hoắm lạnh lẽo như đáy giếng mùa đông.
 
 “Oánh… Oánh Nương?! Sao nàng lại ở đây?” Tống Văn Bính đánh rơi chiếc bút lông xuống trang sổ sách, vội vàng đứng bật dậy lùi sát vào góc giá sách gỗ, chân run rẩy vướng phải chiếc ghế đẩu suýt ngã nhào. “Khoan đã… đừng qua đây! Ngày xưa ta bỏ đi là… là bất đắc dĩ! Bây giờ nhà họ Lâm thế lực lớn lắm, ngoài sân có sáu bảy tên võ sư Lũng Tây đang thức…”
 
