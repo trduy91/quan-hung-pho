@@ -1,0 +1,14 @@
+# Kim Dung: Kỳ Binh Phổ
+
+- Slug: ky-binh-pho
+- Đề cương: 01-outlines/ky-binh-pho-outline.md
+- Quy mô dự kiến: 12 chương độc lập (3 hồi, biên niên sử 1091–1711).
+- Tên tệp chương: chapter-01.md đến chapter-12.md.
+- Continuity: 03-continuity/prequels/ky-binh-pho-continuity.md.
+- Unresolved: 03-continuity/prequels/ky-binh-pho-unresolved.md.
+- Tiến độ hiện tại: **1 chương hoàn thành, 0 bản thảo / 12 chương**.
+- Chương đã hoàn thành: `chapter-01.md` (3.951 tiếng).
+
+**Bản sắc & Nguyên tắc độc lập:**
+- Tuyển tập *Kim Dung: Kỳ Binh Phổ* đi từ thời **Thiên Long Bát Bộ** (Bắc Tống, 1091) xuyên qua **Xạ Điêu Tam Bộ Khúc** tới năm **Khang Hy thứ 50 (1711)** — trùng một phần bối cảnh thời đại với *Binh Khí Phổ*, nhưng hoàn toàn **độc lập tuyệt đối** về nhân vật (OC) và sự kiện với cả *Quần Hùng Phổ* lẫn *Binh Khí Phổ*.
+- **Phong cách khác biệt:** Không lặp lại cấu trúc người lữ hành chép sổ tay của *Binh Khí Phổ*; mỗi chương là một lát cắt giang hồ đa sắc thái (tâm lý chiến, đa góc nhìn kiểu *Tuyết Sơn Phi Hồ*, giảo hoạt kiểu *Lộc Đỉnh Ký*, tình si kiểu *Liên Thành Quyết*...), tôn vinh những món **Kỳ Binh phi đao – phi kiếm** theo tinh thần thực tế của Kim Dung.
