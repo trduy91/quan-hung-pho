@@ -1,331 +1,329 @@
 # Chương 4 — Một cái giá khác
 
-Vết thương bên sườn Tạ Bình không sâu, nhưng áo bị rạch một đường dài. Thầy thuốc ở xóm gần dốc Đá Trắng rửa qua bằng nước đun, bôi thuốc bột rồi quấn vải. Lão Căn bảo vết ấy chỉ đủ khiến hắn nhớ mình đã bị người ta cầm dao dí vào bụng, chưa đủ để được nghỉ việc.
+Vết thương bên sườn Tạ Bình chẳng sâu, nhưng vạt áo chàm bị rạch một đường dài. Ông lang ở xóm gần dốc Đá Trắng rửa qua nước đun sôi, rắc thuốc bột cầm máu rồi quấn chặt vải trắng. Lão Căn bảo vết ấy chỉ đủ nhắc Tạ Bình nhớ mình từng bị dí dao vào bụng, chứ chưa đủ để được nằm nghỉ.
 
-“Lão nói như thể ta mong bị thương,” Tạ Bình đáp.
+“Lão nói cứ như ta ham bị thương lắm,” Tạ Bình đáp.
 
-“Ngươi không mong, nhưng tiền công vẫn tính theo ngày. Nghỉ một hôm, Đỗ Quảng có thể trừ nửa phần.”
+“Ngươi không ham, song tiền công vẫn tính từng ngày. Nằm nghỉ một hôm, Đỗ Quảng hoàn toàn có thể trừ nửa phần.”
 
-“Ta bị thương vì giữ xe.”
+“Ta bị thương là vì giữ xe.”
 
-“Thì ngươi nên giữ cho tốt hơn.”
+“Thế thì đáng lẽ phải giữ cho khéo hơn.”
 
-Tạ Bình nhìn lão. Lão Căn cười khà khà, nhưng vai trái vẫn cứng. Cú gậy ban nãy đã làm bầm một mảng, mỗi lần nhấc tay đều nhăn mặt. Lão không nói đau, cũng không để ai đỡ.
+Tạ Bình liếc nhìn lão. Lão Căn cười khà khà, dẫu bờ vai trái vẫn cứng đờ — nhát gậy ban nãy làm bầm tím cả một mảng, mỗi khi nhấc tay lại khẽ nhăn mặt, nhưng tuyệt nhiên không than đau, cũng không cho ai đỡ giúp.
 
-Đỗ Quảng kiểm tra lại xe thứ ba. Một nan bánh nứt, chưa đến mức phải thay cả bánh, nhưng không thể đi nhanh. Ông cho tháo một thùng nhỏ từ xe ấy chuyển sang xe đầu, rồi đổi vị trí hai bao tải giữa các xe để cân lại tải trọng. Trần Lộc đứng bên cạnh phản đối, nói chủ hàng không cho phép tự ý đổi vị trí hàng hóa.
+Đỗ Quảng cúi xem lại chiếc xe thứ ba. Một nan bánh đã nứt, chưa tới nỗi phải thay trọn bánh song không thể đi nhanh. Ông sai dỡ một thùng nhỏ từ xe ấy chuyển sang xe đầu, lại đổi chỗ hai bao tải giữa các xe cho cân tải trọng. Trần Lộc đứng cạnh phản đối ngay, viện cớ chủ hàng cấm tự ý xê dịch hàng hóa.
 
-“Ta không mở niêm, chỉ đổi chỗ kiện,” Đỗ Quảng nói.
+“Ta không mở niêm, chỉ đổi chỗ kiện,” Đỗ Quảng đáp gọn.
 
-“Nhưng nếu thiếu một món?”
+“Nhỡ thiếu một món thì sao?”
 
-“Ta ghi lại.”
+“Ta tự ghi sổ.”
 
-“Ông chịu trách nhiệm?”
+“Ông gánh trách nhiệm à?”
 
-“Ta đang chịu trách nhiệm cho ba xe này.”
+“Ta đang gánh trách nhiệm cho cả ba cỗ xe này.”
 
-Trần Lộc cắn môi, không nói nữa. Tạ Bình để ý hắn nhìn chiếc thùng vừa được chuyển đi lâu hơn nhìn chiếc bánh nứt. Hắn không biết trong thùng có gì, cũng không thể dựa vào một cái nhìn mà kết tội người ta. Nhưng sau cuộc chặn đường, mọi dấu hiệu nhỏ đều như gai mắc dưới da.
+Trần Lộc cắn môi im bặt. Tạ Bình để ý ánh mắt gã gia nhân dán vào cái thùng nhỏ vừa bị chuyển đi lâu hơn cả chỗ nan bánh nứt. Dĩ nhiên chẳng thể lấy một cái nhìn mà buộc tội người ta; song qua trận chặn đường vừa rồi, từng dấu hiệu cỏn con đều như dằm gai cắm dưới lớp da.
 
-Lâm Tố đứng dưới mái hiên quán thuốc. Nàng đã tháo khăn che mặt, tóc buộc gọn, trên tay cầm một túi vải nhỏ. Từ lúc xuất hiện, nàng không hỏi ai bị thương, cũng không giải thích vì sao biết đám người kia sẽ chặn đường. Nàng chỉ đưa cho chủ quán một đồng bạc vụn, mua thuốc cầm máu rồi đặt lên bàn cạnh Tạ Bình.
+Dưới mái hiên quán thuốc, Lâm Tố đã tháo khăn che mặt, tóc buộc gọn sau gáy, tay cầm chiếc túi vải nhỏ. Từ lúc xuống ngựa, nàng chẳng hỏi ai bị thương, cũng chẳng buồn giải thích vì cớ gì đoán trước được vụ chặn đường. Nàng chỉ móc một đồng bạc vụn đặt vào tay ông lang mua gói thuốc cầm máu rồi để lên chiếc bàn bên cạnh Tạ Bình.
 
-“Ta không cần,” hắn nói.
+“Ta không cần,” gã nói.
 
-“Thuốc không phải tiền công.”
+“Thuốc chẳng phải tiền công.”
 
-“Cô nương không nợ ta.”
+“Cô nương đâu nợ ta.”
 
-“Ta nợ đoàn xe một lời cảnh báo không đủ rõ.”
+“Ta nợ đoàn xe một lời cảnh báo không đủ rõ ràng.”
 
-Tạ Bình nhìn nàng. “Nếu cô nói rõ hơn từ đầu, có lẽ chúng ta đã tránh được.”
+Tạ Bình ngước lên nhìn nàng. “Từ đầu cô nói rõ hơn, có lẽ bọn ta đã tránh được.”
 
-“Có thể. Cũng có thể các ngươi sẽ bỏ chuyến.”
+“Có thể. Cũng có thể các ngươi bỏ luôn chuyến hàng.”
 
-“Bỏ chuyến thì tốt hơn bị người cầm dao chặn đường.”
+“Bỏ chuyến còn hơn bị kẻ cầm dao chặn đường.”
 
-“Với ngươi, có lẽ. Với người khác thì chưa chắc.”
+“Với ngươi thì thế. Với người khác chưa hẳn vậy.”
 
-Nàng không nói thêm. Tạ Bình nhìn túi thuốc. Hắn muốn hỏi nàng có quen đám người kia không, có biết trong xe thứ ba có gì không, có phải chính nàng đã lên xe trước rồi bị ai đó đưa xuống. Nhưng mỗi câu hỏi đều có thể khiến nàng khép miệng. Hắn đã học được rằng người không muốn nói thật thường có thể nói rất nhiều mà không trả lời điều gì.
+Nàng không nói thêm. Tạ Bình nhìn gói thuốc đặt trên mặt bàn gỗ. Gã muốn hỏi nàng có quen đám chặn đường không, có biết bên trong xe thứ ba là thứ gì không, hay chính nàng từng leo lên xe rồi bị ai đưa xuống — song mỗi câu hỏi lúc này đều dễ làm nàng khép chặt miệng. Gã làm nghề lâu rồi, thừa hiểu kẻ không muốn nói thật lắm khi có thể nói rất nhiều mà chẳng đáp trúng một điều nào.
 
-Đỗ Quảng gọi mọi người tập trung. “Từ đây đến trạm Mộc Khê còn nửa ngày đường. Xe thứ ba không đi nhanh được. Chúng ta sẽ nghỉ ở trạm, sáng mai mới qua hẻm núi.”
+Đỗ Quảng gọi cả đoàn tập trung: “Từ đây xuống trạm Mộc Khê còn nửa ngày đường. Xe thứ ba chẳng phóng nhanh nổi, đêm nay nghỉ tại trạm, sáng mai mới vượt hẻm núi.”
 
-“Trạm Mộc Khê có người của ai?” Lâm Tố hỏi.
+“Trạm Mộc Khê do ai giữ?” Lâm Tố bỗng hỏi.
 
-“Người giữ trạm thu phí của huyện.”
+“Người thu phí của huyện.”
 
-“Có thể tin không?”
+“Tin được không?”
 
 “Ta tin dấu quan hơn tin lời cô.”
 
-Lâm Tố cúi đầu. “Ông có quyền.”
+Lâm Tố cúi đầu. “Quyền ở ông.”
 
-“Cô nương không đi cùng đoàn, đừng hỏi chuyện đường tiêu.”
+“Cô không thuộc đoàn, chớ hỏi sâu chuyện đường tiêu.”
 
-“Ta chỉ muốn biết có người nào tới trước không.”
+“Ta chỉ muốn biết có ai tới trước chưa.”
 
 “Có thì sao?”
 
-“Ta sẽ đi đường khác.”
+“Ta rẽ ngả khác.”
 
-Đỗ Quảng nhìn nàng. “Cô đi đường nào cũng có thể gặp người. Ta không thể thay cô chọn.”
+Đỗ Quảng nheo mắt nhìn nàng. “Cô rẽ ngả nào cũng có thể chạm mặt người. Ta chẳng thể chọn thay cô.”
 
-Lâm Tố im lặng.
+Lâm Tố im lặng. Tạ Bình nhận ra Đỗ Quảng không đuổi nàng đi, chỉ nhất quyết không nhận nàng vào đoàn — thứ ranh giới mỏng manh ông cố gìn giữ từ đầu chuyến. Nhưng khi một người đã đứng sát ngay bên thành xe, ranh giới ấy còn giữ được bao ý nghĩa?
 
-Tạ Bình nhận thấy Đỗ Quảng không đuổi nàng đi. Ông chỉ không nhận nàng vào đoàn. Đó là ranh giới mỏng mà ông đã cố giữ từ đầu chuyến. Nhưng khi một người đứng ngay bên cạnh xe, ranh giới ấy còn có ý nghĩa gì?
+Đoàn lăn bánh chậm hơn dự tính. Tạ Bình đi sát bên xe thứ ba, bắp chân đau khiến bước chẳng thể dài. Phía sau, Lâm Tố giữ khoảng cách đúng hai mươi trượng, chẳng xin lên xe cũng không bắt ai chờ; mỗi bận đoàn dừng nghỉ, nàng đều đứng đúng góc đủ thu vào tầm mắt cả đường trước lẫn đường sau.
 
-Đoàn khởi hành chậm hơn dự định. Tạ Bình đi sát xe thứ ba, một chân đau nên không thể bước dài. Lâm Tố đi cách đoàn chừng hai mươi trượng. Nàng không xin ngồi xe, cũng không đòi ai chờ. Mỗi khi đoàn dừng, nàng đều đứng ở nơi có thể nhìn thấy cả đường trước lẫn đường sau.
+Xế chiều, đoàn xe tới một ngã ba có quán trà nhỏ và căn nhà gỗ làm trạm nghỉ. Tấm biển gỗ trước cửa chữ đã bạc phếch, chỉ còn đọc rõ hai chữ *Mộc Khê*. Đỗ Quảng cho đánh xe vào trong sân, thuê gian kho nhốt xe qua đêm, trả tiền trước rồi dặn chủ trạm cấm người lạ bén mảng lại gần.
 
-Đến xế chiều, đoàn tới một ngã ba có quán trà nhỏ và một căn nhà gỗ dùng làm trạm nghỉ. Bảng gỗ treo trước cửa đã bạc chữ, chỉ còn nhận ra hai chữ “Mộc Khê”. Đỗ Quảng cho xe vào sân, thuê một gian kho để qua đêm. Ông trả tiền trước, yêu cầu chủ trạm không cho người lạ vào gần xe.
-
-Tạ Bình vừa tháo dây cương thì nghe tiếng vó ngựa từ con đường phía đông. Một con ngựa trắng dừng trước cổng. Người cưỡi mặc áo dài nâu nhạt, tay cầm roi da, sau lưng không có gia nhân.
+Tạ Bình vừa tháo xong bộ dây cương đã nghe tiếng vó ngựa dồn tới từ lối đông. Một con bạch mã thắng ngay trước cổng: người cưỡi khoác trường sam nâu nhạt, tay cầm roi da, phía sau chẳng hề có gia nhân nào theo hầu.
 
 Tôn Thành.
 
-Hắn xuống ngựa, phủi bụi trên tay áo, chắp tay với Đỗ Quảng như thể hai người chỉ vừa tình cờ gặp nhau ở một quán trà.
+Chủ hàng nhảy xuống ngựa, thong thả phủi bụi tay áo rồi chắp tay chào Đỗ Quảng hệt như đôi bên tình cờ gặp lại giữa quán trà.
 
-“Đỗ tổng tiêu đầu, đường xa vất vả.”
+“Đỗ tổng tiêu đầu, đường xa vất vả quá.”
 
-Đỗ Quảng không đáp lễ ngay. “Tôn chủ hàng đi trước hay theo sau?”
+Đỗ Quảng chưa vội đáp lễ. “Tôn chủ hàng đi trước hay theo sau?”
 
-“Ta có việc ở Thanh Khê, chậm một ngày. Nghe nói đoàn gặp chút rắc rối nên tới xem.”
+“Ta còn việc ở Thanh Khê nên trễ một hôm. Nghe tin đoàn gặp chút phiền phức nên ghé qua thăm.”
 
-“Người báo tin nhanh thật.”
+“Tin tức đến tai ông nhanh thật.”
 
-Tôn Thành cười. “Đường buôn bán, tin tức vốn đi nhanh hơn xe.”
+Tôn Thành cười nhã nhặn. “Chốn buôn bán, tin tức bao giờ cũng chạy nhanh hơn bánh xe.”
 
-“Ngươi biết chuyện gì?”
+“Ông nghe được những gì?”
 
-“Nghe nói có mấy kẻ cản đường, hỏi một người đàn bà áo tro.”
+“Nghe bảo có mấy kẻ cản đường, đòi một người đàn bà áo tro.”
 
-“Vậy ngươi biết nàng là ai?”
+“Vậy ông biết nàng là ai chứ?”
 
-Tôn Thành nhìn về phía Lâm Tố đang đứng ngoài cổng. “Ta từng gặp.”
+Ánh mắt Tôn Thành chuyển sang bóng Lâm Tố đang đứng ngoài cổng. “Từng gặp.”
 
-Lâm Tố không bước vào. Nàng nhìn Tôn Thành, không chào, cũng không tránh mắt.
+Lâm Tố chẳng bước chân vào sân, cũng chẳng chào hay tránh mắt.
 
-“Cô nương,” Tôn Thành nói, giọng nhẹ nhàng, “đường xa, sao không nghỉ trong xe?”
+“Cô nương,” Tôn Thành hạ giọng ôn tồn, “đường xa mệt nhọc, sao không vào xe nghỉ?”
 
-“Ta không có xe.”
+“Ta làm gì có xe.”
 
-“Ta nhớ đã dặn người chuẩn bị chỗ.”
+“Ta nhớ từng dặn người thu xếp chỗ.”
 
-“Ngươi dặn ai?”
+“Ông dặn ai?”
 
-Tôn Thành hơi khựng lại, rồi cười. “Cô nương vẫn thích hỏi những câu khó trả lời.”
+Nụ cười trên môi Tôn Thành thoáng khựng lại rồi giãn ra: “Cô nương vẫn thích hỏi những câu khó đáp.”
 
-“Còn ngươi vẫn thích trả lời những câu không ai hỏi.”
+“Còn ông vẫn thích đáp những câu chẳng ai hỏi.”
 
-Tạ Bình nhìn hai người. Họ rõ ràng biết nhau, nhưng không giống người thân. Tôn Thành không giận, Lâm Tố cũng không tỏ ra sợ hãi. Giữa họ có một thứ gì đó đã cũ, không phải tình nghĩa đơn giản, cũng không hẳn là thù hận.
+Tạ Bình lặng nhìn hai người. Rõ ràng họ quen nhau, nhưng không giống ruột thịt; Tôn Thành chẳng nổi giận, Lâm Tố cũng không lộ vẻ sợ sệt. Giữa họ vướng mắc một thứ chuyện cũ nào đó — chẳng đơn thuần là tình nghĩa, mà cũng chưa hẳn thù hận.
 
-Đỗ Quảng bước lên chắn giữa. “Tôn tiên sinh, nếu có chuyện riêng, xin giải quyết ngoài sân. Ta chỉ chịu trách nhiệm ba xe hàng.”
+Đỗ Quảng bước lên chắn ngang: “Tôn tiên sinh, việc riêng xin ra ngoài sân mà thu xếp. Ta chỉ gánh ba xe hàng.”
 
-“Ta hiểu. Ta không muốn làm khó tiêu cục.” Tôn Thành quay sang, lấy từ trong tay áo ra một túi tiền. “Nhưng ta có một việc muốn nhờ Tạ tiêu sư.”
+“Ta hiểu, chẳng muốn làm khó quý tiêu cục.” Tôn Thành xoay người, móc từ tay áo ra một túi vải nhỏ. “Có điều ta muốn nhờ riêng Tạ tiêu sư một việc.”
 
-Tạ Bình nhìn túi tiền. “Việc gì?”
+Mắt Tạ Bình rơi xuống túi vải. “Việc gì?”
 
-“Đưa Lâm cô nương tới chỗ người của ta. Không cần trói buộc, không cần ép buộc. Chỉ cần bảo nàng đi theo.”
+“Đưa Lâm cô nương tới chỗ người của ta. Không cần trói buộc, không cần ép uổng, chỉ cần bảo nàng đi theo.”
 
-Đỗ Quảng nói ngay: “Tạ Bình không nhận việc riêng.”
+Đỗ Quảng gạt phắt: “Tạ Bình không nhận việc riêng.”
 
-“Ta trả riêng.”
+“Ta trả bạc riêng.”
 
 “Tiêu cục không nhận người.”
 
-“Ta không yêu cầu tiêu cục nhận. Ta nhờ một cá nhân.”
+“Ta đâu bắt tiêu cục nhận,” Tôn Thành mỉm cười mềm mỏng. “Ta nhờ riêng mình Tạ tiêu sư.”
 
-Tôn Thành mở túi tiền, đặt lên bàn gỗ cạnh cổng. Bên trong là những thỏi bạc nhỏ, mỗi thỏi đều có dấu tiệm bạc. “Mười lượng. Nếu Tạ tiêu sư đưa nàng tới nơi, ta trả thêm mười lượng nữa.”
+Mở miệng túi, Tôn Thành đặt hẳn lên mặt bàn gỗ cạnh cổng: bên trong lấp lánh những thỏi bạc nhỏ đều đóng dấu tiệm bạc. “Mười lượng. Giao nàng tới nơi, ta trao tiếp mười lượng nữa.”
 
-A Tứ đang uống nước suýt sặc. Lão Căn ngẩng đầu, mắt nhìn túi bạc rồi nhìn Tạ Bình. Đỗ Quảng không động đậy.
+A Tứ đang hớp nước suýt sặc. Lão Căn ngẩng phắt mặt lên, mắt lia từ túi bạc sang Tạ Bình; chỉ riêng Đỗ Quảng đứng im bất động.
 
-Tạ Bình nghe rõ tiếng tim mình. Hai mươi lượng bạc. Số tiền ấy đủ trả nợ tiệm thuốc, mua một con ngựa tốt, thậm chí thuê một gian nhà ở thị trấn lớn. Hắn có thể thôi đi đường, thôi ngủ cạnh xe, thôi phải xem từng cái chốt gỗ như thể chúng quyết định mạng mình.
+Tạ Bình nghe rõ tiếng tim mình đập từng nhịp nặng. Hai mươi lượng bạc — đủ trả sạch món nợ tiệm thuốc, mua thêm con ngựa khỏe, thậm chí thuê nổi một gian buồng tươm tất nơi thị trấn lớn. Gã có thể thôi dầm mưa dãi nắng, thôi ngủ đất cạnh bánh xe, thôi phải soi từng chiếc chốt gỗ như thể mạng sống treo ở đó.
 
-Nhưng hắn cũng nhớ lưỡi dao sượt qua sườn, nhớ kẻ bịt mặt đã giữ cổ áo hắn, nhớ lời Lâm Tố: có người muốn nàng lên chiếc xe thứ ba.
+Thế nhưng trước mắt gã cũng hiện lại lưỡi dao sượt qua mạn sườn, gã bịt mặt ghìm chặt cổ áo từ phía sau, và câu nói lạnh của Lâm Tố: *có kẻ muốn ta ngồi lên chiếc xe thứ ba*.
 
-“Ngươi muốn ta đưa nàng đi đâu?” hắn hỏi.
+“Ông muốn ta đưa nàng tới đâu?” gã hỏi.
 
-“Đến một nơi an toàn.”
+“Tới nơi an toàn.”
 
 “Ở đâu?”
 
-“Ta sẽ cho người dẫn đường.”
+“Khắc có người dẫn đường.”
 
 “Người nào?”
 
 “Người của ta.”
 
-“Người của ngươi vừa chặn đường đoàn xe.”
+“Người của ông vừa chặn đường đoàn xe đấy thôi.”
 
-Tôn Thành khẽ thở dài. “Đó là những kẻ không nghe lệnh. Ta không phủ nhận họ làm việc cẩu thả.”
+Tôn Thành khẽ thở dài. “Đó là lũ không nghe lệnh. Ta không chối chuyện chúng làm ăn cẩu thả.”
 
-“Ngươi có thể bảo họ dừng lại?”
+“Ông sai chúng dừng được không?”
 
 “Ta đang tìm cách.”
 
-“Vậy tại sao không tự đưa Lâm cô nương đi?”
+“Vậy sao ông không tự mình đưa Lâm cô nương đi?”
 
-Tôn Thành nhìn nàng. “Bởi vì nàng không muốn gặp ta.”
+Tôn Thành nhìn ra phía cổng. “Vì nàng không muốn gặp ta.”
 
-Lâm Tố cười lạnh. “Ngươi nói như thể ta còn có thể lựa chọn.”
+Lâm Tố cười lạnh. “Ông nói như thể ta còn được quyền chọn.”
 
 “Cô nương vẫn có thể.”
 
-“Thế thì ngươi đừng mua lựa chọn ấy.”
+“Vậy ông đừng đem bạc ra mua cái quyền chọn ấy.”
 
-Tôn Thành không đáp. Hắn quay lại nhìn Tạ Bình. “Ta không cần ngươi hiểu chuyện giữa chúng ta. Ngươi chỉ cần làm một việc, nhận tiền. Người làm nghề tiêu sư vốn biết giá của rủi ro.”
+Tôn Thành chẳng cãi, quay lại nhìn thẳng Tạ Bình: “Ta không đòi ngươi hiểu hết chuyện giữa hai ta. Ngươi làm việc, ta trả tiền. Kẻ đi áp tiêu chẳng phải vốn rành cái giá của rủi ro sao?”
 
-Tạ Bình nhìn túi bạc. Hắn biết giá của rủi ro. Một cái bánh xe gãy có thể mất một ngày công; một vết thương có thể mất nửa tháng tiền thuốc; một chuyến hàng thất lạc có thể khiến tiêu cục đóng cửa. Nhưng hắn chưa từng được trả hai mươi lượng chỉ để đưa một người đi.
+Tạ Bình nhìn chằm chằm túi bạc. Đúng là gã rành cái giá của rủi ro: gãy một bánh mất một ngày công, dính một nhát dao mất nửa tháng tiền thuốc, mất một chuyến hàng có khi đóng cửa cả tiêu cục. Song cả đời gã chưa từng thấy ai vung hai mươi lượng chỉ để đưa một người đi đường.
 
-“Ngươi nói người của ngươi muốn tìm nàng,” hắn nói. “Vậy họ tìm nàng vì chuyện gì?”
+“Ông bảo người của ông tìm nàng. Tìm vì việc gì?”
 
 “Chuyện cũ.”
 
-“Chuyện cũ có liên quan đến xe hàng?”
+“Chuyện cũ dính dáng gì tới xe hàng?”
 
 “Không.”
 
-“Vậy tại sao họ đòi chiếc xe thứ ba?”
+“Vậy sao chúng đòi chiếc xe thứ ba?”
 
-Tôn Thành nhìn hắn lâu hơn. “Có lẽ họ nghe nhầm.”
+Ánh mắt Tôn Thành dừng lại trên gã lâu hơn một nhịp. “Có lẽ chúng nghe nhầm.”
 
-“Người cầm đao không giống kẻ nghe nhầm.”
+“Kẻ vung đao không giống hạng nghe nhầm.”
 
-“Tiêu sư Tạ, ngươi là người làm thuê. Đừng để chuyện của người khác biến thành chuyện của mình.”
+“Tạ tiêu sư, ngươi là người làm thuê. Chớ kéo chuyện người khác thành chuyện của mình.”
 
-Tạ Bình bỗng thấy câu ấy quen thuộc. Đỗ Quảng cũng từng nói đừng để ý chuyện không phải của mình. Nhưng từ miệng Tôn Thành, nó giống một lời cảnh cáo hơn là lời khuyên.
+Câu ấy sao nghe quen tai đến lạ — chính Đỗ Quảng cũng từng dặn đừng mó vào chuyện ngoài phận sự. Có điều thốt ra từ miệng Tôn Thành, nó nghe giống một lời cảnh cáo hơn là khuyên nhủ.
 
-Hắn nhìn Đỗ Quảng. Chủ tiêu cục không ra lệnh, chỉ đứng im. Đỗ Quảng có thể ngăn hắn nhận tiền, nhưng cũng có thể để hắn tự quyết rồi tự chịu hậu quả. Lão Căn thì cúi đầu xem lại dây cương, như không muốn nhìn túi bạc. A Tứ không giấu được ánh mắt.
+Tạ Bình ngoái sang nhìn Đỗ Quảng. Chủ tiêu cục đứng yên chẳng ra lệnh — ông hoàn toàn có quyền cấm gã nhận bạc, song cũng để mặc gã tự chọn và tự gánh lấy hậu quả. Lão Căn cúi gầm mặt chỉnh lại dây cương như tránh nhìn vào túi bạc; còn A Tứ thì chẳng buồn giấu nổi ánh mắt thèm thuồng.
 
-Tạ Bình quay sang Lâm Tố. “Cô có muốn đi với hắn không?”
-
-“Không.”
-
-“Cô có biết hắn muốn đưa cô tới đâu?”
+Tạ Bình quay ra cổng hỏi thẳng Lâm Tố: “Cô có muốn theo hắn không?”
 
 “Không.”
 
-“Cô có biết những người chặn đường có phải người của hắn?”
+“Có biết hắn định đưa cô đi đâu?”
+
+“Không.”
+
+“Có biết lũ chặn đường có phải người của hắn?”
 
 “Ta không biết.”
 
-Tạ Bình nhìn nàng. “Vậy ta lấy gì để tin cô?”
+Gã nheo mắt nhìn nàng. “Vậy ta lấy gì mà tin cô?”
 
-Lâm Tố không né tránh. “Ngươi không cần tin ta. Ngươi chỉ cần nhìn xem ai đang trả tiền để ngươi giao ta đi.”
+Lâm Tố không tránh né ánh mắt gã. “Ngươi không cần tin ta. Cứ nhìn xem ai đang móc bạc đòi ngươi giao ta đi là đủ.”
 
-“Người trả tiền có thể là người muốn cứu cô.”
+“Kẻ bỏ bạc biết đâu muốn cứu cô.”
 
-“Có thể.”
+“Cũng có thể.”
 
-“Cô không thể chứng minh hắn muốn hại cô.”
+“Cô chẳng chứng minh nổi hắn muốn hại cô.”
 
 “Đúng.”
 
 “Vậy cô muốn ta làm gì?”
 
-“Đừng nhận tiền khi chưa biết mình bán thứ gì.”
+“Đừng nhận tiền khi chưa rõ mình đang bán thứ gì.”
 
-Tạ Bình im lặng. Lời ấy không phải bằng chứng, nhưng khiến hắn nhìn lại túi bạc. Hắn đã từng bán sức, bán thời gian, bán cả giấc ngủ. Hắn chưa từng nghĩ mình có thể bán một người mà không cần biết người ấy là ai.
+Lời ấy chẳng phải bằng cứ, nhưng khiến cái nhìn của Tạ Bình với túi bạc đổi khác hẳn. Tám năm nay gã bán sức, bán công, bán cả giấc ngủ — song chưa bao giờ nghĩ mình có thể bán một người sống mà chẳng buồn biết người ấy là ai.
 
-Tôn Thành khẽ cười. “Lâm cô nương nói hay lắm. Nhưng lời nói không trả được tiền thuốc cho người bị thương, cũng không nuôi được phu tiêu. Tạ tiêu sư, ngươi đang nợ tiền phải không? Ta biết. Ta không hỏi vì sao. Ta chỉ đưa ra một con đường.”
+Tôn Thành khẽ bật cười. “Lâm cô nương khéo miệng lắm. Chỉ hiềm lời hay chẳng trả nổi tiền thuốc cho người bị thương, cũng chẳng nuôi nổi đám phu tiêu. Tạ tiêu sư, ngươi đang mắc nợ đúng không? Ta biết cả, chẳng hỏi vì sao. Ta chỉ mở cho ngươi một lối.”
 
-Tạ Bình thấy mặt nóng lên. Hắn không biết Tôn Thành lấy tin ấy từ đâu. Có thể hỏi thăm ở tiệm thuốc, có thể nghe người trong tiêu cục nói, cũng có thể chỉ đoán. Nhưng bị người khác nhắc đến món nợ trước mặt mọi người khiến hắn thấy như túi áo mình bị lộn ngược.
+Mặt Tạ Bình nóng bừng. Chẳng rõ Tôn Thành moi tin ấy từ đâu — hỏi thăm tiệm thuốc, nghe người tiêu cục lỡ lời hay chỉ đoán mò — nhưng bị lột trần món nợ ngay giữa sân đông người khiến gã thấy như chính túi áo rách của mình bị lộn trái ra ngoài.
 
-“Ngươi điều tra ta?”
+“Ông cho người dò hỏi chuyện ta?”
 
-“Ta thuê tiêu cục, đương nhiên phải biết người áp xe.”
+“Thuê tiêu cục, dĩ nhiên ta phải biết rõ kẻ áp xe.”
 
-“Vậy ngươi biết ta không phải người có võ công cao cường.”
+“Vậy ông cũng biết võ nghệ ta xoàng lắm.”
 
-“Ta biết ngươi là người làm việc cẩn thận.”
+“Ta biết ngươi cẩn thận.”
 
-“Ngươi trả hai mươi lượng cho một người cẩn thận, chỉ để đưa một phụ nữ không mang hành lý đi một đoạn đường. Chuyện ấy không hợp lẽ.”
+“Bỏ hai mươi lượng thuê một kẻ cẩn thận chỉ để dắt một người đàn bà tay không đi một quãng đường — chuyện ấy chẳng hợp lẽ.”
 
-Tôn Thành gật đầu. “Ngươi nói đúng. Nhưng có những chuyện không hợp lẽ vẫn có giá.”
+Tôn Thành gật đầu tán thành. “Ngươi nói đúng. Có điều trên đời lắm chuyện chẳng hợp lẽ mà vẫn có giá.”
 
-Hắn đẩy túi bạc về phía Tạ Bình.
+Hắn đẩy nhẹ túi bạc sang trước mặt Tạ Bình.
 
-Tạ Bình không chạm vào. “Ta không nhận.”
+Gã không hề đưa tay ra: “Ta không nhận.”
 
-Tôn Thành thu tay lại, không giận. “Ngươi từ chối nhanh quá. Ta chưa nói hết.”
+Tôn Thành thu tay lại, sắc mặt vẫn điềm nhiên chẳng giận. “Ngươi từ chối vội quá. Ta còn chưa nói hết.”
 
-“Ngươi còn muốn trả bao nhiêu?”
+“Ông còn muốn thêm bao nhiêu?”
 
-“Không thêm bạc. Ta có thể trả món nợ của ngươi, cho ngươi một chỗ làm ổn định trong đội vận hàng của ta. Không phải đi áp tiêu nữa.”
+“Không thêm bạc nữa. Ta trả dứt món nợ giùm ngươi, lại cấp cho một chân làm ăn yên ổn trong đoàn thuyền hàng nhà ta. Từ nay khỏi cần lặn lội áp tiêu nữa.”
 
-Lời đề nghị ấy còn khó từ chối hơn. Tạ Bình nhìn ra sân, nơi ba cỗ xe đang đậu. Một chiếc bánh nứt, một người bị thương, một lá cờ vừa bị đá rơi. Hắn đã làm nghề tám năm, chưa từng có ai hứa cho hắn một chỗ làm ổn định. Nhưng một chỗ làm ổn định do người đang giấu chuyện thuê, liệu có khác gì một sợi dây cương khác?
+Đề nghị ấy còn khó cự tuyệt hơn cả hai mươi lượng bạc ròng. Tạ Bình phóng mắt nhìn ra sân: ba cỗ xe đậu sát hiên, một nan bánh nứt, một người ôm sườn đau, lá cờ vừa bị ném đá rơi đất. Tám năm hành nghề chưa từng có ai hứa cho gã một chỗ làm yên ổn. Nhưng một chỗ làm yên ổn do kẻ đang giấu kín chuyện trao cho — liệu có khác gì tròng thêm vào cổ một sợi dây cương mới?
 
-“Ta đã nhận tiền công của tiêu cục,” hắn nói.
+“Ta đã cầm tiền công nhà Phúc An,” gã đáp.
 
-“Tiền công không đủ trả nợ.”
+“Tiền công ấy đâu trả nổi nợ.”
 
-“Đó là việc của ta.”
+“Nợ là việc của ta.”
 
-“Còn người đàn bà kia?”
+“Thế người đàn bà kia?”
 
 “Là việc của nàng.”
 
-Tôn Thành nhìn hắn một lúc, rồi cất túi bạc vào tay áo. “Ta hiểu.”
+Tôn Thành nhìn gã thêm một nhịp rồi lặng lẽ cất túi bạc vào tay áo. “Ta hiểu.”
 
-Lâm Tố vẫn đứng ngoài cổng. Nàng không cảm ơn, cũng không tỏ vẻ nhẹ nhõm. Tạ Bình thấy vậy lại có chút bực. Hắn vừa từ chối hai mươi lượng bạc, mà người được hắn từ chối thay chẳng buồn nói một câu.
+Ngoài cổng, Lâm Tố đứng nguyên chỗ cũ, chẳng cảm ơn mà cũng chẳng lộ nét nhẹ nhõm. Tạ Bình đâm hơi bực — mình vừa đẩy ra ngoài cửa hai mươi lượng bạc lẫn một mối làm ăn êm ấm, vậy mà người kia chẳng buồn nói nổi một tiếng!
 
-Tôn Thành quay sang nàng. “Ta sẽ còn tìm cô.”
+Tôn Thành xoay sang nàng: “Ta vẫn sẽ còn tìm cô.”
 
 “Ta biết.”
 
-“Cô không thể chạy mãi.”
+“Cô chạy mãi sao nổi.”
 
 “Ta cũng biết.”
 
-Hắn bước tới con ngựa trắng, nhưng trước khi lên yên, quay lại nói với Đỗ Quảng: “Đoàn hàng còn phải qua hẻm núi. Đường ấy không yên ổn. Ta khuyên ông nên giao xe thứ ba cho người của ta giữ.”
+Trước lúc vung chân lên yên bạch mã, chủ hàng còn ngoảnh lại nhắc Đỗ Quảng: “Quãng trước phải chui qua hẻm núi. Đường ấy không yên đâu. Ta khuyên ông giao chiếc xe thứ ba lại cho người ta giữ.”
 
-Đỗ Quảng lạnh giọng: “Ta nhận tiền áp tiêu, không nhận lời khuyên đổi chủ.”
+Giọng Đỗ Quảng lạnh băng: “Ta nhận tiền áp tiêu, không nhận lời khuyên đổi chủ.”
 
-“Ông sẽ hối hận.”
+“Ông rồi sẽ hối hận.”
 
-“Có thể. Nhưng đó là chuyện sau khi ta làm xong việc.”
+“Có khi. Nhưng ấy là chuyện sau khi ta giao xong hàng.”
 
-Tôn Thành lên ngựa, rời trạm Mộc Khê theo con đường phía đông. Hắn không mang theo túi bạc đã định trả, cũng không để lại lời hẹn. Bóng áo nâu nhạt dần giữa bụi đường.
+Tôn Thành giật cương, con bạch mã sải vó biến dần về lối đông. Hắn chẳng nhắc lại chuyện túi bạc, cũng không để lại lời hẹn nào; bóng áo nâu tan mất vào màn bụi đường xế chiều.
 
-Lão Căn đợi hắn đi xa mới lên tiếng: “Hai mươi lượng. Ta làm nghề hơn ba mươi năm, chưa từng thấy ai trả nhiều như vậy cho một người không biết võ.”
+Chờ đối phương đi khuất, Lão Căn mới trầm giọng lên tiếng: “Hai mươi lượng. Hơn ba mươi năm theo nghề, ta chưa từng thấy ai vung bạc nhiều tới vậy cho một kẻ võ nghệ xoàng xĩnh.”
 
-“Lão từng thấy người ta trả tiền để mua người chưa?” Tạ Bình hỏi.
+“Lão từng gặp cảnh người ta bỏ tiền mua người chưa?” Tạ Bình hỏi.
 
-Lão Căn nhìn hắn. “Có.”
+“Có.”
 
 “Rồi sao?”
 
-“Người mua thường nói đó là cứu người. Người bán thường nói đó là trả nợ. Chỉ người bị mua là không được hỏi.”
+“Kẻ mua luôn bảo đấy là cứu người; kẻ bán luôn bảo đấy là trả nợ. Chỉ riêng kẻ bị đem ra mua là chẳng được ai hỏi.”
 
-Tạ Bình cúi xuống nhìn vết rách trên áo. Thuốc bột đã khô, nhưng bên dưới vẫn âm ỉ đau.
+Tạ Bình cúi nhìn vết rách dài trên áo chàm. Lớp thuốc bột đã se mặt, nhưng bên dưới da vẫn âm ỉ nhức.
 
-Đỗ Quảng nói: “Từ giờ, Lâm Tố không được đứng gần xe. Ta không muốn người của Tôn Thành có cớ nói tiêu cục che giấu nàng.”
+Đỗ Quảng cất tiếng dặn dò: “Từ giờ Lâm Tố cấm bén mảng lại gần xe. Ta không muốn bọn Tôn Thành có cớ vu tiêu cục giấu người.”
 
-Lâm Tố gật đầu. “Ta sẽ đi đường riêng.”
+Lâm Tố gật đầu: “Ta đi đường riêng.”
 
-“Cô đi đâu?”
+“Cô định đi đâu?”
 
-“Về phía bến Hoài.”
+“Vẫn về bến Hoài.”
 
-“Vậy đừng đi sau đoàn.”
+“Vậy chớ bám sát sau đoàn.”
 
-Nàng nhìn Đỗ Quảng. “Nếu họ chờ ở hẻm núi?”
+Nàng ngước nhìn thẳng Đỗ Quảng. “Nhỡ chúng đón sẵn ở hẻm núi thì sao?”
 
-“Đó là việc cô phải tự tính.”
+“Việc ấy cô tự tính.”
 
-“Còn xe thứ ba?”
+“Còn chiếc xe thứ ba?”
 
-“Ta sẽ đưa nó qua.”
+“Ta tự đưa nó qua.”
 
-Lâm Tố im lặng một lúc. “Ông có thể đưa xe qua, nhưng chưa chắc đưa được thứ ở trong xe qua.”
+Lâm Tố im lặng một thoáng rồi buông chậm rãi: “Ông đưa được xe qua, chưa chắc đưa nổi thứ nằm trong xe qua đâu.”
 
-Đỗ Quảng nhìn nàng, sắc mặt lạnh hẳn. “Cô vừa nói gì?”
+Sắc mặt Đỗ Quảng chợt lạnh ngắt: “Cô vừa nói gì?”
 
-Nàng không đáp. Chỉ cúi đầu, quay người bước ra khỏi sân.
+Nàng không đáp nữa, chỉ cúi đầu chào rồi quay bước rời khỏi sân trạm.
 
-Tạ Bình nhìn theo, rồi nhìn chiếc xe thứ ba. Hắn muốn gọi nàng lại, nhưng không biết phải hỏi câu nào trước. Trong xe có người, hay nàng chỉ muốn họ tin như vậy? Tôn Thành muốn giao nàng cho người khác, hay muốn giữ nàng khỏi một món nợ cũ? Những kẻ chặn đường muốn người hay hàng? Không câu nào có thể trả lời bằng cách nhìn mui bạt.
+Tạ Bình dõi mắt theo bóng áo tro rồi ngoảnh lại cỗ xe thứ ba. Gã muốn gọi nàng đứng lại, song chẳng biết phải hỏi câu nào trước: trong xe quả thực có người hay nàng chỉ muốn bọn họ tin vậy? Tôn Thành định giao nàng cho ai hay muốn giấu nàng khỏi một món nợ cũ? Lũ chặn đường cần người hay cần hàng? — Không một câu hỏi nào tìm ra đáp án bằng cách đứng trân nhìn tấm vải dầu buộc kín.
 
-Đêm ấy, Tạ Bình không ngủ được. Hắn lấy túi tiền dưới gối ra đếm. Tiền còn lại không nhiều. Hai quan nợ tiệm thuốc vẫn nằm đó như một hòn đá. Hắn thử tưởng tượng nếu nhận hai mươi lượng, hắn sẽ làm gì trước tiên: trả nợ, mua thuốc, thay đế giày, gửi tiền về quê. Rồi hắn thử tưởng tượng cảnh Lâm Tố bị đưa đi, không biết sống chết ra sao.
+Đêm đó Tạ Bình trằn trọc không sao chợp mắt. Gã rút túi vải dưới gối ra đếm: tiền sót chẳng đáng là bao, món nợ hai quan với tiệm thuốc vẫn đè nặng như hòn đá xanh. Gã thử nghĩ nếu nhận hai mươi lượng kia thì việc đầu tiên là trả dứt nợ, mua thuốc lành, thay đôi đế hài mới, gửi chút ít về quê; rồi bất chợt lại hiện lên cảnh Lâm Tố bị áp giải đi chẳng biết sống chết ra sao.
 
-Hắn không phải người tốt. Hắn từng thấy người ta bị đánh mà quay mặt đi, từng nhận tiền để không hỏi chuyện một kiện hàng, từng tự nhủ chuyện thiên hạ không liên quan đến mình. Nhưng lần này, hắn đã nghe thấy giá của một sinh mạng được nói ra ngay trước mặt. Dù hắn chưa biết người ta định mua gì, hắn cũng không thể giả vờ không nghe.
+Tạ Bình tự biết mình chẳng phải người tốt lành gì — từng thấy kẻ bị đánh mà quay mặt, từng cầm tiền mà im lặng không hỏi tới món hàng, từng dặn lòng chuyện thiên hạ chẳng dính dáng tới mình. Nhưng lần này, ngay trước mắt gã người ta đã xướng lên cái giá của một mạng người. Dẫu chưa rõ kẻ mua định mua thứ gì, gã vẫn không thể giả vờ như mình chưa từng nghe thấy.
 
-Ngoài sân, gió núi thổi qua cờ tiêu. Lá cờ khẽ đập vào cán tre, tiếng vải rách nghe như tiếng ai gõ cửa.
+Ngoài sân trạm, gió núi luồn qua cán cờ tiêu, mép vải sờn vỗ *lạch phạch* vào tre nghe như có ai đứng ngoài khẽ gõ cửa.
 
-Tạ Bình ngồi dậy, đặt đao bên cạnh. Hắn biết sáng mai đoàn sẽ phải qua hẻm núi. Và có lẽ, trước khi tới đó, hắn sẽ còn phải chọn một lần nữa.
+Tạ Bình ngồi dậy, đặt thanh đao cạnh gối. Sáng mai đoàn phải chui vào hẻm núi rồi — và biết đâu trước khi tới nơi, gã vẫn còn phải chọn lại một lần nữa.

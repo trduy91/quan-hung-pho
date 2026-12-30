@@ -2,9 +2,9 @@
 
 Cuối tháng, tiền trong túi người ta thường nhẹ đi, còn món nợ thì nặng thêm.
 
-Tạ Bình ngồi xổm bên bánh sau chiếc xe thứ ba, dùng hai ngón tay nhặt một mảnh đá dăm mắc giữa vành gỗ với vòng sắt. Hắn xoay bánh xe một vòng, nghe tiếng cọ khô khốc, rồi ngẩng lên nhìn con đường đất trước mặt. Đường từ trấn Thanh Khê xuống bến Hoài đã bị mưa dầm mấy hôm, mặt đường chỗ lồi chỗ lõm, hai bên cỏ dại đổ rạp. Xe chở hàng mà đi qua đây, bánh không gãy thì người cũng phải chửi.
+Tạ Bình ngồi xổm bên bánh sau chiếc xe thứ ba, dùng hai ngón tay nhặt một mảnh đá dăm mắc giữa vành gỗ với vòng sắt. Gã xoay bánh xe một vòng, nghe tiếng cọ khô khốc, rồi ngẩng lên nhìn con đường đất trước mặt. Đường từ trấn Thanh Khê xuống bến Hoài bị mưa dầm mấy hôm, mặt đường chỗ lồi chỗ lõm, hai bên cỏ dại đổ rạp. Xe chở hàng đi qua đây, bánh không gãy thì người cũng phải chửi.
 
-“Tháo ra thay đi,” người đánh xe nói. “Còn ngồi ngắm đến bao giờ?”
+“Tháo ra thay đi,” người đánh xe buông một câu cộc lốc. “Còn ngồi ngắm đến bao giờ?”
 
 Tạ Bình đặt mảnh đá lên lòng bàn tay. “Thay bằng cái gì?”
 
@@ -12,15 +12,13 @@ Tạ Bình đặt mảnh đá lên lòng bàn tay. “Thay bằng cái gì?”
 
 “Vòng sắt không phải bánh xe.”
 
-Người đánh xe hừ một tiếng, quay đi. Tạ Bình phủi tay, đứng dậy. Hắn cao vừa tầm, vai không rộng, nước da sạm vì nắng đường. Trên cằm có một vết sẹo nhỏ chạy xiên, dấu tích của lần bị dây cương quất vào mặt khi con ngựa hoảng. Bộ áo ngắn màu chàm đã bạc, bên hông đeo một thanh đao vỏ gỗ. Đao ấy sắc vừa đủ cắt dây thừng, chém cành cây và dọa kẻ say rượu; nếu gặp người luyện võ thật sự, e rằng chưa kịp rút khỏi vỏ đã bị đánh rơi.
+Người đánh xe hừ một tiếng rồi quay đi. Tạ Bình phủi tay, đứng dậy. Vóc người cao vừa tầm, vai không rộng, nước da sạm nắng đường. Trên cằm hằn một vết sẹo nhỏ chạy xiên — dấu tích lần bị dây cương quất trúng mặt khi con ngựa hoảng. Bộ áo ngắn màu chàm đã bạc màu, bên hông đeo thanh đao vỏ gỗ. Đao ấy sắc vừa đủ cắt dây thừng, chém cành cây hay dọa kẻ say rượu; gặp người luyện võ thật sự, e rằng chưa kịp rút khỏi vỏ đã bị đánh văng.
 
-Hắn làm tiêu sư được tám năm. Tám năm ấy không khiến tên hắn được ai nhớ đến, nhưng đủ để hắn biết một chuyến hàng có thể mất vì một cái chốt lỏng, một con ngựa đau móng, hoặc một người chủ hàng nói dối về thứ nằm trong hòm.
+Tám năm làm tiêu sư chẳng khiến tên tuổi Tạ Bình được ai nhớ tới, nhưng đủ để biết một chuyến hàng có thể mất vì cái chốt lỏng, con ngựa đau móng, hay một chủ hàng nói dối về thứ nằm trong hòm. Tạ Bình không thích người nói dối, càng không thích phải đoán xem người ta giấu điều gì.
 
-Tạ Bình không thích người nói dối. Hắn càng không thích phải đoán xem người ta nói dối điều gì.
+“Ngươi lại soi bánh xe đấy à?” Một giọng khàn khàn vang lên sau lưng.
 
-“Ngươi lại soi bánh xe?” Một giọng khàn khàn vang lên sau lưng.
-
-Lão Căn chống cây roi ngựa, bước tới. Lão ngoài năm mươi, lưng hơi còng, tóc lẫn bạc, hai bàn tay dày như rễ cây. Lão từng làm phu xe cho nhiều đoàn hàng, cũng từng đi theo một toán lục lâm trước khi bỏ nghề ấy. Chuyện cũ lão hiếm khi kể; mỗi lần uống quá chén mới buột miệng vài câu, mà câu sau thường trái câu trước.
+Lão Căn chống cán roi ngựa bước tới. Lão ngoài năm mươi, lưng hơi còng, tóc lẫn bạc, hai bàn tay dày sần như rễ cây. Lão từng đánh xe cho nhiều đoàn hàng, cũng từng theo một toán lục lâm trước khi rửa tay bỏ nghề ấy. Chuyện cũ lão hiếm khi nhắc; mỗi bận quá chén mới buột miệng vài câu, mà câu sau thường đá câu trước.
 
 “Bánh xe không biết nói,” Tạ Bình đáp.
 
@@ -28,398 +26,384 @@ Lão Căn chống cây roi ngựa, bước tới. Lão ngoài năm mươi, lưng
 
 “Cho nên mới phải xem bánh xe.”
 
-Lão Căn cười khục khặc. “Ngươi học được câu ấy ở đâu?”
+Lão Căn cười khục khặc. “Học đâu ra câu ấy?”
 
 “Ở chỗ người ta bắt ta đền tiền một cái bánh gãy.”
 
 “Thế thì học phí đắt đấy.”
 
-Tạ Bình đi vòng quanh ba cỗ xe. Chuyến này có ba xe mui bạt, mỗi xe hai ngựa kéo, hàng được xếp kín dưới lớp vải dầu. Bên ngoài chỉ thấy những thùng gỗ đóng đai và vài bao tải buộc dây gai. Chủ hàng khai là vải thô, kim chỉ, dầu ép và một ít đồ đồng gia dụng, đưa từ Thanh Khê xuống bến Hoài, rồi theo thuyền xuôi về phía đông. Không có vàng bạc, không có binh khí, cũng chẳng có thứ gì đáng để người trong võ lâm tranh nhau.
+Tạ Bình đi vòng quanh ba cỗ xe. Chuyến này gồm ba xe mui bạt, mỗi xe hai ngựa kéo, hàng xếp kín dưới lớp vải dầu. Bên ngoài chỉ thấy những thùng gỗ đóng đai và mấy bao tải buộc dây gai. Chủ hàng khai là vải thô, kim chỉ, dầu ép cùng ít đồ đồng gia dụng, chở từ Thanh Khê xuống bến Hoài rồi theo thuyền xuôi về phía đông. Không vàng bạc, không binh khí, cũng chẳng có thứ gì đáng cho kẻ giang hồ tranh đoạt.
 
-Ít nhất, lời khai là như vậy.
+Ít nhất, trên tờ khai viết vậy.
 
-Đỗ Quảng đứng dưới mái hiên kho, tay cầm quyển sổ nhỏ. Ông ngoài bốn mươi, thân hình chắc nịch, mặt vuông, ria mép cắt gọn. Chủ tiêu cục Phúc An không phải người có tiếng tăm lớn, nhưng trong vùng có mấy chục phu tiêu, người đánh xe và người làm công trông vào bát cơm của ông. Tiêu cục có một sân đất, một dãy nhà kho, bốn con ngựa tốt và một tấm biển sơn đã bong. So với những tiêu cục lớn ở phủ thành, cơ nghiệp ấy chẳng đáng là bao; so với người dân phải vay gạo từng bữa, nó lại là chỗ làm ăn tử tế.
+Đỗ Quảng đứng dưới mái hiên kho, tay cầm quyển sổ nhỏ. Ông ngoài bốn mươi, thân hình chắc nịch, mặt vuông, ria mép cắt gọn. Chủ tiêu cục Phúc An chẳng phải tay danh tiếng lớn, nhưng trong vùng vẫn có mấy chục phu tiêu, đánh xe và kẻ làm công trông vào bát cơm của ông. Cơ nghiệp tiêu cục chỉ có sân đất, dãy nhà kho, bốn con ngựa tốt cùng tấm biển sơn đã bong — so với tiêu cục lớn ở phủ thành chẳng đáng là bao; so với dân thường phải vay gạo từng bữa, lại là chỗ làm ăn tử tế.
 
-“Bánh thứ ba có vấn đề?” Đỗ Quảng hỏi.
+“Bánh thứ ba có chuyện?” Đỗ Quảng hỏi.
 
-“Chưa đến mức gãy. Nhưng nếu chở đủ hàng qua đoạn dốc Đá Trắng, vòng sắt sẽ cạ vào vành.”
+“Chưa tới mức gãy. Nhưng chở đủ hàng qua dốc Đá Trắng, vòng sắt sẽ cạ vào vành.”
 
-“Có sửa được không?”
+“Sửa được không?”
 
-“Được. Phải thay chốt gỗ, nới bớt tải.”
+“Được. Phải thay chốt gỗ, lại nới bớt tải.”
 
-Đỗ Quảng nhìn chiếc xe. “Chủ hàng đã trả tiền đủ ba xe. Nới tải thì phải để lại hàng.”
+Đỗ Quảng nhìn cỗ xe. “Chủ hàng đã trả đủ tiền ba xe. Nới tải thì bỏ hàng lại cho ai?”
 
 “Vậy thay chốt.”
 
 “Kho có chốt dự phòng. Lấy đi.”
 
-Tạ Bình gật đầu, nhưng chưa bước. “Hàng trong xe thứ ba nặng hơn hai xe kia.”
+Tạ Bình gật đầu, song chân vẫn chưa bước. “Hàng trên xe thứ ba nặng hơn hai xe kia.”
 
-Đỗ Quảng khép sổ. “Ngươi cân rồi?”
+Đỗ Quảng khép sổ lại. “Ngươi cân rồi?”
 
-“Không. Nhìn trục xe lún sâu hơn, ngựa kéo cũng phải ghì vai. Hai xe đầu cùng loại, xe thứ ba nhẹ hơn mới phải.”
+“Chưa. Trục xe lún sâu hơn, ngựa kéo cũng phải ghì vai. Hai xe đầu cùng cỡ, xe thứ ba nhẹ hơn mới phải.”
 
-“Có thể bánh xe thấp.”
+“Có khi bánh xe thấp.”
 
-“Có thể.”
+“Cũng có thể.”
 
-Đỗ Quảng nhìn hắn một lúc. “Ngươi muốn ta mở hàng?”
+Đỗ Quảng nhìn Tạ Bình một thoáng. “Ngươi muốn ta mở hàng?”
 
 “Chủ hàng đã niêm dây. Muốn mở thì gọi người của họ tới.”
 
-“Ngươi không cần biết trong đó là gì. Chỉ cần đưa hàng tới nơi nguyên vẹn.”
+“Ngươi chẳng cần biết bên trong là gì. Đưa hàng tới nơi nguyên vẹn là xong.”
 
-Tạ Bình cúi đầu. “Vâng.”
+Tạ Bình cúi đầu đáp vâng, dẫu nghe rõ trong giọng ông thoáng chút không vui. Tạ Bình biết mình nên dừng ở đó. Một tiêu sư hạng thấp không được trả tiền để hỏi chủ hàng đóng gì trong hòm; thứ người ta trả công là giữ cái hòm còn nguyên lúc tới bến. Quy củ có thể giúp người ta sống lâu, miễn đừng dùng nó làm cái cớ để nhắm mắt.
 
-Đỗ Quảng nói như thế, nhưng hắn vẫn nghe thấy trong giọng ông có một chút không vui. Tạ Bình biết mình nên dừng ở đó. Một tiêu sư cấp thấp không được trả tiền để hỏi chủ hàng đã đóng gì vào hòm. Hắn được trả tiền để giữ cho hòm còn nguyên khi tới nơi.
+Giữa sân, mấy phu xe đang soát lại dây buộc. Gã thanh niên tên A Tứ cầm lá cờ tiêu nhỏ, giương thử lên rồi vội cuộn lại vì gió thổi ngược. Cờ nền xanh, chữ Phúc An trắng đã sờn mép. Ra đường, lá cờ ấy không khiến cướp sợ hãi, song đủ cho người qua lại biết đoàn xe thuộc về đâu; giống một lời chào, nó lắm khi tránh được một trận cãi vã vô ích.
 
-Đó là quy củ. Quy củ có thể giúp người ta sống lâu, miễn là người ta đừng dùng nó làm cái cớ để nhắm mắt.
+Lão Căn liếc lá cờ, nhổ toẹt xuống nền đất. “Cờ rách rồi.”
 
-Trong sân, mấy người phu đang kiểm dây buộc. Một thanh niên tên A Tứ cầm cờ tiêu nhỏ, thử giương lên rồi cuộn lại vì gió thổi ngược. Cờ nền xanh, chữ Phúc An màu trắng đã sờn ở mép. Trên đường, lá cờ ấy không khiến kẻ cướp sợ hãi, nhưng cho người qua lại biết đoàn xe thuộc về ai. Cũng như một lời chào, nó có thể giúp tránh được một cuộc cãi vã không cần thiết.
+“Về thay,” A Tứ đáp bâng quơ.
 
-Lão Căn nhìn cờ, nhổ một bãi nước bọt xuống đất.
+“Đường núi đâu đợi ngươi về thay cờ.”
 
-“Cờ rách rồi.”
+“Rách chút thì có sao?”
 
-“Về thay,” A Tứ nói.
+“Người ta nhìn thấy, lại tưởng tiêu cục sắp hết tiền. Kẻ xấu bụng sẽ nghĩ đoàn này chẳng còn ai chống lưng.”
 
-“Đường núi không đợi ngươi về thay cờ.”
+A Tứ bật cười. “Lão nói nghe cứ như có cờ là thiên hạ sợ.”
 
-“Cờ rách thì có sao?”
+“Có cờ, người ta còn biết phải hỏi ai trước khi động thủ. Không có cờ, bọn mình chỉ là mấy thằng phu chở thuê đi ngang.”
 
-“Người ta nhìn thấy, tưởng đoàn tiêu cục sắp hết tiền. Kẻ có ý xấu sẽ nghĩ chúng ta không còn ai chống lưng.”
+Tạ Bình đón lấy cán cờ, soi chỗ khâu bung. “May lại được.”
 
-A Tứ cười. “Lão nói như thể có cờ là người ta sợ.”
-
-“Có cờ, người ta biết phải hỏi ai trước khi đánh. Không có cờ, chúng ta chỉ là mấy kẻ chở hàng đi ngang.”
-
-Tạ Bình nhận lấy cán cờ, xem chỗ khâu bung. “May lại được.”
-
-“Ngươi đừng có việc gì cũng muốn vá,” Lão Căn nói. “Có thứ rách rồi thì phải thay.”
+“Đừng có cái gì cũng muốn vá,” Lão Căn lắc đầu. “Có thứ rách rồi thì phải thay.”
 
 “Cờ còn dùng được.”
 
-“Người cũng thế. Có điều người ta thường chỉ biết mình rách ở đâu khi đã chảy máu.”
+“Người cũng thế. Chỉ hiềm nỗi người ta thường chẳng biết mình rách ở đâu cho tới khi đã chảy máu.”
 
-Tạ Bình không đáp. Hắn đã nghe Lão Căn nói những câu như vậy nhiều lần. Lão già có thói quen lấy chuyện đường sá để nói chuyện đời, mà phần nhiều là vì không muốn kể chuyện mình.
+Tạ Bình không đáp. Những câu nói kiểu đó từ miệng Lão Căn, gã nghe mãi rồi. Lão có thói quen mượn chuyện đường sá để nói chuyện đời, phần nhiều chỉ vì chẳng muốn nhắc tới chuyện mình.
 
-Gần giữa buổi, chủ hàng đến. Người ấy tên Tôn Thành, ngoài ba mươi, mặc áo dài màu nâu nhạt, tay áo sạch hơn mức một người thường xuyên đi lại giữa kho hàng nên có. Hắn mang theo hai gia nhân, một người cầm ô, một người giữ chiếc hòm con. Tôn Thành không béo, cũng không gầy, nói năng nhã nhặn, mắt thường hơi nheo như đang cười.
+Gần giữa buổi, chủ hàng tìm tới. Kẻ ấy tên Tôn Thành, ngoài ba mươi tuổi, khoác áo dài màu nâu nhạt, cổ tay áo sạch sẽ hơn hẳn người hay đi lại chốn kho bãi. Đi theo có hai gia nhân, một cầm ô, một ôm chiếc hòm con. Tôn Thành không béo chẳng gầy, nói năng nhã nhặn, khóe mắt lúc nào cũng hơi nheo như đang cười.
 
-“Đỗ tổng tiêu đầu,” hắn chắp tay, “mọi việc đã chuẩn bị xong chưa?”
+“Đỗ tổng tiêu đầu,” Tôn Thành chắp tay, “mọi sự đã thu xếp xong chưa?”
 
-“Chỉ còn sửa bánh xe. Trước giờ Thìn ngày mai sẽ lên đường.”
+“Chỉ còn thay chốt bánh xe. Trước giờ Thìn ngày mai khởi hành.”
 
-“Ta đã dặn phải đi sớm. Hàng cần tới bến trước khi thuyền rời.”
+“Ta đã dặn phải đi sớm. Hàng cần tới bến trước khi thuyền nhổ neo.”
 
-“Đường mưa, đi sớm cũng chưa chắc tới sớm.”
+“Đường mưa lầy, đi sớm cũng chưa chắc tới sớm.”
 
-Tôn Thành nhìn Tạ Bình đang cầm cán cờ. “Vị này là?”
+Tôn Thành liếc sang Tạ Bình đang cầm cán cờ. “Vị này là?”
 
 “Tạ Bình, người áp xe thứ ba.”
 
-“À, Tạ tiêu sư. Ta nghe nói ngươi thạo đường.”
+“À, Tạ tiêu sư. Nghe nói ngươi thạo đường.”
 
-Tạ Bình cúi chào. “Chỉ từng đi qua vài lần.”
+Tạ Bình cúi chào. “Cũng chỉ từng đi qua đôi ba lượt.”
 
-“Vậy tốt. Đoạn Đá Trắng có đường tắt không?”
+“Thế thì tốt. Đoạn Đá Trắng có lối tắt nào không?”
 
-“Có một lối men theo khe, nhưng xe lớn không qua được.”
+“Có một lối men khe núi, nhưng xe lớn không lọt.”
 
-“Ngựa đi được?”
+Tôn Thành khẽ gật. “Ngựa đi được chứ?”
 
-“Ngựa đi được, người đi được. Xe thì không.”
+“Ngựa đi được, người đi được. Xe thì chịu.”
 
-Tôn Thành cười. “Ta hỏi vậy thôi. Chẳng qua muốn biết nếu đường chính bị lở, có thể đổi lối hay không.”
+“Ta hỏi phòng hờ thôi,” Tôn Thành cười nhẹ. “Chẳng qua nhỡ đường chính sạt lở thì biết còn đổi lối.”
 
-“Đường chính chưa lở thì không nên đổi.”
+“Đường chính chưa lở thì chớ nên đổi.”
 
-“Cẩn thận quá cũng thành chậm trễ.”
+“Cẩn thận quá lại hóa chậm trễ.”
 
 “Chậm một ngày còn hơn mất một xe.”
 
-Tôn Thành không giận. Hắn quay sang Đỗ Quảng. “Tiêu cục của ông chọn người nói chuyện thẳng thắn.”
+Tôn Thành chẳng hề nổi giận, quay sang Đỗ Quảng cười nói: “Tiêu cục của ông chọn người ăn nói thẳng thắn lắm.”
 
-“Người làm nghề này mà nói vòng, đến lúc xe rơi xuống vực thì chẳng ai hiểu ai.”
+“Nghề này mà vòng vo, đến lúc xe lăn xuống vực chẳng ai hiểu ai.”
 
-Tôn Thành cười thêm một tiếng, rồi đưa mắt nhìn dãy xe. “Ta có một việc muốn nhờ. Ngoài ba xe hàng, sẽ có một người đi cùng đoàn. Người ấy không mang nhiều hành lý, chỉ cần một chỗ ngồi trên xe đầu. Tiền ăn ở ta trả riêng.”
+Chủ hàng bật cười thêm một tiếng, rồi đảo mắt dọc dãy xe. “Ta còn một việc muốn nhờ. Ngoài ba xe hàng, có một người sẽ đi nhờ theo đoàn. Không nhiều hành lý, chỉ cần một chỗ ngồi trên xe đầu. Tiền ăn ở ta trả riêng.”
 
-Đỗ Quảng ngẩng lên. “Trong khế ước không có người đi kèm.”
+Đỗ Quảng ngẩng hẳn mặt lên. “Trong khế ước không ghi chuyện người đi kèm.”
 
-“Người ấy là thân thích của ta. Đường xa, không tiện để đi một mình.”
+“Người ấy là thân thích của ta. Đường xa, không tiện đi lẻ một mình.”
 
 “Tiêu cục nhận áp hàng, không nhận áp người.”
 
-“Chỉ là người nhà, không phải tù phạm.”
+“Chỉ là người nhà, có phải tù phạm đâu.”
 
-“Người nhà của ông thì càng nên có người nhà đưa đi.”
+“Người nhà của ông thì càng nên để người nhà ông đưa đi.”
 
-Tôn Thành chậm rãi vuốt ngón tay lên mép tay áo. “Đỗ tổng tiêu đầu, ta trả thêm.”
+Ngón tay Tôn Thành chậm rãi vuốt nhẹ mép tay áo nâu. “Đỗ tổng tiêu đầu, ta trả thêm bạc.”
 
-“Không phải chuyện tiền.”
+“Chẳng phải chuyện bạc.”
 
 “Vậy là chuyện quy củ?”
 
 “Đúng.”
 
-Tôn Thành nhìn ông, nụ cười nhạt đi một chút. “Quy củ của tiêu cục Phúc An quả nhiên nghiêm.”
+Nụ cười trên mặt Tôn Thành nhạt xuống đôi chút. “Quy củ nhà Phúc An quả nhiên nghiêm.”
 
-“Không nghiêm thì làm sao dám nhận tiền của khách?”
+“Không nghiêm, lấy gì dám nhận tiền khách?”
 
-Hai người nhìn nhau trong chốc lát. Tạ Bình đứng bên cạnh, không xen lời. Hắn nhận ra Tôn Thành không bất ngờ trước câu trả lời. Dường như hắn đã dự liệu sẽ bị từ chối, chỉ muốn nghe Đỗ Quảng nói ra điều gì đó.
+Hai người nhìn nhau trong thoáng chốc. Đứng cạnh bên, Tạ Bình không xen một lời nào, song nhìn rõ Tôn Thành chẳng hề bất ngờ khi bị cự tuyệt. Hình như chủ hàng đã liệu trước sẽ bị từ chối, chỉ cốt nghe chính miệng Đỗ Quảng nói ra câu đó.
 
-Cuối cùng, Tôn Thành chắp tay. “Ta sẽ nói người ấy tự tìm cách khác.”
+Cuối cùng Tôn Thành chắp tay. “Vậy ta bảo người ấy tự tìm cách khác.”
 
-Hắn quay đi. Người cầm ô theo sau, còn gia nhân giữ hòm con chậm hơn nửa bước. Khi đi ngang chiếc xe thứ ba, người ấy vô tình chạm tay lên mui bạt, rồi rụt lại như vừa chạm phải thứ nóng.
+Tôn Thành quay gót đi. Gia nhân cầm ô rảo bước theo sau, còn kẻ ôm chiếc hòm con tụt lại nửa nhịp. Lúc lướt ngang chiếc xe thứ ba, tay gã gia nhân vô tình chạm phải mui bạt, liền rụt phắt lại như vừa đụng trúng cục than nóng.
 
-Tạ Bình nhìn theo.
+Ánh mắt Tạ Bình đuổi theo bóng lưng gã.
 
-“Thấy gì?” Lão Căn hỏi nhỏ.
+“Thấy gì thế?” Lão Căn hỏi nhỏ bên tai.
 
 “Không có gì.”
 
-“Không có gì mà mắt ngươi cứ đuổi theo người ta?”
+“Chẳng có gì mà mắt ngươi dán theo người ta?”
 
-“Người giữ hòm kia sợ xe thứ ba.”
+“Gã giữ hòm kia sợ xe thứ ba.”
 
-Lão Căn nhìn về phía chiếc xe. “Ngươi nhìn nhầm rồi.”
+Lão Căn nheo mắt nhìn cỗ xe. “Ngươi hoa mắt rồi.”
 
-“Có thể.”
+“Có khi.”
 
-“Đừng nhìn người ta lâu quá. Người ta sẽ tưởng ngươi muốn hỏi chuyện.”
+“Chớ nhìn người ta lâu quá, lại tưởng ngươi muốn gặng hỏi.”
 
-“Ta không định hỏi.”
+“Ta đâu định hỏi.”
 
 “Vậy thì đừng nhìn.”
 
-Tạ Bình quay lại, đi lấy chốt gỗ. Hắn không muốn hỏi. Hắn chỉ muốn biết vì sao một người vừa chạm vào mui bạt lại rụt tay như bị bỏng.
+Tạ Bình quay lại lấy chốt gỗ. Gã không muốn hỏi; chỉ lạ là vì cớ gì một kẻ vừa chạm tay lên vải bạt lại rụt về nhanh như bị bỏng.
 
-Đến chiều, mưa ngớt. Tạ Bình cùng A Tứ thay chốt bánh xe, kiểm tra dây buộc và đếm số thùng theo danh mục. Có ba mươi sáu thùng gỗ, mười hai bao tải và bốn hòm nhỏ. Trên giấy ghi rõ từng loại hàng, nhưng không ghi trọng lượng. Tạ Bình đề nghị chủ hàng ký xác nhận tình trạng niêm phong. Tôn Thành không có mặt; gia nhân cầm hòm con ký thay, nét chữ nhỏ và nghiêng.
+Tới chiều, mưa ngớt hạt. Tạ Bình cùng A Tứ thay chốt bánh xe, soát lại dây buộc và kiểm đếm số kiện theo danh mục: ba mươi sáu thùng gỗ, mười hai bao tải cùng bốn hòm nhỏ. Trên giấy ghi rõ từng loại hàng song không ghi cân nặng. Tạ Bình đề nghị chủ hàng ký nhận tình trạng niêm phong. Tôn Thành không có mặt; gia nhân giữ hòm con bước ra ký thay bằng nét chữ nhỏ và hơi nghiêng.
 
-“Người ký tên là ai?” Tạ Bình hỏi.
+“Ai ký đây?” Tạ Bình hỏi.
 
-“Ta,” gia nhân đáp.
+“Ta,” gã gia nhân đáp gọn.
 
-“Ngươi tên gì?”
+“Tên ngươi?”
 
 “Trần Lộc.”
 
-“Ngươi có quyền ký thay chủ hàng?”
+“Có quyền ký thay chủ hàng không?”
 
 “Ông Tôn dặn ta.”
 
-“Ta hỏi có giấy ủy ký không.”
+“Ta hỏi có giấy ủy quyền không.”
 
 Trần Lộc cau mày. “Ngươi không tin lời chủ hàng?”
 
-“Ta tin lời chủ hàng nên mới muốn có giấy.”
+“Tin lời chủ hàng nên mới cần giấy.”
 
 “Đỗ tổng tiêu đầu đã nhận hàng rồi.”
 
-“Nhận hàng không có nghĩa là nhận lời ký thay.”
+“Nhận hàng khác với nhận lời ký thay.”
 
-Trần Lộc nhìn hắn như nhìn một con chó cứ sủa vào bánh xe. Một lát sau, hắn lấy từ trong tay áo ra tờ giấy gấp tư, trên đó có dấu son của Tôn Thành. Tạ Bình xem qua, thấy chỉ ghi cho Trần Lộc quyền thay mặt kiểm đếm và xác nhận số kiện, không nói rõ quyền ký nhận tình trạng niêm phong.
+Trần Lộc nhìn Tạ Bình như nhìn con chó cứ sủa vào bánh xe. Giằng co một thoáng, gã mới móc từ tay áo ra tờ giấy gấp tư có đóng dấu son của Tôn Thành. Tạ Bình đọc qua, thấy giấy chỉ cho phép Trần Lộc thay mặt kiểm đếm và xác nhận số kiện, tuyệt nhiên không nhắc gì tới quyền ký nhận niêm phong.
 
-“Chỉ xác nhận số kiện thôi,” Tạ Bình nói.
+“Chỉ xác nhận số kiện thôi,” Tạ Bình đặt tờ giấy lên thùng gỗ.
 
-“Ngươi muốn làm khó ta?”
+“Ngươi cố tình làm khó ta?”
 
-“Ta muốn sau này nếu thiếu một thùng, người ta biết ai đã đếm.”
+“Ta muốn mai này nhỡ thiếu một thùng, còn biết ai đã đếm.”
 
-Đỗ Quảng từ nhà kho bước ra, nghe được câu cuối. Ông cầm tờ giấy xem rồi trả lại. “Được rồi. Ghi chú thêm: Trần Lộc xác nhận số kiện, không xác nhận bên trong.”
+Đỗ Quảng từ trong kho bước ra, vừa vặn nghe lọt câu cuối. Ông cầm tờ giấy soi qua rồi trả lại. “Được rồi. Ghi thêm bên dưới: Trần Lộc xác nhận số kiện, không xác nhận bên trong.”
 
-Trần Lộc mím môi, nhưng không cãi nữa. Hắn ký tên lần thứ hai, lần này có ghi rõ lời xác nhận. Tạ Bình cất bản giấy vào túi hồ sơ của tiêu cục.
+Trần Lộc mím chặt môi song chẳng cãi nữa, đành ký lần thứ hai kèm rõ dòng ghi chú. Tạ Bình gấp gọn tờ giấy, nhét vào túi sổ sách của tiêu cục.
 
-Lão Căn đứng cách đó mấy bước, lẩm bẩm: “Một chuyến hàng chưa đi đã có hai lần cãi nhau. Đường này e chẳng lành.”
+Đứng cách đó vài bước, Lão Căn lẩm bẩm: “Chuyến hàng chưa cất bánh đã hai lần cãi cọ. Đường này e chẳng lành.”
 
-“Lành hay không còn tùy người đi.”
+“Lành hay dữ còn tùy người đi.”
 
-“Ngươi có muốn đổi người áp xe không?”
+“Có muốn đổi người áp xe không?”
 
-Tạ Bình ngẩng đầu. “Sao lại hỏi vậy?”
+Tạ Bình ngẩng lên nhìn lão. “Sao tự dưng hỏi thế?”
 
-“Ta già rồi, chân chậm. Đỗ Quảng có thể cho ngươi đi cùng ta, hoặc đổi sang chuyến khác. Chuyến này có mùi phiền phức.”
+“Ta già rồi, chân chậm. Để Đỗ Quảng cho ngươi đi cùng ta, hay đổi sang chuyến khác. Chuyến này có mùi phiền toái.”
 
-“Lão ngửi được mùi gì?”
+“Lão ngửi ra mùi gì?”
 
 “Mùi người muốn giấu chuyện.”
 
 “Chuyện gì?”
 
-“Ta mà biết thì đã không phải ngửi.”
+“Biết thì đã chẳng phải ngửi.”
 
-Tạ Bình nhìn lão già. Lão Căn không cười. Trong khoảnh khắc ấy, vết nhăn nơi khóe mắt lão sâu hơn, trông như những đường nứt trên mặt đất sau mùa hạn.
+Lão Căn không cười. Thoáng chốc, nếp nhăn nơi đuôi mắt lão hằn sâu xuống như vết nứt mặt ruộng sau mùa đại hạn.
 
-“Ta nhận chuyến này rồi,” Tạ Bình nói.
+“Ta nhận chuyến này rồi,” Tạ Bình đáp thẳng.
 
-“Nhận rồi thì đi?”
+“Nhận rồi cứ đi?”
 
-“Nhận rồi thì làm cho xong.”
+“Nhận rồi thì làm cho trót.”
 
-“Đó là câu của người muốn giữ việc.”
+“Đấy là câu của kẻ muốn giữ việc.”
 
 “Giữ việc có gì sai?”
 
-“Không sai. Chỉ đừng để việc giữ lấy ngươi.”
+“Không sai. Chỉ đừng để việc giữ ngược lấy ngươi.”
 
-Tạ Bình cúi xuống buộc lại dây cờ. Hắn không thích những câu nói khiến người nghe phải nghĩ lâu. Nghĩ lâu thường dẫn tới những việc không kiếm ra tiền.
+Tạ Bình cúi xuống buộc lại dây cờ. Gã không ưa những câu nghe xong còn phải ngẫm nghĩ lâu; ngẫm lâu thường dẫn tới những chuyện chẳng kiếm nổi ra tiền.
 
-Khi trời sẫm, Đỗ Quảng gọi hắn vào phòng trong. Trên bàn có một bát trà nguội, quyển sổ chuyến tiêu và tờ khế ước. Đỗ Quảng đẩy tờ giấy về phía hắn.
+Chập tối, Đỗ Quảng gọi gã vào buồng trong. Trên mặt bàn gỗ có bát trà nguội, quyển sổ tiêu và tờ khế ước. Ông đẩy tờ giấy qua trước mặt gã.
 
-“Đọc lại.”
+“Đọc lại đi.”
 
-Tạ Bình nhìn từng dòng. Hắn đọc được chữ, nhưng không nhanh. Khế ước ghi rõ tiêu cục nhận bảo vệ ba xe hàng từ Thanh Khê đến bến Hoài, giao đủ số kiện theo danh mục; nếu mất mát do cướp đường, thiên tai hoặc bên thuê tự ý thay đổi lộ trình, hai bên sẽ căn cứ tình thế mà phân trách nhiệm. Tiền công chia làm hai đợt, một nửa nhận trước, một nửa sau khi giao hàng.
+Tạ Bình rà từng dòng chữ — gã biết đọc, song không nhanh. Khế ước ghi rõ tiêu cục nhận áp ba xe hàng từ Thanh Khê xuống bến Hoài, giao đủ số kiện theo danh mục; nhỡ mất mát vì cướp đường, thiên tai hay bên thuê tự ý đổi lộ trình, hai bên sẽ chiếu tình thế mà định rõ phần đền bù. Tiền công chia hai đợt: một nửa nhận trước, nửa còn lại trao lúc giao hàng.
 
-“Có gì không ổn?” Đỗ Quảng hỏi.
+“Thấy gì không ổn?” Đỗ Quảng hỏi.
 
-“Điều khoản hàng bị mất do người ngoài cướp đường viết quá rộng.”
+“Chỗ viết về hàng mất do cướp đường quá rộng tay.”
 
 “Khách không chịu sửa.”
 
-“Vậy nếu xe bị chặn, họ có thể nói chúng ta không giữ được hàng.”
+“Thế nhỡ xe bị chặn, họ vẫn có thể đổ tại ta không giữ nổi hàng.”
 
 “Đúng.”
 
-“Còn nếu người đi cùng bị bắt, tiêu cục không chịu trách nhiệm vì không nhận áp người.”
+“Còn nếu người đi cùng bị bắt, tiêu cục không chịu lỗi vì chẳng nhận áp người.”
 
-“Đúng.”
+“Cũng đúng.”
 
-Tạ Bình ngẩng lên. “Nếu người ấy ngồi trên xe thì sao?”
+Tạ Bình ngẩng lên nhìn thẳng vào chủ tiêu cục. “Nhỡ người ấy ngồi sẵn trên xe thì sao?”
 
 “Không có người ấy trên xe.”
 
-“Ông Tôn vừa nói sẽ có người đi cùng.”
+“Ông Tôn vừa bảo sẽ có người đi cùng.”
 
-“Ta đã từ chối.”
+“Ta đã gạt đi.”
 
-“Ông ta có thể tự cho người ấy lên xe.”
+“Ông ta vẫn có cách tự đưa lên.”
 
-Đỗ Quảng đặt ngón tay lên tờ khế ước. “Vậy ngươi phải nhớ lời ta. Chuyến này chỉ có hàng. Không nhận người, không nhận thư, không nhận vật gửi thêm. Nếu có ai tự ý chen vào, báo ta. Đừng tự quyết.”
+Đỗ Quảng đặt đầu ngón tay xuống mép tờ khế ước. “Vậy ngươi nhớ kỹ lời ta: chuyến này chỉ có hàng. Không nhận người, không nhận thư, không nhận vật gửi ké. Thấy ai tự ý chen vào, báo ta ngay, chớ tự mình định đoạt.”
 
 Tạ Bình gật đầu.
 
-Đỗ Quảng rót trà, nhưng không uống. “Ngươi còn nợ tiệm thuốc hai quan tiền phải không?”
+Đỗ Quảng rót trà ra bát song không nhấp. “Ngươi còn nợ tiệm thuốc hai quan tiền phải không?”
 
-Tạ Bình im lặng một thoáng. “Vâng.”
+Gã im lặng một thoáng rồi đáp vâng.
 
-“Tiền công đợt đầu ta đã đưa. Đợt sau nếu giao hàng đủ, ngươi nhận phần của ngươi. Ta biết ngươi cần tiền.”
+“Tiền công đợt đầu ta phát rồi. Đợt sau giao đủ hàng, phần ngươi vẫn đủ. Ta biết ngươi cần tiền.”
 
-“Ta sẽ làm tròn việc.”
+“Ta sẽ làm tròn bổn phận.”
 
-“Ta không nghi ngươi làm biếng. Ta chỉ sợ ngươi vì muốn giữ việc mà nhận cả phần không thuộc về mình.”
+“Ta chẳng nghi ngươi biếng nhác. Chỉ sợ ngươi vì muốn giữ lấy chỗ làm mà ôm cả phần không thuộc về mình.”
 
-Tạ Bình nhìn ông. “Ông từng gặp chuyện ấy rồi?”
+Tạ Bình nhìn sắc mặt ông. “Ông từng dính chuyện kiểu đó rồi?”
 
-Đỗ Quảng không trả lời ngay. Ngoài sân, có tiếng người đóng cửa kho. Gió lùa qua khe cửa, làm ngọn đèn dầu chao nhẹ.
+Ngoài sân bỗng vang tiếng then gỗ đóng cửa kho. Gió lùa qua khe liếp làm ngọn đèn dầu chao mạnh. Đỗ Quảng trầm ngâm một hồi lâu mới chậm rãi mở lời:
 
-“Ta từng nhận một chuyến hàng có thêm hai người đi nhờ,” ông nói. “Chủ hàng bảo họ là bà con. Đến giữa đường, một người bị truy bắt, người kia bỏ chạy. Tiêu cục mất xe, mất hàng, mất cả hai người. Chủ hàng nói chúng ta nhận áp hàng chứ không nhận áp người. Người nhà họ nói chúng ta đã cho họ ngồi trên xe. Cuối cùng, tiền công không đủ trả tiền thuốc cho người bị thương, còn hai phu tiêu bị đuổi vì làm trái lệnh.”
+“Từng có một chuyến ta cho hai kẻ đi nhờ. Chủ hàng bảo bà con họ hàng. Đi tới nửa đường, một kẻ bị truy bắt, kẻ kia bỏ chạy mất dạng. Tiêu cục mất xe, mất hàng, mất cả hai mạng khách. Chủ hàng chối biến bảo ta chỉ nhận áp hàng chứ không áp người; người nhà họ lại đổ tội ta cho ngồi lên xe. Rốt cuộc tiền công chẳng đủ tiền thuốc cho người bị thương, hai phu tiêu còn bị đuổi vì trái lệnh.”
 
 “Vậy chuyến này…”
 
-“Chuyến này ta không muốn lặp lại.”
+“Ta không muốn lặp lại.”
 
-Tạ Bình cúi đầu nhìn khế ước. Hắn hiểu Đỗ Quảng không phải người lạnh lùng. Ông chỉ đang cố giữ cho những người còn lại có cơm ăn. Nhưng một người có thể hiểu lý do của người khác mà vẫn không đồng ý với lựa chọn của họ.
+Tạ Bình cúi mắt nhìn tờ khế ước. Gã hiểu Đỗ Quảng chẳng phải người bạc bẽo — ông chỉ gắng giữ bát cơm cho đám người đang trông vào mình. Có điều người ta vẫn có thể hiểu nỗi khổ của nhau mà không thuận theo cách chọn của nhau.
 
-“Ta sẽ để ý,” hắn nói.
+“Ta sẽ để mắt,” gã nói.
 
-“Để ý hàng. Đừng để ý chuyện không phải của mình.”
+“Để mắt tới hàng. Đừng mó vào chuyện không phải của mình.”
 
-Tạ Bình đứng dậy. Khi ra tới cửa, Đỗ Quảng gọi lại.
+Tạ Bình đứng dậy, bước tới gần ngưỡng cửa thì bị gọi lại.
 
-“Còn một điều. Lúc qua hẻm núi, phải hô tiêu đúng lệ. Cờ giương trước, người đi đầu xưng danh, người áp sau đáp hiệu. Đừng vì ngại phiền mà bỏ.”
+“Còn điều này. Lúc qua hẻm núi phải hô tiêu đúng lệ: cờ giương trước, người đi đầu xưng danh, người áp sau đáp hiệu. Chớ ngại phiền mà bỏ.”
 
 “Ta nhớ.”
 
-“Lệ cũ có thể cứu được mạng. Cũng có thể khiến người ta nhận ra ngươi. Biết lúc nào nên dùng, lúc nào nên im.”
+“Lệ cũ cứu được mạng người, nhưng cũng dễ làm kẻ khác nhận ra đoàn mình. Phải biết khi nào dùng, khi nào im.”
 
-Tạ Bình quay đầu. “Vậy chuyến này dùng hay im?”
+Tạ Bình ngoảnh lại. “Thế chuyến này dùng hay im?”
 
-“Qua trạm thì dùng. Qua chỗ không có người thì tùy tình hình.”
+“Qua trạm thì dùng. Chỗ vắng người thì tùy cơ mà tính.”
 
-Câu trả lời ấy không giúp hắn yên tâm hơn.
+Câu đáp ấy chẳng khiến lòng gã nhẹ thêm chút nào.
 
-Đêm đó, Tạ Bình về căn buồng thuê phía sau tiệm thuốc. Hắn lấy từ dưới gối ra một túi vải nhỏ, đếm số tiền còn lại. Hai quan tiền nợ tiệm thuốc, thêm tiền ăn mấy ngày, tiền thay đế giày. Nếu nhận đủ tiền công chuyến này, hắn có thể trả nợ và còn dư chút ít gửi về quê. Nếu mất chuyến, chủ tiệm thuốc sẽ không cho hắn khất thêm.
+Đêm đó về căn buồng thuê sau tiệm thuốc, Tạ Bình rút từ dưới gối ra túi vải nhỏ, đếm lại số đồng còn sót. Hai quan nợ tiệm thuốc, thêm tiền ăn mấy ngày, tiền thay đế hài. Đủ tiền công chuyến này, gã trả dứt nợ rồi vẫn dư chút ít gửi về quê; mất chuyến, chủ tiệm thuốc nhất định chẳng cho khất nữa.
 
-Hắn cất tiền, tháo đao khỏi thắt lưng rồi đặt cạnh giường. Lưỡi đao có một vết mẻ nhỏ gần mũi. Hắn từng định đem mài, nhưng mỗi lần có tiền lại phải dùng vào việc khác. Một thanh đao cùn không khiến người ta chết ngay; nó chỉ khiến người ta chậm hơn một nhịp khi cần tự vệ.
+Cất túi tiền xong, gã tháo thanh đao khỏi thắt lưng đặt cạnh giường. Gần mũi đao có một vết mẻ nhỏ; định đem mài mãi, song lần nào có ít tiền cũng lại phải đắp sang việc khác. Đao cùn chưa giết được người ngay, nó chỉ khiến người ta chậm đi một nhịp khi cần tự vệ.
 
-Tạ Bình nằm xuống, nghe tiếng mưa nhỏ giọt ngoài mái hiên. Hắn nghĩ đến chiếc xe thứ ba, người gia nhân rụt tay khỏi mui bạt, tờ giấy ký thay và lời đề nghị đưa một người lên xe. Những việc ấy chưa đủ để kết luận chuyến tiêu có điều gì bất thường. Có thể chủ hàng chỉ cẩn thận quá mức. Có thể gia nhân sợ làm bẩn tay. Có thể xe thứ ba nặng vì hàng đóng khác loại.
+Gã nằm xuống, nghe mưa nhỏ giọt ngoài mái hiên. Trong đầu lởn vởn hình ảnh chiếc xe thứ ba, bàn tay Trần Lộc rụt phắt khỏi mui bạt, tờ giấy ký thay và lời mời mọc cho người đi nhờ. Bấy nhiêu dấu hiệu chưa đủ để khẳng định chuyến tiêu có điều bất thường. Chủ hàng cẩn thận quá mức cũng nên; gia nhân sợ bẩn tay cũng nên; xe thứ ba nặng vì hàng đóng khác loại cũng nên. Người đi áp tiêu không thể mới thấy chút lạ đã vội rút đao — chuyến nào cũng nghi ngờ, chẳng còn ai thuê nữa.
 
-Người làm nghề tiêu sư không thể thấy một dấu lạ đã vội rút đao. Nếu chuyến nào cũng nghi ngờ, chẳng ai thuê họ nữa.
+Nhưng cũng không thể chỉ chăm chăm nhìn vào khế ước mà quên mất con đường dưới chân.
 
-Nhưng người làm nghề tiêu sư cũng không thể chỉ nhìn vào khế ước mà quên mất con đường.
+Sáng hôm sau trời còn tờ mờ tối, Tạ Bình đã có mặt giữa sân tiêu cục, tay soát dây cương, móng ngựa, chốt bánh cùng các nút buộc. A Tứ đang nhóm bếp lửa đỏ, Lão Căn ngồi xổm vá lại quai dép. Đỗ Quảng bước ra trao cho Tạ Bình một cuộn dây đỏ.
 
-Sáng hôm sau, khi trời còn chưa sáng rõ, Tạ Bình đã có mặt ở sân tiêu cục. Hắn kiểm tra dây cương, móng ngựa, chốt bánh và các nút buộc. A Tứ đang nhóm bếp, Lão Căn ngồi vá lại quai dép. Đỗ Quảng bước ra, trao cho Tạ Bình một cuộn dây đỏ.
-
-“Buộc vào cán cờ. Qua hẻm núi, thấy người chặn đường thì đừng tự ý xuống xe.”
+“Buộc lên cán cờ. Qua hẻm núi có gặp ai chặn đường, chớ tự ý rời xe.”
 
 “Vâng.”
 
-“Người đi đầu là Lão Căn. Ngươi áp xe thứ ba. A Tứ giữ cờ, nhưng nếu có chuyện thì đưa cờ cho ngươi.”
+“Lão Căn đi đầu. Ngươi áp xe thứ ba. A Tứ cầm cờ, có biến thì đưa lại cho ngươi.”
 
-Tạ Bình nhận dây. “Sao lại là xe thứ ba?”
+Tạ Bình cầm cuộn dây đỏ. “Sao lại giao ta xe thứ ba?”
 
 “Vì ngươi đã xem bánh xe.”
 
-“Bánh đã sửa xong.”
+“Bánh thay chốt xong rồi.”
 
-“Ta biết. Cho nên ngươi càng phải để mắt.”
+“Biết rồi. Nên ngươi càng phải để mắt.”
 
-Tạ Bình không hỏi thêm.
+Tạ Bình chẳng hỏi thêm.
 
-Đúng lúc ấy, ngoài cổng vang lên tiếng vó ngựa. Một con ngựa thồ nhỏ dừng trước sân, trên lưng không có hàng hóa. Người cưỡi là một phụ nữ mặc áo vải màu tro, đầu đội nón rộng vành, mặt che một nửa bằng khăn. Nàng xuống ngựa, đưa dây cương cho người giữ cổng rồi đi thẳng về phía Đỗ Quảng.
+Đúng lúc ấy, ngoài cổng vang tiếng vó ngựa. Một con ngựa thồ nhỏ dừng lại trước sân, lưng không chở hàng. Người cưỡi là một phụ nữ mặc áo vải màu tro, đội nón rộng vành, khăn vải che kín nửa mặt. Nàng xuống ngựa, ném dây cương cho người giữ cổng rồi rảo bước thẳng về phía Đỗ Quảng.
 
-“Ta tìm tiêu cục Phúc An,” nàng nói.
+“Ta tìm tiêu cục Phúc An,” nàng cất tiếng.
 
-Đỗ Quảng nhìn nàng. “Cô nương tìm ai?”
+Đỗ Quảng nheo mắt nhìn nàng. “Cô nương tìm ai?”
 
-“Ta muốn đi nhờ một đoạn đường.”
+“Ta muốn đi nhờ một quãng đường.”
 
 “Tiêu cục không nhận khách.”
 
-“Ta có thể trả tiền.”
+“Ta trả tiền.”
 
 “Không phải chuyện tiền.”
 
-Người phụ nữ lấy từ trong tay áo ra một mảnh giấy gấp gọn. “Nếu không đi nhờ, xin hỏi có thể gửi một lời nhắn tới bến Hoài không?”
+Người phụ nữ rút từ tay áo ra một mảnh giấy gấp gọn. “Không đi nhờ được, vậy có thể gửi giúp một lời nhắn xuống bến Hoài chăng?”
 
-Đỗ Quảng không nhận. “Tiêu cục chỉ nhận hàng theo khế ước.”
+Đỗ Quảng không đưa tay nhận. “Tiêu cục chỉ nhận hàng đúng khế ước.”
 
-Nàng nhìn qua vai ông, ánh mắt dừng ở ba cỗ xe. Khi thấy chiếc xe thứ ba, bàn tay cầm mảnh giấy siết lại.
+Nàng liếc qua vai ông, ánh mắt dừng ngay trên ba cỗ xe. Vừa chạm tới chiếc xe thứ ba, bàn tay nắm mảnh giấy chợt siết chặt lại.
 
-Tạ Bình đứng cách đó không xa. Hắn nhìn thấy đầu ngón tay nàng trắng bệch.
+Đứng cách đó không xa, Tạ Bình nhìn rõ những đầu ngón tay nàng trắng bệch.
 
-“Cô nương,” hắn hỏi, “cô có quen chủ hàng chuyến này?”
+“Cô nương,” gã hỏi, “có quen chủ hàng chuyến này chăng?”
 
-Người phụ nữ không trả lời. Nàng nhìn hắn, rồi nhìn lá cờ Phúc An đã được buộc lại ngay ngắn trên cán tre.
+Người phụ nữ không đáp, chỉ nhìn gã rồi liếc sang lá cờ Phúc An đã khâu gọn trên cán tre. “Ta không quen,” nàng nói chậm rãi. “Nhưng có kẻ muốn ta ngồi lên chiếc xe ấy.”
 
-“Ta không quen,” nàng nói. “Nhưng có người muốn ta lên chiếc xe ấy.”
+Đỗ Quảng lập tức quay ngoắt lại. “Ai?”
 
-Đỗ Quảng lập tức quay sang. “Ai?”
+Nàng lắc đầu. “Nói ra, ông sẽ càng không cho ta đi.”
 
-Nàng lắc đầu. “Nếu ta nói, ông sẽ không cho ta đi.”
+“Chưa nói ta cũng chẳng cho.”
 
-“Cô nương chưa nói, ta cũng không cho.”
+Một tiếng cười nhạt bật khỏi lớp khăn che mặt. “Vậy ông đoán đúng được một nửa rồi.”
 
-Người phụ nữ cười nhạt. “Vậy thì ông đã đoán đúng một nửa.”
+Nàng cúi xuống đặt mảnh giấy lên bậc cửa, lùi lại một bước: “Đừng để chiếc xe thứ ba đi qua hẻm núi một mình.”
 
-Nàng đặt mảnh giấy lên bậc cửa, lùi lại một bước. “Đừng để chiếc xe thứ ba đi qua hẻm núi một mình.”
+Dứt lời, nàng quay lưng dắt ngựa bước thẳng ra khỏi sân.
 
-Nói xong, nàng quay lưng dắt ngựa rời khỏi sân.
+Tạ Bình toan sải bước tới nhặt mảnh giấy, Đỗ Quảng đã giơ ngang cánh tay cản lại. “Đừng chạm.”
 
-Tạ Bình bước tới định nhặt mảnh giấy, nhưng Đỗ Quảng giơ tay ngăn lại.
-
-“Đừng chạm.”
-
-“Ông không muốn biết nàng viết gì?”
+“Ông không muốn xem nàng viết gì?”
 
 “Ta muốn biết nàng là ai hơn.”
 
-Lão Căn đứng bên xe, nhìn theo bóng người phụ nữ đã khuất sau góc phố. “Ta đã bảo chuyến này có mùi phiền phức.”
+Đứng tựa thành xe, Lão Căn đưa mắt theo bóng áo tro đã khuất sau góc phố, lẩm bẩm: “Ta đã bảo chuyến này có mùi phiền toái mà.”
 
-Đỗ Quảng nhìn ba cỗ xe, sắc mặt không đổi. “Gọi người giữ cổng. Hỏi xem nàng đến từ hướng nào, có ai theo sau không.”
+Sắc mặt Đỗ Quảng chẳng đổi: “Gọi người gác cổng lại hỏi xem nàng tới từ ngả nào, sau lưng có ai bám theo không.”
 
-Tạ Bình nhìn chiếc xe thứ ba. Mui bạt vẫn buộc chặt, những sợi dây gai nằm im dưới ánh sáng nhợt nhạt đầu ngày. Hắn chợt nhớ đến bàn tay gia nhân rụt lại hôm qua.
+Tạ Bình quay đầu nhìn chiếc xe thứ ba. Mui bạt vẫn buộc kín, những sợi dây gai nằm im lìm dưới ánh sáng xám nhợt đầu ngày. Gã chợt nhớ lại bàn tay gã gia nhân rụt phắt chiều qua.
 
-Chuyến tiêu chưa rời sân, mà đã có người dặn đừng để một chiếc xe đi qua hẻm núi một mình.
-
-Hắn không biết lời cảnh báo ấy là thật hay giả. Chỉ biết từ giờ, chiếc xe thứ ba không còn giống hai chiếc còn lại nữa.
+Chuyến tiêu còn chưa lăn bánh khỏi sân, đã có người tới dặn chớ để một chiếc xe đi qua hẻm núi một mình. Lời ấy thật hay giả chưa biết — chỉ biết từ giờ phút này, chiếc xe thứ ba không còn giống hai chiếc kia nữa.

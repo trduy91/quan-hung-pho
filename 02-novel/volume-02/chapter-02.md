@@ -1,235 +1,225 @@
 # Chương 2 — Người khách không có hành lý
 
-Mảnh giấy trên bậc cửa nằm đó cho đến khi mặt trời lên khỏi mái nhà đối diện.
+Mảnh giấy trên bậc cửa nằm nguyên đó cho tới tận lúc mặt trời ló khỏi nóc nhà đối diện. Chẳng ai đụng tới nó.
 
-Không ai nhặt nó.
+Đỗ Quảng cắt người gác cổng đứng cách bậc đá ba bước, cấm phu xe qua lại gần. Ông còn gọi gã tiểu nhị quán nước bên kia đường sang hỏi xem người đàn bà áo tro đã đi ngả nào. Tiểu nhị kể nàng dắt ngựa rẽ xuống phía nam, nhưng qua chưa hết đoạn phố đã trao dây cương cho một người bán củi rồi lẩn mất vào giữa chợ; người bán củi chẳng rõ nàng là ai, chỉ nhận hai đồng tiền công dắt con ngựa ra bến nước.
 
-Đỗ Quảng sai người giữ cổng đứng cách bậc cửa ba bước, không cho phu xe qua lại. Ông còn gọi một tiểu nhị của quán nước bên kia đường tới hỏi xem người phụ nữ áo tro đã đi về hướng nào. Tiểu nhị nói nàng dắt ngựa rẽ về phía nam, nhưng đi được một đoạn lại giao dây cương cho một người bán củi rồi biến mất giữa chợ. Người bán củi không biết nàng là ai, chỉ nhận hai đồng tiền công để dắt ngựa tới bến nước.
+“Kẻ thạo đường mà chẳng muốn ai biết mình đi đâu,” Lão Căn buông một câu giữa lúc siết cương, “thường không phải khách qua đường bình thường.”
 
-“Người biết đường mà không muốn ai biết mình đi đâu,” Lão Căn nói, “thường chẳng phải khách qua đường.”
-
-Đỗ Quảng liếc lão. “Ngươi biết nàng?”
+Đỗ Quảng liếc sang lão. “Ngươi quen nàng?”
 
 “Không.”
 
-“Vậy đừng nói như đã gặp.”
+“Vậy chớ nói như đã từng gặp.”
 
-Lão Căn nhún vai, lặng lẽ buộc lại dây cương. Tạ Bình đứng cạnh cỗ xe thứ ba, nhìn mảnh giấy. Gió sớm thổi qua sân, mép giấy khẽ nhấc lên, để lộ một góc có vệt mực đen. Hắn không biết trên đó viết gì. Càng không hiểu vì sao Đỗ Quảng thà để một lời nhắn nằm ngoài cửa còn hơn xem thử.
+Lão Căn nhún vai im lặng. Đứng cạnh cỗ xe thứ ba, Tạ Bình dõi mắt nhìn mảnh giấy nằm ngoài thềm. Gió sớm lùa qua sân làm mép giấy khẽ lật lên, thoáng lộ một góc vương vết mực đen. Gã không rõ trên đó viết gì, càng chẳng hiểu vì sao Đỗ Quảng thà bỏ mặc một lời nhắn ngoài cửa còn hơn mở ra xem thử.
 
-“Đỗ tổng tiêu đầu,” hắn nói, “nếu giấy ấy có lời đe dọa thì sao?”
+“Đỗ tổng tiêu đầu,” Tạ Bình lên tiếng, “nhỡ trong đó là lời đe dọa thì sao?”
 
-“Thì người viết đã có cách đưa lời đe dọa đến tận tay ta.”
+“Vậy kẻ viết tự khắc có cách gửi tận tay ta.”
 
-“Còn nếu là lời cầu cứu?”
+“Còn nhỡ là lời cầu cứu?”
 
-Đỗ Quảng nhìn hắn. “Ngươi muốn ta nhặt lên?”
+Đỗ Quảng quay mặt nhìn gã. “Ngươi muốn ta nhặt lên?”
 
 “Ta chỉ hỏi.”
 
-“Người cầu cứu không nhất thiết nói thật. Kẻ đe dọa cũng không nhất thiết nói dối. Một tờ giấy chưa biết của ai, nhặt lên rồi nhận là của mình, chẳng khác nào tự nhận món nợ chưa rõ chủ.”
+“Người cầu cứu chẳng hẳn nói thật; kẻ đe dọa cũng chưa chắc nói dối. Một tờ giấy không rõ chủ, nhặt lên rồi nhận về mình thì khác gì tự gánh lấy món nợ vô danh.”
 
-Tạ Bình cúi đầu. Hắn hiểu lời ấy, nhưng vẫn không thích. Một tờ giấy có thể là đầu mối, cũng có thể chỉ là mảnh giấy. Để nó nằm đó không khiến nguy hiểm biến mất.
+Tạ Bình cúi đầu. Đạo lý ấy gã hiểu, song lòng vẫn thấy vướng. Giấy có thể là manh mối, cũng có thể chẳng là gì cả — nhưng cứ để mặc ở đó không khiến mối nguy biến mất.
 
-Cuối cùng, Đỗ Quảng gọi người gác cổng dùng hai thanh tre kẹp giấy lên, đặt vào một ống tre rỗng, niêm miệng bằng sáp của tiêu cục. Ông không mở. Trên ống tre ghi ngày tháng, giờ khắc và tên hai người chứng kiến. Tạ Bình nhìn thấy Đỗ Quảng viết thêm một dòng: “Vật vô chủ nhặt trước cửa, chưa xác định người gửi.” Cách ghi ấy vừa cẩn thận vừa lạnh lùng, như thể chỉ cần viết đủ rõ thì việc không biết sẽ trở thành một thứ có thể cất vào kho.
+Cuối cùng Đỗ Quảng gọi người gác cổng dùng hai thanh tre kẹp mảnh giấy lên, bỏ vào ống tre rỗng rồi niêm kín miệng bằng sáp đỏ của tiêu cục, tuyệt nhiên không mở. Trên thân ống ghi rõ ngày tháng, giờ khắc cùng tên hai người làm chứng; Đỗ Quảng còn viết thêm một dòng: *“Vật vô chủ nhặt trước cửa, chưa rõ người gửi.”* Cách làm ấy vừa cẩn trọng vừa lạnh lùng, như thể chỉ cần viết giấy thật rành mạch là nỗi bất an sẽ tự thu nhỏ lại để cất được vào kho.
 
-“Lên đường,” Đỗ Quảng ra lệnh. “Chậm nữa, đến dốc Đá Trắng sẽ tối.”
+“Lên đường,” Đỗ Quảng phất tay. “Trễ nữa, tới dốc Đá Trắng sẽ sập tối.”
 
-Ba xe lần lượt lăn khỏi sân. A Tứ cầm cờ đi đầu, cờ Phúc An vừa được khâu lại còn phẳng phiu, nhưng gió ngược làm lá cờ quật vào cán tre nghe phành phạch. Lão Căn đi bên xe thứ nhất, tay giữ dây cương, miệng thỉnh thoảng huýt một tiếng ngắn để ngựa khỏi giẫm lên nhau. Tạ Bình áp xe thứ ba. Đỗ Quảng cưỡi con ngựa nâu đi sau cùng, thỉnh thoảng quay đầu nhìn đường phố.
+Ba cỗ xe nối đuôi lăn bánh khỏi sân. A Tứ giương cờ đi đầu; lá cờ Phúc An mới khâu lại còn phẳng phiu, song gió ngược quật mạnh vào cán tre kêu *phành phạch*. Lão Căn dắt xe thứ nhất, tay giữ dây cương, miệng thỉnh thoảng huýt một tiếng ngắn cho ngựa khỏi chen lấn. Tạ Bình áp sát xe thứ ba, còn Đỗ Quảng cưỡi con ngựa nâu đi khóa đuôi, thi thoảng ngoái nhìn mặt phố.
 
-Trước khi ra khỏi trấn, Tạ Bình ngoái lại. Bậc cửa tiêu cục đã khuất sau dãy nhà. Hắn không thấy người phụ nữ áo tro, cũng không thấy ai đứng nhìn đoàn xe. Nhưng cảm giác có một đôi mắt ở đâu đó theo dõi chiếc xe thứ ba vẫn bám riết lấy hắn.
+Trước lúc ra khỏi trấn, Tạ Bình ngoảnh lại lần nữa. Bậc thềm tiêu cục đã khuất sau dãy mái ngói xám; chẳng thấy bóng áo tro, cũng chẳng có ai đứng nhìn theo. Thế nhưng cảm giác có một đôi mắt giấu mình đâu đó dõi chặt lấy chiếc xe thứ ba vẫn bám riệt sau gáy.
 
-Đường ra khỏi Thanh Khê men theo ruộng lúa vừa gặt. Rơm rạ chất thành đống, mùi bùn non lẫn với khói bếp. Dân trong trấn biết chuyến tiêu đi qua nên nhiều người đứng tránh sang bên, có người chắp tay chào, có người chỉ nhìn lá cờ rồi quay đi. Một ông lão bán củi nhận ra Lão Căn, gọi với theo hỏi bao giờ trở lại. Lão chỉ đáp: “Khi nào xe còn bánh.”
+Con đường rời Thanh Khê men dọc cánh đồng lúa vừa gặt. Rơm rạ chất đống dọc bờ, mùi bùn non quyện với khói bếp ấm nồng. Dân trấn quen mặt cờ Phúc An nên đứng nép sang lề; kẻ chắp tay chào, người chỉ liếc qua rồi quay mặt. Một ông lão bán củi quen Lão Căn gọi với theo hỏi bao giờ về, lão đáp gọn: “Khi nào xe còn bánh.”
 
-“Lão nói chuyện chẳng dễ nghe,” A Tứ cười.
+“Lão nói chuyện chẳng lọt tai chút nào,” A Tứ bật cười.
 
-“Dễ nghe thì ngươi đã chẳng nhớ.”
+“Lọt tai thì ngươi đã chẳng nhớ.”
 
-Đi được hơn một dặm, Tạ Bình phát hiện xe thứ ba không còn lún sâu như hôm trước. Chốt bánh mới ăn khít, vòng sắt không cọ vào vành. Nhưng ngựa kéo vẫn phải ghì vai hơn hai xe kia. Hắn cúi xuống xem vết bánh in trên đất. Hai vệt xe đầu sâu gần bằng nhau; vệt thứ ba sâu hơn một chút, không nhiều đến mức đáng ngờ nếu hàng trong xe có nhiều đồ đồng.
+Đi quá một dặm, Tạ Bình nhận ra trục xe thứ ba không còn lún gắt như hôm trước. Chốt gỗ mới ăn khít, vòng sắt thôi cạ vào vành. Tuy vậy đôi ngựa kéo vẫn phải ghì vai nặng hơn hai xe kia. Gã cúi nhìn vết lốp hằn trên đất ẩm: hai xe đầu sâu ngang nhau, vệt xe thứ ba lún sâu thêm một chút — không tới nỗi đáng nghi nếu quả thực chở nhiều đồ đồng. Gã tự dặn đừng soi mọi thứ bằng con mắt nghi kỵ; tiêu sư mà nghi cả bóng xe mình thì chẳng còn hơi sức đâu trông đường.
 
-Hắn tự nhắc mình đừng nhìn mọi thứ bằng con mắt nghi kỵ. Một tiêu sư mà nghi cả cái bóng của xe thì chẳng còn lòng dạ nào trông đường.
-
-Qua cánh đồng thứ hai, đoàn dừng bên giếng làng cho ngựa uống nước. Tạ Bình kiểm tra dây buộc, thấy nút dây dưới mui xe thứ ba có một vệt xước mới. Không phải dây bị cắt; có lẽ do cọ vào thành thùng khi xe xóc. Hắn đưa tay chạm nhẹ, rồi nhìn sang Trần Lộc. Gia nhân của Tôn Thành đang đứng cách đó không xa, giả vờ xem móng ngựa.
+Qua cánh đồng thứ hai, đoàn dừng bên giếng làng cho ngựa uống nước. Soát lại dây chằng quanh xe, Tạ Bình chợt thấy nút dây dưới mui xe thứ ba có vệt xước mới. Không phải vết dao cắt; có lẽ do cọ xát thành thùng lúc xe xóc. Gã khẽ chạm ngón tay qua vết xước rồi đưa mắt sang Trần Lộc đang đứng gần đó làm bộ ngắm móng ngựa.
 
 “Dây này ai buộc lại?” Tạ Bình hỏi.
 
-Trần Lộc quay sang. “Ta không biết.”
+Trần Lộc ngoảnh lại. “Ta không biết.”
 
-“Ngươi kiểm đếm hàng hôm qua.”
+“Hôm qua ngươi đếm hàng.”
 
-“Ta kiểm số kiện, không phải dây.”
+“Ta đếm số kiện, đâu buộc dây.”
 
-“Vậy ai phụ trách?”
+“Vậy ai đụng vào xe?”
 
-“Người của tiêu cục.”
+“Người tiêu cục các ngươi chứ ai.”
 
-“Ngươi thấy ai chạm vào xe?”
-
-Trần Lộc nhíu mày. “Tạ tiêu sư, ngươi hỏi như thể ta là kẻ trộm.”
+Trần Lộc nhíu mày khó chịu: “Tạ tiêu sư, ngươi hỏi chẳng khác nào coi ta là kẻ trộm.”
 
 “Ta hỏi vì dây mới xước.”
 
-“Đường núi nhiều đá, dây xước có gì lạ?”
+“Đường đá lởm chởm, dây xước có gì lạ?”
 
 “Không lạ. Ta chỉ ghi lại.”
 
-Trần Lộc cười nhạt. “Ngươi ghi cả chuyện gió thổi, mưa rơi vào sổ chăng?”
+Trần Lộc nhếch môi cười nhạt. “Ngươi định ghi cả chuyện gió thổi mưa rơi vào sổ chắc?”
 
-“Nếu mưa làm hỏng hàng, có lẽ phải ghi.”
+“Nếu mưa làm hỏng hàng, cũng nên ghi.”
 
-A Tứ nghe thấy, bật cười. Trần Lộc không cười theo. Hắn quay đi, nhưng lúc bước ngang xe thứ ba, lại tránh không để tay áo chạm vào mui bạt.
+A Tứ đứng cạnh phì cười. Trần Lộc chẳng cười theo, xoay lưng bước đi — song khi lướt qua xe thứ ba, gã vẫn cố ý nghiêng vai tránh cho tay áo chạm vào tấm vải bạt. Tạ Bình thu cả động tác ấy vào mắt, nhưng lần này không hỏi thêm lời nào.
 
-Tạ Bình nhìn thấy. Lần này hắn không hỏi.
+Gần đứng bóng, đoàn chạm trán một người đàn bà dắt lừa thồ hai sọt rau đi ngược chiều. Lối hẹp, hai bên dựng bờ đất cao chẳng tránh nhau nổi. A Tứ giương cờ hô hiệu xin đường. Người đàn bà vội kéo lừa nép sát bờ, miệng lầm bầm mắng con vật lì lợm. Đúng lúc xe thứ ba lăn ngang, con lừa bất chợt hí lên, giật mạnh dây khiến sọt rau nghiêng đổ. Tạ Bình ghì cương kịp lúc, tránh cho bánh xe nghiến nát bó cải.
 
-Đến gần trưa, đoàn xe gặp một người đàn bà dắt con lừa chở hai sọt rau đi ngược chiều. Lối hẹp, hai bên là bờ đất, xe không thể tránh. A Tứ giương cờ, hô hiệu báo đoàn tiêu Phúc An xin đường. Người đàn bà vội kéo lừa nép vào bờ, miệng mắng con vật chậm chạp. Khi xe thứ ba đi ngang, con lừa bỗng hí lên, giật dây làm sọt rau nghiêng đổ. Tạ Bình vội kéo cương, tránh cho bánh xe cán vào bó cải.
+“Xin lỗi bà,” gã lên tiếng.
 
-“Xin lỗi bà,” hắn nói.
-
-Người đàn bà vừa nhặt rau vừa nhìn mui xe. “Xe này chở gì mà nặng thế?”
+Người đàn bà lom khom nhặt rau, ngước nhìn mui bạt xe thứ ba: “Xe này chở thứ gì mà nặng dữ vậy?”
 
 “Đồ buôn.”
 
 “Đồ buôn gì mà ngựa thở như kéo đá?”
 
-Tạ Bình không đáp. Trần Lộc từ phía trước quay lại, giọng gay gắt: “Bà già, tránh đường đi. Hỏi nhiều làm gì?”
+Tạ Bình còn chưa kịp đáp, Trần Lộc từ phía trước đã sải bước quay lại, giọng gắt gỏng: “Bà già, tránh lối đi. Hỏi nhiều làm gì?”
 
-Người đàn bà ngẩng lên, mắt sắc như dao. “Đường của nhà ngươi à?”
+Người đàn bà ngẩng phắt lên, ánh mắt sắc như lưỡi dao. “Đường này của nhà ngươi à?”
 
-Lão Căn bước tới, đặt một đồng tiền nhỏ lên sọt rau. “Bồi thường bó cải bị đổ. Bà đi cho kịp chợ.”
+Lão Căn bước tới đặt một đồng tiền nhỏ lên miệng sọt. “Đền bó cải bị đổ. Bà mau đi kẻo lỡ buổi chợ.”
 
-Người đàn bà nhìn đồng tiền, rồi nhìn Lão Căn. “Lão còn nhớ đường này chứ?”
+Người đàn bà nhìn đồng tiền rồi ngước nhìn thẳng vào mặt lão. “Lão còn nhớ con đường này chứ?”
 
-Lão khựng lại. “Đường nào chẳng có người đi.”
+Bước chân Lão Căn khựng nhẹ một nhịp. “Đường nào chẳng có người đi.”
 
-“Có đường người đi, có đường người mất.”
+“Có đường người đi,” bà đáp lạnh, “cũng có đường người mất.”
 
-Nói xong bà kéo lừa đi. Lão Căn đứng nhìn theo, sắc mặt tối đi một thoáng.
+Dứt lời bà kéo lừa đi thẳng. Lão Căn đứng trân nhìn theo, sắc mặt thoáng tối đi một lớp.
 
-Tạ Bình hỏi nhỏ: “Lão quen bà ấy?”
+Tạ Bình ghé sát hỏi nhỏ: “Lão quen bà ấy?”
 
 “Không.”
 
-“Bà ấy nhận ra lão.”
+“Bà ta nhận ra lão.”
 
-“Người ta nhận ra một cái lưng còng cũng chẳng lạ.”
+“Thiên hạ nhận ra một cái lưng còng thì có gì lạ.”
 
 “Lão từng đi đường này?”
 
-“Ta đã nói rồi, đường nào chẳng có người đi.”
+“Đã bảo rồi, đường nào chẳng có người đi.”
 
-Lão không muốn nói tiếp. Tạ Bình cũng không hỏi. Nhưng hắn nhận ra lão Căn đã nắm chặt cây roi đến trắng cả khớp tay.
+Thấy lão chẳng muốn nói tiếp, Tạ Bình im lặng không gặng thêm — chỉ để ý bàn tay lão nắm cán roi siết chặt tới mức trắng cả đốt xương.
 
-Qua giờ ngọ, đoàn tới một trạm thu phí nhỏ bên cây cầu gỗ. Người giữ trạm là một viên lại mục béo, mặc áo xanh đã sờn cổ. Hắn nhận ra cờ Phúc An, đòi xem giấy thông hành và danh mục hàng. Đỗ Quảng đưa giấy, nói rõ chuyến hàng đi bến Hoài, không mang binh khí hay hàng cấm. Viên lại mục đọc qua, rồi nhìn ba xe.
+Qua giờ ngọ, đoàn xe tới một trạm thu phí nhỏ bên cây cầu gỗ. Viên lại mục giữ trạm dáng người béo múp, áo xanh sờn cổ. Thấy lá cờ Phúc An, gã đòi xem giấy thông hành cùng danh mục hàng. Đỗ Quảng trình giấy, nói rõ đoàn đi bến Hoài, không mang binh khí hay hàng cấm. Viên lại mục lướt mắt đọc xong liền đảo nhìn ba cỗ xe.
 
 “Xe thứ ba sao nặng hơn?”
 
-“Đồ đồng gia dụng,” Đỗ Quảng đáp.
+“Đồ đồng gia dụng,” Đỗ Quảng đáp gọn.
 
-“Đồ đồng thì phải khai thuế riêng.”
+“Đồ đồng phải khai thuế riêng.”
 
 “Trong danh mục đã ghi.”
 
 “Ta chưa thấy dấu xác nhận.”
 
-Đỗ Quảng lấy tờ giấy kiểm đếm. Trần Lộc bước tới, nói: “Ta đã ký xác nhận số kiện.”
+Đỗ Quảng rút tờ giấy kiểm đếm đưa sang. Trần Lộc cũng bước lên: “Ta đã ký nhận số kiện.”
 
-Viên lại mục nhìn chữ ký. “Chữ này của ngươi?”
+Viên lại mục soi kỹ nét chữ nghiêng nhỏ. “Chữ của ngươi?”
 
 “Phải.”
 
-“Ngươi xác nhận bên trong là đồ đồng?”
+“Ngươi nhận bên trong là đồ đồng?”
 
-“Không. Ta chỉ xác nhận số kiện.”
+“Không. Ta chỉ nhận số kiện.”
 
-“Vậy ai xác nhận bên trong?”
+“Thế ai nhận bên trong?”
 
-Tôn Thành không có mặt. Đỗ Quảng bình tĩnh đáp: “Chủ hàng khai báo. Trạm có thể kiểm tra theo lệ.”
+Tôn Thành không đi theo đoàn. Đỗ Quảng bình tĩnh đáp: “Chủ hàng khai báo. Trạm cứ xét hàng theo lệ.”
 
-Viên lại mục nhìn ông, vẻ không vui. “Kiểm tra ba xe mất nửa ngày.”
+Viên lại mục lộ vẻ khó chịu: “Khám ba xe mất cả nửa ngày.”
 
-“Vậy xin quan gia cho người kiểm tra.”
+“Vậy xin quan gia cho người khám.”
 
-Một tên lính trẻ định bước xuống cầu, nhưng viên lại mục giơ tay ngăn. Hắn nhìn Đỗ Quảng một lúc, rồi đưa mắt về phía xe thứ ba. “Có người báo với ta chuyến này có vật không khai.”
+Một tên lính trẻ toan bước xuống đầu cầu, song viên lại mục giơ tay chặn lại. Gã nhìn chằm chằm Đỗ Quảng một lúc rồi hất mắt sang chiếc xe thứ ba: “Có người báo với ta chuyến này chở vật không khai.”
 
-“Người ấy tên gì?”
+“Người ấy tên gì?” Tạ Bình chen vào hỏi.
 
-“Ngươi hỏi để làm gì?”
+“Ngươi hỏi làm gì?”
 
-“Để biết phải ghi vào biên bản lời của ai.”
+“Để biết phải ghi vào sổ áp tiêu lời của ai.”
 
-Viên lại mục bật cười khô khốc. “Tiêu sư mà cũng đòi biên bản?”
+Viên lại mục bật ra tiếng cười khô khốc. “Tiêu sư mà cũng đòi ghi sổ?”
 
 “Đường xa, lời nói dễ quên.”
 
-Đỗ Quảng không can thiệp. Ông đứng bên ngựa, để Tạ Bình tự giữ lời. Viên lại mục cuối cùng nhận hai đồng phí cầu, đóng dấu vào giấy rồi phất tay cho qua. Không có cuộc kiểm tra nào. Khi xe thứ ba lăn qua cầu, Tạ Bình nhìn thấy một vệt bùn đen trên ván gỗ, giống như dấu giày vừa dẫm qua khi bùn còn ướt.
+Đỗ Quảng đứng cạnh ngựa không xen lời, mặc cho Tạ Bình giữ đúng lý lẽ. Rốt cuộc viên lại mục thu hai đồng phí cầu, đóng dấu lên giấy rồi phất tay cho qua, chẳng có cuộc khám xét nào diễn ra. Lúc xe thứ ba lăn lên ván cầu, mắt Tạ Bình chợt bắt gặp một vệt bùn đen còn ướt ngay trên mặt gỗ — trông rõ là dấu giày mới bước qua chưa lâu.
 
-“Có người đã đứng đây chờ,” hắn nói với Lão Căn.
+“Có người đã đứng chờ ở đây,” gã nói nhỏ với Lão Căn.
 
-“Người giữ trạm vẫn đứng đây.”
+“Thì người giữ trạm vẫn đứng đó.”
 
-“Vết bùn ở phía ngoài lan can.”
+“Vết bùn ở mé ngoài lan can.”
 
-Lão Căn cúi xuống nhìn, rồi kéo cương ngựa đi tiếp. “Đừng cúi đầu giữa cầu.”
+Lão Căn liếc xuống rồi kéo cương đi thẳng: “Chớ cúi đầu giữa cầu.”
 
 “Vì sao?”
 
-“Vì nếu có người đẩy, ngươi sẽ rơi trước khi kịp ngẩng lên.”
+“Nhỡ có kẻ đẩy, ngươi rơi xuống trước khi kịp ngẩng mặt.”
 
-Tạ Bình không biết lão nói đùa hay thật.
+Tạ Bình chẳng rõ lão nói đùa hay nói thật.
 
-Chiều xuống, đoàn dừng ở một quán cơm ven đường. Đỗ Quảng chọn chỗ có sân rộng, tường thấp và chỉ một lối ra vào. Ba xe được xếp thành hàng, ngựa tháo ách cho nghỉ. Người trong tiêu cục thay phiên canh, không ai được rời sân một mình. Tạ Bình ăn nửa bát cơm, phần còn lại gói vào lá chuối để dành. Hắn không muốn tốn tiền mua thêm.
+Chiều xuống, đoàn dừng chân ở một quán cơm ven đường. Đỗ Quảng chọn chỗ có sân rộng, tường thấp và chỉ một cổng ra vào duy nhất. Ba cỗ xe xếp hàng ngay ngắn, ngựa tháo ách nghỉ sức; người của tiêu cục cắt phiên canh gác, cấm ai tự ý ra khỏi sân một mình. Tạ Bình chỉ ăn nửa bát cơm, phần còn lại gói kín vào lá chuối để dành bữa sau đỡ tốn tiền.
 
-Trần Lộc ngồi bàn bên, gọi một đĩa thịt kho. Hắn ăn ít, mắt thường xuyên nhìn ra sân. Tạ Bình giả vờ không để ý, nhưng khi đứng dậy lấy nước, thấy Trần Lộc lén trao một mảnh giấy nhỏ cho người chạy bàn. Người kia cầm giấy, đi thẳng vào bếp.
+Ngồi bàn bên cạnh, Trần Lộc gọi đĩa thịt kho nhưng đụng đũa rất ít, mắt đảo liên tục ra phía sân. Tạ Bình vờ không để ý, tới lúc đứng dậy lấy nước mới thoáng thấy gã gia nhân lén dúi một mảnh giấy nhỏ vào tay người chạy bàn. Gã chạy bàn cầm giấy, lách thẳng vào bếp sau.
 
-Tạ Bình không đuổi theo. Hắn chỉ hỏi chủ quán: “Người chạy bàn kia là người nhà ông?”
+Tạ Bình không đuổi theo, chỉ thong thả hỏi chủ quán: “Cậu chạy bàn kia là người nhà ông?”
 
-“Là cháu họ.”
+“Cháu họ ta đấy.”
 
-“Có thường nhận thư giúp khách?”
+“Hay nhận thư giúp khách à?”
 
-Chủ quán cười. “Ở quán cơm, khách đưa gì thì ta nhận nấy. Miễn không phải tiền giả.”
+Ông chủ quán cười khà khà: “Mở quán ăn, khách nhờ gì ta nhận nấy, miễn chẳng phải tiền giả.”
 
-“Người kia vừa đưa giấy cho ai?”
+“Nó vừa chuyển mảnh giấy cho ai?”
 
 “Chắc đưa vào bếp.”
 
-“Bếp có người gửi thư?”
+“Trong bếp có người chờ gửi thư?”
 
-“Tiêu sư, ngươi ăn cơm hay tra án?”
+Chủ quán liếc xéo gã: “Tiêu sư, ngươi vào ăn cơm hay tra án thế?”
 
-Tạ Bình mỉm cười, đặt bát xuống. “Ta ăn cơm. Hỏi thêm một câu không mất tiền.”
+Tạ Bình mỉm cười đặt bát xuống: “Ta ăn cơm. Hỏi thêm câu nữa đâu mất tiền.”
 
-“Vậy hỏi xong thì trả tiền cơm.”
+“Vậy hỏi xong nhớ trả đủ tiền cơm.”
 
-Hắn trở lại bàn, thấy Trần Lộc đã rời đi. Mảnh giấy kia có thể chỉ là lời nhắn về hàng hóa, cũng có thể là chuyện riêng. Hắn không có quyền lục túi người khác. Nhưng hắn nhớ lời Đỗ Quảng: không nhận thư, không nhận vật gửi thêm. Nếu gia nhân của chủ hàng tự gửi thư, tiêu cục có cần can thiệp không? Hắn chưa biết.
+Lúc quay về bàn, Trần Lộc đã đứng dậy đi mất. Mảnh giấy kia biết đâu chỉ là lời nhắn chuyện hàng hóa, cũng có thể là việc riêng tư; gã không có quyền lục túi người ta. Song lời dặn của Đỗ Quảng cứ văng vẳng: không nhận thư, không nhận vật gửi ké. Nếu chính gia nhân chủ hàng tự gửi thư ngoài đường, tiêu cục có cần ngăn hay không — Tạ Bình vẫn chưa tính ra.
 
-Đêm ấy, Tạ Bình ngủ cạnh xe thứ ba. Gió lùa qua hàng cây, lá khô cọ nhau nghe như tiếng chân người. Hắn đặt đao cạnh tay, nhưng không rút khỏi vỏ. Đến canh hai, một con ngựa khịt mũi, giật dây cương. Tạ Bình ngồi dậy, nhìn thấy bóng người đứng bên thành xe.
+Đêm xuống, Tạ Bình trải chiếu ngủ sát bánh xe thứ ba. Gió lùa qua rặng cây, lá khô cọ nhau nghe *sột soạt* tựa bước chân người. Gã đặt thanh đao cạnh tầm tay, không rút khỏi vỏ. Tới canh hai, một con ngựa chợt khịt mũi giật mạnh dây cương. Tạ Bình bật ngồi dậy, thấy rõ một bóng người đứng ngay sát thành xe.
 
 “Ai?”
 
-Bóng người quay đầu. Đó là Trần Lộc.
+Bóng người quay đầu. Chính là Trần Lộc.
 
 “Ta xem dây buộc.”
 
-“Ban đêm?”
+“Giữa đêm khuya?”
 
 “Dây có thể tuột.”
 
-“Ban ngày ngươi không xem?”
+“Ban ngày sao chẳng xem?”
 
-Trần Lộc nhìn hắn, vẻ mặt lạnh đi. “Ta là người của chủ hàng. Ta có quyền xem hàng.”
+Nét mặt Trần Lộc lạnh hẳn đi: “Ta là người của chủ hàng, ta có quyền xem hàng.”
 
-“Ngươi có quyền kiểm đếm. Còn niêm phong do ai chịu trách nhiệm?”
+“Ngươi có quyền kiểm đếm. Còn niêm phong ai chịu trách nhiệm?”
 
-“Ngươi muốn giữ ta như giữ kẻ trộm?”
+“Ngươi muốn canh ta như canh kẻ trộm?”
 
 “Ta muốn giữ xe như giữ hàng.”
 
-Hai người nhìn nhau. Trần Lộc cúi xuống nhặt một sợi dây gai bị rơi cạnh bánh xe, đặt lên mui bạt rồi đi về phía nhà trọ. Tạ Bình bước tới xem. Sợi dây khô, đầu bị cắt bằng dao, không phải tự đứt. Nhưng nó không thuộc dây buộc niêm phong; có thể là dây buộc bao hàng hoặc một đoạn dây thừa.
+Hai người đứng trừng mắt trong ánh trăng mờ. Lát sau, Trần Lộc cúi xuống nhặt một sợi dây gai rơi cạnh bánh xe, đặt gọn lên mui bạt rồi xoay người rảo về phía dãy buồng trọ. Tạ Bình bước lại cầm sợi dây xem kỹ. Sợi gai khô, đầu cắt phẳng gọn bằng lưỡi dao chứ không phải tự đứt. Tuy vậy nó chẳng thuộc dây niêm phong chính — có thể là dây buộc bao hay chỉ một đoạn dây thừa.
 
-Hắn cầm sợi dây, nhìn vết cắt. Trong ánh trăng mờ, lưỡi cắt thẳng và gọn.
+Dưới ánh trăng nhạt, vết cắt vẫn sắc và thẳng tắp. Sáng mai gã sẽ trình lên Đỗ Quảng — không phải để buộc tội Trần Lộc, chỉ để có người thứ hai biết rằng đêm nay bên cạnh xe thứ ba đã có một sợi dây bị dao cắt.
 
-Sáng mai hắn sẽ báo Đỗ Quảng. Hắn không định kết tội Trần Lộc. Hắn chỉ muốn có người thứ hai biết rằng đêm nay đã có một sợi dây bị cắt bên cạnh xe thứ ba.
+Trước lúc nằm xuống lại, Tạ Bình ghé mắt nhìn qua khe cổng gỗ. Ngoài đường lớn, dưới tán cây duối, có một bóng ngựa đứng im lìm. Người trên lưng không xuống ngựa cũng chẳng tiến lại gần, chỉ lặng nhìn vào sân quán một hồi lâu rồi xoay cương lẩn về phía bắc.
 
-Trước khi nằm xuống, hắn nhìn qua khe cổng. Ngoài đường, một bóng ngựa đứng dưới gốc duối. Người cưỡi ngựa không xuống, cũng không tiến lại. Chỉ đứng nhìn sân quán một lúc lâu rồi quay đầu đi về phía bắc.
-
-Tạ Bình không gọi người. Hắn không biết đó là người của Tôn Thành, người phụ nữ áo tro hay một khách đường xa vô tình dừng chân. Nhưng sáng hôm sau, khi kiểm tra xe, hắn sẽ phải bắt đầu từ sợi dây này.
+Tạ Bình không gọi ai dậy. Gã không biết kẻ đó là người của Tôn Thành, người đàn bà áo tro hay chỉ khách đường xa vô tình dừng vó. Chỉ biết sáng mai, lúc soát lại ba cỗ xe, gã sẽ phải bắt đầu từ chính sợi dây gai này.
