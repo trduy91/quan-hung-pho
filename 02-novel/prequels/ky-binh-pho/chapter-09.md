@@ -60,7 +60,7 @@ Bước chân lão trượt êm trên nền đất nện ẩm ướt không phá
 
 Không có tiếng rít gió của phi đao, cũng chẳng có ánh thép lóe lên như kiếm khách giang hồ.
 
-Bàn tay phải đầy chai sần của người thợ may già khẽ búng cổ tay một cái nhẹ bẫng theo đúng động tác **đưa mũi kim xuyên qua ba lớp da trâu** suốt mười năm qua! Cây **tú hoa châm** mảnh hơn que tăm lút phăng toàn bộ thân kim vào đúng **huyệt Á Môn** sau gáy Phùng Thất rồi xuyên chéo lên hai phân vào cuống họng — chỉ chừa lại đúng đầu khía nhám bằng hạt cải nằm lẩn dưới chân tóc ướt mưa!
+Bàn tay phải đầy chai sần của người thợ may già khẽ búng cổ tay một cái nhẹ bẫng theo đúng động tác **đưa mũi kim xuyên qua ba lớp da trâu** suốt mười năm qua! Cây **tú hoa châm** mảnh hơn que tăm lút phăng toàn bộ thân kim vào đúng **huyệt Á Môn** sau gáy Phùng Thất hướng chếch lên cuống họng — chỉ chừa lại đúng đầu khía nhám bằng hạt cải nằm lẩn dưới chân tóc ướt mưa!
 
 “Ớ… kh…”
 
