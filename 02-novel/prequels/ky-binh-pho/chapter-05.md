@@ -42,7 +42,7 @@ Giọng nói trầm khàn nhưng vang gọn như tiếng dây đồng buông gi�
 
 Trình Nhạc Sơn lúc này mới ngẩng đầu, nhấp cạn chén rượu rồi đặt đánh *cạch* xuống bàn. Ánh mắt lão lướt qua vết máu trên má đứa bé, đoạn dừng lại ở đường chỉ thêu chim cắt sờn rách trên vai áo Đoàn Thiết Hổ, khóe môi nhếch lên một nụ cười lạnh lẽo chẳng rõ vui buồn.
 
-“Ta không muốn chết thay ai cả,” Trình Nhạc Sơn chậm rãi đáp, bàn tay phải nhẹ nhàng nhấc ống **ngọc tiêu bạch ngọc** từ trên mặt bàn lên, xoay nhẹ một vòng giữa năm ngón tay. “Chỉ là rượu trong bầu chưa tan vị, nghe tiếng khóc nỉ non bên tai mất cả hứng uống. Thả thằng nhỏ xuống cầu thang đi. Coi như hôm nay Trình mỗ thổi miễn phí cho các vị nghe một khúc, trả tiền rượu cho thằng bé.”
+“Ta không muốn chết thay ai cả,” Trình Nhạc Sơn chậm rãi đáp, bàn tay phải nhẹ nhàng nhấc ống **bạch ngọc tiêu** từ trên mặt bàn lên, xoay nhẹ một vòng giữa năm ngón tay. “Chỉ là rượu trong bầu chưa tan vị, nghe tiếng khóc nỉ non bên tai mất cả hứng uống. Thả thằng nhỏ xuống cầu thang đi. Coi như hôm nay Trình mỗ thổi miễn phí cho các vị nghe một khúc, trả tiền rượu cho thằng bé.”
 
 Một tên lính ngồi cùng bàn Đoàn Thiết Hổ cười khẩy, rút phắt con dao găm cắm phập xuống mặt bàn:
 
@@ -54,7 +54,7 @@ Trình Nhạc Sơn không thèm liếc mắt về phía tên lính kia, chỉ nh
 
 Đoàn Thiết Hổ nghe xong thì giận quá hóa cười, hai con mắt đỏ ngầu trợn ngược:
 
-“Hảo cho một tên cuồng đồ miệng còn hôi mùi mực! Tao sống bốn mươi năm, chém đầu tướng Tống ở Tương Dương còn chưa run tay, lại sợ một khúc sáo thổi thuê của mày? Được! Mày thổi đi! Tao đố mày thổi hết nửa khúc mà đầu mày còn dính trên cổ!”
+“Hảo cho một tên cuồng đồ miệng còn hôi mùi mực! Tao sống bốn mươi năm, chém đầu tướng Tống ngoài trận Tảo Dương còn chưa run tay, lại sợ một khúc sáo thổi thuê của mày? Được! Mày thổi đi! Tao đố mày thổi hết nửa khúc mà đầu mày còn dính trên cổ!”
 
 Nói đoạn, gã ra hiệu cho bốn tên thủ hạ đứng dạt ra hai bên chắn cửa cầu thang, còn tự mình đứng sừng sững cách bàn Trình Nhạc Sơn chừng bảy bước, hai chân dạng vững như đóng cọc xuống sàn gỗ, tay phải đặt sẵn lên chuôi thanh **thiết giản** bên hông.
 
@@ -64,7 +64,7 @@ Trình Nhạc Sơn chậm rãi đứng dậy, lưng thẳng tắp như cây tùn
 
 Lão không đặt ống tiêu ngang miệng ngay, mà khẽ cúi nhìn thân ngọc trong tay một thoáng. Đó không phải thứ ngọc tiêu rỗng ruột mỏng manh dùng để trang sức nơi khuê các. Hai mươi năm trước, một đêm trăng sáng bên ngoài **Quy Vân Trang** trên mặt Thái Hồ, Trình Nhạc Sơn khi ấy còn trẻ tình cờ chèo thuyền ngang qua bãi lau, từ xa thoáng thấy một người mặc thanh bào đứng trên mũi thuyền thổi khúc *Bích Hải Triều Sinh*. Cả đời lão không quên nổi dáng đứng ngạo nghễ giữa trời nước và cách bàn tay người ấy giữ ống ngọc — vừa như nâng niu nhạc khí tuyệt thế, vừa như cầm một thanh thần binh có thể đoạt mạng kẻ địch trong gang tấc.
 
-Từ đó về sau, Trình Nhạc Sơn chẳng biết tên tuổi vị cao nhân kia là ai, càng không có cơ duyên học nổi nửa chiêu công phu Đào Hoa Đảo; nhưng vì nỗi si mê điên cuồng với dáng cầm tiêu ấy, lão bỏ ra ba năm trời lặn lội kiếm một khối bạch ngọc đặc từ núi Côn Lôn đem về tự tay khoan rỗng lòng. Lão cố ý chừa vách ngọc dày gần gấp ba ống tiêu thường, khoét đúng bảy lỗ âm thanh chuẩn xác, đầu dưới bịt một vòng bạc ròng nạm chìm vào thớ đá để giữ trọng tâm. Cầm lên tay, nó nặng đầm chẳng khác gì một đoạn đoản côn bằng đá ngọc, nhưng bên gần lỗ thổi thứ ba từng có một vết rạn ngầm nhỏ như sợi tóc do lần lão trượt tay làm rơi thuở mới gọt xong.
+Từ đó về sau, Trình Nhạc Sơn chẳng biết tên tuổi vị cao nhân kia là ai, càng không có cơ duyên học nổi nửa chiêu công phu Đào Hoa Đảo; nhưng vì nỗi si mê điên cuồng với dáng cầm tiêu ấy, lão bỏ ra ba năm trời lặn lội kiếm một khối bạch ngọc đặc từ núi Côn Lôn đem về tự tay khoan rỗng lòng. Lão cố ý chừa vách ngọc dày gần gấp ba ống tiêu thường, khoét đúng bảy lỗ âm thanh chuẩn xác, đầu dưới bịt một vòng bạc ròng nạm chìm vào thớ đá để giữ thế cân bằng nơi chuôi tiêu. Cầm lên tay, nó nặng đầm chẳng khác gì một đoạn đoản côn bằng đá ngọc, nhưng bên gần lỗ thổi thứ ba từng có một vết rạn ngầm nhỏ như sợi tóc do lần lão trượt tay làm rơi thuở mới gọt xong.
 
 *“Thôi, ngươi theo ta hai mươi năm, hôm nay có vỡ cũng đáng.”*
 
@@ -82,7 +82,7 @@ Tiếng tiêu bạch ngọc vách dày không thanh thoát réo rắt như sáo 
 
 Mà điều khiến Đoàn Thiết Hổ thấy bực bội khó chịu nhất chính là **đôi mắt và cổ tay** của lão nhạc công.
 
-Trình Nhạc Sơn vừa thổi vừa chậm rãi bước ngang qua trái hai bước, thân hình khẽ nghiêng, năm ngón tay trên hàng lỗ tiêu búng lên hạ xuống nhịp nhàng. Tiếng tiêu bất chợt chuyển sang điệu cao vút, gãy gọn như tiếng ngựa hí giữa đêm phục kích, rồi lại đột ngột hạ xuống tiếng nước chảy róc rách sau lưng — khiến tai người nghe chẳng tài nào đoán được bước chân của lão đang dẫm tới đâu!
+Trình Nhạc Sơn vừa thổi vừa thong thả bước ngang qua trái hai bước, thân hình khẽ nghiêng, năm ngón tay trên hàng lỗ tiêu búng lên hạ xuống nhịp nhàng. Tiếng tiêu bất chợt chuyển sang điệu cao vút, gãy gọn như tiếng ngựa hí giữa đêm phục kích, rồi lại đột ngột hạ xuống tiếng nước chảy róc rách sau lưng — khiến tai người nghe chẳng tài nào đoán được bước chân của lão đang dẫm tới đâu!
 
 “Đừng giở trò ma quỷ nữa! Chết đi!”
 
@@ -92,7 +92,7 @@ Khoảnh khắc phi đao rời tay kẻ địch, tiếng tiêu bỗng vút lên 
 
 Nhưng không phải Trình Nhạc Sơn hụt hơi.
 
-Mà bởi hai môi lão vừa rời khỏi đầu ngọc đúng nửa chớp mắt! Toàn bộ hơi thở dồn xuống đan điền được lão nén chặt vào hai đầu ngón tay cái và ngón trỏ siết chặt thân **ngọc tiêu bạch ngọc**, xoay ngược cổ tay vẽ một vòng cung từ dưới hất xéo lên!
+Mà bởi hai môi lão vừa rời khỏi đầu ngọc đúng nửa chớp mắt! Toàn bộ hơi thở dồn xuống đan điền được lão nén chặt vào hai đầu ngón tay cái và ngón trỏ siết chặt thân **tiêu bạch ngọc**, xoay ngược cổ tay vẽ một vòng cung từ dưới hất xéo lên!
 
 *KENG!!*
 
@@ -120,7 +120,7 @@ Cánh tay phải đang vung thanh thiết giản của Đoàn Thiết Hổ bỗn
 
 “Á…! Tay… tay tao…” Đoàn Thiết Hổ lùi lại liền ba bước, chân vấp vào chân ghế ngã ngồi bệt xuống sàn, tay trái ôm chặt lấy cánh tay phải mềm nhũn không nhấc nổi nửa phân, mặt cắt không còn một giọt máu.
 
-Nhưng gã chưa kịp kêu cứu đồng bọn thì đầu ống **ngọc tiêu bạch ngọc** — nơi khe nứt vẫn còn đọng chút bụi đá trắng mịn — đã dí nhẹ vào đúng **huyệt Liêm Tuyền** dưới cằm gã! Chỉ cần Trình Nhạc Sơn đẩy nhẹ thêm nửa thốn, mảnh ngọc nứt sắc như dao cạo kia đủ rạch đứt cuống họng tên võ biền ngay tại chỗ!
+Nhưng gã chưa kịp kêu cứu đồng bọn thì đầu ống **bạch ngọc** — nơi khe nứt vẫn còn đọng chút bụi đá trắng mịn — đã dí nhẹ vào đúng **huyệt Liêm Tuyền** dưới cằm gã! Chỉ cần Trình Nhạc Sơn đẩy nhẹ thêm nửa thốn, mảnh ngọc nứt sắc như dao cạo kia đủ rạch đứt cuống họng tên võ biền ngay tại chỗ!
 
 “Thủ… thủ pháp điểm huyệt bằng ngọc tiêu…!” Một tên lính già đứng gần cửa thang, xưa kia từng theo Hoàn Nhan Hồng Liệt đi sứ Giang Nam, bỗng hai đầu gối run lập cập quỵ xuống sàn, giọng lắp bắp như gặp ma giữa ban ngày: “Thưa… thưa đại hiệp… chớ động sát khí! Bọn tiểu nhân mắt mù không biết ngài là đệ tử **Đào Hoa Đảo**… xin ngài tha mạng cho đội trưởng Đoàn!”
 
