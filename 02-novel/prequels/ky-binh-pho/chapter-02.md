@@ -74,7 +74,7 @@ Hách Liên Khải mồ hôi lạnh túa đầy trán, gân cổ nổi hằn nh�
 
 “Ngươi… rốt cuộc ngươi là ai? Kẻ thi trượt ba khoa tầm thường ở Lạc Dương sao có thể dùng hai quân cờ đồng đánh rơi kích của ta dễ như trở bàn tay?”
 
-“Ta là ai đâu có quan trọng,” Thẩm Mặc Khanh thở hắt ra một hơi thật khẽ, ánh mắt lướt qua bàn cờ đá đã đổ tung tóe rồi dừng lại trên thanh đoản kích nằm dưới chân. “Chú ta từng nói: trên đời có hai thứ không nên để rơi vào tay kẻ tham lam — một là lưỡi đao sắc, hai là bản đồ đường nước. Mang cái đoản kích của ông và thỏi bạc kia cút khỏi Lạc Dương ngay trước giờ ngọ. Nếu ta còn thấy bóng người Tây Hạ lảng vảng quanh mấy cửa cống sông Lạc…”
+“Ta là ai đâu có quan trọng,” Thẩm Mặc Khanh thở hắt ra một hơi thật khẽ, ánh mắt lướt qua bàn cờ đá đã đổ tung tóe rồi dừng lại trên thanh đoản kích nằm dưới chân. “Chú ta từng dặn: lưỡi đao sắc không nên để rơi vào tay kẻ tham tàn; còn bạn đồng môn ta trước lúc nhắm mắt cũng nói: thủy đạo đồ Lạc Dương càng không thể để lọt ra ngoài biên ải. Mang cái đoản kích của ông và thỏi bạc kia cút khỏi Lạc Dương ngay trước giờ ngọ. Nếu ta còn thấy bóng người Tây Hạ lảng vảng quanh mấy cửa cống sông Lạc…”
 
 Chàng không nói hết câu, chỉ xoay nhẹ cổ tay phải một vòng.
 
@@ -98,4 +98,4 @@ Chàng nhìn ngọn lửa liếm sạch tờ giấy bản cho tới khi chỉ c�
 
 Nhìn xuống **cặp Phán Quan Bút bằng tinh thiết** nặng trịch trong lòng bàn tay — thứ binh khí vừa cứu mạng chàng nhưng cũng suýt biến bàn tay cầm sách thánh hiền thành bàn tay đẫm máu — chàng thư sinh ba lần hỏng khoa bỗng nhiên dừng lại một thoáng. Rồi chàng cầm từng chiếc một, **bẻ gập mạnh đầu mũi thép vào khe đá kè sông cho cong vẹo hẳn đi**, ném thẳng cả hai thanh sắt lạnh ấy *tùm* xuống giữa dòng Lạc Thủy sâu thẳm.
 
-Từ ngày hôm ấy, người dân bên hiên trà quán Ngọc Lộ vẫn thấy Thẩm Tam Lạc ngồi cặm cụi bên bàn đá viết thuê gia phả, vẽ tranh hoa mẫu đơn và đánh cờ độ lấy ba mươi văn một ván. Chỉ có điều lạ: trên bàn chàng chẳng bao giờ còn thấy cặp bút thép đen bóng đâu nữa — chỉ còn mỗi cây **bút lông thỏ cùn ngòi** chấm mực tàu đen thẫm, viết nắn nót từng nét chữ ngay ngắn chẳng hề run tay.
+Từ ngày hôm ấy, người dân bên hiên trà quán Ngọc Lộ vẫn thấy Thẩm Tam Lạc ngồi cặm cụi bên bàn đá viết thuê gia phả, vẽ tranh hoa mẫu đơn và đánh cờ độ lấy ba mươi văn một ván. Chỉ có chàng tự biết, đáy hộp bút gỗ trắc bên hông từ nay đã nhẹ bẫng trống không — trên bàn đá chỉ còn độc một cây **bút lông thỏ cùn ngòi** chấm mực tàu đen thẫm, viết nắn nót từng nét chữ ngay ngắn chẳng hề run tay.
