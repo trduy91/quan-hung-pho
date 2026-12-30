@@ -16,7 +16,7 @@ Chính giữa lõi từng sợi chỉ trắng mịn ấy, nàng se lẫn vào nh
 
 Cách đây năm năm, trong một đêm mưa giông lớn bên miếu Thổ Địa ngoài chân núi Chung Nam, Oánh Nương khi ấy đang đi tìm cây gai rừng về dệt vải từng nhìn thấy một nữ đạo sĩ mặc đạo bào vàng nhạt đứng trú mưa dưới mái hiên tối. Người đàn bà ấy mặt đẹp mà lạnh buốt như tượng băng, tay cầm một cây **phất trần lông ngựa trắng muốt**. Chẳng hiểu vì ghét giọt nước mưa nhỏ từ cành liễu rơi trúng vai áo hay sao, bà ta chỉ khẽ lắc cổ tay một cái nhẹ bẫng — chùm lông phất trần trắng xóa dài chưa tới ba thước vút qua giữa màn mưa, cắt phăng cả chùm cành liễu to bằng ngón chân cái rơi bịch xuống đất mà không một giọt nước mưa nào kịp bắn lên vạt áo vàng!
 
-Người nữ đạo sĩ ấy quay lưng đi thẳng vào màn mưa núi Chung Nam, từ đầu đến cuối chẳng thèm liếc nhìn cô thợ dệt nghèo ngồi thu mình nơi góc miếu lấy một cái. Oánh Nương không biết kẻ đi qua trước mặt mình đêm ấy chính là **Xích Luyện Tiên Tử Lý Mạc Sầu** nổi danh tàn độc chốn giang hồ, càng không có tư cách học lấy nửa đường phất trần của Cổ Mộ. Nhưng cái khoảnh khắc sợi tơ mềm đánh gãy cành cây giữa đêm mưa ấy đã khắc sâu vào đáy mắt nàng suốt năm năm trời: hóa ra thứ mềm yếu nhất trên đời, nếu biết se lõi và giữ đúng kình lực cổ tay, còn đáng sợ hơn cả dao kiếm!
+Người nữ đạo sĩ ấy quay lưng đi thẳng vào màn mưa núi Chung Nam, từ đầu đến cuối chẳng thèm liếc nhìn cô thợ dệt nghèo ngồi thu mình nơi góc miếu lấy một cái. Oánh Nương không hề hay biết kẻ đi qua trước mặt mình đêm ấy chính là **Xích Luyện Tiên Tử Lý Mạc Sầu** nổi danh tàn độc chốn giang hồ, càng không biết trên đời có võ công Cổ Mộ cao siêu gì. Nhưng đôi mắt tinh nhạy của người thợ dệt đã kịp thu trọn cái khoảnh khắc sợi tơ mềm đánh gãy cành cây giữa đêm mưa ấy: hóa ra thứ mềm yếu nhất trên đời, nếu biết se lõi và giữ đúng lực quất cổ tay, còn bén ngót hơn cả dao kéo! Suốt năm năm liền sau đêm mưa ấy, ngày dệt vải, tối ra sân sau vung lụa tẩm sáp vào cột gỗ hàng trăm lượt cho tới khi cổ tay bật máu chai sần, nàng chỉ luyện đúng một đường quất thẳng và một đường quấn thít.
 
 “Đủ mười hai thước rồi.”
 
@@ -30,21 +30,19 @@ Nàng đứng dậy, khoác chiếc áo vải gai đen sẫm, quấn gọn dải
 
 Từ sau khi thành Trường An rơi vào tay quân Mông Cổ và các thế lực quy hàng phương Bắc, kẻ giàu nhanh nhất không phải hào kiệt võ lâm mà là đám lái buôn lươn lẹo biết luồn cúi. **Tống Văn Bính** — con rể phụ bạc năm xưa của nhà họ Thẩm — nhờ mang quyển *Mật Phổ Nhuộm Tơ* dâng cho nhà họ Lâm làm sính lễ, nay đã trở thành đại chưởng quỹ ngồi mát ăn bát vàng, ngày mặc áo gấm Hàng Châu, đêm uống rượu nho Tây Vực, quên sạch bóng dáng người vợ tào khang nơi chân núi Chung Nam.
 
-Canh ba vừa điểm, tiếng mõ tuần đêm ngoài đường cái vừa xa dần thì một bóng áo đen mỏng manh nhẹ nhàng trèo qua bức tường hoa thấp phía sau vườn trúc, đáp xuống nền gạch rêu hoàn toàn không gây ra nửa tiếng động. Mười năm lăn lộn hái gai leo vách đá Chung Nam khiến đôi chân gầy guộc của Thẩm Oánh Nương bám gạch đá vững hơn bất kỳ tên trộm vặt nào.
+Canh ba vừa điểm, tiếng mõ tuần đêm ngoài đường cái vừa xa dần thì một bóng áo đen mỏng manh quấn giẻ mềm dưới đế hài vải khẽ nương theo tiếng gió xào xạc mà trèo qua bức tường gạch thấp sau nhà củi, bám mép chái bếp lặng lẽ tụt xuống hiên vườn trúc. Mười năm lăn lộn leo vách đá hái gai rừng ở Chung Nam khiến thân thủ gầy guộc của Thẩm Oánh Nương dẻo dai và quen leo trèo hơn bất kỳ gã sai vặt thành thị nào.
 
 Nàng không đi về phía chính đường, mà men theo hàng hiên tối om tiến thẳng tới gian thư phòng vẫn còn le lói ánh nến vàng sau khung giấy dầu.
 
 “Ai đó?!”
 
-Một tên gia đinh cao lớn cầm côn gỗ trực đêm từ sau khóm mẫu đơn vừa bước ra đã chạm mặt bóng người mặc đồ đen. Tên này vốn là tay bảo tiêu thuê từ vùng Lũng Tây về trông phủ, ra đòn khá nhanh, chẳng đợi đối phương trả lời đã vung thẳng khúc côn gỗ đánh ngang mặt!
+Một tên gia đinh cao lớn tay xách chiếc đèn lồng giấy mờ, tay kia cầm khúc côn gỗ trực đêm vừa ngái ngủ bước ra từ sau khóm mẫu đơn đã thoáng thấy bóng người đứng dưới mái hiên. Gã chưa kịp tỉnh hẳn giấc ngủ, miệng vừa hét lên vừa vung khúc côn gỗ quét bừa ra trước mặt hòng dọa kẻ trộm!
 
-Oánh Nương không tránh hẳn sang bên, chỉ hơi nghiêng đầu để luồng gió côn lướt qua gò má gầy. Cổ tay phải nàng hơi giật nhẹ — **đầu Bạch Lăng tẩm sáp ong** giấu trong ống tay áo đen phóng vút ra như một con rắn trắng lao thẳng trong bóng tối!
+Oánh Nương đâu biết chiêu thức đỡ gạt cao siêu nào — nàng chỉ lùi vội nửa bước tránh ngọn côn sượt qua vai, đồng thời cổ tay phải vung hết sức theo đúng đường quất tập suốt năm năm ngoài sân nhà!
 
 *Chát!*
 
-Mặt sáp cứng đánh trúng sống mũi tên bảo tiêu làm gã tối sầm mắt mũi, chưa kịp há miệng kêu lên thì đầu lụa kia đã thuận đà xoay tròn hai vòng, **thít chặt lấy cả cổ tay cầm côn lẫn cổ họng gã** rồi giật ngược một cái!
-
-Lụa lõi gai trơn bóng lại siết đúng lúc tên bảo tiêu hụt hơi, khiến gã chỉ kịp khò khè hai tiếng nghẹt thở rồi ngã vật xuống bãi cỏ ướt, ngất lịm chẳng kịp trở tay. Oánh Nương rút gọn dải lụa trắng khỏi cổ gã, bước thẳng qua bậc thềm gỗ, dùng mũi chân đẩy nhẹ cánh cửa thư phòng mở toang!
+Đầu **Bạch Lăng tẩm sáp ong** cứng như roi mây phóng vút từ trong bóng tối đập trúng ngang sống mũi và hốc mắt tên bảo tiêu làm chiếc đèn lồng trên tay gã rơi *bịch* tắt phụt! Gã đau điếng tối sầm mặt mũi lảo đảo lùi lại vấp phải bồn hoa mẫu đơn ngã khuỵu một gối! Chẳng đợi gã kịp định thần hô hoán, Oánh Nương lao vội áp sát từ phía sau, quàng phăng dải lụa lõi gai trơn bóng vòng qua cổ họng gã siết chéo hai đầu kéo ghì bằng cả sức nặng thân người — chỉ trong mấy hơi thở tên gia đinh hụt hơi đã trợn mắt ngất lịm trên bãi cỏ ướt! Oánh Nương rút vội dải lụa trắng khỏi cổ gã, bước thẳng qua bậc thềm gỗ, dùng mũi chân đẩy nhẹ cánh cửa thư phòng mở toang!
 
 Ngọn nến sáp trên bàn gỗ trắc chập chờn trước làn gió đêm ẩm ướt.
 
@@ -70,11 +68,11 @@ Nàng chỉ khẽ xoay cổ tay trái.
 
 *Vút!*
 
-Đoạn lụa bên tay trái cuộn tròn hất thẳng chiếc ghế đẩu gỗ nặng trịch bay thẳng vào ống chân Tống Văn Bính làm gã hét lên một tiếng ngã khuỵu xuống sàn! Con dao đồng trong tay gã còn chưa kịp vung lên đã bị đoạn **Bạch Lăng bên tay phải** quất ngang một roi tẩm sáp đánh toạc cả mu bàn tay, rớt *keng* xuống chân giá sách!
+Đoạn lụa bên tay trái quất vòng qua chân ghế đẩu gỗ giật mạnh làm Tống Văn Bính — kẻ vốn quanh năm ngồi bàn giấy chân tay mềm nhũn — mất đà ngã khuỵu xuống sàn! Con dao đồng trong tay gã còn chưa kịp vung lên đã bị đoạn **Bạch Lăng bên tay phải** quất thẳng một roi tẩm sáp đánh toạc cả mu bàn tay, rớt *keng* xuống chân giá sách!
 
-Chưa kịp để gã đàn ông phản trắc chống tay bò dậy, hai đầu dải lụa trắng đồng loạt vút qua xà ngang gỗ lim trên trần nhà, rồi rủ thẳng xuống **thòng lọng gọn ghẽ quanh cổ Tống Văn Bính!**
+Chưa kịp để gã đàn ông phản trắc chống tay bò dậy, Oánh Nương bước tới vung đầu lụa vắt qua thanh xà gỗ thấp ngang đầu rồi quàng gọn **thòng lọng quanh cổ Tống Văn Bính!**
 
-Chỉ một cú kéo ngược tay đầy dứt khoát của người đàn bà mười năm kéo khung cửi đá nặng, gã đại chưởng quỹ béo tốt lập tức bị **nhấc bổng hai gót chân lên khỏi mặt sàn gạch**!
+Dồn cả sức nặng thân người kéo ghì hai đầu lụa xuống sát nách như cách nàng vẫn kéo nặng ròng rọc trên khung cửi đá suốt mười năm qua, gã đại chưởng quỹ béo tốt lập tức bị **nhấc bổng hai gót chân lên khỏi mặt sàn gạch**!
 
 “Hự… ặc… Oánh… tha…”
 
