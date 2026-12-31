@@ -12,6 +12,10 @@ Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. 
 - Chi tiết: 03-continuity/volume-02-unresolved.md
 - **Quyển 2 đã hoàn tất 10/10 chương.** Xe thứ ba đã lộ hai thùng đá xám/đồng vụn, hai nửa đồng bài và bản gốc khế ước đã trao tận tay trưởng lão họ Chu. Các điểm còn mở là dư âm tự nhiên cuối truyện (kết cục tranh chấp bến gỗ sang thu, cái chết của cha Lâm Tố, tung tích Trần Lộc, bóng ngựa đêm đầu, sợi dây gai bị cắt và món nợ hố đá cũ của Lão Căn), không phải chương còn thiếu.
 
+### Quyển 3 — Một Đao Giữ Thành
+- Chi tiết: 03-continuity/volume-03-unresolved.md
+- **Quyển 3 đang viết — đã có Chương 01/10; các điểm còn mở gồm nguồn gốc người chạy loạn, tin chiến sự, thân phận Lưu Đại và gia đình, tình trạng cầu gỗ/cửa tây, thương tích cũ của Hàn Đức và chính sách tiếp nhận dân tị nạn.**
+
 ## Thiên II — Quyển 6–10
 - 03-continuity/thien-ii-unresolved.md\n- **Quyển 6: đang viết — đã có chương 1–5/10; các điểm mới sau Chương 05 gồm lời khai chưa đầy đủ về xe thấp, vai trò điều tra của Hứa tuần kiểm, lối rẽ sau khúc đá và nguồn vệt sơn đỏ chưa rõ.**
 
