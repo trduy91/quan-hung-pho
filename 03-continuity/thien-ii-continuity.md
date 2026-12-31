@@ -3,7 +3,7 @@
 ## Phạm vi
 - Tệp này chỉ ghi canon và diễn biến đã xuất hiện trong bản thảo thuộc Thiên II.
 - Không dùng các nhân vật, vật chứng hoặc unresolved ở đây làm canon cho Quyển 1.
-- Quyển 6 hiện có chương 1–4; các mục dưới đây chỉ ghi những gì đã được bản thảo xác lập.
+- Quyển 6 hiện có chương 1–7; các mục dưới đây chỉ ghi những gì đã được bản thảo xác lập.
 
 ## Quyển 6 — Lang Trung Giang Hồ
 
