@@ -1,6 +1,6 @@
 # Chương 1 — Cửa thành phía tây
 
-Buổi sớm, cửa thành phía tây mở chậm hơn mọi ngày một khắc.
+Đầu hạ năm Khai Khánh nguyên niên, ở huyện thành Lâm Khê thuộc vùng nội địa phía tây bắc Kinh Hồ, cửa thành phía tây mở chậm hơn mọi ngày một khắc.
 
 Không phải vì then gỗ kẹt, cũng chẳng phải vì lính trực ngủ quên. Sợi dây kéo bên trái đã sờn gần đứt, còn chiếc chốt sắt giữ puli bị lỏng. Hàn Đức không cho người kéo mạnh. Ông đứng dưới mái che, một tay giữ dây, tay kia gõ cán đao vào thân cột, nghe tiếng gỗ rung mà đoán sức nặng đang dồn lên đâu.
 
