@@ -18,6 +18,12 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - **Trạng thái: HOÀN TẤT — đủ chương 1–10; chương 10 là kết thúc Quyển 2.**
 - Các unresolved còn lại là giới hạn chứng cứ và dư âm ân oán cục bộ (vụ kiện bến gỗ còn kéo dài, tung tích Trần Lộc, món nợ hố đá cũ của Lão Căn, sợi dây gai bị cắt và bóng ngựa đêm đầu), không phải nhiệm vụ viết tiếp tự động.
 
+### Quyển 3 — Một Đao Giữ Thành
+- Continuity: 03-continuity/volume-03-continuity.md
+- Unresolved details: 03-continuity/volume-03-unresolved.md
+- Bản thảo: 02-novel/volume-03/
+- **Trạng thái: ĐANG VIẾT — đã có Chương 01/10; chương tiếp theo là Chương 02.**
+
 ## Thiên II — Quyển 6–10
 - Continuity: 03-continuity/thien-ii-continuity.md
 - Unresolved details: 03-continuity/thien-ii-unresolved.md
