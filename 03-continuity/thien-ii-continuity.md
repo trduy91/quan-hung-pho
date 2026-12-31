@@ -97,3 +97,19 @@
 - **Đại Phúc:** Vẫn nằm ở gian phía đông, thở nặng nhưng ổn định hơn; trong ngày tỉnh ngắn, lặp lại “Đừng…” mà không nói tiếp. Không có lời khai mới về chiếc xe thấp.
 - **Tiền/vật phẩm:** Không ghi nhận khoản thu chi mới. Thuốc bà Mộc mang đến là lượng có hạn, một phần dùng tại kho/trạm; không phát sinh khoản nợ hoặc tiền bồi thường. Trâm đồng A Tảo vẫn chưa bán/cầm cố.
 - **Trạng thái cuối chương:** Một trẻ nhỏ đã chết; A Mộc còn sốt; một số người làm thuê được chuyển sang gian khô hoặc đưa lên huyện bằng xe bò nhà họ Đỗ, chi phí tạm ghi nhưng chưa rõ bên chịu cuối cùng. Tranh chấp hai nhà tiếp tục chưa phân định.
+
+
+### Chương 7 — Món nợ của A Tảo
+- **Thời gian:** Ngày tiếp theo sau Chương 6, từ sáng đến đêm; vẫn đầu thu năm 1269, chưa chốt ngày cụ thể.
+- **Địa điểm:** Trạm Thanh Khê, sân trạm, chợ dưới dốc và nhà trọ gần trạm.
+- **A Tảo:** Thừa nhận đã nhận ba quan từ một người trung gian để theo dõi hành tung Hoài An, hỏi thăm ông gặp ai và tìm một quyển sổ hàng cũ mà người thuê tin ông có thể giữ. Cô không mở hành lý, không lấy giấy và không biết quyển sổ ở đâu. Cô đã hỏi người coi trạm và bà Mộc về Hoài An; có nói ông ở lại chữa người bị thương và từ chối ký giấy của Đỗ gia, không nói về mảnh giấy nặc danh. Cô đã dùng một phần tiền vào thuốc cho Đại Phúc và tiền cơm; chưa xác định số dư.
+- **Người đòi tiền:** Một người đàn ông tự xưng họ Tôn, áo vải màu tro, khoảng bốn mươi tuổi, gầy, tay sạch, có vết chai ngón trỏ. Ông ta đòi ba quan và nói có thể lấy chiếc trâm đồng để trừ nợ. Chưa rõ họ Tôn là họ thật hay tên gọi, chủ tiền là ai, hoặc ông ta có quyền đòi hay không. Ông hẹn ba ngày quay lại.
+- **Khoản nợ gia đình A Tảo:** A Tảo nói gia đình từng mua thuốc của một người buôn thuốc họ Tôn và còn khoản nợ, nhưng không có giấy nợ hiện tại; mẹ cô từng giữ một mảnh giấy nay đã thất lạc. Bà Mộc xác nhận mẹ A Tảo từng mua thuốc ở quầy bà và trả tiền ngay, có lần đổi củi cho khoản thiếu hai đồng; bà không biết khoản nợ nào khác. Chưa có căn cứ xác định ba quan liên quan khoản thuốc nào.
+- **Trâm đồng:** Kỷ vật mẹ A Tảo để lại, đầu trâm khắc hoa, có vết xước nhỏ. A Tảo từ chối bán hoặc dùng trâm trả nợ; trâm vẫn thuộc sở hữu và ở trong túi áo nàng, miệng túi được buộc chỉ chắc hơn.
+- **Hoài An:** Giận vì A Tảo che giấu việc nhận tiền và theo dõi ông; chưa khôi phục lòng tin như trước nhưng cho phép nàng tiếp tục ở trạm, với điều kiện không tiếp tục giấu chuyện. Ông chưa hứa trả thay ba quan. Ghi riêng vào sổ chi tiêu việc ba quan đã được giao cho A Tảo, một phần dùng mua thuốc và sinh hoạt; chưa xác định chủ tiền.
+- **Bà Mộc:** Không biết khoản nợ gia đình A Tảo; không nhận tiền của Hoài An để tra cứu. Cho một ít lá khô dùng ngoài, không thu tiền. Bà nhắc không biến việc này thành nghĩa cử lớn.
+- **Tạ Nhị:** Vết rạch cẳng tay trái đã khô hơn, còn sưng nhẹ và đau khi nắm tay; không có mủ hoặc đỏ lan. Hoài An thay băng, tiếp tục dặn không kéo xe/không dùng roi bằng tay trái. Tạ Nhị về nhà trọ; nhận lời hỏi thăm người có sẹo cằm ở quán dưới dốc, chưa có kết quả.
+- **Đại Phúc:** Vẫn nằm gian phía đông, thở nặng nhưng đều hơn; uống được từng thìa nước và ít cháo. Lặp lại “Đừng… trả…” nhưng không đủ sức giải thích; chưa xác định câu nói liên quan khoản nợ nào.
+- **Tiểu Căn và chiếc bát:** Bà lão đã đưa thi thể Tiểu Căn về thôn; người coi trạm cho mượn chiếu. Bà để lại chiếc bát sứ mẻ của đứa trẻ ở bậc cửa trạm; Hoài An chưa biết bà có quay lại lấy hay không.
+- **Tiền/vật phẩm:** Không ghi nhận khoản thu chi mới ngoài lượng lá khô bà Mộc cho không. Ba quan A Tảo nhận không được coi là tiền thuốc đã trả hoặc tiền công hợp lệ. Trâm đồng chưa bán/cầm cố.
+- **Trạng thái cuối chương:** Người đàn ông họ Tôn có thể quay lại sau ba ngày. A Tảo ở lại trạm; quan hệ với Hoài An bị rạn nứt nhưng chưa chấm dứt. Tranh chấp Đỗ gia – Lương gia và nguồn gốc vệt sơn đỏ vẫn chưa được giải quyết.
