@@ -54,13 +54,9 @@ Cửa mở, người trong thành bắt đầu ra vào.
 
 Người đánh xe cười gượng, thúc bò. Bánh xe nghiến qua nền đá, để lại hai vệt bùn khô.
 
-Công việc ở cửa thành không có gì đáng kể. Người ta qua lại, đưa ra vài lời khai, nộp một đồng phí xe hàng, cãi nhau vì một bó củi bị tính thêm. Có kẻ muốn mang dao dài vào chợ, có kẻ nói dao ấy chỉ dùng chặt thịt. Hàn Đức nhìn bàn tay chai của người kia, nhìn vết mỡ trên áo, rồi cho qua. Ông không thể bắt mọi người bỏ hết dao kéo trước khi vào thành. Nếu làm thế, người bán thịt sẽ phải quay về tay không, người thợ mộc cũng chẳng còn cưa.
+Người qua cổng phải khai vài câu, nộp phí xe hàng hoặc cãi nhau vì một bó củi bị tính thêm. Hàn Đức không bắt mọi người bỏ hết dao kéo; người bán thịt cần dao, thợ mộc cần cưa. Ông chỉ phải nhận ra ai giấu thứ không nên giấu, ai nói dối vì sợ mất hàng, ai nói dối để gây chuyện. Ba loại ấy nhìn qua thường giống nhau.
 
-Điều ông cần là biết ai đang giấu thứ không nên giấu, ai đang nói dối vì sợ mất hàng, và ai nói dối vì muốn gây chuyện. Ba loại ấy nhìn qua đều có vẻ giống nhau. Phân biệt được hay không thường chỉ là chuyện một người lính có chịu đứng thêm một lúc hay không.
-
-Hàn Đức đã đứng ở cửa tây mười một năm. Mười một năm đủ để ông biết nhà nào trong thành thường mở cửa sớm, nhà nào đóng cửa muộn, người bán bánh nào hay thiếu cân, phường xe nào có thói quen buộc dây bằng nút kép. Ông cũng biết những điều không ai ghi vào sổ: đứa trẻ nào sợ tiếng ngựa, người đàn bà nào mỗi lần đi qua cổng đều nhìn lên bức tường phía bắc, lão phu xe nào thường giấu một vò rượu nhỏ dưới đệm.
-
-Những thứ ấy không giúp ông được thăng chức. Nhưng có lần một người phu xe say rượu ngã khỏi càng, Hàn Đức đã kịp kéo đứa bé ngồi trên xe xuống trước khi bánh sau cán qua. Có lần một gã buôn muối giấu dao dưới lớp bao, ông phát hiện vì gã cứ lấy tay giữ mép bao mỗi khi có người tới gần. Những chuyện như thế không được ghi công. Người ta chỉ nhớ nếu ông bỏ sót.
+Ông đã đứng ở cửa tây mười một năm, đủ lâu để nhớ thói quen của những người qua lại. Có lần ông kéo một đứa bé khỏi bánh xe bò; có lần phát hiện dao giấu dưới bao muối. Những việc ấy không được ghi công. Người ta chỉ nhớ nếu ông bỏ sót.
 
 Gần giữa buổi, Lý Thừa tới.
 
