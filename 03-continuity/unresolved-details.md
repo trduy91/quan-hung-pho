@@ -10,7 +10,7 @@ Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. 
 
 ### Quyển 2 — Tiêu Sư Vô Danh
 - Chi tiết: 03-continuity/volume-02-unresolved.md
-- **Đang viết — đã có chương 1–4/10.** Các điểm còn mở gồm bí ẩn người/vật trong xe thứ ba, lai lịch và động cơ của Lâm Tố, nhóm chặn đường, lời đề nghị của Tôn Thành, vật chứng chưa mở và món nợ cũ của Lão Căn.
+- **Đang viết — đã có chương 1–6/10.** Các điểm còn mở gồm bí ẩn xe thứ ba (chưa mở niêm dù toán đuổi đã phớt lờ hàng rơi để săn Lâm Tố), độ xác thực lời khai về khế ước tám năm và lệnh bài tuần kiểm của Lâm Tố, tung tích Trần Lộc sau khi bỏ chạy, nguồn gốc ngựa của Lâm Tố, số phận nàng sau cuộc rượt đuổi vào khe đá, vật chứng chưa mở và món nợ cũ của Lão Căn.
 
 ## Thiên II — Quyển 6–10
 - 03-continuity/thien-ii-unresolved.md\n- **Quyển 6: đang viết — đã có chương 1–5/10; các điểm mới sau Chương 05 gồm lời khai chưa đầy đủ về xe thấp, vai trò điều tra của Hứa tuần kiểm, lối rẽ sau khúc đá và nguồn vệt sơn đỏ chưa rõ.**

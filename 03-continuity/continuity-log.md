@@ -15,7 +15,7 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - Continuity: 03-continuity/volume-02-continuity.md
 - Unresolved details: 03-continuity/volume-02-unresolved.md
 - Bản thảo: 02-novel/volume-02/
-- **Trạng thái: ĐANG VIẾT — đã có chương 1–4/10.**
+- **Trạng thái: ĐANG VIẾT — đã có chương 1–6/10.** (Chương 5–6 bổ sung đêm ở trạm Mộc Khê, bọc khế ước/đồng bài của Lâm Tố, Trần Lộc bỏ chạy, phục kích dưới mưa trước cửa hẻm và cuộc rượt đuổi tách khỏi đường chính).
 
 ## Thiên II — Quyển 6–10
 - Continuity: 03-continuity/thien-ii-continuity.md
