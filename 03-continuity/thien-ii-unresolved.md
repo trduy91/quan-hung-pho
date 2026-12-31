@@ -56,3 +56,16 @@
 44. **Chi phí chuyển người bệnh:** Một số người được đưa lên huyện bằng xe bò nhà họ Đỗ; chi phí mới chỉ được ghi tạm, chưa rõ bên chịu cuối cùng.
 45. **Đại Phúc:** Vẫn nằm tại trạm, thở nặng nhưng ổn định hơn; cụm “Đừng…” tiếp tục không hoàn chỉnh. Không thêm lời khai về xe thấp trong chương 6.
 46. **Tạ Nhị:** Vết rạch cẳng tay trái chưa có mủ, còn đau; đã thay băng và tiếp tục hạn chế kéo xe. Cuối chương về nhà trọ. Roi và đoạn dây thừng vẫn ở góc sân trạm.
+
+
+## Phát sinh sau Chương 7
+47. **Ba quan A Tảo nhận:** A Tảo thừa nhận nhận ba quan từ một người trung gian để theo dõi Hoài An, hỏi về hành tung/quan hệ và tìm một quyển sổ hàng cũ mà người thuê tin ông có thể giữ. Cô không mở hành lý, không lấy giấy và không biết sổ ở đâu. Một phần tiền được dùng cho thuốc Đại Phúc và sinh hoạt; số dư chưa rõ.
+48. **Người đàn ông họ Tôn:** Người đàn ông gầy, áo vải màu tro, khoảng bốn mươi tuổi, tay sạch, chai ngón trỏ, tự xưng họ Tôn. Đòi ba quan và gợi ý lấy trâm đồng để trừ nợ; hẹn quay lại sau ba ngày. Chưa rõ danh tính, chủ tiền hoặc quyền đòi nợ.
+49. **Khoản nợ nhà A Tảo:** A Tảo nói gia đình từng mua thuốc của một người buôn họ Tôn, còn nợ nhưng giấy nợ đã thất lạc. Bà Mộc xác nhận mẹ A Tảo từng mua thuốc ở quầy bà và trả ngay (một lần đổi củi cho khoản thiếu hai đồng), nhưng không biết khoản nợ khác. Chưa có căn cứ xác định ba quan là nợ thuốc hay khoản nào khác.
+50. **Trâm đồng:** A Tảo từ chối bán/cầm trâm hoặc dùng làm vật trả nợ. Trâm vẫn ở trong túi áo, miệng túi buộc chỉ chắc hơn. Không để trâm biến mất hoặc đổi chủ khi chưa có cảnh xác lập.
+51. **Lòng tin Hoài An – A Tảo:** Hoài An giận vì A Tảo giấu việc nhận tiền và theo dõi ông; cho phép cô ở lại nhưng chưa tha thứ/khôi phục lòng tin. Không viết như mâu thuẫn đã được giải quyết.
+52. **Người có sẹo cằm:** A Tảo nói người giao tiền là một gã trẻ hơn, có sẹo ở cằm, gặp tại quán dưới dốc; chưa xác định tên hoặc chủ thuê. Tạ Nhị nhận lời hỏi thăm ở quán lão Mã, chưa có kết quả.
+53. **Đại Phúc và “Đừng… trả…”:** Đại Phúc lặp lại câu đứt quãng nhưng chưa giải thích. Không đồng nhất câu này với ba quan A Tảo, khoản nợ thuốc hoặc tranh chấp hai nhà.
+54. **Tiểu Căn:** Thi thể đã được bà lão đưa về thôn; chiếc bát sứ mẻ của Tiểu Căn được để lại bậc cửa trạm. Chưa rõ bà lão sẽ quay lại lấy hay giữ lại cho trạm.
+55. **Tạ Nhị:** Vết rạch cẳng tay trái khô hơn, còn sưng nhẹ và đau khi nắm; chưa có mủ hoặc đỏ lan. Đã thay băng, tiếp tục hạn chế kéo xe và dùng roi bằng tay trái.
+56. **Vệt sơn đỏ và xe thấp:** Chương 7 không cung cấp chứng cứ mới. Nguồn vệt sơn dưới móng tay phải Đại Phúc và danh tính/việc làm của chiếc xe thấp vẫn chưa rõ.
