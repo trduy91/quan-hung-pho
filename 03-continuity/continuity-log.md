@@ -15,7 +15,8 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - Continuity: 03-continuity/volume-02-continuity.md
 - Unresolved details: 03-continuity/volume-02-unresolved.md
 - Bản thảo: 02-novel/volume-02/
-- **Trạng thái: ĐANG VIẾT — đã có chương 1–6/10.** (Chương 5–6 bổ sung đêm ở trạm Mộc Khê, bọc khế ước/đồng bài của Lâm Tố, Trần Lộc bỏ chạy, phục kích dưới mưa trước cửa hẻm và cuộc rượt đuổi tách khỏi đường chính).
+- **Trạng thái: HOÀN TẤT — đủ chương 1–10; chương 10 là kết thúc Quyển 2.**
+- Các unresolved còn lại là giới hạn chứng cứ và dư âm ân oán cục bộ (vụ kiện bến gỗ còn kéo dài, tung tích Trần Lộc, món nợ hố đá cũ của Lão Căn, sợi dây gai bị cắt và bóng ngựa đêm đầu), không phải nhiệm vụ viết tiếp tự động.
 
 ## Thiên II — Quyển 6–10
 - Continuity: 03-continuity/thien-ii-continuity.md
