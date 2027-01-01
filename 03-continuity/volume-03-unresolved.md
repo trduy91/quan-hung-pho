@@ -1,20 +1,23 @@
 # Unresolved Details — Quyển 3: Một Đao Giữ Thành
 
 ## Trạng thái
-- Quyển 3 đang viết; hiện có Chương 01/10.
+- Quyển 3 đang viết; hiện có Chương 01–02/10; chương tiếp theo là Chương 03.
 - Các mục dưới đây là câu hỏi chưa được bản thảo giải quyết, không phải giấy phép tự ý biến giả thuyết thành sự thật.
 
-## Các điểm còn mở sau Chương 1
-1. **Nguồn gốc và quy mô người chạy loạn:** Tần nương nghe người ở các thôn phía tây tới xin nước; lời đồn gồm mất mùa, quân đội trưng lấy thóc và giặc cướp. Chưa biết nguyên nhân nào đúng, mức độ thiếu lương ra sao, hay có bao nhiêu người sẽ tìm tới Lâm Khê.
-2. **Tin chiến sự:** Chưa xác minh quân Mông Cổ có vượt núi, trạm ngựa có bị cướp hay đường vận lương có bị chặn. Không được dùng lời đồn ở Chương 1 làm sự kiện lịch sử chắc chắn.
-3. **Lưu Đại và gia đình:** Chưa xác minh ba người có thực sự từ xóm gốm phía tây, xe có gãy bánh hay không, bao tải trên xe đựng gì, và họ có quay lại cổng vào hôm sau không. Không có căn cứ kết luận họ là kẻ trà trộn.
-4. **Cầu gỗ ngoài trấn:** Một đầu cầu được báo là xói, chưa rõ lý trưởng hoặc người có trách nhiệm sẽ sửa lúc nào; ảnh hưởng thực tế tới việc vận chuyển chưa được xác định.
-5. **Cơ cấu cửa tây:** Dây kéo bên trái sờn, chốt puli lỏng và thanh ngang có vết nứt nhỏ. Lý Thừa đã phê chuẩn cấp một cuộn dây gai nhưng chưa xác nhận dây mới được lắp; cần theo dõi tình trạng cửa và việc sửa chữa.
-6. **Thương tích cũ của Hàn Đức:** Vai trái đau âm ỉ khi trở gió, nhưng nguyên nhân, thời điểm và mức độ hạn chế chưa được kể. Đề cương dự kiến ông kể về một lần mở cổng sai lệnh ở Chương 6; không được tự xác lập chi tiết quá khứ trái với diễn biến sau.
-7. **Chính sách của Lý Thừa khi dân chạy loạn kéo tới:** Chương 1 mới ghi nhận quy định trực và yêu cầu không tự ý mở cửa; chưa có lệnh đóng cửa đặc biệt, quota lương thực hay quyết định chính thức về người tị nạn.
+## Các điểm còn mở sau Chương 2
+1. **Nguồn gốc và quy mô người chạy loạn:** Khoảng sáu chục người đã tới cửa tây, khai từ Hạ Khê, Bạch Thủy, Trường Lũng và các thôn phía tây. Lời kể khác nhau về mất mùa, toán quân lấy lương, lính địa phương và tiếng vó ngựa. Chưa rõ nguyên nhân nào đúng, có liên quan với nhau hay không, và còn bao nhiêu người sẽ tới Lâm Khê.
+2. **Tin chiến sự:** Chưa có ai xác nhận tận mắt quân Mông Cổ đã vượt núi hoặc tiến tới khu vực. Không được gom các lời kể thành một sự kiện chắc chắn; cần giữ riêng người nói, địa điểm và mức độ tận mắt.
+3. **Lưu Đại và gia đình:** Chưa xác minh ba người có thực sự từ xóm gốm phía tây, xe có gãy bánh hay không, bao tải trên xe đựng gì, và họ có quay lại cổng không. Vệt bánh xe qua miếu rồi rẽ xuống bờ mương do một ông lão kể chưa đủ xác nhận đó là xe của họ.
+4. **Cầu gỗ ngoài trấn:** Một đầu cầu bị xói; người chạy loạn nói xe tay phải vòng qua đoạn nước cạn và có xe lật. Chưa rõ mức độ hư hỏng, có người chịu trách nhiệm sửa hay không, và xe nặng còn có thể qua được không.
+5. **Cơ cấu cửa tây:** Dây kéo trái đã được thay bằng dây gai mới và thử ba lượt. Chốt puli, nền đá mòn và vết nứt thanh ngang vẫn cần theo dõi; nét sáp chưa đứt vào sáng Chương 2.
+6. **Thương tích cũ của Hàn Đức:** Vai trái đau âm ỉ. Một phụ nữ không rõ tên cuối Chương 2 nhắc tới một người giữ cổng ở trạm phía bắc bị thương vai trái khoảng mười một năm trước và nói người kể chuyện đã chết. Chưa xác minh bà biết Hàn Đức từ đâu, câu chuyện có đúng không, hoặc gói vải bà cầm chứa gì. Không tự khóa quá khứ trước cảnh kể ở Chương 6.
+7. **Chính sách tiếp nhận dân chạy loạn:** Lý Thừa đã ra lệnh không mở cổng cho đoàn đông; người có thân thích được ghi tên/địa chỉ chờ xác minh, người bệnh được xem riêng và cấp nước/thuốc ngoài cửa, trẻ không tách khỏi người giám hộ, không thu tiền hoặc tự ý phát lương kho. Chưa có quota, chỗ trú dài hạn hay quyết định cấp huyện.
+8. **Trần Nhị và hai bao kê:** Trần Nhị tự khai từ Hạ Khê, nói mẹ ở phường Đông; bị giữ lại cùng xe sau khi vượt vạch. Chưa xác minh quan hệ mẹ con, nguồn gốc kê hoặc việc hắn có ý định trộm lương.
+9. **Người phụ nữ lạ:** Chưa rõ danh tính, lý do tìm Hàn Đức, quan hệ với người đã chết mà bà nhắc tới, và gói vải nhỏ. Bà đã rời đi mà không để lại tên hay địa chỉ.
 
 ## Quy tắc xử lý
 - Chỉ giải quyết các điểm trên khi có cảnh, lời khai hoặc chứng cứ trong bản thảo.
 - Không để Hàn Đức tự mình quyết định kết quả chiến tranh; xung đột phải giới hạn ở huyện thành và nhóm người địa phương.
 - Lý Thừa phải có lý do quản trị thực tế; không giản lược ông thành quan tham hoặc phản diện.
 - Mỗi quyết định ở cửa thành phải để lại hệ quả cho cả người trong thành lẫn người bên ngoài.
+- Không biến người phụ nữ lạ thành công cụ giải thích toàn bộ quá khứ Hàn Đức; quá khứ phải được hé lộ qua ký ức/cảnh có giới hạn và phù hợp với đề cương Chương 6.
