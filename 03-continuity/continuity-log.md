@@ -22,13 +22,14 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - Continuity: 03-continuity/volume-03-continuity.md
 - Unresolved details: 03-continuity/volume-03-unresolved.md
 - Bản thảo: 02-novel/volume-03/
-- **Trạng thái: ĐANG VIẾT — đã có Chương 01/10; chương tiếp theo là Chương 02.**
+- **Trạng thái: ĐANG VIẾT — đã có Chương 01–02/10; chương tiếp theo là Chương 03.**
 
 ## Thiên II — Quyển 6–10
 - Continuity: 03-continuity/thien-ii-continuity.md
 - Unresolved details: 03-continuity/thien-ii-unresolved.md
 - Đề cương: 01-outlines/thien-ii-volume-06-10-outline.md
-- Bản thảo: các thư mục 02-novel/volume-06/ đến 02-novel/volume-10/\n- **Quyển 6: đang viết — đã có chương 1–5/10; chương tiếp theo là Chương 06.**
+- Bản thảo: các thư mục 02-novel/volume-06/ đến 02-novel/volume-10/
+- **Quyển 6: đang viết — đã có chương 1–5/10; chương tiếp theo là Chương 06.**
 
 ## Các tuyển tập ngoại truyện
 
