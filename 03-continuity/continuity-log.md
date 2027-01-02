@@ -22,7 +22,7 @@ Continuity chi tiết được tách theo phạm vi để nhiều AI có thể l
 - Continuity: 03-continuity/volume-03-continuity.md
 - Unresolved details: 03-continuity/volume-03-unresolved.md
 - Bản thảo: 02-novel/volume-03/
-- **Trạng thái: ĐANG VIẾT — đã có Chương 01–02/10; chương tiếp theo là Chương 03.**
+- **Trạng thái: ĐANG VIẾT — đã có Chương 01–03/10; chương tiếp theo là Chương 04.**
 
 ## Thiên II — Quyển 6–10
 - Continuity: 03-continuity/thien-ii-continuity.md
