@@ -14,7 +14,7 @@ Các vấn đề chưa giải quyết được tách theo phạm vi sáng tác. 
 
 ### Quyển 3 — Một Đao Giữ Thành
 - Chi tiết: 03-continuity/volume-03-unresolved.md
-- **Quyển 3 đang viết — đã có Chương 01–02/10; các điểm còn mở gồm nguồn gốc và quy mô người chạy loạn, tin chiến sự chưa kiểm chứng, Lưu Đại và gia đình, cầu gỗ, cơ cấu cửa tây, thương tích cũ của Hàn Đức, chính sách tiếp nhận dân chạy loạn, Trần Nhị và người phụ nữ lạ.**
+- **Quyển 3 đang viết — đã có Chương 01–03/10; các điểm còn mở gồm nguồn gốc và quy mô người chạy loạn, tin chiến sự chưa kiểm chứng, Lưu Đại và gia đình, cầu gỗ, cơ cấu cửa tây, thương tích cũ của Hàn Đức, chính sách tiếp nhận dân chạy loạn, Trần Nhị, người phụ nữ lạ, Từ Lục, A Sửu, Lão Thất và tranh chấp xe bò.**
 
 ## Thiên II — Quyển 6–10
 - 03-continuity/thien-ii-unresolved.md
